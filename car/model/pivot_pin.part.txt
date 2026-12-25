@@ -1,0 +1,18 @@
+partdown 3
+part "Pivot pin" {
+  material "4140 steel" (density: 7850 kg/m3)
+  color "#c2c7ca"
+  made by turn then drill
+  or made by machine
+
+  param d = 2.96 inch in 2.5..2.97 inch "Pin diameter"
+  let u = 1 inch
+  // Rubber in the arm's eye turns on this pin and soaks up track noise.
+  sketch pin_plan on xy(-7.9 inch) { pin = circle(d: d) }
+  pin = extrude(pin_plan, 7.9 inch)
+  sketch head_plan on xy { head = circle(d: 4.6 * u) }
+  head = extrude(head_plan, 0.7 inch)
+  sketch bolt_plan on xy(0.7 inch) { bolts = repeat(ngon(6, across: 0.75 * u), at: ring(center: [0, 0], d: 3 * u, count: 3)) }
+  bolts = extrude(bolt_plan, 0.35 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

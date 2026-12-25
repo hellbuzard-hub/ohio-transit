@@ -1,0 +1,130 @@
+{
+ "Superconducting all the way": {
+  "build_million_usd": [
+   4280,
+   8569,
+   17588
+  ],
+  "mw_cooling_or_lost": [
+   11.2,
+   20.5,
+   35.3
+  ],
+  "million_usd_a_year": [
+   266,
+   579,
+   1375
+  ],
+  "usd_a_box": [
+   148,
+   322,
+   764
+  ],
+  "breaks_even_boxes_a_day": 37500.0
+ },
+ "Ordinary cable": {
+  "build_million_usd": [
+   358,
+   1256,
+   2619
+  ],
+  "mw_cooling_or_lost": [
+   0.26,
+   0.26,
+   0.26
+  ],
+  "million_usd_a_year": [
+   22,
+   83,
+   198
+  ],
+  "usd_a_box": [
+   12,
+   46,
+   110
+  ],
+  "breaks_even_boxes_a_day": 5400.0
+ },
+ "The mix (my pick)": {
+  "build_million_usd": [
+   422,
+   1365,
+   2813
+  ],
+  "mw_cooling_or_lost": [
+   0.34,
+   0.34,
+   0.34
+  ],
+  "million_usd_a_year": [
+   26,
+   90,
+   213
+  ],
+  "usd_a_box": [
+   14,
+   50,
+   118
+  ],
+  "breaks_even_boxes_a_day": 5800.0
+ },
+ "battery": {
+  "kwh_through_a_mile": 1.138,
+  "charges_a_year": 2845,
+  "iron phosphate": {
+   "years": 0.9,
+   "usd_a_mile": 0.057
+  },
+  "titanate": {
+   "years": 7.0,
+   "usd_a_mile": 0.028
+  }
+ },
+ "dollars_against_megawatts": [
+  {
+   "line": "Overhead 345 kV line, Ohio, December 2026",
+   "mw": 1841,
+   "million_usd_a_mile": 5.9,
+   "usd_per_mw_mile": 3205,
+   "source": "one of its two circuits down, https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261201/20261201-item-03---aep-supplemental-projects---presentation.pdf"
+  },
+  {
+   "line": "Buried DC line, the size of a big power plant",
+   "mw": 1250,
+   "million_usd_a_mile": 17.7,
+   "usd_per_mw_mile": 14159,
+   "source": "Champlain Hudson, built 2026"
+  },
+  {
+   "line": "Our two 34.5 kV cables",
+   "mw": 66,
+   "million_usd_a_mile": 3.08,
+   "usd_per_mw_mile": 46857,
+   "source": "this file"
+  },
+  {
+   "line": "Superconducting, as built in Korea, 1 km",
+   "mw": 50,
+   "million_usd_a_mile": 31.2,
+   "usd_per_mw_mile": 624054,
+   "source": "https://snf.ieeecsc.org/files/ieeecsc/slides/AP5-1-INV_C-Lee_SNF%20presentation.PDF"
+  },
+  {
+   "line": "Superconducting, on paper, 5,000 MW",
+   "mw": 5000,
+   "million_usd_a_mile": 12.2,
+   "usd_per_mw_mile": 2440,
+   "source": "https://eweb.irwaonline.org/eweb/upload/may_web_SuperConductor.pdf"
+  }
+ ],
+ "beats_buried_dc_above_mw": 5700.0,
+ "beats_overhead_above_mw": 47400.0,
+ "beats_buried_dc_above_mw_paper": 2200.0,
+ "beats_overhead_above_mw_paper": 18500.0,
+ "times_dearer": 6.8,
+ "saves_million_usd_a_year": 93,
+ "cold_line_without_cable_million": 1231,
+ "match_price_million_a_mile": 0.05,
+ "spare_mw_for_factories": 6.6,
+ "peak_mw": 91.5
+}

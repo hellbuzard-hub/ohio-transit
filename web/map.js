@@ -1,0 +1,111 @@
+// The moving map: one simulated day of boxes on the Ohio Swarm Line, played from data/trips.js on the lines in data/map.js.
+// Boxes riding locked together are drawn as a chain of dots, one dot to a car. The chain is far longer than life, so you can see it.
+{
+  // trips.js holds each move in three small numbers: minute and state, place, string. This opens them up
+  const unpack = T => { const raw = atob(T.keys), u = new Uint16Array(raw.length / 2); for (let i = 0; i < u.length; i++) u[i] = raw.charCodeAt(2 * i) | raw.charCodeAt(2 * i + 1) << 8; let j = 0;
+    return { minutes: T.minutes, boxes: T.boxes.map(([w, f, t, n]) => { const keys = []; for (; n--; j += 3) keys.push([(u[j] & 16383) / 10, u[j + 1] >> 10 & 31, (u[j + 1] & 1023) / 1000, T.states[u[j] >> 14 | u[j + 1] >> 15 << 2], u[j + 2] || null]); return { full: w > 0, what: T.what[w], from: T.hubs[f], to: T.hubs[t], keys }; }) }; };
+  const O = window.OHIO, D = window.TRIPS ? unpack(window.TRIPS) : { minutes: 1440, boxes: [] }, $ = id => document.getElementById(id), cv = $('map'), cx = cv.getContext('2d');
+  const K = Math.cos(40.2 * Math.PI / 180), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const xs = O.outline.map(p => p[0] * K), ys = O.outline.map(p => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  let W = 0, H = 0, S = 1, ox = 0, oy = 0, legs = [], css = {};
+  const XY = p => [ox + (p[0] * K - x0) * S, oy + (y1 - p[1]) * S];
+
+  function size() {
+    W = cv.clientWidth; H = Math.min(W * .98, 640); cv.style.height = H + 'px';
+    const r = Math.min(devicePixelRatio || 1, 2); cv.width = W * r; cv.height = H * r; cx.setTransform(r, 0, 0, r, 0, 0);
+    const pad = 16; S = Math.min((W - 2 * pad) / (x1 - x0), (H - 2 * pad) / (y1 - y0)); ox = (W - (x1 - x0) * S) / 2; oy = (H - (y1 - y0) * S) / 2;
+    legs = O.legs.map(l => { const q = l.pts.map(XY), d = [0]; for (let i = 1; i < q.length; i++) d.push(d[i - 1] + Math.hypot(q[i][0] - q[i - 1][0], q[i][1] - q[i - 1][1])); return { q, d, len: d[d.length - 1] }; });
+    const g = getComputedStyle(document.documentElement); for (const k of ['ink', 'soft', 'line', 'lone', 'string', 'field', 'bg']) { const e = document.createElement('i'); e.style.color = `var(--${k})`; document.body.append(e); css[k] = getComputedStyle(e).color; e.remove(); }
+    paint();
+  }
+  // a point s pixels along leg e, pushed to the right of travel so the two directions don't cover each other
+  function on(e, s, way) {
+    const l = legs[e]; s = Math.max(0, Math.min(l.len, s)); let i = 1; while (i < l.d.length - 1 && l.d[i] < s) i++;
+    const a = l.q[i - 1], b = l.q[i], n = l.d[i] - l.d[i - 1] || 1, u = (s - l.d[i - 1]) / n, dx = (b[0] - a[0]) / n, dy = (b[1] - a[1]) / n;
+    return [a[0] + (b[0] - a[0]) * u - dy * 3 * way, a[1] + (b[1] - a[1]) * u + dx * 3 * way];
+  }
+
+  // where every box is at minute t. Each box remembers which of its keyframes it is in
+  const B = D.boxes; for (const b of B) { b.t0 = b.keys[0][0]; b.t1 = b.keys[b.keys.length - 1][0]; b.i = 0; }
+  const inOut = O.hubs.map(() => [0, 0]), at = {}; O.hubs.forEach((h, i) => at[h.name] = i);
+  function state(t) {
+    const run = [], str = new Map(); let done = 0, wait = 0; for (const h of inOut) h[0] = h[1] = 0;
+    for (const b of B) {
+      if (t >= b.t1) { if (b.full) { done++; inOut[at[b.from]][0]++; inOut[at[b.to]][1]++; } continue; }
+      if (t < b.t0) { continue; }
+      if (b.full) inOut[at[b.from]][0]++;
+      const k = b.keys; if (b.i >= k.length - 1 || k[b.i][0] > t) b.i = 0; while (b.i < k.length - 2 && k[b.i + 1][0] <= t) b.i++;
+      const p = k[b.i], q = k[b.i + 1], same = p[1] === q[1], u = (t - p[0]) / (q[0] - p[0] || 1), s = same ? p[2] + (q[2] - p[2]) * u : p[2];
+      const way = same ? Math.sign(q[2] - p[2]) : 0, c = { b, e: p[1], s, way, st: p[3], n: p[4] };
+      if (p[3] === 'loading' || p[3] === 'unloading') { wait++; c.st = p[3]; }
+      run.push(c);
+      if (p[3] === 'locked' && p[4] != null) { const id = p[4] + '|' + p[1] + '|' + way; (str.get(id) || str.set(id, []).get(id)).push(c); }
+    }
+    return { run, str, done, wait };
+  }
+
+  // things that stand still: factories, new sites, power. Buttons switch them on, a tap reads them out
+  const L = { ...window.FACTS.layers, mega: window.FACTS.mega.flatMap(m => (m.spots || [m]).map(s => ({ ...m, ...s, small: !!m.spots, t: m.spots ? `${m.name}: a center and factories. ${m.what}` : `${m.name}, first pick: ${m.place}. ${m.what}` }))) }, shows = { mega: true, plants: false, sites: false, power: false }; let spot = null;
+  const ICON = window.MEGA_ICON, where = q => { const p = XY(q.at); return q.off ? [p[0] + q.off[0] * (W < 520 ? .8 : 1), p[1] + q.off[1] * (W < 520 ? .8 : 1)] : p; };
+  function mega() {
+    for (const m of L.mega) {
+      const z = (W < 520 ? .6 : .8) * (m.small ? .7 : 1);
+      const p = where(m), [body, hot] = ICON[m.kind].map(d => new Path2D(d)), [dx, dy, al] = m.label || [], big = m === spot;
+      cx.save(); cx.translate(p[0], p[1]); cx.scale(big ? z * 1.2 : z, big ? z * 1.2 : z); cx.lineWidth = 9; cx.strokeStyle = css.field; cx.stroke(body); cx.fillStyle = css.ink; cx.fill(body); cx.fillStyle = css.lone; cx.fill(hot); cx.restore();
+      if (m.label) cx.font = `700 ${W < 520 ? 13.5 : 16}px Overpass, "Segoe UI", sans-serif`; cx.textAlign = al || 'left'; cx.lineWidth = 4; cx.strokeStyle = css.field; const x = p[0] + dx * z * 1.25, y = p[1] + dy; (m.label ? m.tag || [m.name] : []).forEach((t, i) => { const q = y + i * (W < 520 ? 15 : 18); cx.strokeText(t, x, q); cx.fillStyle = css.ink; cx.fillText(t, x, q); });
+    }
+  }
+  let t = 7 * 60, going = !still, pace = 8, follow = null, hub = null, last = 0, shown = false, frame = 0;
+  const clock = m => `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(Math.floor(m % 60)).padStart(2, '0')}`, num = v => Math.round(v).toLocaleString('en-US');
+  function path(pts, close) { cx.beginPath(); pts.forEach((p, i) => cx[i ? 'lineTo' : 'moveTo'](p[0], p[1])); close && cx.closePath(); }
+  function paint() {
+    if (!W) return; const w = state(t);
+    cx.clearRect(0, 0, W, H); path(O.outline.map(XY), 1); cx.fillStyle = css.field; cx.fill(); cx.lineWidth = 1.2; cx.strokeStyle = css.line; cx.stroke();
+    cx.lineJoin = cx.lineCap = 'round';
+    legs.forEach((l, i) => { path(l.q); cx.lineWidth = O.legs[i].road === 'i71' ? 9 : 7; cx.strokeStyle = css.line; cx.stroke(); });
+    if (shows.power) for (const q of L.power) if (q.s) { const p = XY(q.at); cx.beginPath(); cx.arc(p[0], p[1], 3.2, 0, 7); cx.fillStyle = css.string; cx.fill(); } else { const p = XY(q.at); cx.fillStyle = css.ink; cx.beginPath(); cx.moveTo(p[0] + 2, p[1] - 9); cx.lineTo(p[0] - 5, p[1] + 1.5); cx.lineTo(p[0] - .5, p[1] + 1.5); cx.lineTo(p[0] - 2, p[1] + 9); cx.lineTo(p[0] + 5, p[1] - 1.5); cx.lineTo(p[0] + .5, p[1] - 1.5); cx.closePath(); cx.fill(); }
+    for (const [k, c] of [['sites', 'soft'], ['plants', 'lone']]) if (shows[k]) for (const q of L[k]) { const p = XY(q.at), r = q === spot ? 6.5 : 4.2; cx.fillStyle = css[c]; cx.fillRect(p[0] - r, p[1] - r, 2 * r, 2 * r); cx.lineWidth = 1.2; cx.strokeStyle = css.bg; cx.strokeRect(p[0] - r, p[1] - r, 2 * r, 2 * r); }
+    const dot = (p, r, c) => { cx.beginPath(); cx.arc(p[0], p[1], r, 0, 7); cx.fillStyle = c; cx.fill(); };
+    let locked = 0;
+    for (const c of w.run) if (c.st !== 'locked' && c.st !== 'loading' && c.st !== 'unloading') dot(on(c.e, c.s * legs[c.e].len, c.way), 2.1, css.lone);
+    for (const list of w.str.values()) {
+      locked += list.length; const c = list[0], mid = list.reduce((a, q) => a + q.s, 0) / list.length * legs[c.e].len, gap = 3.6;
+      cx.beginPath(); list.forEach((q, i) => { const p = on(c.e, mid + (i - (list.length - 1) / 2) * gap, c.way); cx[i ? 'lineTo' : 'moveTo'](p[0], p[1]); }); cx.lineWidth = 3.8; cx.strokeStyle = css.string; cx.stroke();
+      if (list.length === 1) dot(on(c.e, mid, c.way), 2.1, css.string);
+    }
+    cx.font = `600 ${W < 520 ? 12.5 : 14}px Overpass, "Segoe UI", sans-serif`; cx.lineWidth = 3.5; cx.strokeStyle = css.field;
+    const say = { Cleveland: [-8, -10, 'right'], Toledo: [0, -12, 'center'], Cincinnati: [4, 21, 'left'], Dayton: [-11, 5, 'right'], 'Columbus North': [-10, -3, 'right'], 'Columbus South': [11, 15, 'left'], Mansfield: [11, 5, 'left'], Lima: [-10, 5, 'right'], Lordstown: [2, 19, 'center'], 'Mingo Junction': [4, -11, 'right'], Findlay: [11, 5, 'left'], 'Sidney-Anna': [11, 5, 'left'], Jeffersonville: [-9, -9, 'right'] };
+    O.hubs.forEach((h, i) => { const p = XY(h.at), big = i === hub; dot(p, big ? 7 : 4.6, css.bg); dot(p, big ? 5 : 3, css.ink); const n = say[h.name]; if (!n && !big) return; if (W < 520 && !big && ['Jeffersonville', 'Findlay', 'Sidney-Anna'].includes(h.name)) return; const [dx, dy, al] = n || [10, 5, 'left']; cx.textAlign = al; cx.strokeText(h.name, p[0] + dx, p[1] + dy); cx.fillStyle = css.ink; cx.fillText(h.name, p[0] + dx, p[1] + dy); });
+    if (shows.mega) mega();
+    if (follow) { const c = w.run.find(c => c.b === follow); if (c) { const p = on(c.e, c.s * legs[c.e].len, c.way); cx.beginPath(); cx.arc(p[0], p[1], 11, 0, 7); cx.lineWidth = 2.5; cx.strokeStyle = css.ink; cx.stroke(); } }
+
+    const riding = w.run.length - w.wait, set = (id, v) => { if ($(id).textContent !== v) $(id).textContent = v; };
+    set('clock', clock(t)); set('n-run', num(riding)); set('n-lock', riding ? Math.round(100 * locked / riding) + '%' : '0%'); set('n-str', num(w.str.size)); set('n-done', num(w.done));
+    if ($('n-save')) set('n-save', '$' + num(w.done * (D.saved_per_box || 0)));
+    if (document.activeElement !== $('time')) $('time').value = Math.round(t);
+    let line = B.length ? 'Tap a town to count its boxes, or follow one box.' : 'No boxes yet. The traffic engineer runs the real day in wave 2, and it plays here.';
+    if (follow) { const c = w.run.find(c => c.b === follow), who = `${follow.what ? follow.what[0].toUpperCase() + follow.what.slice(1) : 'A box'}, ${follow.from} to ${follow.to}`; const how = c && { loading: 'loading at the factory port', alone: 'riding alone', catching: 'catching up with a string at 50 mph', locked: `locked in a string of ${(w.str.get(c.n + '|' + c.e + '|' + c.way) || [1]).length}`, splitting: 'splitting off at its stop', unloading: 'sliding off at the port' }[c.st]; line = t >= follow.t1 ? `${who}: delivered in ${num(follow.t1 - follow.t0)} minutes.` : t < follow.t0 ? `${who}: leaves at ${clock(follow.t0)}.` : `${who}: ${how}.`; }
+    else if (spot) line = spot.t;
+    else if (hub != null && B.length) line = `${O.hubs[hub].name}: ${num(inOut[hub][0])} boxes sent and ${num(inOut[hub][1])} received so far today.`;
+    set('mapsay', line);
+  }
+  function tick(n) { frame = 0; const dt = Math.min(.1, (n - last) / 1000 || .016); last = n; if (going) { t += dt * pace; if (t >= D.minutes) { t = 0; follow = null; } paint(); } if (shown && going) frame = requestAnimationFrame(tick); }
+  const wake = () => { if (!frame && shown && going) { last = performance.now(); frame = requestAnimationFrame(tick); } };
+  const setGoing = v => { going = v; $('play').textContent = v ? 'Pause' : 'Play'; wake(); };
+  $('play').addEventListener('click', () => setGoing(!going));
+  $('time').max = D.minutes - 1; $('time').addEventListener('input', e => { t = +e.target.value; paint(); });
+  $('faster').addEventListener('click', () => { pace = pace === 8 ? 2 : pace === 2 ? 25 : 8; $('faster').textContent = { 2: 'Slow', 8: 'Normal', 25: 'Fast' }[pace] + ' speed'; });
+  $('follow').addEventListener('click', () => {
+    const soon = B.filter(b => b.t0 > t + 1 && b.t0 < t + 40 && b.keys.some(k => k[3] === 'locked') && b.t1 < D.minutes), any = soon.length ? soon : B.filter(b => b.keys.some(k => k[3] === 'locked'));
+    follow = any.sort((a, b) => b.keys.length - a.keys.length)[Math.floor(Math.random() * Math.min(12, any.length))]; hub = null; if (!soon.length) t = Math.max(0, follow.t0 - 1); pace = 2; $('faster').textContent = 'Slow speed'; setGoing(true); paint();
+  });
+  cv.addEventListener('click', e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = 30, k = null; spot = null; for (const g in shows) if (shows[g]) for (const q of L[g]) { const p = where(q), d = Math.hypot(p[0] - x, p[1] - y) - (g === 'mega' ? 14 : 0); if (d < best) { best = d; spot = q; } } if (!spot) O.hubs.forEach((h, i) => { const p = XY(h.at), d = Math.hypot(p[0] - x, p[1] - y); if (d < best) { best = d; k = i; } }); hub = k; follow = null; paint(); });
+  document.querySelectorAll('[data-show]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.show; shows[k] = !shows[k]; b.setAttribute('aria-pressed', shows[k]); if (!shows[k] && spot && L[k].includes(spot)) spot = null; if (shows[k]) { spot = L[k][0]; hub = follow = null; } paint(); }));
+  const ro = new ResizeObserver(size); ro.observe(cv.parentElement);
+  const io = new IntersectionObserver(es => { shown = es[0].isIntersecting; wake(); }); io.observe(cv);
+  new MutationObserver(size).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', size);
+  document.fonts && document.fonts.ready.then(paint, () => {});
+  for (const id of ['play', 'faster', 'follow', 'time']) $(id).disabled = !B.length;
+  if (!B.length) going = false;
+  setGoing(going); window.MAPDAY = { set: m => { t = m; paint(); }, state };
+}

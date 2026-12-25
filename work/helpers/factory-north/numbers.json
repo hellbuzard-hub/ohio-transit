@@ -1,0 +1,31 @@
+{
+  "about": "Factory-north helper, December 25 2026. No change to spec/numbers.json is proposed. These are the eleven north hubs only, for the factory-planner to add to the south. Written by boxes.py.",
+  "north_boxes_sourced": {
+    "value": 0,
+    "unit": "boxes a day",
+    "why": "no flow has both its amount and both its ends on a page that was opened",
+    "source": "work/helpers/factory-north/boxes.py"
+  },
+  "north_boxes_guess_on_line": {
+    "value": 8.0,
+    "low": 3.0,
+    "high": 15.0,
+    "unit": "boxes a day",
+    "why": "1 flow with both ends within 5 miles of the line; its plant is not open yet",
+    "source": "work/helpers/factory-north/flows.csv"
+  },
+  "north_boxes_guess_one_end_off_line": {
+    "value": 35.2,
+    "low": 8.4,
+    "high": 96.7,
+    "unit": "boxes a day",
+    "why": "2 flows where one plant is 8 to 9 miles from the line as drawn",
+    "source": "work/helpers/factory-north/off_line.csv"
+  },
+  "north_boxes_found_not_counted": {
+    "value": 424,
+    "unit": "boxes a day if boxed",
+    "why": "loose bulk, the long way round, or far end unknown or outside Ohio",
+    "source": "work/helpers/factory-north/left_out.csv"
+  }
+}

@@ -1,0 +1,43 @@
+{
+ "strips": 43,
+ "strip_route_miles": 86.0,
+ "grid_connections": 10,
+ "january_average_mw": 79.4,
+ "january_peak_mw": 139.1,
+ "lowest_battery_all_on": 0.313,
+ "lowest_battery_connection_out": 0.313,
+ "lowest_battery_strip_out": 0.135,
+ "lowest_battery_cable_cut": 0.313,
+ "ordinary_musd": {
+  "low": 421,
+  "value": 1349,
+  "high": 2987
+ },
+ "superconducting_musd": {
+  "low": 4119,
+  "value": 8267,
+  "high": 17069
+ },
+ "mix_musd": {
+  "low": 483,
+  "value": 1454,
+  "high": 3175
+ },
+ "superconducting_costs_times_more": 6.1,
+ "cooling_mw": [
+  10.5,
+  19.2,
+  33.0
+ ],
+ "cooling_stations": 19,
+ "saves_musd_a_year_against_diesel": 138,
+ "mix_musd_a_year": [
+  30,
+  96,
+  240
+ ],
+ "mix_breaks_even_boxes_a_day": 7000.0,
+ "engine_starts": 0,
+ "runs": 97,
+ "car_lb_in_this_test": 38000
+}

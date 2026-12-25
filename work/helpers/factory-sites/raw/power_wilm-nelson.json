@@ -1,0 +1,25 @@
+{
+ "within_miles": 5,
+ "lines": [
+  {
+   "miles": 1.63,
+   "kv": 345,
+   "class": "345",
+   "owner": "DAYTON POWER AND LIGHT CO.",
+   "status": "IN SERVICE",
+   "from": "BATH",
+   "to": "UNKNOWN113907"
+  },
+  {
+   "miles": 4.19,
+   "kv": 345,
+   "class": "345",
+   "owner": "AMERICAN ELECTRIC POWER CO., INC",
+   "status": "IN SERVICE",
+   "from": "J M STUART",
+   "to": "UNKNOWN113907"
+  }
+ ],
+ "count": 2,
+ "source": "HIFLD Electric Power Transmission Lines, https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0"
+}

@@ -1,0 +1,5 @@
+DOES THE TEST BITE? Break one rule at a time (3,000 trials each)
+  plan on 0.0675 g, not 0.045                                 27.3 mph, 38 hits over 1 mph
+  trust one position source, not the most careful of three    41.8 mph, 211 hits over 1 mph
+  no creep resistor                                            8.5 mph, 5 hits over 1 mph
+TWO failures at once, 5,000 trials: 6 hits over 1 mph, hardest 20.6 mph

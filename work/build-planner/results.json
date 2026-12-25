@@ -1,0 +1,243 @@
+{
+ "stage1_musd": [
+  54.444,
+  106.15799999999999,
+  220.454
+ ],
+ "stage1_phases_musd": [
+  [
+   4.355,
+   8.97,
+   19.344
+  ],
+  [
+   37.609,
+   70.14800000000001,
+   141.154
+  ],
+  [
+   12.480000000000002,
+   27.040000000000003,
+   59.95600000000001
+  ]
+ ],
+ "car_miles_day_10000": 1499610.0000000002,
+ "dead_cars_a_day": {
+  "20000": 74.9805,
+  "100000": 14.996100000000002,
+  "500000": 2.9992200000000007
+ },
+ "dates": {
+  "first test": [
+   2029.18,
+   2029.98,
+   2030.88
+  ],
+  "stage 1 ends": [
+   2030.18,
+   2031.48,
+   2033.38
+  ],
+  "nobody aboard": [
+   2032.88,
+   2034.58,
+   2036.58
+  ],
+  "I-71 starts": [
+   2033.58,
+   2034.78,
+   2036.18
+  ],
+  "I-71 opens": [
+   2036.602222222222,
+   2039.3133333333333,
+   2043.9855555555557
+  ],
+  "loop starts": [
+   2036.852222222222,
+   2039.5633333333333,
+   2044.2355555555557
+  ],
+  "loop opens, 10,000 a day possible": [
+   2041.2522222222221,
+   2046.1633333333332,
+   2055.485555555556
+  ]
+ },
+ "once_musd": [
+  13865.769911894273,
+  19358.140088105727,
+  34197.32158590308
+ ],
+ "once_I71_musd": [
+  4522.086,
+  6323.0,
+  11175.68
+ ],
+ "scale": [
+  {
+   "boxes_a_day": 1000,
+   "cars_owned": 420,
+   "loading_stands": 515,
+   "grid_connections_I71": 4,
+   "MW_per_strip_station": 2.5,
+   "built_once_musd": 19358,
+   "cars_musd": 168,
+   "stands_musd": 242,
+   "stations_and_grid_musd": 549,
+   "added_with_freight_musd": 959,
+   "added_low": 522,
+   "added_high": 2005,
+   "total_musd": 20317,
+   "total_low": 14387,
+   "total_high": 36202
+  },
+  {
+   "boxes_a_day": 3000,
+   "cars_owned": 1185,
+   "loading_stands": 1205,
+   "grid_connections_I71": 4,
+   "MW_per_strip_station": 5.0,
+   "built_once_musd": 19358,
+   "cars_musd": 474,
+   "stands_musd": 566,
+   "stations_and_grid_musd": 826,
+   "added_with_freight_musd": 1866,
+   "added_low": 988,
+   "added_high": 3871,
+   "total_musd": 21224,
+   "total_low": 14853,
+   "total_high": 38068
+  },
+  {
+   "boxes_a_day": 6000,
+   "cars_owned": 2333,
+   "loading_stands": 2240,
+   "grid_connections_I71": 7,
+   "MW_per_strip_station": 7.5,
+   "built_once_musd": 19358,
+   "cars_musd": 933,
+   "stands_musd": 1053,
+   "stations_and_grid_musd": 1307,
+   "added_with_freight_musd": 3293,
+   "added_low": 1780,
+   "added_high": 6652,
+   "total_musd": 22651,
+   "total_low": 15645,
+   "total_high": 40850
+  },
+  {
+   "boxes_a_day": 10000,
+   "cars_owned": 4333,
+   "loading_stands": 3620,
+   "grid_connections_I71": 10,
+   "MW_per_strip_station": 10.0,
+   "built_once_musd": 19358,
+   "cars_musd": 1733,
+   "stands_musd": 1701,
+   "stations_and_grid_musd": 1788,
+   "added_with_freight_musd": 5222,
+   "added_low": 2874,
+   "added_high": 10292,
+   "total_musd": 24580,
+   "total_low": 16740,
+   "total_high": 44489
+  },
+  {
+   "boxes_a_day": 15000,
+   "cars_owned": 7333,
+   "loading_stands": 5350,
+   "grid_connections_I71": 15,
+   "MW_per_strip_station": 15.0,
+   "built_once_musd": 19358,
+   "cars_musd": 2933,
+   "stands_musd": 2514,
+   "stations_and_grid_musd": 2682,
+   "added_with_freight_musd": 8129,
+   "added_low": 4499,
+   "added_high": 15961,
+   "total_musd": 27487,
+   "total_low": 18365,
+   "total_high": 50158
+  }
+ ],
+ "break_even": {
+  "I-71": [
+   2100.811020037943,
+   4478.268344125057
+  ],
+  "whole line": [
+   6431.724501744551,
+   13710.413720971395
+  ]
+ },
+ "first_piece": {
+  "miles": 94.28,
+  "musd": 2325.8429747947994,
+  "saving_a_box": 80.97572,
+  "boxes_a_day_no_interest": 1573.8476999486716
+ },
+ "car_lb": {
+  "plate and tube": 9811.0,
+  "wheels": 2738.0,
+  "axles": 2376.0,
+  "iron castings": 2331.0,
+  "motors": 504.0,
+  "generator": 503.0,
+  "battery": 1300.0,
+  "engine": 840.0
+ },
+ "concrete_cy_I71": 1288303.0503703707,
+ "concrete_cy": 4233963.964790342,
+ "steel_tons_I71": 232163.82371851854,
+ "cement_tons": 1193977.8380708767,
+ "steel_tons": 805621.9928650677,
+ "rebar_tons": 272230.84898841573,
+ "rail_tons": 359327.232,
+ "jobs_I71": [
+  2841.171806167401,
+  4178.19383259912,
+  5515.215859030837
+ ],
+ "jobs_loop": [
+  3787.989427312775,
+  5570.57268722467,
+  7353.155947136564
+ ],
+ "jobs_plant": [
+  412.25504251055145,
+  659.6080680168823,
+  1154.314119029544
+ ],
+ "jobs_run": {
+  "Car mechanics, 1 for 12 cars": 361.0833333333333,
+  "Track and power crews, 0.4 a mile": 278.0,
+  "Port keepers, 1 for 30 stands, 4.5 shifts": 543.0,
+  "Control room, 15 seats, 5 shifts": 75,
+  "Safety, planning, office": 150
+ },
+ "work_strip_ft": {
+  "84": 22.083333333333336,
+  "60": 10.083333333333336,
+  "57": 8.583333333333336,
+  "54": 7.083333333333336
+ },
+ "miles_by_kind": {
+  "middle": 106.79999999999998,
+  "wide middle": 40.20000000000002,
+  "river bridge": 1.8999999999999986,
+  "tight middle": 9.100000000000023,
+  "split roads": 2.5,
+  "farmland": 66.48
+ },
+ "stage2_musd": [
+  94.85,
+  156.2,
+  262.0
+ ],
+ "year1_musd": [
+  4.355,
+  8.97,
+  19.344
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/2066E03C-40E4-4E7F-A46F-852345FE065F",
+ "details": {
+  "name": "Kingsview Drive - Lebanon, Ohio",
+  "street1": "Kingsview Drive",
+  "cityName": "Lebanon",
+  "countyName": "Warren County",
+  "zipcode": "45036",
+  "minSize": 653400,
+  "maxSize": 3506580,
+  "dateAdded": "2023-02-01T13:06:01.597Z",
+  "dateModified": "2026-11-24T05:36:56.060Z",
+  "description": "<p><span style=\"font-family: Arial, Helvetica, sans-serif; font-size: 14px;\">80&plusmn;-acre greenfield site located on Kingsview Drive in Lebanon that offers convenient access to the I-71 corridor. All utilities are available at the site.</span></p><p><span style=\"font-family: Arial,Helvetica,sans-serif;\"><span style=\"font-size: 14px;\">Lebanon is located midway between the Cincinnati and Dayton metropolitan areas. Two major interstate highways are readily accessible including I-75, located seven miles west of the city, and I-71, which borders the city to the south. The community is also served by county and state highways, including Routes 48 and 42, which run north and south, and Routes 63 and 123, which run east and west. This central location offers an unhurried lifestyle in a quiet country setting while providing convenient access to a wide range of regional amenities, attractions, and services in nearby metropolitan areas.</span></span></p><ul><li><span style=\"font-family: Arial,Helvetica,sans-serif;\"><span style=\"font-size: 14px;\">Centrally located between Dayton &amp; Cincinnati</span></span></li><li><span style=\"font-family: Arial,Helvetica,sans-serif;\"><span style=\"font-size: 14px;\">Located in Lebanon just 1.5 miles from Exit 28 on I-71</span></span></li><li><span style=\"font-family: Arial,Helvetica,sans-serif;\"><span style=\"font-size: 14px;\">Zoned I-1, Light Industrial</span></span></li><li><span style=\"font-family: Arial,Helvetica,sans-serif;\"><span style=\"font-size: 14px;\">Perfect for Advanced Manufacturing users</span></span></li><li><span style=\"font-family: Arial,Helvetica,sans-serif;\"><span style=\"font-size: 14px;\">Abundant electric capacity at the site</span></span></li><li><span style=\"font-family: Arial, Helvetica, sans-serif; font-size: 14px;\">Lebanon is located in Warren County, one of the fastest-growing counties in the state.</span></li><li><span style=\"font-family: Arial, Helvetica, sans-serif; font-size: 14px;\">Phase I Environmental Site Assessment Completed</span></li><li>Threatened and Endangered Species Report Completed</li><li>Wetland Delineation Report Completed</li></ul><p><br></p><p>Kingsview Drive Land: 360 Degree Aerial: <a href=\"https://views.ovalroomgroup.com/v/90qlBADPzY6\">https://views.ovalroomgroup.com/v/90qlBADPzY6</a></p>",
+  "isFeatured": 0,
+  "lat": 39.3899243534955,
+  "lng": -84.2319123179687
+ },
+ "attributes": [
+  {
+   "group": "Availability",
+   "name": "For Sale",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Sale Price per acre",
+   "value": "$85000",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Ownership Type",
+   "value": "Private",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Number of Owners",
+   "value": "1",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Date Property is Available",
+   "value": "Immediate",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Eight-Hour Ozone",
+   "value": "Maintenance",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Particulate Matter (PM 2.5)",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Sulfur Dioxide (1-Hour SO2)",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Lead",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: NOX",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: CO",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Jobs Hub",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Highway",
+   "value": "SR-48",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Highway",
+   "value": "1",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "4 Lane",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Interstate",
+   "value": "I-71",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Interstate",
+   "value": "1.5",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest International Airport",
+   "value": "Cincinnati/Northern Kentucky International Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to International Airport",
+   "value": "39",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Port Name",
+   "value": "Port of Cincinnati",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Port",
+   "value": "32",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Nearest Distribution Electric Line (<69KV)",
+   "value": "0",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Nearest Distribution Electric Line Size (KVA)",
+   "value": "12.47",
+   "label": null,
+   "suffix": "KVA"
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Provider",
+   "value": "City of Lebanon",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Nearest Transmission Electric Line (69KV or greater)",
+   "value": "0",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to the electric substation",
+   "value": "0.75",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Utilities",
+   "name": "Dual Electric Feeds",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas Provider",
+   "value": "Duke Energy Ohio",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Provider",
+   "value": "City of Lebanon",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Line Size",
+   "value": "12",
+   "label": null,
+   "suffix": "in"
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Sewer Line",
+   "value": "2000*",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Provider",
+   "value": "City of Lebanon",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Phase I ESA Date",
+   "value": "11/1/2023",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Wetlands Delineation Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Endangered Species Study Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": [
+  "KINGSVIEW PHASE 1.pdf",
+  "Plat of Survey Kingsview Drive.pdf",
+  "Kingsview Wetland Report Final.pdf",
+  "Kingsview Threatened & Endangered Species Final .pdf"
+ ]
+}

@@ -1,0 +1,37 @@
+HARDEST HIT, mph. Rule: absolute stopping room at speed, touch only at a walk, on flat track, with a parked car
+
+one failure in every trial                    join   split   merge   ended how (joins)
+none                                          0.65    0.00    0.00   100% touched,   0% stopped short
+slow brake 1.5 s                              0.65    0.00    0.00    63% touched,  37% stopped short
+one brake of four dead                        0.67    0.00    0.00    53% touched,  47% stopped short
+motor runs away forward                       0.70    0.00    0.00     1% touched,  99% stopped short
+motor runs away backward                      0.65    0.20    0.00   100% touched,   0% stopped short
+front car's brakes slam on                    0.65    0.00    0.00   100% touched,   0% stopped short
+front car hits something, stops dead          0.65    0.00    0.00   100% touched,   0% stopped short
+radio lost                                    0.00    0.00    0.00     0% touched, 100% stopped short
+late or old message 2 s                       0.65    0.00    0.00   100% touched,   0% stopped short
+false 'clear' message                         0.65    0.00    0.00   100% touched,   0% stopped short
+one range sensor reads long                   0.65    0.00    0.00   100% touched,   0% stopped short
+one speed sensor reads low 30%                0.65    0.00    0.00   100% touched,   0% stopped short
+wrong weight told (empty/full)                0.65    0.00    0.00    66% touched,  34% stopped short
+slick patch, grip 0.05                        0.65    0.00    0.00    60% touched,  40% stopped short
+computer 1 frozen                             0.00    0.00    0.00     0% touched, 100% stopped short
+wheel locks and slides                        0.65    0.00    0.00   100% touched,   0% stopped short
+lock will not catch, rebounds                 0.65    0.00    0.00   100% touched,   0% stopped short
+hook lets go by mistake                       0.65    0.00    0.00   100% touched,   0% stopped short
+track position off 100 ft                     0.65    0.00    0.00   100% touched,   0% stopped short
+all power, radio and sensors lost             0.58    0.00    0.00     1% touched,  99% stopped short
+
+10,000 trials: 3,334 joins, 3,333 splits, 3,333 merges. With nothing wrong: 100% of joins lock at 0.55 to 0.65 mph, 100% of merges get through
+A hook lets go in a locked string at 45 mph, 4,000 more trials: hardest re-touch 0.26 mph
+worst_hit_mph 0.70   PASS (limit 1.0 mph)
+Following gap at 45 mph, ft: -0% down 1,752, 1% down 2,200, 2% down 2,979, 3% down 4,676
+
+THE OTHER RULE, joining or splitting at 45 mph with every protection we could think of: FAIL, 45.8 mph
+  slow brake 1.5 s                             2.2 mph,   9% of trials over 1 mph
+  motor runs away forward                      1.4 mph,   0% of trials over 1 mph
+  motor runs away backward                     9.6 mph,  42% of trials over 1 mph
+  front car's brakes slam on                   4.7 mph,  22% of trials over 1 mph
+  front car hits something, stops dead        45.8 mph, 100% of trials over 1 mph
+  wrong weight told (empty/full)               2.4 mph,  18% of trials over 1 mph
+  wheel locks and slides                       6.8 mph,  39% of trials over 1 mph

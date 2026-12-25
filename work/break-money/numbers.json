@@ -1,0 +1,10 @@
+{
+ "_status": "final, wave 3, December 25, 2026. Proposals only; the lead decides. All from python3 work/break-money/broke.py",
+ "dig_gate_i71_boxes": {"value": 6000, "low": 4410, "high": 8700, "unit": "boxes a day signed before digging all of I-71", "why": "was 2,200, which assumes no interest and 50 years. At 5% over 40 years 2,200 repays 37% of the yearly bill. Low: a port at both doors. High: swap yards and a 45% overrun"},
+ "dig_gate_first_piece_boxes": {"value": 3450, "low": 2250, "high": 3450, "unit": "boxes a day signed before digging the 94 miles from Jeffersonville to Intel", "why": "new. 60-mile trips (guess), 5% interest, ports at both doors. Low: every box rides all 94 miles. A 45% overrun with full-length trips gives 3,090"},
+ "bill_10000_day_dollars_musd": {"value": 41000, "unit": "$ million, whole line, with price rises of 3% a year (guess) and 5% interest while building", "why": "new. The $24,842 million is in 2026 dollars with neither. Show both"},
+ "bill_10000_musd": {"value": 24842, "low": 16900, "high": 46900, "unit": "$ million, 2026", "why": "keep the middle. High was 45,000; doubling line and power, as the Dutch freight line did, gives 46,900"},
+ "cheaper_pct": {"value": 33, "low": 0, "high": 46, "unit": "% cheaper than a truck, public pays the line, swap yards, 10,000 a day", "why": "low was 18. One ordinary truck leg on every box gives -1, common driverless trucks 2, only 3,000 boxes a day 5"},
+ "public_usd_a_box": {"value": 416, "unit": "$ of public money a box at 10,000 a day, 5% over 40 years, to save $173 a box", "why": "new. $1,386 a box at 3,000 a day, to save $24"},
+ "net_driving_and_line_jobs": {"value": -3700, "unit": "lasting jobs at 10,000 a day", "why": "new. 6,336 driving jobs replaced, 1,260 back on short legs (guess), 1,407 on the line. Leaves out building jobs and any new factory"}
+}

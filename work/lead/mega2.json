@@ -1,0 +1,48 @@
+{
+ "washers a year": "16 million",
+ "floor, million sq ft": 9.6,
+ "workers, if none are saved": 12000,
+ "washers in a box": {
+  "40 ft": 96,
+  "53 ft": 126
+ },
+ "washer_boxes": {
+  "40 ft": 556,
+  "53 ft": 423
+ },
+ "price of 12 million more, $B": "2.7 at LG's price per machine; 2 to 5 (guess)",
+ "washer_in": 146,
+ "parts and metal in, boxes a day": "146 at 29 tons each",
+ "steel, short tons a year": "720,000 = 7% of our mill",
+ "big motors a year": "1,000,000; every car on the line needs 19,065 with spares, 1 week's work",
+ "motor_boxes": 34,
+ "motor metal in and big motors out": "34 boxes a day (125 lb and 10 lb a motor, guess)",
+ "goods_boxes": [
+  40,
+  120,
+  250
+ ],
+ "amazon_boxes": [
+  150,
+  400,
+  850
+ ],
+ "sites": "five centers of about 3 million sq ft on 120 acres, five factory sites of about 1 million sq ft (guess)",
+ "all_boxes": 1671,
+ "water_musd": [
+  530.0,
+  880.0,
+  1750.0
+ ],
+ "water_pump_mw": 5.6,
+ "overhead 345 kV": [
+  3.7
+ ],
+ "buried direct current": [
+  13.8
+ ],
+ "superconducting, buried": [
+  5.6,
+  14.4
+ ]
+}

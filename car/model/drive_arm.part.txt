@@ -1,0 +1,39 @@
+partdown 3
+part "Drive arm" {
+  material "Ductile iron 65-45-12" (density: 7100 kg/m3)
+  color "#6b7278"
+  made by cast then machine
+  or made by plasma then weld then machine, material "A572 grade 50 steel" (density: 7850 kg/m3)
+
+  param arm = 20 inch in 18..21 inch "Axle to pivot pin"
+  param centers = 13.75 inch in 13.75..13.75 inch "Axle to motor shaft"
+  let u = 1 inch
+  // One casting does four jobs: it holds the axle bearing, the pivot, the spring and the gears.
+  sketch hub_plan on yz(38 inch) { hub = circle(d: 15 inch) }
+  hub = extrude(hub_plan, 9.6 inch)
+  sketch link_plan on yz(41.4 inch) { link = slot(from: [0, 0], to: [-arm, 0], width: 13.5 * u, end_width: 7.6 * u) }
+  link = extrude(link_plan, 4.45 inch)
+  // The gear housing is open to the outside and closed by its cover.
+  sketch case_plan on yz(47.5 inch) { case = slot(from: [0, 0], to: [0, centers], width: 25.2 * u, end_width: 20.6 * u) }
+  case = extrude(case_plan, 4.5 inch)
+  sketch room_plan on yz(52 inch) { room = slot(from: [0, 0], to: [0, centers], width: 24 * u, end_width: 19.4 * u) }
+  gear_room = cut(room_plan, depth: 3.9 inch)
+  // The spring stands on this block, right beside the bearing.
+  sketch block_plan on xy(3 inch) { block = rect(9.55 * u, 10 * u, center: [42.83 * u, 0], corner: 1.2 * u) }
+  block = extrude(block_plan, 7 inch)
+  sketch spigot_plan on block.top { spigot = circle(d: 5.2 inch, center: [42.25 * u, 0]) }
+  spigot = extrude(spigot_plan, 1.2 inch)
+  // Lower eye of the shock absorber.
+  sketch damper_plan on yz(41.7 inch) { lug = slot(from: [5 * u, 1 * u], to: [11.5 * u, 1 * u], width: 4 * u) }
+  damper_lug = extrude(damper_plan, 1 inch)
+  // A shallow pocket on each face of the arm keeps it light.
+  sketch pocket_plan on yz(42.8 inch) { pocket = slot(from: [-10.4 * u, 0], to: [-13.6 * u, 0], width: 6 * u, end_width: 4.6 * u) }
+  pocket = cut(pocket_plan, depth: 1.5 inch)
+  sketch bearing_plan on yz(46.9 inch) { seat = circle(d: 10.5 inch) }
+  bearing_seat = cut(bearing_plan, depth: 9 inch)
+  sketch axle_plan on yz(48.2 inch) { bore = circle(d: 7.5 inch) }
+  axle_hole = cut(axle_plan, depth: 2 inch)
+  sketch pin_plan on yz(48 inch) { holes = circle(d: 3 * u, center: [-arm, 0]) + circle(d: 1.3 * u, center: [11.5 * u, 1 * u]) }
+  pin_holes = cut(pin_plan, depth: 7 inch)
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,779 @@
+{
+ "1000 ready": {
+  "summary": {
+   "within_hour": 0.993,
+   "locked": 0.439,
+   "drag": 0.828,
+   "string": 2.813,
+   "hours": 3.514
+  },
+  "worst": [
+   [
+    0.3,
+    2.9,
+    4,
+    "out: Cincinnati to Middletown",
+    82
+   ],
+   [
+    0.2,
+    4.3,
+    6,
+    "out: Cincinnati to Jeffersonville",
+    125
+   ],
+   [
+    0.2,
+    2.8,
+    3,
+    "out: Cleveland to Lordstown",
+    65
+   ],
+   [
+    0.2,
+    2.7,
+    7,
+    "out: Columbus North to Columbus South",
+    194
+   ],
+   [
+    0.1,
+    4.0,
+    7,
+    "out: Columbus North to Mansfield",
+    182
+   ],
+   [
+    0.1,
+    3.7,
+    8,
+    "out: Cleveland to Mansfield",
+    175
+   ],
+   [
+    0.1,
+    2.8,
+    8,
+    "out: Columbus South to Columbus North",
+    195
+   ],
+   [
+    0.1,
+    2.8,
+    6,
+    "out: Columbus South to Jeffersonville",
+    150
+   ]
+  ]
+ },
+ "6000 ready": {
+  "summary": {
+   "within_hour": 0.994,
+   "locked": 0.762,
+   "drag": 0.633,
+   "string": 4.98,
+   "hours": 3.486
+  },
+  "worst": [
+   [
+    1.5,
+    14.1,
+    22,
+    "out: Cincinnati to Middletown",
+    462
+   ],
+   [
+    1.1,
+    18.3,
+    34,
+    "out: Columbus North to Columbus South",
+    1162
+   ],
+   [
+    1.0,
+    7.4,
+    17,
+    "out: Cleveland to Lordstown",
+    385
+   ],
+   [
+    0.8,
+    20.8,
+    35,
+    "out: Cincinnati to Jeffersonville",
+    749
+   ],
+   [
+    0.7,
+    7.4,
+    15,
+    "out: Columbus South to Newark",
+    394
+   ],
+   [
+    0.6,
+    10.0,
+    34,
+    "out: Columbus North to Mansfield",
+    1078
+   ],
+   [
+    0.6,
+    8.1,
+    19,
+    "out: Cleveland to Elyria-Lorain",
+    429
+   ],
+   [
+    0.5,
+    6.9,
+    44,
+    "out: Cleveland to Mansfield",
+    1036
+   ]
+  ]
+ },
+ "15000 ready": {
+  "summary": {
+   "within_hour": 0.991,
+   "locked": 0.837,
+   "drag": 0.559,
+   "string": 6.603,
+   "hours": 3.514
+  },
+  "worst": [
+   [
+    4.6,
+    55.0,
+    86,
+    "out: Cincinnati to Jeffersonville",
+    1864
+   ],
+   [
+    4.2,
+    32.1,
+    55,
+    "out: Cincinnati to Middletown",
+    1150
+   ],
+   [
+    3.2,
+    38.2,
+    82,
+    "out: Columbus North to Columbus South",
+    2906
+   ],
+   [
+    2.4,
+    17.4,
+    42,
+    "out: Cleveland to Lordstown",
+    954
+   ],
+   [
+    1.7,
+    14.4,
+    37,
+    "out: Columbus South to Newark",
+    985
+   ],
+   [
+    1.6,
+    20.6,
+    47,
+    "out: Cleveland to Elyria-Lorain",
+    1061
+   ],
+   [
+    1.1,
+    20.7,
+    79,
+    "out: Columbus North to Mansfield",
+    2690
+   ],
+   [
+    1.0,
+    13.6,
+    106,
+    "out: Cleveland to Mansfield",
+    2599
+   ]
+  ]
+ },
+ "15000 groups every 10 min": {
+  "summary": {
+   "within_hour": 0.992,
+   "locked": 0.929,
+   "drag": 0.476,
+   "string": 7.113,
+   "hours": 3.532
+  },
+  "worst": [
+   [
+    0.4,
+    7.6,
+    15,
+    "out: Cincinnati to Jeffersonville",
+    1864
+   ],
+   [
+    0.4,
+    2.3,
+    37,
+    "in: Columbus South, from Springfield",
+    1538
+   ],
+   [
+    0.4,
+    2.1,
+    59,
+    "in: Columbus South, from Columbus North",
+    2906
+   ],
+   [
+    0.4,
+    2.1,
+    30,
+    "in: Dayton, from Sidney-Anna",
+    1053
+   ],
+   [
+    0.4,
+    1.8,
+    28,
+    "in: Columbus South, from Newark",
+    1034
+   ],
+   [
+    0.3,
+    4.3,
+    11,
+    "out: Cincinnati to Middletown",
+    1149
+   ],
+   [
+    0.3,
+    2.1,
+    44,
+    "in: Cleveland, from Mansfield",
+    2569
+   ],
+   [
+    0.3,
+    1.8,
+    52,
+    "in: Columbus North, from Columbus South",
+    2897
+   ]
+  ]
+ },
+ "15000 groups every 5 min": {
+  "summary": {
+   "within_hour": 0.992,
+   "locked": 0.915,
+   "drag": 0.498,
+   "string": 6.627,
+   "hours": 3.483
+  },
+  "worst": [
+   [
+    0.5,
+    2.6,
+    71,
+    "in: Columbus South, from Columbus North",
+    2906
+   ],
+   [
+    0.4,
+    2.6,
+    42,
+    "in: Columbus South, from Springfield",
+    1531
+   ],
+   [
+    0.4,
+    2.1,
+    33,
+    "in: Dayton, from Sidney-Anna",
+    1053
+   ],
+   [
+    0.4,
+    1.9,
+    48,
+    "in: Cleveland, from Mansfield",
+    2566
+   ],
+   [
+    0.3,
+    2.3,
+    60,
+    "in: Columbus North, from Columbus South",
+    2896
+   ],
+   [
+    0.3,
+    2.3,
+    48,
+    "in: Columbus North, from Mansfield",
+    2739
+   ],
+   [
+    0.3,
+    2.1,
+    32,
+    "in: Columbus South, from Newark",
+    1030
+   ],
+   [
+    0.3,
+    1.8,
+    36,
+    "in: Dayton, from Springfield",
+    1364
+   ]
+  ]
+ },
+ "15000 ready, but every string splits at every junction": {
+  "summary": {
+   "within_hour": 0.984,
+   "locked": 0.69,
+   "drag": 0.664,
+   "string": 6.57,
+   "hours": 3.559
+  },
+  "worst": [
+   [
+    9.6,
+    65.1,
+    133,
+    "out: Columbus South to Columbus North",
+    2904
+   ],
+   [
+    4.6,
+    55.0,
+    86,
+    "out: Cincinnati to Jeffersonville",
+    1866
+   ],
+   [
+    4.1,
+    32.1,
+    55,
+    "out: Cincinnati to Middletown",
+    1151
+   ],
+   [
+    2.9,
+    39.5,
+    134,
+    "out: Columbus North to Columbus South",
+    2908
+   ],
+   [
+    2.5,
+    19.3,
+    118,
+    "out: Cleveland to Mansfield",
+    2600
+   ],
+   [
+    2.3,
+    17.4,
+    45,
+    "out: Cleveland to Lordstown",
+    954
+   ],
+   [
+    2.2,
+    12.5,
+    125,
+    "out: Mansfield to Columbus North",
+    2740
+   ],
+   [
+    1.7,
+    22.6,
+    124,
+    "out: Columbus North to Mansfield",
+    2692
+   ]
+  ]
+ },
+ "15000 no strings at all": {
+  "summary": {
+   "within_hour": 0.984,
+   "locked": 0.0,
+   "drag": 1.0,
+   "string": 0.0,
+   "hours": 3.594
+  },
+  "worst": [
+   [
+    9.8,
+    58.7,
+    131,
+    "out: Columbus South to Columbus North",
+    2911
+   ],
+   [
+    4.4,
+    48.6,
+    85,
+    "out: Cincinnati to Jeffersonville",
+    1866
+   ],
+   [
+    4.2,
+    30.0,
+    55,
+    "out: Cincinnati to Middletown",
+    1152
+   ],
+   [
+    3.4,
+    19.0,
+    119,
+    "out: Cleveland to Mansfield",
+    2601
+   ],
+   [
+    3.1,
+    12.7,
+    125,
+    "out: Mansfield to Columbus North",
+    2744
+   ],
+   [
+    3.0,
+    41.0,
+    134,
+    "out: Columbus North to Columbus South",
+    2890
+   ],
+   [
+    2.3,
+    14.6,
+    46,
+    "out: Cleveland to Lordstown",
+    947
+   ],
+   [
+    2.0,
+    10.1,
+    123,
+    "out: Columbus North to Mansfield",
+    2697
+   ]
+  ]
+ },
+ "25000 ready": {
+  "summary": {
+   "within_hour": 0.834,
+   "locked": 0.86,
+   "drag": 0.528,
+   "string": 7.407,
+   "hours": 3.832
+  },
+  "worst": [
+   [
+    72.4,
+    136.4,
+    174,
+    "out: Cleveland to Mansfield",
+    4321
+   ],
+   [
+    35.9,
+    105.5,
+    139,
+    "out: Cincinnati to Jeffersonville",
+    3048
+   ],
+   [
+    20.2,
+    74.8,
+    91,
+    "out: Cincinnati to Middletown",
+    1892
+   ],
+   [
+    9.4,
+    88.6,
+    138,
+    "out: Columbus North to Columbus South",
+    4841
+   ],
+   [
+    3.9,
+    22.4,
+    70,
+    "out: Cleveland to Lordstown",
+    1560
+   ],
+   [
+    2.9,
+    32.7,
+    80,
+    "out: Cleveland to Elyria-Lorain",
+    1758
+   ],
+   [
+    2.8,
+    23.0,
+    62,
+    "out: Columbus South to Newark",
+    1612
+   ],
+   [
+    2.0,
+    14.8,
+    136,
+    "out: Columbus South to Columbus North",
+    4805
+   ]
+  ]
+ },
+ "25000 groups every 10 min": {
+  "summary": {
+   "within_hour": 0.991,
+   "locked": 0.952,
+   "drag": 0.447,
+   "string": 7.737,
+   "hours": 3.527
+  },
+  "worst": [
+   [
+    0.7,
+    6.5,
+    16,
+    "out: Cincinnati to Middletown",
+    1871
+   ],
+   [
+    0.6,
+    9.7,
+    23,
+    "out: Cincinnati to Jeffersonville",
+    3038
+   ],
+   [
+    0.5,
+    2.6,
+    54,
+    "in: Columbus South, from Springfield",
+    2559
+   ],
+   [
+    0.5,
+    2.5,
+    83,
+    "in: Columbus South, from Columbus North",
+    4830
+   ],
+   [
+    0.4,
+    2.3,
+    43,
+    "in: Dayton, from Sidney-Anna",
+    1764
+   ],
+   [
+    0.4,
+    1.8,
+    41,
+    "in: Columbus South, from Newark",
+    1703
+   ],
+   [
+    0.3,
+    2.1,
+    65,
+    "in: Cleveland, from Mansfield",
+    4238
+   ],
+   [
+    0.3,
+    1.6,
+    74,
+    "in: Columbus North, from Columbus South",
+    4794
+   ]
+  ]
+ },
+ "35000 ready": {
+  "summary": {
+   "within_hour": 0.566,
+   "locked": 0.874,
+   "drag": 0.51,
+   "string": 7.877,
+   "hours": 5.126
+  },
+  "worst": [
+   [
+    230.3,
+    430.7,
+    242,
+    "out: Cleveland to Mansfield",
+    6108
+   ],
+   [
+    176.7,
+    389.8,
+    208,
+    "out: Cincinnati to Jeffersonville",
+    4400
+   ],
+   [
+    62.4,
+    151.2,
+    134,
+    "out: Cincinnati to Middletown",
+    2721
+   ],
+   [
+    51.6,
+    169.5,
+    184,
+    "out: Columbus North to Columbus South",
+    6769
+   ],
+   [
+    41.2,
+    117.2,
+    187,
+    "out: Columbus South to Columbus North",
+    6782
+   ],
+   [
+    26.0,
+    126.4,
+    179,
+    "out: Columbus North to Mansfield",
+    6273
+   ],
+   [
+    20.3,
+    105.8,
+    208,
+    "in: Columbus South, from Columbus North",
+    6769
+   ],
+   [
+    12.5,
+    102.9,
+    83,
+    "out: Columbus South to Newark",
+    2303
+   ]
+  ]
+ },
+ "35000 groups every 10 min": {
+  "summary": {
+   "within_hour": 0.99,
+   "locked": 0.962,
+   "drag": 0.432,
+   "string": 8.087,
+   "hours": 3.537
+  },
+  "worst": [
+   [
+    1.0,
+    15.9,
+    30,
+    "out: Cincinnati to Jeffersonville",
+    4270
+   ],
+   [
+    1.0,
+    9.7,
+    21,
+    "out: Cincinnati to Middletown",
+    2620
+   ],
+   [
+    0.5,
+    3.0,
+    102,
+    "in: Columbus South, from Columbus North",
+    6746
+   ],
+   [
+    0.5,
+    3.0,
+    68,
+    "in: Columbus South, from Springfield",
+    3592
+   ],
+   [
+    0.5,
+    2.5,
+    55,
+    "in: Dayton, from Sidney-Anna",
+    2470
+   ],
+   [
+    0.4,
+    3.2,
+    18,
+    "out: Lordstown to Cleveland",
+    2353
+   ],
+   [
+    0.4,
+    2.3,
+    52,
+    "in: Columbus South, from Newark",
+    2392
+   ],
+   [
+    0.3,
+    11.2,
+    62,
+    "out: Columbus North to Columbus South",
+    6746
+   ]
+  ]
+ },
+ "blocked, as planned": [
+  0.983,
+  0.9714,
+  0.9728,
+  0.9733,
+  0.9853,
+  0.9813
+ ],
+ "blocked, rush 3 times the average": [
+  0.9342,
+  0.9209,
+  0.912,
+  0.9266,
+  0.9533,
+  0.9287
+ ],
+ "blocked, lopsided freight": [
+  0.9397,
+  0.9511,
+  0.9217,
+  0.9527,
+  0.9319,
+  0.9632
+ ],
+ "blocked, both": [
+  0.812,
+  0.7843,
+  0.8253,
+  0.8164,
+  0.8263,
+  0.7971
+ ],
+ "blocked, blocked 4 hours": [
+  0.9315,
+  0.9039,
+  0.9053,
+  0.9053,
+  0.9341,
+  0.9073
+ ]
+}

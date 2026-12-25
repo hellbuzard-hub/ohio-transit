@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Arial,sans-serif" font-size="17" fill="#1d2733"><rect width="1200" height="700" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#b4431c"/></marker></defs>
+<text x="40" y="45" font-size="25" text-anchor="start" fill="#1d2733" font-weight="bold">Swap yard at the edge of the city (plan view, not to scale)</text>
+<text x="40" y="75" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">The line stops where I-71 still has room. A truck brings one box out and takes one box in on every turn.</text>
+<rect x="40" y="130" width="560" height="14" fill="#9aa7b3" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="40" y="170" width="560" height="14" fill="#9aa7b3" stroke="#1d2733" stroke-width="1.5"/>
+<text x="40" y="120" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Main line, two tracks, in the middle of I-71</text>
+<path d="M330 184 C370 240 330 262 250 262" fill="none" stroke="#b4431c" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="270" width="540" height="12" fill="#9aa7b3" stroke="#1d2733" stroke-width="1.5"/>
+<text x="60" y="258" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Siding</text>
+<rect x="75" y="262" width="115" height="28" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="205" y="262" width="115" height="28" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="335" y="262" width="115" height="28" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="465" y="262" width="115" height="28" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="60" y="305" width="540" height="34" fill="#dfe6ec" stroke="#1d2733" stroke-width="1.5"/>
+<text x="330" y="328" font-size="16" text-anchor="middle" fill="#1d2733" font-weight="normal">Aisle: carts slide boxes sideways, about 2 minutes each</text>
+<rect x="75" y="350" width="115" height="34" fill="#eeeeee" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="205" y="350" width="115" height="34" fill="#eeeeee" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="335" y="350" width="115" height="34" fill="#eeeeee" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="465" y="350" width="115" height="34" fill="#eeeeee" stroke="#1d2733" stroke-width="1.5"/>
+<text x="132" y="373" font-size="16" text-anchor="middle">stand</text><text x="262" y="373" font-size="16" text-anchor="middle">stand</text><text x="392" y="373" font-size="16" text-anchor="middle">stand</text><text x="522" y="373" font-size="16" text-anchor="middle">stand</text>
+<rect x="75" y="410" width="34" height="26" fill="#54687c" stroke="#1d2733" stroke-width="1.5"/><rect x="113" y="410" width="80" height="26" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/><circle cx="83" cy="441" r="5" fill="#1d2733"/><circle cx="103" cy="441" r="5" fill="#1d2733"/><circle cx="135" cy="441" r="5" fill="#1d2733"/><circle cx="180" cy="441" r="5" fill="#1d2733"/>
+<rect x="205" y="410" width="34" height="26" fill="#54687c" stroke="#1d2733" stroke-width="1.5"/><rect x="243" y="410" width="80" height="26" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/><circle cx="213" cy="441" r="5" fill="#1d2733"/><circle cx="233" cy="441" r="5" fill="#1d2733"/><circle cx="265" cy="441" r="5" fill="#1d2733"/><circle cx="310" cy="441" r="5" fill="#1d2733"/>
+<rect x="335" y="410" width="34" height="26" fill="#54687c" stroke="#1d2733" stroke-width="1.5"/><rect x="373" y="410" width="80" height="26" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/><circle cx="343" cy="441" r="5" fill="#1d2733"/><circle cx="363" cy="441" r="5" fill="#1d2733"/><circle cx="395" cy="441" r="5" fill="#1d2733"/><circle cx="440" cy="441" r="5" fill="#1d2733"/>
+<rect x="465" y="410" width="34" height="26" fill="#54687c" stroke="#1d2733" stroke-width="1.5"/><rect x="503" y="410" width="80" height="26" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/><circle cx="473" cy="441" r="5" fill="#1d2733"/><circle cx="493" cy="441" r="5" fill="#1d2733"/><circle cx="525" cy="441" r="5" fill="#1d2733"/><circle cx="570" cy="441" r="5" fill="#1d2733"/>
+<text x="60" y="470" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Truck lane: drop one, take one, about 10 minutes (guess). Stands needed at both cities: 393 (guess)</text>
+<path d="M600 425 C720 425 740 330 860 330" fill="none" stroke="#b4431c" stroke-width="3" marker-end="url(#a)"/>
+<path d="M860 400 C740 400 720 470 610 440" fill="none" stroke="#b4431c" stroke-width="3" marker-end="url(#a)"/>
+<text x="730" y="300" font-size="17" text-anchor="middle" fill="#1d2733" font-weight="normal">12 miles each way (guess)</text>
+<text x="735" y="280" font-size="17" text-anchor="middle" fill="#1d2733" font-weight="normal">On city streets, with a driver</text>
+<rect x="880" y="230" width="280" height="240" fill="#f6f1e7" stroke="#1d2733" stroke-width="1.5"/>
+<text x="1020" y="260" font-size="17" text-anchor="middle" fill="#1d2733" font-weight="bold">Plant in Cleveland or Cincinnati</text>
+<rect x="910" y="290" width="60" height="90" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="992" y="290" width="60" height="90" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="1074" y="290" width="60" height="90" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/>
+<text x="1020" y="410" font-size="16" text-anchor="middle" fill="#1d2733" font-weight="normal">Its own dock doors.</text>
+<text x="1020" y="432" font-size="16" text-anchor="middle" fill="#1d2733" font-weight="normal">The box waits on wheels.</text>
+<text x="1020" y="454" font-size="16" text-anchor="middle" fill="#1d2733" font-weight="normal">The truck does not.</text>
+<rect x="60" y="535" width="22" height="18" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/>
+<text x="92" y="550" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Full box going in</text>
+<rect x="260" y="535" width="22" height="18" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/>
+<text x="292" y="550" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Box coming out, half of them full (guess)</text>
+<text x="40" y="600" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">One full turn: 1.44 hours (1.13 to 1.84). A full box costs $133 ($103 to $170) for this leg, against $258 today (guess).</text>
+<text x="40" y="628" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">It fails if a turn takes more than 2.0 hours, or if a box needs a yard at both ends of a 138 mile trip.</text>
+<text x="40" y="656" font-size="14" text-anchor="start" fill="#54687c" font-weight="normal">Source: work/inventor/ideas.py</text>
+</svg>

@@ -1,0 +1,18 @@
+partdown 3
+part "Axle gear, 88 teeth" {
+  material "Carburized 4320 steel" (density: 7850 kg/m3)
+  color "#aab0b4"
+  bought
+  designation "88 teeth, 4 per inch of diameter, 3.4 in wide"
+
+  param teeth: count = 88 in 88..88 "Teeth"
+  let u = 1 inch
+  sketch teeth_plan on yz(-1.7 inch) { outline = gear(teeth, module: 1 inch / 4, backlash: 0.3 mm) - circle(d: 7 * u) }
+  rim = extrude(teeth_plan, 3.4 inch)
+  // Thinner between hub and rim.
+  sketch dish_out_plan on yz(1.7 inch) { dish = circle(d: 18.6 * u) - circle(d: 10.4 * u) }
+  dish_out = cut(dish_out_plan, depth: 1 inch)
+  sketch dish_in_plan on yz(-0.7 inch) { dish = circle(d: 18.6 * u) - circle(d: 10.4 * u) }
+  dish_in = cut(dish_in_plan, depth: 1 inch)
+  frame center = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

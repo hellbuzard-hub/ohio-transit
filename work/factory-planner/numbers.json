@@ -1,0 +1,171 @@
+{
+ "about": "Factory-planner's asks for the shared sheet, December 25, 2026. named_boxes fails its 1,000 target, on purpose and in plain sight.",
+ "named_boxes": {
+  "value": 92,
+  "low": 21,
+  "high": 257,
+  "unit": "boxes a day from named shippers",
+  "status": "guess",
+  "why": "Four named shippers, six flows, both ends within 5 miles of the line. Every amount is a guess, so none of it is proven. The 1,000 target is not met.",
+  "source": "work/factory-planner/demand.csv, added up by work/factory-planner/make_demand.py"
+ },
+ "named_boxes_proven": {
+  "value": 0,
+  "unit": "boxes a day",
+  "status": "fact",
+  "why": "New line for the sheet. No page I opened gives both how much a shipper moves and both ends on our line.",
+  "source": "work/factory-planner/make_demand.py"
+ },
+ "boxes_that_could_ride_today": {
+  "value": 1240,
+  "low": 340,
+  "high": 4200,
+  "unit": "boxes a day",
+  "status": "guess",
+  "why": "New line. Freight inside Ohio that goes 50 miles or more, fits a box, and starts and ends within 5 miles of the line. The sheet's boxes_per_day of 6,000 is 4.8 times this, so money and traffic should also be run at 100 and 1,000.",
+  "source": "work/factory-planner/boxable.py ; tons: https://dam.assets.ohio.gov/image/upload/pg_30-38/transportation.ohio.gov/statewide-planning/maritime/OMP-WP5.pdf (Figure 12)"
+ },
+ "break_even_mi": {
+  "value": 55,
+  "unit": "line miles, ordinary load, a port at both ends",
+  "status": "guess",
+  "why": "New line. 34 for a heavy load, 127 for a light bulky one, 184 for an ordinary load with one truck trip. Running cost only, no track. Same prices as sim/costs.py.",
+  "source": "work/factory-planner/breakeven.py"
+ },
+ "mega": {
+  "about": "Three plans the user asked for on December 25, 2026. Plans, never named shippers: keep apart from the 92.",
+  "boxes": {
+   "low": 147.3,
+   "value": 548.2,
+   "high": 1123.5,
+   "unit": "boxes a day",
+   "status": "guess",
+   "why": "coil and scrap at Jeffersonville, supplies at New Albany; nuclear ships none",
+   "source": "work/factory-planner/mega.py"
+  },
+  "steel_mw_avg": {
+   "low": 592.2,
+   "value": 710.6,
+   "high": 862.1,
+   "unit": "MW at Jeffersonville",
+   "status": "guess",
+   "why": "average",
+   "source": "work/factory-planner/mega.py"
+  },
+  "steel_mw_peak": {
+   "low": 829.0,
+   "value": 1137.0,
+   "high": 1551.8,
+   "unit": "MW at Jeffersonville",
+   "status": "guess",
+   "why": "peak",
+   "source": "work/factory-planner/mega.py"
+  },
+  "chip_mw_avg": {
+   "low": 1312.4,
+   "value": 1751.0,
+   "high": 3663.5,
+   "unit": "MW at New Albany",
+   "status": "guess",
+   "why": "average",
+   "source": "work/factory-planner/mega.py"
+  },
+  "chip_mw_peak": {
+   "low": 1544.0,
+   "value": 2060.0,
+   "high": 4310.0,
+   "unit": "MW at New Albany",
+   "status": "guess",
+   "why": "peak",
+   "source": "work/factory-planner/mega.py"
+  },
+  "all_mw_avg": {
+   "low": 1981.6,
+   "value": 2538.6,
+   "high": 4602.6,
+   "unit": "MW",
+   "status": "guess",
+   "why": "with the line's 77",
+   "source": "work/factory-planner/mega.py"
+  },
+  "all_mw_peak": {
+   "low": 2504.0,
+   "value": 3328.0,
+   "high": 5992.8,
+   "unit": "MW",
+   "status": "guess",
+   "why": "with the line's 131, all peaks at once",
+   "source": "work/factory-planner/mega.py"
+  },
+  "nuclear_mw": {
+   "value": 4468,
+   "unit": "MW at Perry",
+   "status": "design",
+   "why": "4 AP1000 reactors of 1,117 MW: carries the average with one down",
+   "source": "work/factory-planner/mega.py"
+  },
+  "nuclear_cost": {
+   "low": 27.7,
+   "value": 41.6,
+   "high": 51.9,
+   "unit": "$ billion before interest",
+   "status": "guess",
+   "why": "MIT's cost for a new site",
+   "source": "work/factory-planner/mega.py"
+  },
+  "steel_cost": {
+   "low": 9.0,
+   "value": 13.3,
+   "high": 19.5,
+   "unit": "$ billion",
+   "status": "guess",
+   "why": "scaled from Nucor and Hyundai",
+   "source": "work/factory-planner/mega.py"
+  },
+  "chip_cost": {
+   "low": 112,
+   "value": 160,
+   "high": 212.0,
+   "unit": "$ billion",
+   "status": "guess",
+   "why": "scaled from Intel and TSMC",
+   "source": "work/factory-planner/mega.py"
+  },
+  "steel_acres": {
+   "low": 3000,
+   "value": 4500,
+   "high": 5666.7,
+   "unit": "acres",
+   "status": "guess",
+   "why": "scaled from other mills",
+   "source": "work/factory-planner/mega.py"
+  },
+  "chip_acres": {
+   "low": 1200,
+   "value": 1600.0,
+   "high": 2000,
+   "unit": "acres",
+   "status": "guess",
+   "why": "scaled from TSMC",
+   "source": "work/factory-planner/mega.py"
+  },
+  "steel_water": {
+   "low": 8.8,
+   "value": 14.7,
+   "high": 23.5,
+   "unit": "million gallons a day",
+   "status": "guess",
+   "why": "water reused on site",
+   "source": "work/factory-planner/mega.py"
+  },
+  "chip_water": {
+   "low": 10.9,
+   "value": 21.7,
+   "high": 96.0,
+   "unit": "million gallons a day",
+   "status": "guess",
+   "why": "scaled from TSMC",
+   "source": "work/factory-planner/mega.py"
+  }
+ }
+}

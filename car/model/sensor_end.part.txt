@@ -1,0 +1,24 @@
+partdown 3
+part "Sensor end" {
+  mass 210 lb
+  color "#d6dadc"
+  made by layup then drill then coat as "Molded fiberglass"
+  or made by laser then bend then weld then coat, material "5052 aluminum" (density: 2680 kg/m3)
+
+  let u = 1 inch
+  // Cars run both ways, so both ends see, listen and light the track alike.
+  sketch side_plan on yz(-46 inch) { profile = polygon([[0, 0.9 * u], [-5.8 * u, 0.9 * u], [-10 * u, -2.4 * u], [-10 * u, -9 * u], [-6.4 * u, -12.6 * u], [0, -12.6 * u]], corner: [0, 0.8 * u, 0.8 * u, 0.8 * u, 0.8 * u, 0]) }
+  shell_body = extrude(side_plan, 92 inch)
+  sketch plan_plan on xy(5 inch) { plan = polygon([[-46 * u, 1 * u], [-46 * u, -4 * u], [-39 * u, -10.2 * u], [39 * u, -10.2 * u], [46 * u, -4 * u], [46 * u, 1 * u]], corner: 1.5 * u) }
+  tapered_ends = cut(plan_plan, outside: true)
+  // Bumper stems pass through here.
+  sketch stem_plan on xz(11 inch) { stems = circle(d: 7.6 * u, center: [-32 * u, -3.6 * u]) + circle(d: 7.6 * u, center: [32 * u, -3.6 * u]) }
+  stem_holes = cut(stem_plan, depth: 12 inch)
+  // Room for the bumpers' bolted flanges.
+  sketch flange_plan on xz(1 inch) { flanges = rect(10.6 * u, 6.4 * u, center: [-32 * u, -3.6 * u]) + rect(10.6 * u, 6.4 * u, center: [32 * u, -3.6 * u]) }
+  flange_rooms = cut(flange_plan, depth: 1.2 inch)
+  // Laser scanner and cameras look out through one dark window.
+  sketch window_plan on xz(10 inch) { window = rect(34 * u, 4 * u, center: [0, -5.8 * u], corner: 1.2 * u) }
+  window_seat = cut(window_plan, depth: 0.5 inch)
+  frame back = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

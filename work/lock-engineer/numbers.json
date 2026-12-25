@@ -1,0 +1,117 @@
+{
+ "about": "Lock engineer, wave 1, final. Pocket and mounting plate are unchanged from the first cut. Axes as in car/model: x across, y along, z up from the rail, origin mid-car, inches.",
+ "lock_s": {
+  "value": 2.7,
+  "low": 1.3,
+  "high": 3.6,
+  "unit": "s, first touch to locked, blocked and tug-tested",
+  "why": "goes in results.lock_s; leave targets.lock_s at 3. Slowest of the 21 cases that lock at 1 mph, with a frozen hook. Clean hooks take 1.3 to 1.9. High is 0.25 mph on the tightest curve, a miss. One case of 22, a 300 ft S curve with no straight, never locks",
+  "source": "work/lock-engineer/join.py"
+ },
+ "lock_strength_lb": {
+  "value": 50000,
+  "unit": "lb of pull in use",
+  "why": "no change. Nothing stays bent below 114,700 lb. A thin place in the neck rod breaks on purpose at 149,625 to 165,375 lb",
+  "source": "work/lock-engineer/strength.py"
+ },
+ "bumper_stroke_in": {
+  "value": 3,
+  "unit": "in, one lock's spring, each way",
+  "why": "was 4. The two side bumpers go; the lock's own ring spring does their job. The sheet's bump sum is for two loose cars. Five full cars joining five at 1 mph peak at 23,329 lb",
+  "source": "work/lock-engineer/loads.py"
+ },
+ "join_mph": {
+  "value": 1.0,
+  "low": 0.5,
+  "high": 1.0,
+  "unit": "mph, difference in speed as two cars meet",
+  "why": "new. Slower than 0.5 takes over 3 s on the tightest curve. In snow use 1.0, a softer bump may not clear the cup. 2 mph still locks but peaks at 43,978 lb",
+  "source": "work/lock-engineer/join.py, work/lock-engineer/faults.py"
+ },
+ "lock_height_in": {
+  "value": {
+   "no_box": 35.5,
+   "empty_box": 34.5,
+   "full_box": 32.2
+  },
+  "unit": "in above rail, middle of the lock, new wheels; 1 in less on worn ones",
+  "why": "takes the car engineer's numbers. The guide lips now reach 5.65 in up or down, for his 4.3 in worst step plus dips and humps",
+  "source": "work/car-engineer/numbers.json, work/lock-engineer/sums.py"
+ },
+ "lock_lb_per_end": {
+  "value": 515,
+  "low": 460,
+  "high": 580,
+  "unit": "lb per end, two per car",
+  "why": "was 450 in my first cut. Counted from the shapes; the range is a guess",
+  "source": "work/lock-engineer/lock.py"
+ },
+ "lock_pivot_y_in": {
+  "value": 227,
+  "unit": "in from mid-car",
+  "why": "was 200. A 35 in neck lines two locks up where a 57 in one jams. The bolting plate stays at y = 200",
+  "source": "work/lock-engineer/join.py"
+ },
+ "lock_pocket": {
+  "value": {
+   "x_in": [
+    -24,
+    24
+   ],
+   "y_in": [
+    200,
+    270
+   ],
+   "z_in": [
+    23,
+    47
+   ]
+  },
+  "unit": "in, car axes, +y end; the other end is the same turned around",
+  "why": "no change. The hand levers sit outside it, at x = 46.5 in on both sides, y = 248",
+  "source": "work/lock-engineer/model3d.py"
+ },
+ "lock_frame_force_lb": {
+  "value": 50000,
+  "unit": "lb, pull or push at the plate, up to 7.7 degrees off straight",
+  "why": "asks for two changes: the frame should not break below 170,000 lb of pull (was 150,000; the neck can hold to 165,400) and should not stay bent under 120,000 lb of push (was 100,000; the crumple sleeve folds at 100,000 to 120,000)",
+  "source": "work/lock-engineer/strength.py"
+ },
+ "lock_power_kw": {
+  "value": 160,
+  "unit": "kW through the lock, 800 V and 200 A",
+  "why": "new. Enough for one dead car's 93 kW engine, not for the whole string",
+  "source": "work/lock-engineer/sums.py; the 200 A contact is a guess"
+ },
+ "lock_heater_kw": {
+  "value": 1.0,
+  "low": 0.3,
+  "high": 1.0,
+  "unit": "kW per lock, half an hour before a join in frost; 0.3 to 0.5 to hold",
+  "why": "new, for the power engineer",
+  "source": "work/lock-engineer/sums.py, heat loss is a guess"
+ },
+ "rescue_adapter_lb": {
+  "value": 288,
+  "low": 230,
+  "high": 350,
+  "unit": "lb, one at each hub, fitted to a locomotive with a hoist",
+  "why": "new. No car carries one",
+  "source": "work/lock-engineer/sums.py, shape of the tongue is a guess"
+ },
+ "join_side_reach_in": {
+  "value": 6.0,
+  "unit": "in sideways between two locks as they meet",
+  "why": "new, for the line engineer. The worst planned place, straight track into a 300 ft curve, needs 5.6. A 300 ft S curve needs 50 ft of straight inside it, or no joining there",
+  "source": "work/lock-engineer/join.py --reach, work/lock-engineer/curves.py"
+ },
+ "bare_car_push_limit_lb": {
+  "value": {
+   "curve_300_ft": 60120,
+   "s_curve_300_ft_no_straight": 46488
+  },
+  "unit": "lb of push on a 30,841 lb car before a wheel could climb the rail",
+  "why": "new. An emergency stop with the same brake force on every car pushes 53,399, too much for that S curve. Brakes matched to the load push 14,766",
+  "source": "work/lock-engineer/loads.py"
+ }
+}

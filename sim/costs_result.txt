@@ -1,0 +1,21 @@
+ONE BOX, 138 MILES, RUNNING COST
+  truck                                  $ 532  (5% to 95%: $451 to $647)  the benchmark | full of heavy freight: $24.2 a ton
+  driverless truck                       $ 378  (5% to 95%: $311 to $468)  29% cheaper than a truck, beats it 100% of the time | full of heavy freight: $17.2 a ton
+  swarm, diesel                          $ 434  (5% to 95%: $366 to $512)  19% cheaper than a truck, beats it 92% of the time | full of heavy freight: $14.8 a ton
+  swarm, electric                        $ 367  (5% to 95%: $303 to $440)  31% cheaper than a truck, beats it 99% of the time | full of heavy freight: $12.6 a ton
+  swarm, diesel, one local truck leg     $ 694  (5% to 95%: $606 to $791)  30% dearer than a truck, beats it 3% of the time | full of heavy freight: $23.8 a ton
+  swarm, electric, one local truck leg   $ 627  (5% to 95%: $542 to $720)  18% dearer than a truck, beats it 13% of the time | full of heavy freight: $21.5 a ton
+  heavy freight: a road truck is held to about 22 tons by the 80,000 lb limit, a swarm car can take 29
+
+SAVED A YEAR, BEFORE TRACK (300 days)
+   1,000 boxes a day: $  30M diesel, $  50M electric
+   3,000 boxes a day: $  89M diesel, $ 149M electric
+   6,000 boxes a day: $ 178M diesel, $ 298M electric
+  15,000 boxes a day: $ 445M diesel, $ 745M electric
+
+BUILDING IT
+  track, 686 miles at $10-25M a mile: $6.9B to $17.1B; I-71 alone $2.4B to $6.1B; the other 443 miles $4.4B to $11.1B
+  cable on I-71 at an ordinary buried line's 2026 price, $6B for 339 miles: $4.3B
+  $7B of track, 4% over 40 years: $354M a year = $196 a box at 6,000 a day, $79 at 15,000
+  $12B of track, 4% over 40 years: $606M a year = $337 a box at 6,000 a day, $135 at 15,000
+  $17B of track, 4% over 40 years: $859M a year = $477 a box at 6,000 a day, $191 at 15,000

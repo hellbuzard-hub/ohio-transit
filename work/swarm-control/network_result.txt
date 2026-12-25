@@ -1,0 +1,6 @@
+masts 1220, computer sites 23; spots with no radio after losing any one mast: 0
+all well: 24 of 24 strings arrive in 6.12 h, closest 7,483 ft
+each of 23 computer sites lost in turn: fewest arriving 24 of 24, slowest 6.12 h, closest 7,483 ft  PASS
+eight masts in a row lost (1.3 mi hole), three places: fewest arriving 24 of 24, slowest 6.26 h
+every mast and computer lost at 2.5 h: top speed 15 minutes later 0.0 mph, closest 7,483 ft  PASS
+first string stops dead at 2.5 h: closest 50 ft  PASS

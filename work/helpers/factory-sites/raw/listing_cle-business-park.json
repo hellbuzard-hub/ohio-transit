@@ -1,0 +1,548 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/C635022B-6247-47B2-9C9E-69DA1C5BF44E",
+ "details": {
+  "name": "Cleveland Business Park Site",
+  "street1": "17909-18601 Cleveland Parkway",
+  "cityName": "Cleveland",
+  "countyName": "Cuyahoga County",
+  "zipcode": "44135",
+  "minSize": 1393920,
+  "maxSize": 1393920,
+  "dateAdded": "2016-12-03T18:20:16.900Z",
+  "dateModified": "2026-12-01T06:36:40.137Z",
+  "description": "<p>Discover a premier 32-acre industrial site strategically located near Cleveland Hopkins International Airport and NASA Glenn Research Center, offering unparalleled logistical advantages. This prime location is supported by a rich talent pool within a 30-minute drive, boasting strengths in transportation, production, business services, management, and maintenance, complemented by the educational prowess of nearby institutions like Case Western Reserve University and Cleveland State University. The area thrives with robust industrial sectors including heavy construction, machinery manufacturing, metals fabrication, chemicals, and food manufacturing, underscored by the presence of top employers like General Motors, NASA&#39;s Research Center, and PPG Industries. The region is home to over 842,817 skilled workers, ensuring a steady supply of talent for any business, coupled with a competitive wage structure ranging from $13.40/hour for maintenance roles to $47.33/hour for management positions.&nbsp;</p><p>This site&#39;s accessibility, enhanced by its proximity to major transport hubs, ensures efficient movement of goods and personnel. Characterized by a dynamic mix of professional services, construction, manufacturing, and technology sectors, the area presents a vibrant and economically diverse environment ideal for business growth. This property is not just a piece of land; it&#39;s a strategic base in the heart of Cleveland&#39;s industrial hub, offering businesses a unique opportunity to leverage the region&#39;s economic and logistical advantages for unparalleled growth and innovation. This is your chance to be part of a thriving industrial community, a perfect setting for companies aiming to expand and succeed in a resource-rich and strategically positioned location.</p><p>If your company prioritizes sustainability, social impact, or ESG reporting, the<span>&nbsp;</span><a href=\"https://wherematters.us/\">Where Matters</a><span>&nbsp;</span>Tool can help you evaluate potential sites on essential metrics such as carbon footprint, commuter emissions, and workforce diversity. We&#39;ve used the Where Matters Tool to conduct a comparative analysis of the Canton Ford site, as shown in the accompanying<span>&nbsp;</span><a href=\"https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:c0cf0780-5001-4135-997f-b387d5b85041\">documents</a>, to align your site selection with your sustainability and social impact goals.</p>",
+  "isFeatured": 0,
+  "lat": 41.4259884354107,
+  "lng": -81.8289965798706
+ },
+ "attributes": [
+  {
+   "group": "Availability",
+   "name": "For Sale",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Ownership",
+   "value": "City of Cleveland",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Number of Owners",
+   "value": "1",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Date Property is Available",
+   "value": "Immediately",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Property Description",
+   "value": "<p>Park is strategically located next to Cleveland Hopkins International Airport and NASA Glenn Research Center.</p>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Industrial Park",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Industrial Park Name",
+   "value": "Cleveland Business Park",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Lot Size",
+   "value": "32",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Total Acres",
+   "value": "32",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Total Developable Acres",
+   "value": "32",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Maximum Contiguous Developable Acres",
+   "value": "32",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Divisible",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Current Use",
+   "value": "Vacant land",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Zoning",
+   "value": "SI-C2 (Semi-Industry)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Flood Zone",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Flood Plain",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Percent in Flood Plain",
+   "value": "0",
+   "label": null,
+   "suffix": "%"
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Eight-Hour Ozone",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Particulate Matter (PM 2.5)",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Sulfur Dioxide (1-Hour SO2)",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Lead",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: NOX",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: CO",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Separate Mineral Rights",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Business Near Site",
+   "value": "<p>NASA Glenn Research Center (3,300 employees), Sysco Cleveland (500 employees), Moen (515 employees), PPG Industries (600 employees), General Motors (4,000 employees)</p>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Build to Suit Opportunity",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Topography",
+   "value": "Flat",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Jobs Hub",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Incentives",
+   "name": "Enterprise Zone",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Incentives",
+   "name": "Local Incentive Comments",
+   "value": "Tax abatement, TIF, Enterprise Zone",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Incentives",
+   "name": "Incentive Areas",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Highway",
+   "value": "I-480 & I-71",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Highway",
+   "value": "0.5",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "4 Lane",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Highway 2",
+   "value": "SR 237",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Highway 2",
+   "value": "0.5",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Interstate",
+   "value": "I-71",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Interstate",
+   "value": ".5",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Interstate 2",
+   "value": "I-480",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Interstate 2",
+   "value": "0.5",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Airport",
+   "value": "Cleveland Hopkins International Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Airport",
+   "value": "1.4",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest International Airport",
+   "value": "Cleveland Hopkins International Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to International Airport",
+   "value": "1.4",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Port",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Port Name",
+   "value": "Cleveland Port ",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Port",
+   "value": "10",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Served by Public Transportation",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Transportation Description",
+   "value": "7 day bus service via #86 Greater Cleveland Transit Authority Line",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail at Property",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Rail",
+   "value": "2221",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail Provider(s)",
+   "value": "Norfolk Southern",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail Type",
+   "value": "Class 1",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail Spur at Property",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Provider",
+   "value": "CPP or First Energy",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Nearest Transmission Electric Line (69KV or greater)",
+   "value": "7200",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to the electric substation",
+   "value": "1.3",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas Provider",
+   "value": "Dominion",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Provider",
+   "value": "Cleveland Water",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Line Size",
+   "value": "30",
+   "label": null,
+   "suffix": "in"
+  },
+  {
+   "group": "Utilities",
+   "name": "Total Water Capacity at Site",
+   "value": "7,000,000",
+   "label": null,
+   "suffix": "GPD"
+  },
+  {
+   "group": "Utilities",
+   "name": "Excess Water Capacity at Site",
+   "value": "7,000,000",
+   "label": null,
+   "suffix": "GPD"
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Excess Capacity As of Date",
+   "value": "12-6-23",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Details",
+   "value": "<p>There is significant MGD potential at this site to accommodate any user. The site is in close proximity to 30&quot; transmission line and should be able to accommodate the needs of any end-user with feasible improvements to surrounding infrastructure. The Cleveland Water Plant capacity is 135 MGD and is currently serving 80 MGD.&nbsp;</p>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Provider",
+   "value": "NEORSD",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Phase I Environmental Site Assessment Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Geotechnical Study Completed",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Wetlands Delineation Completed",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Archeological Study Completed",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Endangered Species Study Completed",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Contacts",
+   "name": "Mobile Phone",
+   "value": "Greenberg",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": [
+  "Site Aerial.pdf"
+ ]
+}

@@ -1,0 +1,12 @@
+piece,how_many,unit,low_each_million_usd_2026,likely_each,high_each,source,Superconducting all the way,Ordinary cable,The mix (my pick)
+Power strips on both tracks,172.0,track-mile,0.569,1.02,2.47,"guess: overhead-wire prices stand in, no contact-rail price found. https://www.railwayage.com/wp-content/uploads/2026/10/CB-Framework-Rail-Electrification-Options.pdf",yes,yes,yes
+"Grid connections, 50 MW each",10,each,11.53,15.22,27.54,"30 MW: low https://www.railwayage.com/wp-content/uploads/2026/10/CB-Framework-Rail-Electrification-Options.pdf, likely and high https://www.irecruit.co/guides/substation-construction-cost. Made bigger by the six-tenths rule (guess)",yes,yes,yes
+Buried 138 kV line from I-71 to each grid station,15.4,mile,1.57,4.97,15.7,https://www.energy.gov/sites/default/files/2024-11/111524_Undergrounding_Transmission_and_Distribution_Lines.pdf,yes,yes,yes
+Two buried 34.5 kV cables,454,cable-mile,0.217,1.54,2.76,https://www.energy.gov/sites/default/files/2024-11/111524_Undergrounding_Transmission_and_Distribution_Lines.pdf,,yes,yes
+"Strip stations: transformer, rectifiers, switches, 10 MW",43,each,1.97,5.71,18.43,"6 MW: low https://progressiverailroading.com/passenger_rail/news/First-of-14-substations-installed-along-Central-Corridor-lightrail-line-in-Minnesota--32294 (small, 2012), high https://www.masstransitmag.com/rail/infrastructure/news/55413674/railworks-projects-inc-railworks-to-design-construct-two-new-traction-power-substations-for-la-metro-k-line, likely: guess, the middle. Made bigger by the six-tenths rule (guess)",,yes,yes
+Two superconducting cables in cold pipes,454,cable-mile,7.54,15.1,30.2,"likely https://snf.ieeecsc.org/files/ieeecsc/slides/AP5-1-INV_C-Lee_SNF%20presentation.PDF (cable alone, 1 km), low and high: guess, half and double",yes,,
+"Cooling stations, 104 kW of cooling each",19,each,16.711,33.422,80.081,"10 kW plant https://snf.ieeecsc.org/files/ieeecsc/slides/AP5-1-INV_C-Lee_SNF%20presentation.PDF, made bigger by the six-tenths rule (guess)",yes,,
+"Rectifiers at the grid connections, 50 MW each",10,each,10.0,25.0,50.0,"guess: 0.2, 0.5 and 1.0 million dollars a MW",yes,,
+Strip switches and breakers,43,each,0.95,2.85,9.18,guess: half a strip station,yes,,
+"First superconducting mile, tested for two years",1,job,40,60,97,"guess, sums in work/helpers/power-maglev-and-test/sums.py",,,yes
+"Empty pipe beside each cable, for later",454,mile,0.05,0.1,0.2,guess,,,yes

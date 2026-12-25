@@ -1,0 +1,115 @@
+{
+ "within_miles": 5,
+ "lines": [
+  {
+   "miles": 0.99,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113711",
+   "to": "TAP137250"
+  },
+  {
+   "miles": 0.99,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113711",
+   "to": "TAP137256"
+  },
+  {
+   "miles": 0.99,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113711",
+   "to": "UNKNOWN113734"
+  },
+  {
+   "miles": 0.99,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113711",
+   "to": "TAP137251"
+  },
+  {
+   "miles": 2.45,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN137267",
+   "to": "RISER137270"
+  },
+  {
+   "miles": 2.45,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN137267",
+   "to": "RISER137271"
+  },
+  {
+   "miles": 2.45,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN137267",
+   "to": "RISER137269"
+  },
+  {
+   "miles": 2.45,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN137267",
+   "to": "RISER137268"
+  },
+  {
+   "miles": 2.47,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113734",
+   "to": "TAP137257"
+  },
+  {
+   "miles": 2.49,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "TAP137257",
+   "to": "IX CENTER"
+  },
+  {
+   "miles": 2.49,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "TAP137256",
+   "to": "IX CENTER"
+  },
+  {
+   "miles": 2.55,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "TAP137256",
+   "to": "TAP137258"
+  }
+ ],
+ "count": 57,
+ "source": "HIFLD Electric Power Transmission Lines, https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0"
+}

@@ -1,0 +1,20 @@
+partdown 3
+part "Brake disc" {
+  material "Gray cast iron" (density: 7200 kg/m3)
+  color "#b9bfc3"
+  bought
+  designation "Ventilated axle-mounted brake disc, 28 in x 4.3 in"
+
+  let u = 1 inch
+  sketch half on xz {
+    ring = polygon([[-2.15 * u, 7.5 * u], [2.15 * u, 7.5 * u], [2.15 * u, 14 * u], [-2.15 * u, 14 * u]])
+    hub = polygon([[-2.8 * u, 4 * u], [2.8 * u, 4 * u], [2.8 * u, 7.9 * u], [-2.8 * u, 7.9 * u]], corner: 0.3 * u)
+    disc = ring + hub
+  }
+  disc = revolve(half, axis: x)
+  // Air is flung out through these channels to cool the disc.
+  frame rim = place(origin: [0, 0, 14 * u], z: [0, 0, 1])
+  vent = hole(rim, at: [0, 0], d: 1.7 inch, depth: 5.6 inch)
+  vents = spin(vent, count: 20, about: x)
+  frame center = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

@@ -1,0 +1,169 @@
+route_mile,what,type,name,lanes,vehicles_a_day
+0.0,road,IR,IR 71 IR 71,6.0,57640
+0.54,road,TR,TR 271 YOUNG,2.0,788
+1.54,road,TR,TR 269 SEEDS,2.0,644
+2.14,road,TR,TR 270 RIDPATH,2.0,448
+2.48,stream,460,Plum Run,,
+3.0,road,CR,CR 262 HOOVER,2.0,2025
+3.1,stream,460,Plum Run,,
+3.79,road,TR,TR 266 BORROR,2.0,2026
+4.09,stream,460,unnamed,,
+4.4,stream,460,unnamed,,
+4.68,road,TR,TR 268 HINER,2.0,
+5.0,stream,460,unnamed,,
+5.37,stream,460,unnamed,,
+5.46,road,SR,SR 104 JACKSON,2.0,10468
+6.57,stream,558,Scioto River,,
+6.82,stream,558,Big Walnut Creek,,
+8.22,stream,460,unnamed,,
+8.38,road,US,US 23 US 23,4.0,
+9.3,road,SR,SR 762 SR 762,2.0,5763
+9.82,stream,460,unnamed,,
+9.88,road,TR,TR 99 BULEN-PIERCE,2.0,670
+10.35,railroad,,"CSX Transportation, Inc. Northern Subdivision Main",,
+10.9,road,CR,CR 28 ASHVILLE,2.0,4458
+11.41,road,TR,TR 31 LOCKBOURNE EASTERN,2.0,819
+12.19,road,TR,TR 20 DUVALL,2.0,2789
+12.32,stream,460,unnamed,,
+13.04,road,CR,CR 7 WALNUT CREEK,2.0,2715
+13.11,stream,558,Walnut Creek,,
+14.54,road,CR,CR 85 GOODMAN,2.0,547
+14.89,stream,460,Slate Run,,
+15.81,road,CR,CR 8 WINCHESTER,2.0,1263
+16.1,road,TR,TR 93 PERRILL,2.0,177
+16.1,stream,460,unnamed,,
+16.41,stream,460,unnamed,,
+16.51,stream,460,unnamed,,
+17.71,road,SR,SR 674 SR 674,2.0,4363
+17.91,stream,460,Big Run,,
+18.09,stream,460,unnamed,,
+18.15,stream,460,unnamed,,
+18.25,stream,460,unnamed,,
+18.8,road,CR,CR 6 CEDAR HILL,2.0,788
+18.99,stream,460,unnamed,,
+19.09,road,CR,CR 39 LITHOPOLIS,2.0,4106
+19.36,stream,460,unnamed,,
+19.43,road,CR,CR 25 SALEM CHURCH,2.0,317
+20.23,road,TR,TR 186 SLOUGH,2.0,497
+20.8,stream,460,unnamed,,
+21.12,stream,460,unnamed,,
+21.29,road,CR,CR 23 WINCHESTER,2.0,2022
+21.35,stream,460,unnamed,,
+21.74,stream,460,unnamed,,
+21.9,road,TR,TR 107 AMANDA-NORTHERN,2.0,
+22.43,stream,460,unnamed,,
+22.43,railroad,,None None None,,
+22.84,stream,460,unnamed,,
+22.89,road,CR,CR 20 PICKERINGTON,2.0,1791
+23.04,stream,558,Walnut Creek,,
+23.98,railroad,,Indiana & Ohio Railway Logan Subdivison Branch,,
+24.01,road,US,US 33 COLUMBUS-LANCASTER,4.0,46747
+24.27,stream,460,unnamed,,
+24.96,road,CR,CR 13 BASIL-WESTERN,2.0,1698
+25.32,stream,460,unnamed,,
+25.98,road,CR,CR 36 CARROLL-NORTHERN,2.0,2849
+26.49,railroad,,Kanawha River Railroad West Virginia Secondary District Branch,,
+27.33,road,SR,SR 256 REYNOLDSBURG-BALTIMORE,2.0,3108
+27.41,road,CR,CR 38 STOUDERTOWN,2.0,1923
+27.91,road,TR,TR 232 BICKEL CHURCH,2.0,194
+29.08,stream,460,unnamed,,
+29.09,road,TR,TR 226 STEMEN,2.0,
+29.49,stream,460,Poplar Creek,,
+29.57,stream,460,Poplar Creek,,
+29.66,road,TR,TR 235 POPLAR CREEK,2.0,95
+30.3,road,SR,SR 204 BLACKLICK-EASTERN,2.0,4540
+31.16,stream,460,unnamed,,
+32.03,road,CR,CR 83 BLACKLICK,2.0,1823
+33.08,road,TR,TR 36 PALMER,2.0,454
+33.56,road,IR,IR 70 IR 70,4.0,52990
+34.43,road,US,US 40 NATIONAL,4.0,9947
+34.43,railroad,,None None None,,
+34.56,stream,460,unnamed,,
+35.19,stream,558,South Fork Licking River,,
+35.23,road,TR,TR 30 REFUGEE,2.0,4304
+36.56,stream,460,unnamed,,
+37.01,stream,460,unnamed,,
+37.02,railroad,,Columbus & Ohio River Railroad C&N Subdivision Main,,
+37.2,stream,460,unnamed,,
+37.3,road,CR,CR 34 BLACKS,2.0,2037
+37.39,stream,460,unnamed,,
+38.0,road,TR,TR 82218 MERIDIAN,2.0,
+38.07,stream,460,unnamed,,
+38.1,road,CR,CR 39 YORK,2.0,2704
+38.37,stream,460,unnamed,,
+38.51,road,TR,TR 138 BEECHER,2.0,411
+38.96,road,SR,SR 16 COLUMBUS,2.0,10663
+39.19,road,CR,CR 39 YORK,2.0,1357
+39.25,road,TR,TR 706 CARRY BACK,2.0,
+39.39,stream,558,unnamed,,
+39.55,stream,558,unnamed,,
+39.83,stream,460,unnamed,,
+40.43,road,TR,TR 150 HOLLOW,2.0,
+40.45,stream,460,unnamed,,
+40.68,stream,460,unnamed,,
+40.83,road,TR,TR 42 WATKINS,2.0,
+40.91,stream,460,unnamed,,
+41.3,road,TR,TR 148 WESLEYAN CHURCH,2.0,
+41.51,stream,460,unnamed,,
+41.99,stream,460,unnamed,,
+42.23,road,CR,CR 25 MORSE,2.0,507
+42.66,stream,460,unnamed,,
+42.86,road,SR,SR 310 HAZELTON-ETNA,2.0,7711
+43.03,stream,460,Moots Run,,
+43.46,stream,460,Simpson Run,,
+44.35,road,TR,TR 29 PATTERSON,2.0,410
+44.4,stream,460,Pet Run,,
+44.5,road,CR,CR 162 WORTHINGTON,2.0,3181
+44.78,road,SR,SR 161 SR 161,4.0,45402
+45.23,road,TR,TR 90 BEAVER,2.0,288
+46.25,road,CR,CR 41 MINK,2.0,4859
+47.02,stream,460,Duncan Run,,
+47.49,road,TR,TR 89 MILLER,2.0,410
+48.14,road,CR,CR 26 CLOVER VALLEY,2.0,472
+48.18,road,TR,TR 63 GREEN CHAPEL,2.0,391
+48.44,stream,460,Kiber Run,,
+48.86,stream,460,Kiber Run,,
+49.0,road,US,US 62 JOHNSTOWN-UTICA,2.0,13478
+49.54,road,CR,CR 33 DUNCAN PLAINS,2.0,1542
+50.4,road,TR,TR 59 EDWARDS,1.0,638
+51.59,road,TR,TR 58 BLAMER,2.0,
+52.24,stream,460,South Fork Rattlesnake Creek,,
+52.54,road,SR,SR 37 JOHNSTOWN-ALEXANDRIA,2.0,4540
+53.7,stream,460,unnamed,,
+54.27,road,CR,CR 4 WESTLEY CHAPEL,2.0,
+54.43,road,CR,CR 51 COUNTY LINE,2.0,
+54.82,stream,460,unnamed,,
+55.42,stream,460,East Fork Rattlesnake Creek,,
+56.06,road,TR,TR 43 MURPHY,2.0,
+56.6,stream,460,North Fork Rattlesnake Creek,,
+57.08,stream,460,unnamed,,
+57.09,road,CR,CR 44 HARTFORD,2.0,573
+57.83,stream,460,unnamed,,
+58.21,railroad,,None None None,,
+58.28,road,CR,CR 46 MEREDITH STATE,2.0,
+58.36,stream,460,Perfect Creek,,
+58.39,road,US,US 36 US 36,2.0,6937
+58.53,road,CR,CR 24 OLD 3C,2.0,195
+58.85,road,CR,CR 16 CONDIT,2.0,2161
+59.37,stream,460,unnamed,,
+60.08,stream,460,Culver Creek,,
+60.24,road,CR,CR 48 CENTERBURG,2.0,474
+61.37,road,TR,TR 50 PATRICK,2.0,
+61.48,stream,460,Sugar Creek,,
+61.72,stream,558,Big Walnut Creek,,
+61.77,road,TR,TR 54 PLANTATION,2.0,
+63.02,road,SR,SR 656 SR 656,2.0,2805
+63.23,stream,460,unnamed,,
+63.31,road,SR,SR 521 SR 521,2.0,2451
+63.62,stream,460,unnamed,,
+63.97,stream,460,unnamed,,
+64.25,stream,460,unnamed,,
+64.62,road,SR,SR 61 SR 61,2.0,5341
+64.73,stream,460,unnamed,,
+64.96,road,CR,CR 65 KILBOURNE,2.0,
+65.0,stream,460,unnamed,,
+65.08,stream,460,Little Walnut Creek,,
+66.01,road,CR,CR 15 CR 15,2.0,656
+66.3,stream,460,unnamed,,
+66.43,stream,460,Indigo Creek,,
+66.48,road,IR,IR 71 IR 71,6.0,68589

@@ -1,0 +1,115 @@
+{
+ "within_miles": 5,
+ "lines": [
+  {
+   "miles": 1.28,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN133821",
+   "to": "TAP152393"
+  },
+  {
+   "miles": 1.29,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113775",
+   "to": "TAP151646"
+  },
+  {
+   "miles": 1.31,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN152392",
+   "to": "TAP152393"
+  },
+  {
+   "miles": 1.31,
+   "kv": 345,
+   "class": "345",
+   "owner": "AMERICAN ELECTRIC POWER CO., INC",
+   "status": "IN SERVICE",
+   "from": "HYATT",
+   "to": "CONESVILLE STATION"
+  },
+  {
+   "miles": 1.33,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113776",
+   "to": "TAP152393"
+  },
+  {
+   "miles": 1.85,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "TAP151646",
+   "to": "UNKNOWN152396"
+  },
+  {
+   "miles": 1.85,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "TAP151646",
+   "to": "UNKNOWN152396"
+  },
+  {
+   "miles": 1.86,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "OHIO POWER CO",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN133821",
+   "to": "CONESVILLE STATION"
+  },
+  {
+   "miles": 2.64,
+   "kv": 345,
+   "class": "345",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN152396",
+   "to": "HYATT"
+  },
+  {
+   "miles": 2.77,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113776",
+   "to": "BERRYWOOD"
+  },
+  {
+   "miles": 3.16,
+   "kv": 765,
+   "class": "735 AND ABOVE",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN151647",
+   "to": "CORRIDOR"
+  },
+  {
+   "miles": 3.27,
+   "kv": 765,
+   "class": "735 AND ABOVE",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN151647",
+   "to": "KAMMER (765KV)"
+  }
+ ],
+ "count": 15,
+ "source": "HIFLD Electric Power Transmission Lines, https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0"
+}

@@ -1,0 +1,13 @@
+partdown 3
+part "Reflective stripe" {
+  mass 3 lb
+  color "#f2b91d"
+  bought
+  designation "4 in yellow retroreflective railcar tape"
+
+  param half = 172 inch in 100..174 inch "Middle to end"
+  let u = 1 inch
+  sketch plan on yz { strip = rect(2 * half, 3 * u) }
+  strip = extrude(plan, 0.06 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

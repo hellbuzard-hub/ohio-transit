@@ -1,0 +1,9 @@
+{
+  "_status": "December 25, 2026. New entries only. Nothing already in spec/numbers.json changes. The three year counts and the odds rest mostly on guesses; permits.py prints them.",
+  "legal_first_test_years": {"value": 3.0, "low": 2.2, "high": 3.9, "unit": "years from today", "why": "a short line agrees, then FRA allows tests. Legal time only, not building the car", "source": "guess, built on 17 months measured in Georgia; work/law-and-permits/permits.py"},
+  "legal_build_i71_years": {"value": 7.8, "low": 6.6, "high": 9.2, "unit": "years from today", "why": "line law, STB certificate and study, FHWA, land", "source": "guess, built on 28 months for a 1.3 mile line; work/law-and-permits/permits.py"},
+  "legal_driverless_freight_years": {"value": 7.6, "low": 5.9, "high": 9.6, "unit": "years from today", "why": "FRA has allowed tests only, for anybody", "source": "guess; work/law-and-permits/permits.py"},
+  "city_end_ground_musd": {"value": 298, "low": 238, "high": 357, "unit": "million dollars per city", "why": "10 to 15 miles of our own track beside an existing railroad at the settled line cost. Leaves out land, bridges and the host's price", "source": "guess that the farmland and I-71 average cost holds there; work/law-and-permits/permits.py"},
+  "side_room_wanted_ft": {"value": 18, "unit": "ft from track center", "why": "the state manual's normal figure for new construction. We have 8, the least Ohio law allows without a permit", "source": "ODOT Location and Design Manual 701.3.1, July 2021; https://codes.ohio.gov/ohio-revised-code/section-4963.42"},
+  "beside_railroad_track_centers_ft": {"value": 15, "unit": "ft", "why": "Norfolk Southern's least spacing for a customer's track beside its main line, more on curves. Use it to test whether corridors have room", "source": "https://norfolksouthern.com/content/dam/nscorp/pdf/NS-Standards-for-Industry-Tracks-5.7.2024.pdf section 6.06"}
+}

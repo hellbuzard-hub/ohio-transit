@@ -1,0 +1,79 @@
+{
+ "port_min": {
+  "value": 4.4,
+  "why": "results.port_min: whole visit for a full box in the slowest ordinary case (20 below, ice, dented box, late sensor, port busy when the car arrives). Typical is 1.9 off and 1.1 on",
+  "source": "work/port-engineer/timing.py"
+ },
+ "berth_minutes": {
+  "value": 5,
+  "low": 2,
+  "high": 7,
+  "why": "a car is tied up 1.2 min for a box off, 4.0 min for one off and one on, plus about a minute to pull in and out. It no longer sets how many stands are needed, box time does",
+  "source": "work/port-engineer/timing.py; the pull-in minute is a guess"
+ },
+ "port_stands": {
+  "value": 3900,
+  "low": 2800,
+  "high": 5500,
+  "why": "NEW. Places for boxes to sit while people fill or empty them, about 2 h each, at 2.5 times the average hour. Replaces the 417 loading spots",
+  "source": "work/port-engineer/spots.py; fill time https://redstagfulfillment.com/what-is-a-floor-loaded-container/ ; waits are guesses"
+ },
+ "port_machines": {
+  "value": 490,
+  "low": 230,
+  "high": 1380,
+  "why": "NEW. One pair of carts for each 8 stands (12 to 4)",
+  "source": "work/port-engineer/spots.py, guess for stands per machine"
+ },
+ "port_stand_cost": {
+  "value": 470000,
+  "low": 260000,
+  "high": 760000,
+  "why": "NEW. Dollars for one loading spot with its share of machine, slab, cart rails, siding, switches, landing, doors and fence. No land, no plant building",
+  "source": "work/port-engineer/cost.py; about half the prices are guesses, the rest are linked there"
+ },
+ "port_state_bill": {
+  "value": 1800000000,
+  "low": 700000000,
+  "high": 4200000000,
+  "why": "NEW. Dollars to build every stand in Ohio, whoever pays",
+  "source": "work/port-engineer/cost.py"
+ },
+ "port_each": {
+  "value": 24,
+  "low": 5,
+  "high": 123,
+  "why": "sim/costs.py uses (20, 50, 100) dollars a slide. This one pays back every stand in Ohio over 20 to 30 years, with upkeep and power",
+  "source": "work/port-engineer/cost.py"
+ },
+ "port_grip_on_car_lb": {
+  "value": 0,
+  "why": "NEW. The port lifts the box by its corner holes and never touches the car. The car sets its own brakes and rises 1.7 in on its springs",
+  "source": "work/port-engineer/forces.py"
+ },
+ "port_clear_zone": {
+  "value": "both ends, 240 to 253 in from mid-car: nothing above the box floor line farther than 38 in from the center, nothing more than 6.5 in above it nearer in",
+  "why": "NEW, for the car and lock engineers. The arms cross there",
+  "source": "work/port-engineer/model.py and design.py"
+ },
+ "port_stop_in": {
+  "value": 0.51,
+  "why": "NEW. 99.9% of stops are at least this close, worst of 20,000 was 0.56 in. The target is 1",
+  "source": "work/port-engineer/dock.py; grip on ice is a guess"
+ },
+ "port_peak_kw": {
+  "value": 39,
+  "why": "NEW. From the plant's 480 volt supply, about 0.55 kWh a box",
+  "source": "work/port-engineer/forces.py"
+ },
+ "live_strip_in_ports": {
+  "value": "none",
+  "why": "NEW, for the power engineer. No live power strip inside a port fence; cars run on their own power there",
+  "source": "work/port-engineer/safety.csv, line 11"
+ },
+ "box_floor_in": {
+  "value": "any from 46 to 64",
+  "why": "No change asked. The port is built to the car's floor height; every gap stays the same from 46 to 64",
+  "source": "work/port-engineer/model.py"
+ }
+}

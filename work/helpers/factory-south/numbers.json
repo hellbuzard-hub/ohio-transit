@@ -1,0 +1,25 @@
+{
+  "about": "Factory-south helper, December 24, 2026. No number in spec/numbers.json needs to change because of this work. The three entries below feed the factory-planner's named_boxes. They are not new entries for the shared sheet.",
+  "named_boxes_south_sourced": {
+    "value": 0,
+    "unit": "boxes a day",
+    "why": "No flow from the nine southern hubs has its amount and both ends proven by a page that was opened.",
+    "source": "work/helpers/factory-south/flows.py, the line that starts 'TOTAL on the line'"
+  },
+  "named_boxes_south_guess": {
+    "value": 64,
+    "low": 13,
+    "high": 213,
+    "unit": "boxes a day",
+    "why": "Two flows with both ends at named sites near the line: Cleveland-Cliffs coil, Middletown to Columbus South, 34; P&G soap, Lima to Dayton, 30. Amount and route are guesses. The coil row and factory-north's Cleveland to Columbus South row split the same guessed 450,000 tons a year, half each.",
+    "source": "guess; sums in work/helpers/factory-south/flows.py, rows in flows.csv"
+  },
+  "named_boxes_south_off_line_guess": {
+    "value": 104,
+    "low": 24,
+    "high": 318,
+    "unit": "boxes a day",
+    "why": "Honda engines 27, Rickenbacker rail boxes 58, beer 17, hybrid cells 2. One end is off the line or is not a named site, so a truck trip would wipe out the saving. Do not count without a spur or a new leg.",
+    "source": "guess; sums in work/helpers/factory-south/flows.py, rows in off_line.csv"
+  }
+}

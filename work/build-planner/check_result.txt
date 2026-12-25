@@ -1,0 +1,11 @@
+PASS stage 1 plan has site, cars, tests, crew, budget and gates, and its total matches build.py
+PASS first year: 12 months, each with a result, adding to $9.0 million
+PASS a stop number for every stage: ['1a', '1b', '1c', '2', '3', '4'], 17 rules
+PASS last stage is sized for 10,000 a day, and 15,000 adds only cars, stands and power
+PASS no stage starts before the stop rule ahead of it can be read, in the low, likely and high cases
+PASS numbers.json matches build.py
+MISS  Ohio supply is shown by a page for only 3 of 11 items: ['Car frames: plate and tube', 'Rebar', 'Strip-station transformers']
+MISS  no Ohio plant found that builds new freight cars
+PASS  10000 a day, a track blocked 2 hours: 97.3% within an hour of plan, 95.76% on the worst day (goal 95%)
+MISS  15000 a day, a track blocked 2 hours: 96.0% within an hour of plan, 94.96% on the worst day (goal 95%)
+6 of 6 checks pass

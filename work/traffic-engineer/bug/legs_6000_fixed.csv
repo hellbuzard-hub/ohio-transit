@@ -1,0 +1,22 @@
+from,to,miles,boxes_per_day_both_ways
+Cleveland,Elyria-Lorain,24,705
+Elyria-Lorain,Sandusky-Norwalk,32,529
+Sandusky-Norwalk,Toledo,55,472
+Cleveland,Mansfield,72,1980
+Mansfield,Columbus North,55,2032
+Columbus North,Columbus South,16,2409
+Columbus South,Jeffersonville,38,1568
+Jeffersonville,Cincinnati,62,1503
+Cincinnati,Middletown,33,763
+Middletown,Dayton,24,938
+Dayton,Sidney-Anna,38,758
+Sidney-Anna,Lima,34,675
+Lima,Findlay,33,622
+Findlay,Toledo,45,602
+Columbus South,Springfield,44,1266
+Springfield,Dayton,26,1209
+Cleveland,Lordstown,55,584
+Columbus South,Newark,33,613
+Newark,Coshocton,36,396
+Coshocton,Dennison,33,335
+Dennison,Mingo Junction,45,242

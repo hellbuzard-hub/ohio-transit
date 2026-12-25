@@ -1,0 +1,18 @@
+{
+ "_status": "December 25, 2026. All from python3 work/money-analyst/costs.py; proof lines from check_money.py. Low and high are the 5% and 95% draws unless noted.",
+ "cheaper_pct": {"value": 58, "low": 46, "high": 67, "unit": "% cheaper than the trucker's own cost", "why": "Case (a) as the lead defined it: running cost only, state gives line, power and ports; 10,000 a day, a port at both doors, 135 line miles against 121.7 by road. Named flows (106 line miles): 61 (50 to 69). Never quote it without the next rows", "source": "work/money-analyst/costs.py"},
+ "cheaper_pct_ports_paid": {"value": 49, "low": 37, "high": 60, "unit": "%", "why": "NEW. Same, with the ports paid back by the boxes. The number I would quote", "source": "costs.py"},
+ "cheaper_pct_swap_yard_ends": {"value": 33, "low": 18, "high": 46, "unit": "%", "why": "NEW. Ports paid back, city ends by truck through a swap yard, averaged over all trips", "source": "costs.py"},
+ "cheaper_pct_one_truck_leg": {"value": -1, "low": -25, "high": 20, "unit": "%", "why": "NEW. Ports paid back and one ordinary truck leg on every box", "source": "costs.py"},
+ "cheaper_pct_all_paid_back": {"value": -38, "low": -89, "high": -3, "unit": "%", "why": "NEW. Boxes pay back line, power and ports at 5% over 40 years. Minus means dearer", "source": "costs.py"},
+ "truck_cost_box": {"value": 523, "low": 441, "high": 627, "unit": "$ a box, 121.7 road miles", "why": "was 532. Trucker's own cost, a third of miles empty (guess), December 2026 diesel", "source": "ATRI and EIA links in sources.csv"},
+ "truck_price_box": {"value": 692, "low": 587, "high": 834, "unit": "$ a box", "why": "NEW. What a shipper pays: between USDA grain rates and container bids at Columbus", "source": "https://drayrates.gatewaylines.com/port/columbus and USDA Q2 2026"},
+ "swarm_cost_box": {"value": 265, "low": 227, "high": 307, "unit": "$ a box at 10,000 a day, ports paid back, line given", "why": "was 367 electric. Fewer empty miles, no engine, cheaper ports per slide; dearer cars per mile", "source": "costs.py"},
+ "swarm_cost_box_all_in": {"value": 718, "low": 572, "high": 940, "unit": "$ a box at 10,000 a day", "why": "NEW. Line, power and ports paid back", "source": "costs.py"},
+ "break_even_i71": {"value": 4410, "low": 3215, "high": 7467, "unit": "boxes a day, all paid back, likely values; range is build cost only", "why": "NEW. Upkeep alone needs 505", "source": "break_even.csv"},
+ "break_even_whole_line": {"value": 14198, "low": 10365, "high": 24030, "unit": "boxes a day, all paid back", "why": "NEW. Upkeep alone needs 1,545", "source": "break_even.csv"},
+ "break_even_stage2": {"value": 241, "low": 108, "high": 863, "unit": "boxes a day on borrowed track", "why": "NEW. 109 against a shipper's price", "source": "break_even.csv; crew, upkeep and track fee are guesses"},
+ "borrow_rate": {"value": 0.05, "low": 0.04, "high": 0.06, "unit": "a year", "why": "was 0.04. Top-rated state bonds paid 4.70% (20 years) and 5.10% (30 years) on December 24, 2026", "source": "https://www.hennionandwalsh.com/other-investments/municipal-market-yields/"},
+ "track_upkeep_mile_year": {"value": 120000, "low": 60000, "high": 250000, "unit": "$ a line-mile a year, two tracks", "why": "NEW. Charged by the mile of line, not the car-mile", "source": "guess, checked against https://www.aar.org/wp-content/uploads/2023/06/AAR-Investments-Fact-Sheet.pdf"},
+ "bill_10000_musd": {"value": 24842, "low": 16900, "high": 45000, "unit": "$ million", "why": "build-planner's total plus stages 1 and 2. No interest while building, no price rises", "source": "costs.py"}
+}

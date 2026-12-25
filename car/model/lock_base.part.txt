@@ -1,0 +1,18 @@
+partdown 3
+part "Corner lock body" {
+  material "Cast steel" (density: 7850 kg/m3)
+  color "#7d858b"
+  bought
+  designation "Retractable container twist lock, body"
+
+  let u = 1 inch
+  // why: the lock drops below the deck, so a box can also slide on and off sideways without a crane.
+  sketch barrel_plan on xy(-10.4 inch) { barrel = circle(d: 4.4 * u) }
+  barrel = extrude(barrel_plan, 10.3 inch)
+  // This collar fills the slot in the box's corner and takes the sideways push.
+  sketch collar_plan on xy(-0.2 inch) { collar = slot(from: [0, -1.1 * u], to: [0, 1.1 * u], width: 2.2 * u) }
+  collar = extrude(collar_plan, 1.2 inch)
+  bore = hole(collar.top, at: [0, 0], d: 1.5 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame head_seat = place(origin: [0, 0, 1 * u], z: [0, 0, 1], x: [1, 0, 0])
+}

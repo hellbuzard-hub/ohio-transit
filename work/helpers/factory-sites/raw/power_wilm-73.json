@@ -1,0 +1,16 @@
+{
+ "within_miles": 5,
+ "lines": [
+  {
+   "miles": 2.85,
+   "kv": 345,
+   "class": "345",
+   "owner": "DAYTON POWER AND LIGHT CO.",
+   "status": "IN SERVICE",
+   "from": "BATH",
+   "to": "UNKNOWN113907"
+  }
+ ],
+ "count": 1,
+ "source": "HIFLD Electric Power Transmission Lines, https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0"
+}

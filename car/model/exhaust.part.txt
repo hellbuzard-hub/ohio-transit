@@ -1,0 +1,24 @@
+partdown 3
+part "Exhaust cleaner and pipe" {
+  mass 190 lb
+  color "#a79c93"
+  bought
+  designation "Exhaust filter and catalyst canister with 4 in pipe"
+
+  let u = 1 inch
+  sketch can_plan on xz(-24 inch) { can = circle(d: 11.4 * u, center: [25.4 * u, 45 * u]) }
+  can = extrude(can_plan, 26 inch, down: true)
+  can_rims = chamfer(edges(can.front + can.back, can.sides), 1.2 inch)
+  sketch band_plan on xz(-28 inch) { bands = circle(d: 12.2 * u, center: [25.4 * u, 45 * u]) }
+  band = extrude(band_plan, 1.2 inch, down: true)
+  other_band = repeat(band, count: 2, by: [0, 15 * u, 0])
+  // From the turbocharger back into the canister.
+  pipe_in = tube(along: [[14.2 * u, -1.45 * u, 43.4 * u], [14.2 * u, 5 * u, 43.4 * u], [25.4 * u, 14 * u, 45 * u], [25.4 * u, 25 * u, 45 * u]], d: 3.6 * u, bend: 5 * u)
+  // Out and down, so the hot gas leaves below the belly and away from the box.
+  pipe_out = tube(along: [[25.4 * u, 49 * u, 45 * u], [25.4 * u, 53 * u, 45 * u], [28 * u, 53 * u, 30 * u], [28 * u, 53 * u, 12.6 * u]], d: 3.6 * u, bend: 3.8 * u)
+  sketch leg_plan on xz(-24.4 inch) { leg = polygon([[14 * u, 22 * u], [18 * u, 22 * u], [28 * u, 38 * u], [28 * u, 42 * u], [23 * u, 42 * u], [22.6 * u, 38 * u]]) }
+  leg = extrude(leg_plan, 1.2 inch, down: true)
+  other_leg = repeat(leg, count: 2, by: [0, 18.8 * u, 0])
+  color leg + other_leg "#5a6166"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

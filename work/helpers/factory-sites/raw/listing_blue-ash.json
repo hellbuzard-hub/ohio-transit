@@ -1,0 +1,65 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/1DF50E7E-1A41-4966-AF9F-EA07F704BCBC",
+ "details": {
+  "name": "Blue Ash Technology Park",
+  "street1": "11500 Reed Hartman",
+  "cityName": "Blue Ash",
+  "countyName": "Hamilton County",
+  "zipcode": "45242",
+  "minSize": 1873080,
+  "maxSize": 1873080,
+  "dateAdded": "2023-11-29T12:39:09.893Z",
+  "dateModified": "2025-04-29T05:53:14.060Z",
+  "description": "<p>Former research center for P&amp;G. Building has been demolished.&nbsp;</p><p>43 acre cleared and graded site.</p>",
+  "isFeatured": 0,
+  "lat": 39.27912,
+  "lng": -84.37302
+ },
+ "attributes": [
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Eight-Hour Ozone",
+   "value": "Maintenance",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Particulate Matter (PM 2.5)",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Sulfur Dioxide (1-Hour SO2)",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Lead",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: NOX",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: CO",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": [
+  "Blue Ash Technology Park Brochure.pdf"
+ ]
+}

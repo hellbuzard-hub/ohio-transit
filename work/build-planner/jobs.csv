@@ -1,0 +1,24 @@
+stage,years,trade,low,likely,high,trained_where,basis
+1. Prove it,2027 to 2031,"Engineers, software, test crew",25,40,60,"Ohio State, Dayton, Cleveland State, Toledo (guess)",guess
+3. Build I-71,2035 to 2039,Laborers,682,1003,1324,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+3. Build I-71,2035 to 2039,Machine operators,568,836,1103,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+3. Build I-71,2035 to 2039,Electricians and line workers,398,585,772,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+3. Build I-71,2035 to 2039,Track layers,341,501,662,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+3. Build I-71,2035 to 2039,Carpenters and concrete finishers,369,543,717,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+3. Build I-71,2035 to 2039,Ironworkers,256,376,496,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+3. Build I-71,2035 to 2039,Truck drivers,227,334,441,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+3. Build I-71,2035 to 2039,All on site,2841,4178,5515,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+4. Close the loop,2040 to 2046,Laborers,909,1337,1765,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+4. Close the loop,2040 to 2046,Machine operators,758,1114,1471,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+4. Close the loop,2040 to 2046,Electricians and line workers,530,780,1029,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+4. Close the loop,2040 to 2046,Track layers,455,668,882,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+4. Close the loop,2040 to 2046,Carpenters and concrete finishers,492,724,956,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+4. Close the loop,2040 to 2046,Ironworkers,341,501,662,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+4. Close the loop,2040 to 2046,Truck drivers,303,446,588,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+4. Close the loop,2040 to 2046,All on site,3788,5571,7353,union and contractor apprenticeships; sites not checked,guess: 30% of cost is pay; split is a guess
+Car plant at 750 a year,2038 on,"Welders, machinists, electrical assemblers",412,660,1154,"Springfield has 1,341 laid-off truck plant workers (October 2026)",BLS output per job; car price is a guess
+"Running 10,000 a day",2046 on,"Car mechanics, 1 for 12 cars",217,361,578,,guess
+"Running 10,000 a day",2046 on,"Track and power crews, 0.4 a mile",167,278,445,,guess
+"Running 10,000 a day",2046 on,"Port keepers, 1 for 30 stands, 4.5 shifts",326,543,869,,guess
+"Running 10,000 a day",2046 on,"Control room, 15 seats, 5 shifts",45,75,120,,guess
+"Running 10,000 a day",2046 on,"Safety, planning, office",90,150,240,,guess

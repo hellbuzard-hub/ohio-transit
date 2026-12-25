@@ -1,0 +1,18 @@
+partdown 3
+part "Head and tail light" {
+  mass 3 lb
+  color "#f4f1e6"
+  bought
+  designation "LED head and tail light, 24 V"
+
+  let u = 1 inch
+  sketch white_plan on xz(0.1 inch) { white = circle(d: 3.4 * u, center: [-1.9 * u, 0]) }
+  white = extrude(white_plan, 0.5 inch)
+  sketch red_plan on xz(0.1 inch) { red = circle(d: 2.4 * u, center: [1.6 * u, 0]) }
+  red = extrude(red_plan, 0.4 inch)
+  sketch plate_plan on xz { plate = slot(from: [-1.9 * u, 0], to: [1.6 * u, 0], width: 4.2 * u, end_width: 3.2 * u) }
+  plate = extrude(plate_plan, 0.2 inch)
+  color red "#c62f26"
+  color plate "#5a6166"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

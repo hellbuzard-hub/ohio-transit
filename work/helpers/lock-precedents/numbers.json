@@ -1,0 +1,3 @@
+{
+  "about": "Helper lock-precedents: no number in spec/numbers.json needs to change. The coupler facts are in couplers.csv and the sums in couplers.py. One check for the lock engineer, not a change: by the Scharfenberg rule of thumb (1,000 kN heads on trains under 1,000 tonnes, https://en.wikipedia.org/wiki/Railway_coupling) a string of 10 full cars (504 tonnes) wants about 113,392 lb of pull with no lasting bend, against the 100,000 lb in the lock engineer's first cut. That ratio is a guess."
+}

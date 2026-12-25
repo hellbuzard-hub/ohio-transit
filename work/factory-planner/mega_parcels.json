@@ -1,0 +1,1282 @@
+{
+ "Jeffersonville": {
+  "parcels": 2028,
+  "data_date": "None",
+  "top": [
+   {
+    "mail": "PO BOX 15 JEFFERSONVILLE 43128-0015",
+    "acres": 2319,
+    "parcels": 42,
+    "lon": -83.5716,
+    "lat": 39.6282,
+    "use": [
+     "100: Agr-Vacant Land",
+     "101: Agr-Cash-Grain Farm",
+     "500: Res-Vacant Land",
+     "501: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "7767 STATE ROUTE 41 NW WASHINGTON COURT HOUSE 43160-9475",
+    "acres": 2112,
+    "parcels": 42,
+    "lon": -83.527,
+    "lat": 39.6359,
+    "use": [
+     "100: Agr-Vacant Land",
+     "101: Agr-Cash-Grain Farm",
+     "510: Res-Single Family",
+     "511: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "C\\O ALLIANCE AG 11707 W LANCASTER RD JEFFERSONVILLE 43128-9739",
+    "acres": 1563,
+    "parcels": 24,
+    "lon": -83.6132,
+    "lat": 39.6047,
+    "use": [
+     "100: Agr-Vacant Land",
+     "101: Agr-Cash-Grain Farm",
+     "199: Agr-CAUV-Other"
+    ]
+   },
+   {
+    "mail": "394 WHITE RD SE WASHINGTON COURT HOUSE 43160-9377",
+    "acres": 1235,
+    "parcels": 15,
+    "lon": -83.5706,
+    "lat": 39.5838,
+    "use": [
+     "101: Agr-Cash-Grain Farm",
+     "500: Res-Vacant Land",
+     "510: Res-Single Family",
+     "599: Res-Other"
+    ]
+   },
+   {
+    "mail": "6365 FORD RD NW WASHINGTON COURT HOUSE 43160-9546",
+    "acres": 1047,
+    "parcels": 6,
+    "lon": -83.5796,
+    "lat": 39.5725,
+    "use": [
+     "101: Agr-Cash-Grain Farm",
+     "510: Res-Single Family"
+    ]
+   },
+   {
+    "mail": "3030 GRIEST AVE CINCINNATI 45208-2430",
+    "acres": 910,
+    "parcels": 13,
+    "lon": -83.6327,
+    "lat": 39.6176,
+    "use": [
+     "101: Agr-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "?",
+    "acres": 854,
+    "parcels": 113,
+    "lon": -83.5792,
+    "lat": 39.6252,
+    "use": [
+     "None"
+    ]
+   },
+   {
+    "mail": "10261 BLOOMINGBURG NEW HOLLAND RD NEW HOLLAND 43145-9605",
+    "acres": 787,
+    "parcels": 9,
+    "lon": -83.6276,
+    "lat": 39.6577,
+    "use": [
+     "101: Agr-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "C/O ANN HILLERY LAKE 2700 ROBIN DR VIRGINIA BEACH 23454-1814",
+    "acres": 769,
+    "parcels": 12,
+    "lon": -83.6143,
+    "lat": 39.5842,
+    "use": [
+     "101: Agr-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "3770 WHITE RD SE WASHINGTON COURT HOUSE 43160-9223",
+    "acres": 722,
+    "parcels": 5,
+    "lon": -83.599,
+    "lat": 39.6461,
+    "use": [
+     "101: Agr-Cash-Grain Farm",
+     "500: Res-Vacant Land",
+     "510: Res-Single Family",
+     "511: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "4712 PRAIRIE RD NE WASHINGTON COURT HOUSE 43160-9433",
+    "acres": 706,
+    "parcels": 16,
+    "lon": -83.5233,
+    "lat": 39.6167,
+    "use": [
+     "101: Agr-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "8706 US HIGHWAY 35 NW WASHINGTON COURT HOUSE 43160-8874",
+    "acres": 673,
+    "parcels": 5,
+    "lon": -83.5327,
+    "lat": 39.5935,
+    "use": [
+     "101: Agr-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "4980 COLT LN MASON 45040-4611",
+    "acres": 665,
+    "parcels": 7,
+    "lon": -83.6135,
+    "lat": 39.6299,
+    "use": [
+     "101: Agr-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "14851 STATE ROUTE 729 JEFFERSONVILLE 43128-9726",
+    "acres": 598,
+    "parcels": 6,
+    "lon": -83.5478,
+    "lat": 39.6746,
+    "use": [
+     "101: Agr-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "5616 BURNETT PERRILL RD WASHINGTON COURT HOUSE 43160-9656",
+    "acres": 587,
+    "parcels": 15,
+    "lon": -83.5925,
+    "lat": 39.5804,
+    "use": [
+     "101: Agr-Cash-Grain Farm",
+     "500: Res-Vacant Land",
+     "510: Res-Single Family",
+     "599: Res-Other"
+    ]
+   },
+   {
+    "mail": "1325 MIAMI TRACE RD SW WASHINGTON COURT HOUSE 43160-9662",
+    "acres": 566,
+    "parcels": 8,
+    "lon": -83.5447,
+    "lat": 39.5894,
+    "use": [
+     "100: Agr-Vacant Land",
+     "101: Agr-Cash-Grain Farm"
+    ]
+   }
+  ]
+ },
+ "Conneaut": {
+  "parcels": 7058,
+  "data_date": "None",
+  "top": [
+   {
+    "mail": "N .0000 0",
+    "acres": 2215,
+    "parcels": 1701,
+    "lon": -80.5523,
+    "lat": 41.9458,
+    "use": [
+     "100: Agr-Vacant Land",
+     "101: Agr-Cash-Grain Farm",
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "?",
+    "acres": 277,
+    "parcels": 54,
+    "lon": -80.5526,
+    "lat": 41.9479,
+    "use": [
+     "None"
+    ]
+   },
+   {
+    "mail": "N .0000 137201",
+    "acres": 277,
+    "parcels": 1,
+    "lon": -80.5246,
+    "lat": 41.9618,
+    "use": [
+     "660: Exm-Park District"
+    ]
+   },
+   {
+    "mail": "N .0000 137200",
+    "acres": 214,
+    "parcels": 1,
+    "lon": -80.5256,
+    "lat": 41.9712,
+    "use": [
+     "660: Exm-Park District"
+    ]
+   },
+   {
+    "mail": "N .0000 158621",
+    "acres": 124,
+    "parcels": 1,
+    "lon": -80.5366,
+    "lat": 41.9505,
+    "use": [
+     "680: Exm-Charitable"
+    ]
+   },
+   {
+    "mail": "N .0000 129582",
+    "acres": 118,
+    "parcels": 1,
+    "lon": -80.5394,
+    "lat": 41.9456,
+    "use": [
+     "419: Com-Other"
+    ]
+   },
+   {
+    "mail": "N .0000 26253",
+    "acres": 102,
+    "parcels": 1,
+    "lon": -80.5244,
+    "lat": 41.9461,
+    "use": [
+     "640: Exm-Municipality"
+    ]
+   },
+   {
+    "mail": "N .0000 141784",
+    "acres": 98,
+    "parcels": 1,
+    "lon": -80.5957,
+    "lat": 41.9482,
+    "use": [
+     "110: Agr-CAUV-Vacant Land"
+    ]
+   },
+   {
+    "mail": "N .0000 137202",
+    "acres": 98,
+    "parcels": 1,
+    "lon": -80.5245,
+    "lat": 41.952,
+    "use": [
+     "660: Exm-Park District"
+    ]
+   },
+   {
+    "mail": "N .0000 176488",
+    "acres": 80,
+    "parcels": 1,
+    "lon": -80.5389,
+    "lat": 41.9171,
+    "use": [
+     "111: Agr-CAUV-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "N .0000 172237",
+    "acres": 77,
+    "parcels": 1,
+    "lon": -80.5517,
+    "lat": 41.9189,
+    "use": [
+     "110: Agr-CAUV-Vacant Land"
+    ]
+   },
+   {
+    "mail": "N .0000 148385",
+    "acres": 66,
+    "parcels": 1,
+    "lon": -80.5769,
+    "lat": 41.9549,
+    "use": [
+     "500: Res-Vacant Land"
+    ]
+   },
+   {
+    "mail": "N .0000 26592",
+    "acres": 66,
+    "parcels": 1,
+    "lon": -80.5474,
+    "lat": 41.9278,
+    "use": [
+     "110: Agr-CAUV-Vacant Land"
+    ]
+   },
+   {
+    "mail": "N .0000 126070",
+    "acres": 62,
+    "parcels": 1,
+    "lon": -80.5836,
+    "lat": 41.949,
+    "use": [
+     "399: Ind-Other"
+    ]
+   },
+   {
+    "mail": "N .0000 176484",
+    "acres": 62,
+    "parcels": 1,
+    "lon": -80.5394,
+    "lat": 41.9221,
+    "use": [
+     "111: Agr-CAUV-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "N .0000 104892",
+    "acres": 61,
+    "parcels": 1,
+    "lon": -80.524,
+    "lat": 41.9157,
+    "use": [
+     "101: Agr-Cash-Grain Farm"
+    ]
+   }
+  ]
+ },
+ "Lorain": {
+  "parcels": 18000,
+  "data_date": "None",
+  "top": [
+   {
+    "mail": "12882 DIAGONAL RD LA GRANGE 44050",
+    "acres": 1134,
+    "parcels": 91,
+    "lon": -82.0976,
+    "lat": 41.448,
+    "use": [
+     "100: Agr-Vacant Land",
+     "500: Res-Vacant Land",
+     "501: Res-Custom Code",
+     "510: Res-Single Family"
+    ]
+   },
+   {
+    "mail": "2610 COLORADO AVE LORAIN 44052",
+    "acres": 682,
+    "parcels": 309,
+    "lon": -82.1532,
+    "lat": 41.4489,
+    "use": [
+     "555: Res-Custom Code",
+     "640: Exm-Municipality",
+     "690: Exm-Graveyards"
+    ]
+   },
+   {
+    "mail": "1807 EAST 28TH ST CANTON 447042311",
+    "acres": 458,
+    "parcels": 3,
+    "lon": -82.1402,
+    "lat": 41.4497,
+    "use": [
+     "300: Ind-Vacant Land",
+     "320: Ind-Foundaries"
+    ]
+   },
+   {
+    "mail": "76 S MAIN ST ATLANTA 30308",
+    "acres": 323,
+    "parcels": 28,
+    "lon": -82.0962,
+    "lat": 41.4525,
+    "use": [
+     "300: Ind-Vacant Land",
+     "400: Com-Vacant Land"
+    ]
+   },
+   {
+    "mail": "PITTSBURGH 152192800",
+    "acres": 271,
+    "parcels": 2,
+    "lon": -82.118,
+    "lat": 41.4518,
+    "use": [
+     "300: Ind-Vacant Land",
+     "320: Ind-Foundaries"
+    ]
+   },
+   {
+    "mail": "200 WEST ERIE AVE | 5TH FLOOR LORAIN 44052",
+    "acres": 247,
+    "parcels": 31,
+    "lon": -82.1313,
+    "lat": 41.4549,
+    "use": [
+     "555: Res-Custom Code",
+     "640: Exm-Municipality"
+    ]
+   },
+   {
+    "mail": "1929 E ROYALTON RD CLEVELAND 44109",
+    "acres": 177,
+    "parcels": 1,
+    "lon": -82.1081,
+    "lat": 41.4531,
+    "use": [
+     "300: Ind-Vacant Land"
+    ]
+   },
+   {
+    "mail": "200W ERIE AVE LORAIN 44052",
+    "acres": 163,
+    "parcels": 3,
+    "lon": -82.1363,
+    "lat": 41.4592,
+    "use": [
+     "640: Exm-Municipality"
+    ]
+   },
+   {
+    "mail": "110 FRANKLIN RD S E ATLANTA 30308",
+    "acres": 160,
+    "parcels": 21,
+    "lon": -82.102,
+    "lat": 41.4649,
+    "use": [
+     "840: Utl-Railroad Real Operating"
+    ]
+   },
+   {
+    "mail": "6140 S BROADWAY LORAIN 44055",
+    "acres": 146,
+    "parcels": 3,
+    "lon": -82.1206,
+    "lat": 41.4698,
+    "use": [
+     "100: Agr-Vacant Land"
+    ]
+   },
+   {
+    "mail": "4420 SHERWIN RD WILLOUGHBY 44094",
+    "acres": 140,
+    "parcels": 4,
+    "lon": -82.1085,
+    "lat": 41.4718,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "199: Agr-CAUV-Other",
+     "465: Com-Lodge Hall",
+     "499: Com-Other"
+    ]
+   },
+   {
+    "mail": "LORAIN 44052",
+    "acres": 132,
+    "parcels": 137,
+    "lon": -82.1319,
+    "lat": 41.4546,
+    "use": [
+     "400: Com-Vacant Land",
+     "404: Com-Custom Code",
+     "452: Com-Auto Service",
+     "480: Com-Warehouse"
+    ]
+   },
+   {
+    "mail": "611 BROADWAY AVE LORAIN 44052",
+    "acres": 93,
+    "parcels": 12,
+    "lon": -82.1761,
+    "lat": 41.4755,
+    "use": [
+     "496: Com-Marina",
+     "610: Exm-Ohio",
+     "640: Exm-Municipality"
+    ]
+   },
+   {
+    "mail": "1662 HARRIS RD SHEFFIELD LAKE 44054",
+    "acres": 93,
+    "parcels": 6,
+    "lon": -82.0973,
+    "lat": 41.4683,
+    "use": [
+     "650: Exm-Board of Education"
+    ]
+   },
+   {
+    "mail": "22278 ABBEY LN WEST BLOOMFIELD 48323",
+    "acres": 86,
+    "parcels": 1,
+    "lon": -82.0812,
+    "lat": 41.4713,
+    "use": [
+     "100: Agr-Vacant Land"
+    ]
+   },
+   {
+    "mail": "200 W ERIE AVE LORAIN 44052",
+    "acres": 81,
+    "parcels": 17,
+    "lon": -82.1309,
+    "lat": 41.4638,
+    "use": [
+     "480: Com-Warehouse",
+     "500: Res-Vacant Land",
+     "640: Exm-Municipality"
+    ]
+   }
+  ]
+ },
+ "Perry": {
+  "parcels": 985,
+  "data_date": "None",
+  "top": [
+   {
+    "mail": "| PO BOX 4747 HINSDALE 60522",
+    "acres": 688,
+    "parcels": 1,
+    "lon": -81.138,
+    "lat": 41.7972,
+    "use": [
+     "499: Com-Other"
+    ]
+   },
+   {
+    "mail": "76 SOUTH MAIN ST AKRON 44308",
+    "acres": 462,
+    "parcels": 28,
+    "lon": -81.146,
+    "lat": 41.7911,
+    "use": [
+     "100: Agr-Vacant Land",
+     "300: Ind-Vacant Land",
+     "400: Com-Vacant Land",
+     "499: Com-Other"
+    ]
+   },
+   {
+    "mail": "25018 BROADWAY AVE OAKWOOD VILLAGE 44146",
+    "acres": 324,
+    "parcels": 23,
+    "lon": -81.125,
+    "lat": 41.7929,
+    "use": [
+     "100: Agr-Vacant Land",
+     "108: Agr-Nursery",
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "11211 SPEAR RD PAINESVILLE 44077",
+    "acres": 222,
+    "parcels": 26,
+    "lon": -81.1489,
+    "lat": 41.7951,
+    "use": [
+     "660: Exm-Park District"
+    ]
+   },
+   {
+    "mail": "| PO BOX 4747 OAK BROOK 60522",
+    "acres": 110,
+    "parcels": 1,
+    "lon": -81.1501,
+    "lat": 41.798,
+    "use": [
+     "499: Com-Other"
+    ]
+   },
+   {
+    "mail": "4906 MIDDLE RIDGE RD PERRY 44081",
+    "acres": 96,
+    "parcels": 4,
+    "lon": -81.1151,
+    "lat": 41.7782,
+    "use": [
+     "101: Agr-Cash-Grain Farm",
+     "199: Agr-CAUV-Other",
+     "511: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "| P O BOX 398 PERRY 44081",
+    "acres": 81,
+    "parcels": 2,
+    "lon": -81.1669,
+    "lat": 41.7845,
+    "use": [
+     "110: Agr-CAUV-Vacant Land"
+    ]
+   },
+   {
+    "mail": "76 S MAIN ST AKRON 44308",
+    "acres": 78,
+    "parcels": 9,
+    "lon": -81.1503,
+    "lat": 41.7937,
+    "use": [
+     "100: Agr-Vacant Land",
+     "400: Com-Vacant Land"
+    ]
+   },
+   {
+    "mail": "3171 PERRY PARK RD PERRY 44081",
+    "acres": 70,
+    "parcels": 1,
+    "lon": -81.1606,
+    "lat": 41.782,
+    "use": [
+     "115: Agr-CAUV-Fruit & Nut Farm"
+    ]
+   },
+   {
+    "mail": "2345 HEMLOCK DR PERRY 44081",
+    "acres": 47,
+    "parcels": 6,
+    "lon": -81.1182,
+    "lat": 41.7967,
+    "use": [
+     "102: Agr-Livestock Farm",
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "500: Res-Vacant Land",
+     "510: Res-Single Family"
+    ]
+   },
+   {
+    "mail": "4860 LOCKWOOD RD PERRY 44081",
+    "acres": 44,
+    "parcels": 2,
+    "lon": -81.1143,
+    "lat": 41.8076,
+    "use": [
+     "199: Agr-CAUV-Other",
+     "510: Res-Single Family"
+    ]
+   },
+   {
+    "mail": "25018 BROADWAY AVE WALTON HILLS 44146",
+    "acres": 42,
+    "parcels": 2,
+    "lon": -81.1198,
+    "lat": 41.7756,
+    "use": [
+     "110: Agr-CAUV-Vacant Land"
+    ]
+   },
+   {
+    "mail": "3359 BLACKMORE RD PERRY 44081",
+    "acres": 40,
+    "parcels": 2,
+    "lon": -81.1683,
+    "lat": 41.7778,
+    "use": [
+     "100: Agr-Vacant Land",
+     "190: Agr-Other"
+    ]
+   },
+   {
+    "mail": "284 RICHMOND ST PAINESVILLE 44077",
+    "acres": 39,
+    "parcels": 4,
+    "lon": -81.12,
+    "lat": 41.7906,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "499: Com-Other",
+     "511: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "PO BOX 65 PERRY 44081",
+    "acres": 30,
+    "parcels": 2,
+    "lon": -81.1614,
+    "lat": 41.7952,
+    "use": [
+     "630: Exm-Township"
+    ]
+   },
+   {
+    "mail": "55 PUBLIC SQUARE CLEVELAND 44113",
+    "acres": 30,
+    "parcels": 1,
+    "lon": -81.1519,
+    "lat": 41.7819,
+    "use": [
+     "100: Agr-Vacant Land"
+    ]
+   }
+  ]
+ },
+ "New Albany (Intel)": {
+  "parcels": 2545,
+  "data_date": "None",
+  "top": [
+   {
+    "mail": "8000 WALTON PKWY STE 120 NEW ALBANY 43054",
+    "acres": 1392,
+    "parcels": 92,
+    "lon": -82.7257,
+    "lat": 40.099,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "300: Ind-Vacant Land",
+     "399: Ind-Other"
+    ]
+   },
+   {
+    "mail": "?",
+    "acres": 1306,
+    "parcels": 62,
+    "lon": -82.7473,
+    "lat": 40.1132,
+    "use": [
+     "None"
+    ]
+   },
+   {
+    "mail": "2200 MISSION COLLEGE BLVD RNB 6-91 SANTA CLARA 95054",
+    "acres": 834,
+    "parcels": 4,
+    "lon": -82.712,
+    "lat": 40.1149,
+    "use": [
+     "300: Ind-Vacant Land",
+     "399: Ind-Other",
+     "599: Res-Other"
+    ]
+   },
+   {
+    "mail": "10495 GREEN CHAPEL RD JOHNSTOWN 43031",
+    "acres": 791,
+    "parcels": 8,
+    "lon": -82.6898,
+    "lat": 40.1239,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "1 HACKER WAY MENLO PARK 94025",
+    "acres": 414,
+    "parcels": 2,
+    "lon": -82.7439,
+    "lat": 40.0614,
+    "use": [
+     "300: Ind-Vacant Land"
+    ]
+   },
+   {
+    "mail": "6301 FITCH PATH | NEW ALBANY OH 43054",
+    "acres": 369,
+    "parcels": 3,
+    "lon": -82.7762,
+    "lat": 40.0883,
+    "use": [
+     "355: Ind-Custom Code"
+    ]
+   },
+   {
+    "mail": "1350 MINK ST PATASKALA 43062",
+    "acres": 342,
+    "parcels": 11,
+    "lon": -82.7084,
+    "lat": 40.0685,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "400: Com-Vacant Land",
+     "511: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "1601 WILLOW PARK RD MENLO PARK 94025",
+    "acres": 326,
+    "parcels": 2,
+    "lon": -82.7493,
+    "lat": 40.0648,
+    "use": [
+     "305: Ind-Custom Code"
+    ]
+   },
+   {
+    "mail": "4531 CASWELL RD JOHNSTOWN 43031",
+    "acres": 283,
+    "parcels": 9,
+    "lon": -82.6757,
+    "lat": 40.1251,
+    "use": [
+     "100: Agr-Vacant Land",
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "",
+    "acres": 276,
+    "parcels": 52,
+    "lon": -82.7691,
+    "lat": 40.0994,
+    "use": [
+     "101: Agr-Cash-Grain Farm",
+     "122: Agr-CAUV-Comm Timber",
+     "500: Res-Vacant Land",
+     "501: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "PO BOX 80416 SEATTLE 98108",
+    "acres": 274,
+    "parcels": 4,
+    "lon": -82.7435,
+    "lat": 40.098,
+    "use": [
+     "300: Ind-Vacant Land",
+     "305: Ind-Custom Code"
+    ]
+   },
+   {
+    "mail": "3 LIMITED PKWY COLUMBUS 43230",
+    "acres": 239,
+    "parcels": 5,
+    "lon": -82.7418,
+    "lat": 40.0844,
+    "use": [
+     "350: Ind-Warehouse",
+     "400: Com-Vacant Land"
+    ]
+   },
+   {
+    "mail": "400 7TH ST WASHINGTON 20003",
+    "acres": 224,
+    "parcels": 19,
+    "lon": -82.7305,
+    "lat": 40.0863,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "399: Ind-Other",
+     "501: Res-Custom Code",
+     "511: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "3891 MINK RD JOHNSTOWN 43031",
+    "acres": 223,
+    "parcels": 8,
+    "lon": -82.7059,
+    "lat": 40.0882,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "190: Agr-Other"
+    ]
+   },
+   {
+    "mail": "2801 CENTERVILLE RD FL 1 PMB 811 | WILMINGTON DE 19808",
+    "acres": 222,
+    "parcels": 1,
+    "lon": -82.7711,
+    "lat": 40.0583,
+    "use": [
+     "400: Com-Vacant Land"
+    ]
+   },
+   {
+    "mail": "2801 CENTERVILLE RD FL1 PMB 811 WILMINGTON 19808",
+    "acres": 219,
+    "parcels": 1,
+    "lon": -82.7634,
+    "lat": 40.0584,
+    "use": [
+     "305: Ind-Custom Code"
+    ]
+   }
+  ]
+ },
+ "Haverhill": {
+  "parcels": 1646,
+  "data_date": "None",
+  "top": [
+   {
+    "mail": "THREE COMMERCIAL PL NORFOLK 23510",
+    "acres": 820,
+    "parcels": 360,
+    "lon": -82.8384,
+    "lat": 38.6061,
+    "use": [
+     "100: Agr-Vacant Land",
+     "101: Agr-Cash-Grain Farm",
+     "500: Res-Vacant Land",
+     "510: Res-Single Family"
+    ]
+   },
+   {
+    "mail": "1100 LOUISIANA HOUSTON 77002",
+    "acres": 589,
+    "parcels": 10,
+    "lon": -82.8212,
+    "lat": 38.59,
+    "use": [
+     "300: Ind-Vacant Land",
+     "399: Ind-Other"
+    ]
+   },
+   {
+    "mail": "?",
+    "acres": 536,
+    "parcels": 30,
+    "lon": -82.8153,
+    "lat": 38.5952,
+    "use": [
+     "None"
+    ]
+   },
+   {
+    "mail": "154 SHELA BLVD WHEELERSBURG 45694",
+    "acres": 470,
+    "parcels": 14,
+    "lon": -82.8099,
+    "lat": 38.5813,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "199: Agr-CAUV-Other",
+     "400: Com-Vacant Land"
+    ]
+   },
+   {
+    "mail": "1011 WARRENVILLE RD LISLE 60532",
+    "acres": 406,
+    "parcels": 7,
+    "lon": -82.8274,
+    "lat": 38.5977,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "300: Ind-Vacant Land",
+     "350: Ind-Warehouse",
+     "510: Res-Single Family"
+    ]
+   },
+   {
+    "mail": "216 COLLINS AVE SOUTH POINT 45680",
+    "acres": 321,
+    "parcels": 5,
+    "lon": -82.7921,
+    "lat": 38.5714,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "300: Ind-Vacant Land",
+     "320: Ind-Foundaries",
+     "399: Ind-Other"
+    ]
+   },
+   {
+    "mail": "555 A BIG DONEY RD IRONTON 45638",
+    "acres": 231,
+    "parcels": 12,
+    "lon": -82.792,
+    "lat": 38.6154,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "160: Res-Custom Code",
+     "199: Agr-CAUV-Other"
+    ]
+   },
+   {
+    "mail": "811 CONSTITUTION AVE BEDFORD 47421",
+    "acres": 227,
+    "parcels": 13,
+    "lon": -82.7855,
+    "lat": 38.621,
+    "use": [
+     "600: Exm-USA"
+    ]
+   },
+   {
+    "mail": "PO BOX 272 FRANKLIN FURNACE 45629",
+    "acres": 143,
+    "parcels": 9,
+    "lon": -82.7975,
+    "lat": 38.6096,
+    "use": [
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "160: Res-Custom Code",
+     "501: Res-Custom Code",
+     "511: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "185 TWP RD 1117 IRONTON 45638",
+    "acres": 141,
+    "parcels": 6,
+    "lon": -82.8411,
+    "lat": 38.5946,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "500: Res-Vacant Land"
+    ]
+   },
+   {
+    "mail": "PO BOX 769 IRONTON 45638",
+    "acres": 104,
+    "parcels": 2,
+    "lon": -82.8125,
+    "lat": 38.6108,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "190 JR RD IRONTON 45638",
+    "acres": 88,
+    "parcels": 4,
+    "lon": -82.8218,
+    "lat": 38.6151,
+    "use": [
+     "100: Agr-Vacant Land",
+     "500: Res-Vacant Land",
+     "503: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "2696 HAVERHILL FCE RD IRONTON 45638",
+    "acres": 84,
+    "parcels": 2,
+    "lon": -82.7909,
+    "lat": 38.5995,
+    "use": [
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "560: Res-Mobile Home"
+    ]
+   },
+   {
+    "mail": "913 BACK RD IRONTON 45638",
+    "acres": 83,
+    "parcels": 3,
+    "lon": -82.8133,
+    "lat": 38.5923,
+    "use": [
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "160: Res-Custom Code"
+    ]
+   },
+   {
+    "mail": "7783 SR 522 FRANKLIN FURNACE 45629",
+    "acres": 82,
+    "parcels": 2,
+    "lon": -82.8197,
+    "lat": 38.6195,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "1602 JUNIOR RD FRANKLIN FCE 45629",
+    "acres": 76,
+    "parcels": 10,
+    "lon": -82.8008,
+    "lat": 38.6166,
+    "use": [
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "501: Res-Custom Code",
+     "511: Res-Custom Code"
+    ]
+   }
+  ]
+ },
+ "Conesville": {
+  "parcels": 1576,
+  "data_date": "None",
+  "top": [
+   {
+    "mail": "DIV OF RE & LAND MANAGEMENT | 2045 MORSE ROAD BLDG C-4 COLUMBUS 43229-6693",
+    "acres": 11925,
+    "parcels": 8,
+    "lon": -81.9497,
+    "lat": 40.2279,
+    "use": [
+     "610: Exm-Ohio"
+    ]
+   },
+   {
+    "mail": "PO BOX 16428 COLUMBUS 43216",
+    "acres": 2985,
+    "parcels": 14,
+    "lon": -81.8492,
+    "lat": 40.1588,
+    "use": [
+     "320: Ind-Foundaries",
+     "380: Ind-Mine/Quarry",
+     "820: Utl-Industrial Land",
+     "999"
+    ]
+   },
+   {
+    "mail": "500 SENECA STREET SUITE 504 BUFFALO 14204",
+    "acres": 2465,
+    "parcels": 7,
+    "lon": -81.8572,
+    "lat": 40.1858,
+    "use": [
+     "820: Utl-Industrial Land"
+    ]
+   },
+   {
+    "mail": "1 RIVERSIDE PLAZA | PO BOX 16428 COLUMBUS 43216",
+    "acres": 1719,
+    "parcels": 1,
+    "lon": -81.8408,
+    "lat": 40.1812,
+    "use": [
+     "380: Ind-Mine/Quarry"
+    ]
+   },
+   {
+    "mail": "1319 3RD ST NW NEW PHILADELPHIA 44663-1305",
+    "acres": 1215,
+    "parcels": 6,
+    "lon": -81.8301,
+    "lat": 40.1487,
+    "use": [
+     "999"
+    ]
+   },
+   {
+    "mail": "2045 MORSE RD COLUMBUS 43229-6693",
+    "acres": 1023,
+    "parcels": 4,
+    "lon": -81.9122,
+    "lat": 40.1358,
+    "use": [
+     "999"
+    ]
+   },
+   {
+    "mail": "PO BOX 16428 1 RIVERSIDE PLAZA # COLUMBUS 43216-6428",
+    "acres": 903,
+    "parcels": 3,
+    "lon": -81.8548,
+    "lat": 40.1305,
+    "use": [
+     "999"
+    ]
+   },
+   {
+    "mail": "?",
+    "acres": 864,
+    "parcels": 39,
+    "lon": -81.9008,
+    "lat": 40.1904,
+    "use": [
+     "None"
+    ]
+   },
+   {
+    "mail": "18921 TOWNSHIP ROAD 347 COSHOCTON 43812",
+    "acres": 754,
+    "parcels": 9,
+    "lon": -81.883,
+    "lat": 40.2283,
+    "use": [
+     "100: Agr-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "199: Agr-CAUV-Other"
+    ]
+   },
+   {
+    "mail": "17400 STATE ROUTE 16 COSHOCTON 43812",
+    "acres": 647,
+    "parcels": 1,
+    "lon": -81.8857,
+    "lat": 40.2021,
+    "use": [
+     "320: Ind-Foundaries"
+    ]
+   },
+   {
+    "mail": "PO BOX 110 CONESVILLE 43811",
+    "acres": 591,
+    "parcels": 6,
+    "lon": -81.8936,
+    "lat": 40.1805,
+    "use": [
+     "100: Agr-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm",
+     "199: Agr-CAUV-Other"
+    ]
+   },
+   {
+    "mail": "17293 STATE ROUTE 83 COSHOCTON 43812",
+    "acres": 527,
+    "parcels": 7,
+    "lon": -81.8643,
+    "lat": 40.2106,
+    "use": [
+     "100: Agr-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "939 PORTAGE RD UNIT G WOOSTER 44691-2100",
+    "acres": 501,
+    "parcels": 6,
+    "lon": -81.9304,
+    "lat": 40.1531,
+    "use": [
+     "999"
+    ]
+   },
+   {
+    "mail": "734 MOOREHEAD AVE ZANESVILLE 43701",
+    "acres": 499,
+    "parcels": 1,
+    "lon": -81.8639,
+    "lat": 40.2026,
+    "use": [
+     "680: Exm-Charitable"
+    ]
+   },
+   {
+    "mail": "17293 STATE RT 83 COSHOCTON 43812",
+    "acres": 435,
+    "parcels": 11,
+    "lon": -81.8435,
+    "lat": 40.2052,
+    "use": [
+     "100: Agr-Vacant Land",
+     "101: Agr-Cash-Grain Farm",
+     "110: Agr-CAUV-Vacant Land",
+     "111: Agr-CAUV-Cash-Grain Farm"
+    ]
+   },
+   {
+    "mail": "P O BOX 606 WELLSTON 45692",
+    "acres": 431,
+    "parcels": 1,
+    "lon": -81.9158,
+    "lat": 40.1462,
+    "use": [
+     "999"
+    ]
+   }
+  ]
+ }
+}

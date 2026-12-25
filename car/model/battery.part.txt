@@ -1,0 +1,16 @@
+partdown 3
+part "Battery" {
+  mass 780 lb
+  color "#d6dadc"
+  bought
+  designation "30 kWh lithium iron phosphate pack, 800 V, 100 kW"
+
+  let u = 1 inch
+  sketch tray_plan on xy(22 inch) { tray = rect(64 * u, 27 * u, center: [0, -94 * u], corner: 1.4 * u) }
+  tray = extrude(tray_plan, 12 inch)
+  sketch lid_plan on xy(34 inch) { lid = rect(66 * u, 28.4 * u, center: [0, -94 * u], corner: 1.8 * u) }
+  lid = extrude(lid_plan, 1.2 inch)
+  sketch rib_plan on xy(35.2 inch) { ribs = repeat(rect(1.6 * u, 24 * u, corner: 0.5 * u), at: row(from: [-27 * u, -94 * u], to: [27 * u, -94 * u], count: 7)) }
+  ribs = extrude(rib_plan, 0.8 inch)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

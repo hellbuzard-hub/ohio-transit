@@ -1,0 +1,76 @@
+partdown 3
+part "Engine" {
+  // rough: a stand-in for a bought 6.7 L six-cylinder industrial engine. Get the maker's drawing before fixing the mounts.
+  mass 1250 lb
+  color "#9aa39b"
+  bought
+  designation "Six-cylinder 6.7 L industrial diesel, 200 hp at 1,800 rpm"
+
+  let u = 1 inch
+  let crank = 33 * u
+  sketch sump_plan on xz(17 inch) { sump = polygon([[-6.8 * u, 27 * u], [-6.2 * u, 20.6 * u], [6.2 * u, 20.6 * u], [6.8 * u, 27 * u]], corner: [0, 1 * u, 1 * u, 0]) }
+  sump = extrude(sump_plan, -34 * u + 68 * u, down: true)
+  // Crankcase and block, wider at the crank.
+  sketch block_plan on xz(19 inch) { block = polygon([[-8 * u, 27 * u], [8 * u, 27 * u], [8.6 * u, 29 * u], [8.6 * u, 36.5 * u], [6.6 * u, 39 * u], [6.6 * u, 45 * u], [-6.6 * u, 45 * u], [-6.6 * u, 39 * u], [-8.6 * u, 36.5 * u], [-8.6 * u, 29 * u]]) }
+  block = extrude(block_plan, 36 inch, down: true)
+  sketch head_plan on xy(45 inch) { head = rect(13.6 * u, 34 * u, center: [0, -1 * u], corner: 0.8 * u) }
+  head = extrude(head_plan, 4.6 inch)
+  sketch cover_plan on xy(49.6 inch) { cover = rect(9.6 * u, 32 * u, center: [0, -1 * u], corner: 2 * u) }
+  valve_cover = extrude(cover_plan, 4.2 inch, draft: 6 deg)
+  sketch rib_plan on xy(53 inch) { ribs = repeat(rect(7.4 * u, 0.7 * u), at: row(from: [0, -14 * u], to: [0, 12 * u], count: 9)) }
+  cover_ribs = extrude(rib_plan, 1.2 inch)
+  // Ribs that stiffen the crankcase.
+  sketch web_plan on yz(-8.9 inch) { webs = repeat(rect(0.8 * u, 7 * u), at: row(from: [-16 * u, 32.7 * u], to: [14 * u, 32.7 * u], count: 7)) }
+  crankcase_webs = extrude(web_plan, 17.8 inch)
+  // Bell housing bolts straight to the alternator.
+  sketch bell_plan on xz(-17 inch) { bell = circle(d: 21 * u, center: [0, crank]) }
+  bell = extrude(bell_plan, 4.2 inch, down: true)
+  sketch bell_rim_plan on xz(-21.2 inch) { rim = circle(d: 22 * u, center: [0, crank]) }
+  bell_rim = extrude(bell_rim_plan, 0.8 inch, down: true)
+  // Gear cover, damper and belt drive at the other end.
+  sketch front_plan on xz(19 inch) { front = polygon([[-8 * u, 27.5 * u], [8 * u, 27.5 * u], [8 * u, 38 * u], [5.5 * u, 45 * u], [-5.5 * u, 45 * u], [-8 * u, 38 * u]], corner: 1.5 * u) }
+  gear_front = extrude(front_plan, 1.8 inch)
+  sketch pulley_plan on xz(20.8 inch) { pulleys = circle(d: 10 * u, center: [0, crank]) + circle(d: 6 * u, center: [0.5 * u, 42.5 * u]) + circle(d: 3.6 * u, center: [-7.2 * u, 39.6 * u]) + circle(d: 3.4 * u, center: [7.4 * u, 38.4 * u]) }
+  pulleys = extrude(pulley_plan, 2.6 inch)
+  sketch belt_plan on xz(21.6 inch) { belt = polygon([[-5.1 * u, 32.2 * u], [-3 * u, 28.8 * u], [0, 27.8 * u], [3 * u, 28.8 * u], [5.1 * u, 32.2 * u], [9.3 * u, 38 * u], [8.4 * u, 40.1 * u], [2.6 * u, 45 * u], [0.5 * u, 45.7 * u], [-1.6 * u, 45 * u], [-8.6 * u, 41.2 * u], [-9.2 * u, 39.2 * u]]) - polygon([[-4.7 * u, 32.6 * u], [-2.8 * u, 29.2 * u], [0, 28.2 * u], [2.8 * u, 29.2 * u], [4.7 * u, 32.6 * u], [8.8 * u, 38.2 * u], [8 * u, 39.8 * u], [2.4 * u, 44.6 * u], [0.5 * u, 45.3 * u], [-1.4 * u, 44.6 * u], [-8.2 * u, 40.8 * u], [-8.7 * u, 39.4 * u]]) }
+  belt = extrude(belt_plan, 1.2 inch)
+  // Air goes in along this side.
+  intake_log = tube(along: [[-11 * u, -20 * u, 47 * u], [-11 * u, 14 * u, 47 * u]], d: 4 * u)
+  sketch runner_plan on yz(-11 inch) { runners = repeat(rect(2.4 * u, 2.6 * u, corner: 0.8 * u), at: row(from: [-15 * u, 47 * u], to: [11 * u, 47 * u], count: 6)) }
+  runners = extrude(runner_plan, 5 inch)
+  // Exhaust comes out along the other.
+  exhaust_log = tube(along: [[10.4 * u, -16 * u, 47 * u], [10.4 * u, 12 * u, 47 * u]], d: 3.4 * u)
+  sketch port_plan on yz(6 inch) { ports = repeat(circle(d: 2.3 * u), at: row(from: [-15 * u, 47 * u], to: [11 * u, 47 * u], count: 6)) }
+  ports = extrude(port_plan, 4.6 inch)
+  // Turbocharger: hot side, waist, cold side.
+  sketch turbo_plan on xz(1.5 inch) { hot = circle(d: 7 * u, center: [14.2 * u, 43.4 * u]) }
+  turbo_hot = extrude(turbo_plan, 3 inch)
+  sketch waist_plan on xz(4.4 inch) { waist = circle(d: 3.6 * u, center: [14.2 * u, 43.4 * u]) }
+  turbo_waist = extrude(waist_plan, 2.4 inch)
+  sketch cold_plan on xz(6.6 inch) { cold = circle(d: 7.8 * u, center: [14.2 * u, 43.4 * u]) }
+  turbo_cold = extrude(cold_plan, 2.8 inch)
+  sketch mouth_plan on xz(9.4 inch) { mouth = circle(d: 4 * u, center: [14.2 * u, 43.4 * u]) }
+  turbo_mouth = extrude(mouth_plan, 1.6 inch)
+  sketch throat_plan on yz(9.6 inch) { throat = rect(3 * u, 3.4 * u, center: [-3 * u, 45.4 * u]) }
+  throat = extrude(throat_plan, 4 inch)
+  // Oil and fuel filters.
+  sketch filter_plan on xy(27.5 inch) { filters = repeat(circle(d: 4.2 * u), at: [[-11 * u, -10 * u], [-11 * u, -4.6 * u]]) }
+  filters = extrude(filter_plan, 8.4 inch)
+  sketch filter_head_plan on xy(35.6 inch) { heads = rect(5 * u, 10 * u, center: [-10.4 * u, -7.3 * u], corner: 0.8 * u) }
+  filter_head = extrude(filter_head_plan, 1.6 inch)
+  // Starter motor.
+  sketch starter_plan on xz(-6 inch) { starter = circle(d: 4.6 * u, center: [-11 * u, 30.4 * u]) }
+  starter = extrude(starter_plan, 11.2 inch, down: true)
+  // Feet rest on rubber mounts on the skid.
+  sketch foot_plan on xy(25.4 inch) { feet = repeat(rect(9.4 * u, 4.4 * u, corner: 0.5 * u), at: mirrored([[12.6 * u, -15 * u], [12.6 * u, 14 * u]], across: y)) }
+  feet = extrude(foot_plan, 2.4 inch)
+  sketch bolt_plan on xy(49.6 inch) { bolts = repeat(ngon(6, across: 0.8 * u), at: mirrored(row(from: [5.9 * u, -16.6 * u], to: [5.9 * u, 14.6 * u], count: 7), across: y)) }
+  head_bolts = extrude(bolt_plan, 0.5 inch)
+  color valve_cover + cover_ribs "#d6dadc"
+  color belt "#2b3238"
+  color filters "#1d4b87"
+  color exhaust_log + turbo_hot + ports + throat "#7a6a5e"
+  color turbo_cold + turbo_mouth + intake_log + runners "#c2c7ca"
+  color pulleys "#5a6166"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

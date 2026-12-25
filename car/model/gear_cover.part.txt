@@ -1,0 +1,24 @@
+partdown 3
+part "Gear cover" {
+  material "Ductile iron 65-45-12" (density: 7100 kg/m3)
+  color "#7d858b"
+  made by cast then machine
+  or made by plasma then machine, material "A572 grade 50 steel" (density: 7850 kg/m3)
+
+  param centers = 13.75 inch in 13.75..13.75 inch "Axle to motor shaft"
+  let u = 1 inch
+  sketch plate_plan on yz(52 inch) { plate = slot(from: [0, 0], to: [0, centers], width: 25.2 * u, end_width: 20.6 * u) - circle(d: 6.4 * u, center: [0, centers]) }
+  plate = extrude(plate_plan, 0.75 inch)
+  // Raised cap over the axle end, for checking the bearing without opening the gears.
+  sketch cap_plan on yz(52.75 inch) { cap = circle(d: 7.2 * u) }
+  cap = extrude(cap_plan, 0.8 inch)
+  cap_edge = chamfer(edges(cap.end, cap.sides), 0.25 inch)
+  sketch bolt_plan on yz(52.75 inch) { bolts = repeat(ngon(6, across: 1.1 * u), at: ring(center: [0, 0], d: 23.6 * u, count: 14, start: 163 deg, step: 16.6 deg)) }
+  bolts = extrude(bolt_plan, 0.45 inch)
+  sketch cap_bolt_plan on yz(53.55 inch) { bolts = repeat(ngon(6, across: 0.75 * u), at: ring(center: [0, 0], d: 5.4 * u, count: 6)) }
+  cap_bolts = extrude(cap_bolt_plan, 0.35 inch)
+  // Oil level glass and drain.
+  sketch glass_plan on yz(52.75 inch) { plugs = circle(d: 1.8 * u, center: [8.6 * u, 1 * u]) + circle(d: 1.5 * u, center: [0, -9.6 * u]) }
+  plugs = extrude(glass_plan, 0.5 inch)
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

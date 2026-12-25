@@ -1,0 +1,667 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/E956B150-64B8-49C4-BE38-7EF5D6451DCB",
+ "details": {
+  "name": "Mid-West Mega Commerce Center (M2C2)",
+  "street1": "Interstate 71 & US Route 35",
+  "cityName": "Jeffersonville",
+  "countyName": "Fayette County",
+  "zipcode": "43128",
+  "minSize": 871200,
+  "maxSize": 53491680,
+  "dateAdded": "2016-12-04T12:01:01.297Z",
+  "dateModified": "2026-10-12T13:50:30.313Z",
+  "description": "<p>The Mid-West Mega Commerce Center (M2C2), totaling 1,228 acres, is located within 750 miles of over 140 million people with frontage on both Interstate 71 and U.S. Route 35, as well as access to two Class 1 rail carriers via on-site short line rail siding. &nbsp;LH Battery, McKesson, and Amazon Web Services currently occupy the industrial park with plenty of acreage and capacity to spare. &nbsp;Contiguous sites of 679 and 549 acres are available for development &nbsp;</p>",
+  "isFeatured": 0,
+  "lat": 39.6216,
+  "lng": -83.5794
+ },
+ "attributes": [
+  {
+   "group": "Availability",
+   "name": "For Sale",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Sale Price per acre",
+   "value": "75000",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Ownership",
+   "value": "Martin Land Co",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Ownership Type",
+   "value": "Private",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Number of Owners",
+   "value": "1",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Property Description",
+   "value": "<p>The Mid-West Mega Commerce Center (M2C2) has been certified through the State of Ohio&apos;s Job Ready Sites program to be shovel-ready for all manner of heavy manufacturing projects. Totaling 1,660 acres, the site is the largest third party certified mega manufacturing site in the State of Ohio. The M2C2 is located within 750 miles of over 140 million people with frontage on both Interstate 71 and U.S. Route 35, as well as access to two Class 1 rail carriers via on-site rail siding. In addition, the site is located next to Pioneer Transmission T400 insterstate pipeline holding a 600,000 Dekatherm per day capacity. The M2C2 exceeds the stringent industry standards developed by the Ohio Development Services Agency and third party engineering and site selection firms from across the United States. Please visit the Mid West Mega Commerce Center website: http://www.m2c2.biz/</p>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Lot Size",
+   "value": "1660",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Divisible",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Current Use",
+   "value": "Agricultural",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Zoning",
+   "value": "Industrial",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Percent in Flood Plain",
+   "value": "0",
+   "label": null,
+   "suffix": "%"
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Eight-Hour Ozone",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Particulate Matter (PM 2.5)",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Sulfur Dioxide (1-Hour SO2)",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Lead",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: NOX",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: CO",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Taxes",
+   "value": "No municipal income tax",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Certified",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Certification Type",
+   "value": "McCallum Sweeney ",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Topography",
+   "value": "Level",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Land Use",
+   "value": "Industrial ",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Jobs Hub",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Incentives",
+   "name": "Enterprise Zone",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Incentives",
+   "name": "Opportunity Zone 2.0",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Incentives",
+   "name": "Foreign Trade Zone",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Highway",
+   "value": "Interstate 71",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Highway",
+   "value": "0",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "4 Lane",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Highway 2",
+   "value": "US Route 35",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Highway 2",
+   "value": "0",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Interstate",
+   "value": "Interstate 71",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Interstate",
+   "value": "0",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Airport",
+   "value": "Port Columbus International Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Airport",
+   "value": "52",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Airport 2",
+   "value": "Fayette County Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Airport 2",
+   "value": "12",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Airport 3",
+   "value": "Dayton International Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Airport 3",
+   "value": "47",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to International Airport",
+   "value": "Port Columbus International Airport ",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Port",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Port Name",
+   "value": "Port of Cincinnati",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Port",
+   "value": "62",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail at Property",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Rail",
+   "value": "On site",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail Provider(s)",
+   "value": "Rail America",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail Type",
+   "value": "Short Line connects to Tier 1",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail Spur at Property",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Nearest Distribution Electric Line (<69KV)",
+   "value": "0",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Nearest Distribution Electric Line Size (KVA)",
+   "value": "12",
+   "label": null,
+   "suffix": "KVA"
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Provider",
+   "value": "AES Ohio",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Nearest Transmission Electric Line (69KV or greater)",
+   "value": "0",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Volts",
+   "value": "12,470",
+   "label": null,
+   "suffix": "V"
+  },
+  {
+   "group": "Utilities",
+   "name": "Power Phases",
+   "value": "3",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to the electric substation",
+   "value": "1.8",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Utilities",
+   "name": "Redundant Power",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Additional Electric Details",
+   "value": "<p>Transmission and distribution lines currently on site. &nbsp;Redundant transmission lines to substation to be placed in service by 12/31/23.</p>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas at Site",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Natural Gas Distribution Line",
+   "value": "13200",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas Provider",
+   "value": "Tallgrass",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas Line Size",
+   "value": "48",
+   "label": null,
+   "suffix": "in"
+  },
+  {
+   "group": "Utilities",
+   "name": "Natural Gas Distribution Line Pressure ",
+   "value": "600",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to water",
+   "value": "On site",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Provider",
+   "value": "Rattlesnake Water District (Fayette County)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Line Size",
+   "value": "12",
+   "label": null,
+   "suffix": "in"
+  },
+  {
+   "group": "Utilities",
+   "name": "Excess Water Capacity at Site",
+   "value": "100,000",
+   "label": null,
+   "suffix": "GPD"
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Excess Capacity As of Date",
+   "value": "1/6/17",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Sewer Line",
+   "value": "On site",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Provider",
+   "value": "Rattlesnake Sewer District (Fayette County)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Excess Sewer Capacity at Site",
+   "value": "850,000",
+   "label": null,
+   "suffix": "GPD"
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Excess Capacity As of Date",
+   "value": "1/6/17",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Line Size",
+   "value": "12",
+   "label": null,
+   "suffix": "in"
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Type",
+   "value": "Force",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Waste Water Treatment Provider",
+   "value": "Fayette County",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Fiber Service to Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Fiber Provider",
+   "value": "AT&T",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Schedule to Extend Fiber to Site",
+   "value": "On Site",
+   "label": null,
+   "suffix": "months"
+  },
+  {
+   "group": "Utilities",
+   "name": "Telecom",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Telecom Provider",
+   "value": "AT&T",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to telecom",
+   "value": "On Site",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Phase I Environmental Site Assessment Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Phase I ESA Date",
+   "value": "11/19/15",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Geotechnical Study Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Wetlands Delineation Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Wetlands Percentage of Site",
+   "value": "1.1",
+   "label": null,
+   "suffix": "%"
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Wetlands/Jurisdictional Comments",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Archeological Study Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Endangered Species Study Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": [
+  "M2C2 2026 Sales Flyer.pdf",
+  "Fayette County M2C2 Sales Flyer",
+  "M2C2 Utility Map",
+  "M2C2 Phase 1 Environmental Report",
+  "M2C2 Phase I Archeological Report",
+  "M2C2 Endangered Species Report",
+  "M2C2 Revised Soil Report",
+  "M2C2 USFWS National Wetlands Map"
+ ]
+}

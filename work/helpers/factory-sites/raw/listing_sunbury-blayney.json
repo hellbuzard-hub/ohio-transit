@@ -1,0 +1,49 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/8884363C-2428-48A2-AFCF-C6D1552C8102",
+ "details": {
+  "name": "2607 Blayney Road",
+  "street1": "2607 Blayney Rd",
+  "cityName": "Sunbury",
+  "countyName": "Delaware County",
+  "zipcode": "43074",
+  "minSize": 16291440,
+  "maxSize": 16291440,
+  "dateAdded": "2026-11-18T16:53:34.770Z",
+  "dateModified": "2026-12-23T02:07:45.637Z",
+  "description": "<p>Property has the ability to be sold in parts, depending on the configuration of the property and the residual land. The parcel on 62 must be sold with a larger tract along Blayney Road.</p><p>Located at 2607 Blayney Road in Sunbury, Ohio, this 374-acre site offers a rare large-scale development opportunity in Delaware Countyone of the fastest-growing counties in the state and a key driver of Central Ohios economic expansion. Formerly home to a renowned equestrian facility, the property now presents a clean-slate platform with the scale and flexibility to accommodate a range of uses, from master-planned communities to hyperscale data center and technology campuses. With regional infrastructure investments accelerating and future utility and high-capacity electrical service poised to support large-scale users, the site is strategically positioned within the Columbus metropolitan areas rapidly emerging technology corridor, just minutes from major highways and the growing Silicon Heartland.</p>",
+  "isFeatured": 0,
+  "lat": 40.2766405,
+  "lng": -82.8614286
+ },
+ "attributes": [
+  {
+   "group": "Availability",
+   "name": "For Sale",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Property Description",
+   "value": "<ul></ul>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Provider",
+   "value": "Consolidated Electric",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Other",
+   "name": "Property Source URL",
+   "value": "https://resimplifi.link/v1/27aa7985-3e22-444c-8b85-318dd2a74510?i=9a936d93-e281-402e-b7d6-09c59f702e63&c=Jobs+Ohio&m=partner",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": []
+}

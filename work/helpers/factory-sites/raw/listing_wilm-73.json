@@ -1,0 +1,241 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/115C0677-2A30-4021-B6E9-27401634626E",
+ "details": {
+  "name": "SR 73 & SR 380",
+  "street1": "State Route 73 and State Route 380",
+  "cityName": "Wilmington",
+  "countyName": "Clinton County",
+  "zipcode": "45177",
+  "minSize": 217800,
+  "maxSize": 3201660,
+  "dateAdded": "2016-12-04T12:01:06.207Z",
+  "dateModified": "2026-11-18T08:30:29.077Z",
+  "description": "<p>Possible tax abatements, easy access to highway interchange. Four non-contiguous lots, from 1 to 49 acres.</p>",
+  "isFeatured": 0,
+  "lat": 39.4850314707668,
+  "lng": -83.9373922348877
+ },
+ "attributes": [
+  {
+   "group": "Availability",
+   "name": "For Sale",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "For Lease",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Property Description",
+   "value": "<p>Possible tax abatements, easy access to highway interchange. Four non-contiguous lots, from 1 to 49 acres.</p>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Parcel ID #(s)",
+   "value": "03006020400000, 030060201000000, 030060401000000, 030060310000100",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Lot Size",
+   "value": "73.5",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Current Use",
+   "value": "Mixed Use",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Zoning",
+   "value": "C-2 - General Commercial District / C-3 - Highway Service Commercial District (County)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Flood Plain",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: NOX",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: CO",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Business Near Site",
+   "value": "<p>BP and Shell; 73 Grill; Windy Acres Candy &amp; Nut, Pot Luck Greenhouse, The Wooden Branch, Caesar Creek Flea Market, Buckeye RV; Country View Pet Hospital; Morton Buildings; Cherokee Self-Storage</p>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Highway",
+   "value": "SR 73",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Highway",
+   "value": "0",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Interstate",
+   "value": "I-71",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Interstate",
+   "value": "0",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Airport",
+   "value": "Wilmington Air Park",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Airport",
+   "value": "12.3",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Airport 2",
+   "value": "Cincinnati/Northern Kentucky International Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Airport 2",
+   "value": "57",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Airport 3",
+   "value": "John Glenn Columbus International Airport (CMH)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Airport 3",
+   "value": "69",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest International Airport",
+   "value": "Dayton International Airport (DAY)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to International Airport",
+   "value": "43",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail Provider(s)",
+   "value": "NA",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Provider",
+   "value": "AES Ohio",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas Provider",
+   "value": "CenterPoint Energy",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water at Site",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer at Site",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Contacts",
+   "name": "Mobile Phone",
+   "value": "Toebben",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": [
+  "SR 73 & SR 380 (FEMA Flood Map).pdf",
+  "SR 73 & SR 380 (property record cards).pdf"
+ ]
+}

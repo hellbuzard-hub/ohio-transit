@@ -1,0 +1,6 @@
+{
+ "city_leg_usd": {"value": 133, "low": 103, "high": 170, "unit": "$ a full box, swap yard to city plant", "why": "New row. For city-end boxes only, in place of the $250 local truck leg in sim/costs.py, if a timed test shows a turn under 2.0 hours.", "source": "guess, summed in work/inventor/ideas.py"},
+ "city_yard_breakeven_mi": {"value": 123, "unit": "miles, one swap yard on the trip; 188 with two", "why": "New row. Shorter trips with a city end lose to a truck.", "source": "work/inventor/ideas.py, from guesses"},
+ "i71_trucks_per_day": {"value": 15462, "low": 10149, "unit": "trucks a day, both ways, average from Clinton to Wayne County; low is the thinnest mile", "why": "New row. The most freight the I-71 line could ever draw from the road beside it.", "source": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/Road_Inventory/MapServer/0 (2025 counts, saved by the line engineer)"},
+ "box_length_ft": {"value": [40, 53], "unit": "ft", "why": "Ask, not a change yet: study a second, longer car. A 40 ft box beats a truck by 11% a pallet on light goods, not 31%.", "source": "pallets: https://rxo.com/resources/shipper/intermodal-containers/ ; costs guess"}
+}

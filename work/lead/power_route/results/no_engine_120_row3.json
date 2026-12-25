@@ -1,0 +1,62 @@
+{
+ "coldest day, strips 6 to 8 (miles 28 to 40) dead all day": {
+  "lowest_level": 0.096,
+  "engine_starts": 2,
+  "peak_mw": 136.1,
+  "mean_mw": 79.0
+ },
+ "coldest day, strips 7 to 9 (miles 34 to 45) dead all day": {
+  "lowest_level": 0.1,
+  "engine_starts": 0,
+  "peak_mw": 135.6,
+  "mean_mw": 79.0
+ },
+ "coldest day, all on": {
+  "lowest_level": 0.39,
+  "engine_starts": 0,
+  "peak_mw": 141.8,
+  "mean_mw": 80.3
+ },
+ "coldest day, strips 4 to 6 (miles 17 to 28) dead all day": {
+  "lowest_level": 0.117,
+  "engine_starts": 0,
+  "peak_mw": 136.9,
+  "mean_mw": 79.0
+ },
+ "coldest day, strips 5 to 7 (miles 23 to 34) dead all day": {
+  "lowest_level": 0.101,
+  "engine_starts": 0,
+  "peak_mw": 135.8,
+  "mean_mw": 78.9
+ },
+ "coldest day, strips 8 to 10 (miles 40 to 50) dead all day": {
+  "lowest_level": 0.09,
+  "engine_starts": 3,
+  "peak_mw": 135.1,
+  "mean_mw": 79.1
+ },
+ "coldest day, strips 9 to 11 (miles 45 to 56) dead all day": {
+  "lowest_level": 0.128,
+  "engine_starts": 0,
+  "peak_mw": 134.6,
+  "mean_mw": 79.0
+ },
+ "coldest day, strips 10 to 12 (miles 50 to 62) dead all day": {
+  "lowest_level": 0.127,
+  "engine_starts": 0,
+  "peak_mw": 135.7,
+  "mean_mw": 79.2
+ },
+ "coldest day, strips 3 to 5 (miles 12 to 23) dead all day": {
+  "lowest_level": 0.107,
+  "engine_starts": 0,
+  "peak_mw": 138.4,
+  "mean_mw": 79.0
+ },
+ "coldest day, strips 2 to 4 (miles 6 to 17) dead all day": {
+  "lowest_level": 0.183,
+  "engine_starts": 0,
+  "peak_mw": 138.6,
+  "mean_mw": 79.3
+ }
+}

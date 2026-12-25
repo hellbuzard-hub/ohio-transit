@@ -1,0 +1,2065 @@
+{
+"units": "in",
+"parts": [
+{
+"name": "Bottom web",
+"group": "nose",
+"color": "#9aa3ab",
+"shape": "extrude",
+"plane": "xy",
+"points": [
+[
+7.1,
+250.6
+],
+[
+6.95,
+250.3
+],
+[
+6.79,
+250.19
+],
+[
+6.6,
+250.15
+],
+[
+-6.6,
+250.15
+],
+[
+-6.92,
+250.26
+],
+[
+-7.04,
+250.41
+],
+[
+-7.1,
+250.65
+],
+[
+-7.1,
+262.0
+],
+[
+7.1,
+262.0
+]
+],
+"holes": [],
+"from": 31.3,
+"to": 31.85
+},
+{
+"name": "Top web",
+"group": "nose",
+"color": "#9aa3ab",
+"shape": "extrude",
+"plane": "xy",
+"points": [
+[
+7.1,
+250.6
+],
+[
+6.95,
+250.3
+],
+[
+6.79,
+250.19
+],
+[
+6.6,
+250.15
+],
+[
+-6.6,
+250.15
+],
+[
+-6.92,
+250.26
+],
+[
+-7.04,
+250.41
+],
+[
+-7.1,
+250.65
+],
+[
+-7.1,
+262.0
+],
+[
+7.1,
+262.0
+]
+],
+"holes": [],
+"from": 37.15,
+"to": 37.7
+},
+{
+"name": "Walls",
+"group": "nose",
+"color": "#9aa3ab",
+"shape": "extrude",
+"plane": "xy",
+"points": [
+[
+7.09,
+250.55
+],
+[
+6.92,
+250.26
+],
+[
+6.6,
+250.15
+],
+[
+-6.6,
+250.15
+],
+[
+-6.92,
+250.26
+],
+[
+-7.04,
+250.41
+],
+[
+-7.1,
+250.65
+],
+[
+-7.1,
+262.0
+],
+[
+-6.85,
+261.1
+],
+[
+-6.79,
+261.06
+],
+[
+-6.34,
+257.91
+],
+[
+-6.47,
+257.14
+],
+[
+-6.5,
+256.5
+],
+[
+-6.47,
+255.86
+],
+[
+-6.37,
+255.23
+],
+[
+-6.22,
+254.61
+],
+[
+-6.01,
+254.01
+],
+[
+-5.73,
+253.44
+],
+[
+-5.41,
+252.89
+],
+[
+-5.03,
+252.38
+],
+[
+-4.6,
+251.9
+],
+[
+-4.12,
+251.48
+],
+[
+-3.61,
+251.1
+],
+[
+-2.81,
+250.65
+],
+[
+2.82,
+250.65
+],
+[
+3.61,
+251.09
+],
+[
+4.12,
+251.47
+],
+[
+4.6,
+251.9
+],
+[
+5.02,
+252.38
+],
+[
+5.4,
+252.89
+],
+[
+5.73,
+253.43
+],
+[
+6.0,
+254.01
+],
+[
+6.22,
+254.61
+],
+[
+6.37,
+255.23
+],
+[
+6.47,
+255.86
+],
+[
+6.5,
+256.5
+],
+[
+6.47,
+257.14
+],
+[
+6.38,
+257.77
+],
+[
+6.22,
+258.39
+],
+[
+6.01,
+258.99
+],
+[
+5.73,
+259.56
+],
+[
+5.41,
+260.11
+],
+[
+5.03,
+260.62
+],
+[
+4.45,
+261.23
+],
+[
+4.45,
+262.0
+],
+[
+7.1,
+262.0
+]
+],
+"holes": [],
+"from": 31.85,
+"to": 37.15
+},
+{
+"name": "Walls",
+"group": "nose",
+"color": "#9aa3ab",
+"shape": "extrude",
+"plane": "xy",
+"points": [
+[
+1.6,
+262.0
+],
+[
+1.57,
+261.25
+],
+[
+-0.22,
+261.25
+],
+[
+-0.26,
+261.28
+],
+[
+-0.07,
+262.0
+]
+],
+"holes": [],
+"from": 31.85,
+"to": 37.15
+},
+{
+"name": "Peg roof",
+"group": "nose",
+"color": "#c9d2da",
+"shape": "extrude",
+"plane": "xy",
+"points": [
+[
+0.74,
+264.45
+],
+[
+2.26,
+266.71
+],
+[
+4.9,
+268.64
+],
+[
+5.04,
+268.69
+],
+[
+5.16,
+268.67
+],
+[
+5.6,
+268.33
+],
+[
+6.05,
+267.29
+],
+[
+6.76,
+262.3
+],
+[
+6.8,
+262.3
+],
+[
+6.8,
+261.4
+],
+[
+0.3,
+261.4
+],
+[
+0.3,
+262.3
+]
+],
+"holes": [],
+"from": 36.4,
+"to": 37.05
+},
+{
+"name": "Peg floor",
+"group": "nose",
+"color": "#c9d2da",
+"shape": "extrude",
+"plane": "xy",
+"points": [
+[
+0.74,
+264.45
+],
+[
+2.26,
+266.71
+],
+[
+4.9,
+268.64
+],
+[
+5.04,
+268.69
+],
+[
+5.16,
+268.67
+],
+[
+5.6,
+268.33
+],
+[
+6.05,
+267.29
+],
+[
+6.76,
+262.3
+],
+[
+6.8,
+262.3
+],
+[
+6.8,
+261.4
+],
+[
+0.3,
+261.4
+],
+[
+0.3,
+262.3
+]
+],
+"holes": [],
+"from": 31.95,
+"to": 32.6
+},
+{
+"name": "Peg outer wall",
+"group": "nose",
+"color": "#c9d2da",
+"shape": "extrude",
+"plane": "xy",
+"points": [
+[
+5.06,
+268.69
+],
+[
+5.2,
+268.64
+],
+[
+5.6,
+268.33
+],
+[
+6.05,
+267.29
+],
+[
+6.76,
+262.3
+],
+[
+6.8,
+262.3
+],
+[
+6.8,
+261.4
+],
+[
+5.05,
+261.4
+]
+],
+"holes": [],
+"from": 32.6,
+"to": 36.4
+},
+{
+"name": "Guide horn",
+"group": "nose",
+"color": "#3f8f6b",
+"shape": "extrude",
+"plane": "xy",
+"points": [
+[
+-9.6,
+262.6
+],
+[
+-14.2,
+268.7
+],
+[
+-14.24,
+268.85
+],
+[
+-14.16,
+268.98
+],
+[
+-13.78,
+269.16
+],
+[
+-13.62,
+269.13
+],
+[
+-7.35,
+263.91
+],
+[
+-7.22,
+262.0
+],
+[
+-7.01,
+261.7
+],
+[
+-6.95,
+261.7
+],
+[
+-6.95,
+258.3
+],
+[
+-7.3,
+258.3
+],
+[
+-7.3,
+258.46
+],
+[
+-7.83,
+258.05
+],
+[
+-7.96,
+258.04
+],
+[
+-8.08,
+258.13
+]
+],
+"holes": [],
+"from": 31.5,
+"to": 37.5
+},
+{
+"name": "Top guide lip",
+"group": "nose",
+"color": "#3f8f6b",
+"shape": "extrude",
+"plane": "yz",
+"points": [
+[
+262.0,
+37.85
+],
+[
+266.85,
+42.7
+],
+[
+266.85,
+43.3
+],
+[
+262.0,
+38.7
+]
+],
+"holes": [],
+"from": -7.0,
+"to": -0.4
+},
+{
+"name": "Bottom guide lip",
+"group": "nose",
+"color": "#3f8f6b",
+"shape": "extrude",
+"plane": "yz",
+"points": [
+[
+262.0,
+31.15
+],
+[
+266.85,
+26.3
+],
+[
+266.85,
+25.7
+],
+[
+262.0,
+30.3
+]
+],
+"holes": [],
+"from": -7.0,
+"to": -0.4
+},
+{
+"name": "Spring face pad",
+"group": "nose",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+-6.6,
+262.1,
+31.58
+],
+"radius": 0.45,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Spring face pad",
+"group": "nose",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+0.0,
+262.1,
+37.42
+],
+"radius": 0.45,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Spring face pad",
+"group": "nose",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+6.6,
+262.1,
+31.58
+],
+"radius": 0.45,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Back flange",
+"group": "nose",
+"color": "#9aa3ab",
+"shape": "cylinder",
+"at": [
+0,
+249.75,
+34.5
+],
+"radius": 4.0,
+"length": 0.8,
+"axis": "y"
+},
+{
+"name": "Hook plate",
+"group": "hook-plate",
+"color": "#d64a3a",
+"shape": "extrude",
+"plane": "xy",
+"points": [
+[
+-4.24,
+259.23
+],
+[
+-4.09,
+259.19
+],
+[
+-3.02,
+258.35
+],
+[
+-2.94,
+258.21
+],
+[
+-2.94,
+257.52
+],
+[
+-3.02,
+257.35
+],
+[
+-3.19,
+257.25
+],
+[
+-3.59,
+257.3
+],
+[
+-3.88,
+257.2
+],
+[
+-4.12,
+257.0
+],
+[
+-4.27,
+256.73
+],
+[
+-4.3,
+256.05
+],
+[
+-4.24,
+255.75
+],
+[
+-4.06,
+255.48
+],
+[
+-3.74,
+255.29
+],
+[
+-3.5,
+255.25
+],
+[
+-3.19,
+255.31
+],
+[
+-2.99,
+255.43
+],
+[
+-2.8,
+255.63
+],
+[
+-2.5,
+255.74
+],
+[
+-1.92,
+256.13
+],
+[
+-1.74,
+256.32
+],
+[
+-1.48,
+256.85
+],
+[
+-1.32,
+257.36
+],
+[
+-0.71,
+257.82
+],
+[
+-0.14,
+257.99
+],
+[
+0.43,
+257.94
+],
+[
+1.07,
+257.63
+],
+[
+3.37,
+257.91
+],
+[
+3.65,
+257.91
+],
+[
+4.03,
+257.82
+],
+[
+4.5,
+257.51
+],
+[
+4.81,
+257.05
+],
+[
+4.92,
+256.51
+],
+[
+4.85,
+256.08
+],
+[
+4.6,
+255.6
+],
+[
+4.17,
+255.25
+],
+[
+3.9,
+255.14
+],
+[
+3.45,
+255.06
+],
+[
+0.88,
+253.85
+],
+[
+-1.01,
+253.35
+],
+[
+-2.68,
+253.33
+],
+[
+-3.5,
+253.22
+],
+[
+-4.33,
+253.35
+],
+[
+-4.84,
+253.56
+],
+[
+-5.29,
+253.86
+],
+[
+-5.85,
+254.48
+],
+[
+-6.11,
+254.96
+],
+[
+-6.27,
+255.49
+],
+[
+-6.33,
+256.5
+],
+[
+-6.2,
+257.33
+],
+[
+-6.0,
+257.83
+],
+[
+-5.69,
+258.29
+],
+[
+-5.07,
+258.85
+],
+[
+-4.59,
+259.11
+]
+],
+"holes": [
+[
+[
+1.0,
+256.5
+],
+[
+0.92,
+256.88
+],
+[
+0.71,
+257.21
+],
+[
+0.38,
+257.42
+],
+[
+0.0,
+257.5
+],
+[
+-0.38,
+257.42
+],
+[
+-0.71,
+257.21
+],
+[
+-0.92,
+256.88
+],
+[
+-1.0,
+256.5
+],
+[
+-0.92,
+256.12
+],
+[
+-0.71,
+255.79
+],
+[
+-0.38,
+255.58
+],
+[
+0.0,
+255.5
+],
+[
+0.38,
+255.58
+],
+[
+0.71,
+255.79
+],
+[
+0.92,
+256.12
+]
+],
+[
+[
+4.2,
+256.5
+],
+[
+4.15,
+256.77
+],
+[
+3.99,
+256.99
+],
+[
+3.77,
+257.15
+],
+[
+3.5,
+257.2
+],
+[
+3.23,
+257.15
+],
+[
+3.01,
+256.99
+],
+[
+2.85,
+256.77
+],
+[
+2.8,
+256.5
+],
+[
+2.85,
+256.23
+],
+[
+3.01,
+256.01
+],
+[
+3.23,
+255.85
+],
+[
+3.5,
+255.8
+],
+[
+3.77,
+255.85
+],
+[
+3.99,
+256.01
+],
+[
+4.15,
+256.23
+]
+]
+],
+"from": 33.38,
+"to": 35.62
+},
+{
+"name": "Main pin",
+"group": "hook-plate",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+0,
+256.5,
+35.9
+],
+"radius": 1.0,
+"length": 10.0,
+"axis": "z"
+},
+{
+"name": "Link pin",
+"group": "hook-plate",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+3.5,
+256.5,
+34.5
+],
+"radius": 0.7,
+"length": 4.0,
+"axis": "z"
+},
+{
+"name": "Crank lug",
+"group": "hook-plate",
+"color": "#d64a3a",
+"shape": "box",
+"at": [
+0,
+254.6,
+40.45
+],
+"size": [
+1.25,
+3.4,
+0.9
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Link leg",
+"group": "link",
+"color": "#e6a12c",
+"shape": "box",
+"at": [
+3.5,
+262.2,
+36.02
+],
+"size": [
+1.3,
+13.4,
+0.6
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Link leg",
+"group": "link",
+"color": "#e6a12c",
+"shape": "box",
+"at": [
+3.5,
+262.2,
+32.98
+],
+"size": [
+1.3,
+13.4,
+0.6
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Link bar",
+"group": "link",
+"color": "#e6a12c",
+"shape": "cylinder",
+"at": [
+3.5,
+267.9,
+34.5
+],
+"radius": 0.75,
+"length": 3.65,
+"axis": "z"
+},
+{
+"name": "Gearbox",
+"group": "servo",
+"color": "#2f6fb5",
+"shape": "cylinder",
+"at": [
+0,
+256.5,
+38.85
+],
+"radius": 3.0,
+"length": 2.3,
+"axis": "z"
+},
+{
+"name": "Dog ring that opens and blocks the hook",
+"group": "servo",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+0,
+256.5,
+41.15
+],
+"radius": 2.6,
+"length": 0.5,
+"axis": "z"
+},
+{
+"name": "Servo motor, 48 V",
+"group": "servo",
+"color": "#2f6fb5",
+"shape": "box",
+"at": [
+3.4,
+252.4,
+40.6
+],
+"size": [
+3.15,
+3.15,
+5.5
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Heated servo cover",
+"group": "servo",
+"color": "#c9d2da",
+"shape": "box",
+"at": [
+0,
+255.3,
+41.9
+],
+"size": [
+12.0,
+9.6,
+0.15
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Post for the power head",
+"group": "power-head",
+"color": "#9aa3ab",
+"shape": "box",
+"at": [
+-3.8,
+258.6,
+40.7
+],
+"size": [
+0.8,
+2.0,
+6.0
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Post for the power head",
+"group": "power-head",
+"color": "#9aa3ab",
+"shape": "box",
+"at": [
+3.8,
+258.6,
+40.7
+],
+"size": [
+0.8,
+2.0,
+6.0
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Power and data head",
+"group": "power-head",
+"color": "#5d666e",
+"shape": "box",
+"at": [
+0,
+258.9,
+44.9
+],
+"size": [
+9.6,
+5.6,
+2.4
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Power pin, plus",
+"group": "power-head",
+"color": "#d64a3a",
+"shape": "cylinder",
+"at": [
+-3.4,
+262.35,
+45.2
+],
+"radius": 0.34,
+"length": 1.1,
+"axis": "y"
+},
+{
+"name": "Power pin, minus",
+"group": "power-head",
+"color": "#2f6fb5",
+"shape": "cylinder",
+"at": [
+-1.7,
+262.35,
+45.2
+],
+"radius": 0.34,
+"length": 1.1,
+"axis": "y"
+},
+{
+"name": "Power socket, minus",
+"group": "power-head",
+"color": "#2f6fb5",
+"shape": "cylinder",
+"at": [
+1.7,
+261.8,
+45.2
+],
+"radius": 0.55,
+"length": 0.25,
+"axis": "y"
+},
+{
+"name": "Power socket, plus",
+"group": "power-head",
+"color": "#d64a3a",
+"shape": "cylinder",
+"at": [
+3.4,
+261.8,
+45.2
+],
+"radius": 0.55,
+"length": 0.25,
+"axis": "y"
+},
+{
+"name": "Earth contact",
+"group": "power-head",
+"color": "#3f8f6b",
+"shape": "box",
+"at": [
+0,
+261.9,
+45.2
+],
+"size": [
+0.9,
+0.3,
+0.9
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Data and pilot pins",
+"group": "power-head",
+"color": "#e6a12c",
+"shape": "box",
+"at": [
+-4.2,
+261.9,
+44.25
+],
+"size": [
+0.7,
+0.3,
+0.7
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Data and pilot pins",
+"group": "power-head",
+"color": "#e6a12c",
+"shape": "box",
+"at": [
+4.2,
+261.9,
+44.25
+],
+"size": [
+0.7,
+0.3,
+0.7
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Flip lid",
+"group": "power-lid",
+"color": "#c9d2da",
+"shape": "box",
+"at": [
+0,
+262.35,
+44.9
+],
+"size": [
+10.0,
+0.15,
+2.7
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Neck rod with the planned break",
+"group": "neck",
+"color": "#9aa3ab",
+"shape": "cylinder",
+"at": [
+0,
+239.18,
+34.5
+],
+"radius": 0.925,
+"length": 20.35,
+"axis": "y"
+},
+{
+"name": "Crumple sleeve",
+"group": "neck",
+"color": "#e6a12c",
+"shape": "cylinder",
+"at": [
+0,
+244.75,
+34.5
+],
+"radius": 2.27,
+"length": 8.0,
+"axis": "y"
+},
+{
+"name": "Sleeve collar",
+"group": "neck",
+"color": "#9aa3ab",
+"shape": "cylinder",
+"at": [
+0,
+249.05,
+34.5
+],
+"radius": 2.8,
+"length": 0.6,
+"axis": "y"
+},
+{
+"name": "Eye with ball bearing",
+"group": "neck",
+"color": "#9aa3ab",
+"shape": "cylinder",
+"at": [
+0,
+227.0,
+34.5
+],
+"radius": 2.3,
+"length": 2.4,
+"axis": "z"
+},
+{
+"name": "Pivot pin",
+"group": "spring-stem",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+0,
+227.0,
+34.5
+],
+"radius": 1.125,
+"length": 7.0,
+"axis": "z"
+},
+{
+"name": "Fork lug",
+"group": "spring-stem",
+"color": "#9aa3ab",
+"shape": "box",
+"at": [
+0,
+226.4,
+36.25
+],
+"size": [
+4.5,
+5.0,
+0.9
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Fork lug",
+"group": "spring-stem",
+"color": "#9aa3ab",
+"shape": "box",
+"at": [
+0,
+226.4,
+32.75
+],
+"size": [
+4.5,
+5.0,
+0.9
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Plunger",
+"group": "spring-stem",
+"color": "#9aa3ab",
+"shape": "cylinder",
+"at": [
+0,
+221.4,
+34.5
+],
+"radius": 2.0,
+"length": 5.4,
+"axis": "y"
+},
+{
+"name": "Pull rod through the spring",
+"group": "spring-stem",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+0,
+210.0,
+34.5
+],
+"radius": 1.0,
+"length": 17.0,
+"axis": "y"
+},
+{
+"name": "Housing flange, bolts to the car",
+"group": "mount",
+"color": "#9aa3ab",
+"shape": "box",
+"at": [
+0,
+200.5,
+34.5
+],
+"size": [
+12.0,
+1.0,
+12.0
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Ring spring housing",
+"group": "mount",
+"color": "#c9d2da",
+"shape": "cylinder",
+"at": [
+0,
+211.0,
+34.5
+],
+"radius": 3.4,
+"length": 20.0,
+"axis": "y"
+},
+{
+"name": "Housing front cap",
+"group": "mount",
+"color": "#9aa3ab",
+"shape": "cylinder",
+"at": [
+0,
+221.4,
+34.5
+],
+"radius": 4.0,
+"length": 1.25,
+"axis": "y"
+},
+{
+"name": "Mounting bolt",
+"group": "mount",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+-4.75,
+201.25,
+29.75
+],
+"radius": 0.56,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Mounting bolt",
+"group": "mount",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+-4.75,
+201.25,
+34.5
+],
+"radius": 0.56,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Mounting bolt",
+"group": "mount",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+-4.75,
+201.25,
+39.25
+],
+"radius": 0.56,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Mounting bolt",
+"group": "mount",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+0.0,
+201.25,
+29.75
+],
+"radius": 0.56,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Mounting bolt",
+"group": "mount",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+0.0,
+201.25,
+39.25
+],
+"radius": 0.56,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Mounting bolt",
+"group": "mount",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+4.75,
+201.25,
+29.75
+],
+"radius": 0.56,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Mounting bolt",
+"group": "mount",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+4.75,
+201.25,
+34.5
+],
+"radius": 0.56,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Mounting bolt",
+"group": "mount",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+4.75,
+201.25,
+39.25
+],
+"radius": 0.56,
+"length": 0.5,
+"axis": "y"
+},
+{
+"name": "Centering spring arm",
+"group": "mount",
+"color": "#9aa3ab",
+"shape": "box",
+"at": [
+5.2,
+218.5,
+33.5
+],
+"size": [
+1.0,
+35.0,
+1.5
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Centering spring",
+"group": "mount",
+"color": "#3f8f6b",
+"shape": "cylinder",
+"at": [
+3.9,
+234.0,
+33.5
+],
+"radius": 0.9,
+"length": 2.6,
+"axis": "x"
+},
+{
+"name": "Centering spring arm",
+"group": "mount",
+"color": "#9aa3ab",
+"shape": "box",
+"at": [
+-5.2,
+218.5,
+33.5
+],
+"size": [
+1.0,
+35.0,
+1.5
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Centering spring",
+"group": "mount",
+"color": "#3f8f6b",
+"shape": "cylinder",
+"at": [
+-3.9,
+234.0,
+33.5
+],
+"radius": 0.9,
+"length": 2.6,
+"axis": "x"
+},
+{
+"name": "Neck support arm",
+"group": "mount",
+"color": "#9aa3ab",
+"shape": "box",
+"at": [
+0,
+220.0,
+26.1
+],
+"size": [
+2.4,
+38.0,
+0.9
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Neck support spring",
+"group": "mount",
+"color": "#3f8f6b",
+"shape": "cylinder",
+"at": [
+0,
+237.0,
+29.3
+],
+"radius": 1.3,
+"length": 5.6,
+"axis": "z"
+},
+{
+"name": "Safety sling",
+"group": "mount",
+"color": "#e6a12c",
+"shape": "box",
+"at": [
+3.2,
+244.0,
+28.9
+],
+"size": [
+0.5,
+12.0,
+0.5
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Cable to the left lever",
+"group": "side-levers",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+-26.0,
+248.5,
+39.5
+],
+"radius": 0.4,
+"length": 40.0,
+"axis": "x"
+},
+{
+"name": "Hand lever, left side, 24 in",
+"group": "side-levers",
+"color": "#d64a3a",
+"shape": "box",
+"at": [
+-46.5,
+248.5,
+28.0
+],
+"size": [
+1.0,
+1.4,
+24.0
+],
+"turn": [
+0,
+0,
+0
+]
+},
+{
+"name": "Cable to the right lever",
+"group": "side-levers",
+"color": "#5d666e",
+"shape": "cylinder",
+"at": [
+26.0,
+248.5,
+39.5
+],
+"radius": 0.4,
+"length": 40.0,
+"axis": "x"
+},
+{
+"name": "Hand lever, right side, 24 in",
+"group": "side-levers",
+"color": "#d64a3a",
+"shape": "box",
+"at": [
+46.5,
+248.5,
+28.0
+],
+"size": [
+1.0,
+1.4,
+24.0
+],
+"turn": [
+0,
+0,
+0
+]
+}
+],
+"moves": [
+{
+"what": "servo turns the hook plate open to let go",
+"group": "hook-plate",
+"slide": [
+0,
+0,
+0
+],
+"turn": {
+"axis": "z",
+"about": [
+0,
+256.5,
+34.5
+],
+"degrees": 45.0
+},
+"start_s": 0,
+"end_s": 0.45
+},
+{
+"what": "the link rides on the hook plate",
+"group": "link",
+"slide": [
+-1.03,
+2.47,
+0
+],
+"turn": {
+"axis": "z",
+"about": [
+0,
+0,
+0
+],
+"degrees": 0
+},
+"start_s": 0,
+"end_s": 0.45
+},
+{
+"what": "the lid over the power pins flips up as two cars meet",
+"group": "power-lid",
+"slide": [
+0,
+0,
+0
+],
+"turn": {
+"axis": "x",
+"about": [
+0,
+262.0,
+46.3
+],
+"degrees": 100
+},
+"start_s": 1.0,
+"end_s": 1.3
+}
+],
+"labels": [
+{
+"text": "Hook plate",
+"at": [
+-3.5,
+256,
+36
+]
+},
+{
+"text": "Link",
+"at": [
+3.5,
+268,
+36
+]
+},
+{
+"text": "Guide horn",
+"at": [
+-13,
+268,
+38
+]
+},
+{
+"text": "Servo and gearbox",
+"at": [
+3,
+253,
+43
+]
+},
+{
+"text": "Power and data",
+"at": [
+0,
+259,
+47
+]
+},
+{
+"text": "Crumple sleeve and planned break",
+"at": [
+0,
+244,
+38
+]
+},
+{
+"text": "Swings here",
+"at": [
+0,
+227,
+39
+]
+},
+{
+"text": "Ring spring inside",
+"at": [
+0,
+211,
+39
+]
+},
+{
+"text": "Hand lever",
+"at": [
+46,
+248,
+28
+]
+}
+]
+}

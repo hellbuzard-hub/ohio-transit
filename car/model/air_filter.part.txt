@@ -1,0 +1,21 @@
+partdown 3
+part "Air filter" {
+  mass 45 lb
+  color "#d6dadc"
+  bought
+  designation "Dry air cleaner for a 200 hp engine, 4 in outlet"
+
+  let u = 1 inch
+  sketch can_plan on xz(56 inch) { can = circle(d: 11 * u, center: [24 * u, 43.4 * u]) }
+  can = extrude(can_plan, 21 inch, down: true)
+  can_rims = chamfer(edges(can.front + can.back, can.sides), 0.6 inch)
+  sketch band_plan on xz(52 inch) { bands = circle(d: 11.6 * u, center: [24 * u, 43.4 * u]) }
+  band = extrude(band_plan, 1 inch, down: true)
+  other_band = repeat(band, count: 2, by: [0, 12 * u, 0])
+  // Clean air pipe to the turbocharger.
+  pipe = tube(along: [[24 * u, -36 * u, 43.4 * u], [24 * u, -24 * u, 43.4 * u], [14.2 * u, -17 * u, 43.4 * u], [14.2 * u, -11.02 * u, 43.4 * u]], d: 4 * u, bend: 5 * u)
+  sketch leg_plan on xz(47 inch) { leg = polygon([[14 * u, 22 * u], [18 * u, 22 * u], [27 * u, 38 * u], [27 * u, 42 * u], [21 * u, 42 * u], [21 * u, 38 * u]]) }
+  leg = extrude(leg_plan, 1.2 inch, down: true)
+  color pipe + leg "#5a6166"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

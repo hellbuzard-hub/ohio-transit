@@ -1,0 +1,115 @@
+{
+ "within_miles": 5,
+ "lines": [
+  {
+   "miles": 0.15,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "CLINTON BATTERY",
+   "to": "TAP137603"
+  },
+  {
+   "miles": 0.17,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "TAP137599",
+   "to": "TAP137600"
+  },
+  {
+   "miles": 0.75,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113022",
+   "to": "TAP137603"
+  },
+  {
+   "miles": 0.87,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN112842",
+   "to": "TAP137603"
+  },
+  {
+   "miles": 3.92,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN112841",
+   "to": "FOSTER"
+  },
+  {
+   "miles": 3.92,
+   "kv": 345,
+   "class": "345",
+   "owner": "DUKE ENERGY",
+   "status": "IN SERVICE",
+   "from": "TAP137571",
+   "to": "TAP137572"
+  },
+  {
+   "miles": 3.97,
+   "kv": 345,
+   "class": "345",
+   "owner": "DUKE ENERGY",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN112844",
+   "to": "TAP137572"
+  },
+  {
+   "miles": 3.98,
+   "kv": 345,
+   "class": "345",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113019",
+   "to": "TAP137572"
+  },
+  {
+   "miles": 4.29,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "TAP137599",
+   "to": "O. H. HUTCHINGS STATION"
+  },
+  {
+   "miles": 4.48,
+   "kv": 345,
+   "class": "345",
+   "owner": "DAYTON POWER AND LIGHT CO.",
+   "status": "IN SERVICE",
+   "from": "GREENE",
+   "to": "FOSTER"
+  },
+  {
+   "miles": 4.48,
+   "kv": 345,
+   "class": "345",
+   "owner": "DAYTON POWER AND LIGHT CO.",
+   "status": "IN SERVICE",
+   "from": "SUGAR CREEK",
+   "to": "FOSTER"
+  },
+  {
+   "miles": 4.94,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN112844",
+   "to": "TAP171503"
+  }
+ ],
+ "count": 12,
+ "source": "HIFLD Electric Power Transmission Lines, https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0"
+}

@@ -1,0 +1,24 @@
+partdown 3
+part "Shock absorber" {
+  material "1018 steel"
+  color "#d3d8db"
+  bought
+  designation "Hydraulic damper, 19 in between eyes"
+
+  param span = 19 inch in 18..20 inch "Between eyes"
+  let u = 1 inch
+  sketch eye_plan on yz(-1 inch) {
+    low = circle(d: 3.2 * u)
+    high = move(low, by: [0, span])
+    eyes = low + high
+  }
+  eyes = extrude(eye_plan, 2 inch)
+  sketch body_plan on xy(1.2 inch) { body = circle(d: 3 * u) }
+  body = extrude(body_plan, 9 inch)
+  sketch sleeve_plan on xy(9 inch) { sleeve = circle(d: 3.5 * u) }
+  sleeve = extrude(sleeve_plan, span - 10.2 * u)
+  // Pins through both eyes, long enough to reach the ears beside them.
+  sketch pin_plan on yz(-3.1 inch) { pins = circle(d: 1.28 * u) + circle(d: 1.28 * u, center: [0, span]) }
+  pins = extrude(pin_plan, 4.5 inch)
+  frame low_eye = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

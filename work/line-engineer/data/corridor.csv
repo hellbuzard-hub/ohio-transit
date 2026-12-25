@@ -1,0 +1,2482 @@
+i71_mile,section,base_plan,lanes_now,area,middle_ft,width_from,inside_shoulder_left_ft
+0.0,raised,no,4,built up,121.2,lines,
+0.1,raised,no,4,built up,121.2,lines,
+0.2,raised,no,4,built up,121.2,lines,
+0.3,raised,no,4,built up,121.2,lines,
+0.4,raised,no,4,built up,121.2,lines,
+0.5,raised,no,4,built up,121.2,lines,
+0.6,raised,no,4,built up,121.2,lines,
+0.7,raised,no,4,built up,121.2,lines,
+0.8,raised,no,8,built up,26.2,lines,
+0.9,raised,no,8,built up,26.2,lines,
+1.0,raised,no,8,built up,26.2,lines,
+1.1,raised,no,8,built up,26.2,lines,
+1.2,raised,no,8,built up,26.2,lines,
+1.3,raised,no,5,built up,34.2,lines,
+1.4,raised,no,5,built up,34.2,lines,
+1.5,raised,no,5,built up,34.2,lines,
+1.6,raised,no,5,built up,34.2,lines,
+1.7,raised,no,5,built up,34.2,lines,
+1.8,raised,no,6,built up,69.5,photo,
+1.9,raised,no,6,built up,69.5,photo,
+2.0,raised,no,6,built up,69.5,photo,
+2.1,raised,no,6,built up,69.5,photo,
+2.2,raised,no,7,built up,170.5,photo,
+2.3,raised,no,7,built up,170.5,photo,
+2.4,raised,no,7,built up,170.5,photo,
+2.5,raised,no,7,built up,170.5,photo,
+2.6,raised,no,7,built up,170.5,photo,
+2.7,raised,no,8,built up,25.5,photo,
+2.8,raised,no,8,built up,25.5,photo,
+2.9,raised,no,8,built up,25.5,photo,
+3.0,raised,no,8,built up,25.5,photo,
+3.1,raised,no,8,built up,25.5,photo,
+3.2,raised,no,8,built up,101.5,photo,
+3.3,raised,no,8,built up,101.5,photo,
+3.4,raised,no,8,built up,101.5,photo,
+3.5,raised,no,8,built up,101.5,photo,
+3.6,raised,no,8,built up,101.5,photo,
+3.7,raised,no,8,built up,98.0,photo,
+3.8,raised,no,8,built up,98.0,photo,
+3.9,raised,no,8,built up,98.0,photo,
+4.0,raised,no,8,built up,98.0,photo,
+4.1,raised,no,8,built up,98.0,photo,
+4.2,raised,no,9,built up,35.5,lines,
+4.3,raised,no,9,built up,35.5,lines,
+4.4,raised,no,9,built up,35.5,lines,
+4.5,raised,no,9,built up,35.5,lines,
+4.6,raised,no,9,built up,35.5,lines,
+4.7,raised,no,9,built up,26.0,photo,
+4.8,raised,no,9,built up,26.0,photo,
+4.9,raised,no,9,built up,26.0,photo,
+5.0,raised,no,9,built up,26.0,photo,
+5.1,raised,no,9,built up,26.0,photo,
+5.2,raised,no,8,built up,26.0,photo,
+5.3,raised,no,8,built up,26.0,photo,
+5.4,raised,no,8,built up,26.0,photo,
+5.5,raised,no,8,built up,26.0,photo,
+5.6,raised,no,8,built up,26.0,photo,
+5.7,raised,no,8,built up,26.5,photo,
+5.8,raised,no,8,built up,26.5,photo,
+5.9,raised,no,8,built up,26.5,photo,
+6.0,raised,no,8,built up,26.5,photo,
+6.1,raised,no,8,built up,26.5,photo,
+6.2,raised,no,8,built up,26.5,photo,
+6.3,raised,no,8,built up,26.5,photo,
+6.4,raised,no,8,built up,26.5,photo,
+6.5,raised,no,8,built up,26.5,photo,
+6.6,raised,no,8,built up,26.5,photo,
+6.7,raised,no,8,built up,27.0,photo,
+6.8,raised,no,8,built up,27.0,photo,
+6.9,raised,no,8,built up,27.0,photo,
+7.0,raised,no,8,built up,27.0,photo,
+7.1,raised,no,8,built up,27.0,photo,
+7.2,raised,no,8,built up,27.0,photo,
+7.3,raised,no,8,built up,27.0,photo,
+7.4,raised,no,8,built up,27.0,photo,
+7.5,raised,no,8,built up,27.0,photo,
+7.6,raised,no,8,built up,27.0,photo,
+7.7,raised,no,7,built up,194.5,lines,
+7.8,raised,no,7,built up,194.5,lines,
+7.9,raised,no,7,built up,194.5,lines,
+8.0,raised,no,7,built up,194.5,lines,
+8.1,raised,no,7,built up,194.5,lines,
+8.2,raised,no,7,built up,194.5,lines,
+8.3,raised,no,7,built up,29.5,lines,
+8.4,raised,no,7,built up,29.5,lines,
+8.5,raised,no,7,built up,29.5,lines,
+8.6,raised,no,7,built up,29.5,lines,
+8.7,raised,no,7,built up,29.5,lines,
+8.8,raised,no,7,built up,37.0,photo,
+8.9,raised,no,7,built up,37.0,photo,
+9.0,raised,no,7,built up,37.0,photo,
+9.1,raised,no,7,built up,37.0,photo,
+9.2,raised,no,7,built up,37.0,photo,
+9.3,raised,no,7,built up,24.0,lines,
+9.4,raised,no,7,built up,24.0,lines,
+9.5,raised,no,7,built up,24.0,lines,
+9.6,raised,no,7,built up,24.0,lines,
+9.7,raised,no,7,built up,24.0,lines,
+9.8,raised,no,6,built up,28.0,lines,
+9.9,raised,no,6,built up,28.0,lines,
+10.0,raised,no,6,built up,28.0,lines,
+10.1,raised,no,6,built up,28.0,lines,
+10.2,raised,no,6,built up,28.0,lines,
+10.3,raised,no,6,built up,36.0,lines,
+10.4,raised,no,6,built up,36.0,lines,
+10.5,raised,no,6,built up,36.0,lines,
+10.6,raised,no,6,built up,36.0,lines,
+10.7,raised,no,6,built up,36.0,lines,
+10.8,raised,no,6,built up,17.0,lines,
+10.9,raised,no,6,built up,17.0,lines,
+11.0,raised,no,6,built up,17.0,lines,
+11.1,raised,no,6,built up,17.0,lines,
+11.2,raised,no,6,built up,17.0,lines,
+11.3,raised,no,6,built up,20.0,lines,
+11.4,raised,no,6,built up,20.0,lines,
+11.5,raised,no,6,built up,20.0,lines,
+11.6,raised,no,6,built up,20.0,lines,
+11.7,raised,no,6,built up,20.0,lines,
+11.8,raised,no,6,built up,23.0,lines,
+11.9,raised,no,6,built up,23.0,lines,
+12.0,raised,no,6,built up,23.0,lines,
+12.1,raised,no,6,built up,23.0,lines,
+12.2,raised,no,6,built up,23.0,lines,
+12.3,raised,no,6,built up,24.0,lines,
+12.4,raised,no,6,built up,24.0,lines,
+12.5,raised,no,6,built up,24.0,lines,
+12.6,raised,no,6,built up,24.0,lines,
+12.7,raised,no,6,built up,24.0,lines,
+12.8,raised,no,6,built up,24.0,lines,
+12.9,raised,no,6,built up,24.0,lines,
+13.0,raised,no,6,built up,24.0,lines,
+13.1,raised,no,6,built up,24.0,lines,
+13.2,raised,no,6,built up,24.0,lines,
+13.3,raised,no,6,built up,36.5,photo,
+13.4,raised,no,6,built up,36.5,photo,
+13.5,raised,no,6,built up,36.5,photo,
+13.6,raised,no,6,built up,36.5,photo,
+13.7,raised,no,6,built up,36.5,photo,
+13.8,raised,no,6,built up,22.8,lines,
+13.9,raised,no,6,built up,22.8,lines,
+14.0,raised,no,6,built up,22.8,lines,
+14.1,raised,no,6,built up,22.8,lines,
+14.2,raised,no,6,built up,22.8,lines,
+14.3,raised,no,6,built up,36.5,photo,
+14.4,raised,no,6,built up,36.5,photo,
+14.5,raised,no,6,built up,36.5,photo,
+14.6,raised,no,6,built up,36.5,photo,
+14.7,raised,no,6,built up,36.5,photo,
+14.8,raised,no,6,built up,30.8,lines,
+14.9,raised,no,6,built up,30.8,lines,
+15.0,raised,no,6,built up,30.8,lines,
+15.1,raised,no,6,built up,30.8,lines,
+15.2,raised,no,6,built up,30.8,lines,
+15.3,raised,no,6,built up,29.5,lines,
+15.4,raised,no,6,built up,29.5,lines,
+15.5,raised,no,6,built up,29.5,lines,
+15.6,raised,no,6,built up,29.5,lines,
+15.7,raised,no,6,built up,29.5,lines,
+15.8,raised,no,6,built up,24.2,lines,
+15.9,raised,no,6,built up,24.2,lines,
+16.0,raised,no,6,built up,24.2,lines,
+16.1,raised,no,6,built up,24.2,lines,
+16.2,raised,no,6,built up,24.2,lines,
+16.3,raised,no,7,built up,36.2,lines,
+16.4,raised,no,7,built up,36.2,lines,
+16.5,raised,no,7,built up,36.2,lines,
+16.6,raised,no,7,built up,36.2,lines,
+16.7,raised,no,7,built up,36.2,lines,
+16.8,raised,no,7,built up,35.5,lines,
+16.9,raised,no,7,built up,35.5,lines,
+17.0,raised,no,7,built up,35.5,lines,
+17.1,raised,no,7,built up,35.5,lines,
+17.2,raised,no,7,built up,35.5,lines,
+17.3,raised,no,6,built up,29.8,lines,
+17.4,raised,no,6,built up,29.8,lines,
+17.5,raised,no,6,built up,29.8,lines,
+17.6,raised,no,6,built up,29.8,lines,
+17.7,raised,no,6,built up,29.8,lines,
+17.8,raised,no,6,built up,36.0,photo,
+17.9,raised,no,6,built up,36.0,photo,
+18.0,raised,no,6,built up,36.0,photo,
+18.1,raised,no,6,built up,36.0,photo,
+18.2,raised,no,6,built up,36.0,photo,
+18.3,raised,no,8,built up,35.5,photo,
+18.4,raised,no,8,built up,35.5,photo,
+18.5,raised,no,8,built up,35.5,photo,
+18.6,raised,no,8,built up,35.5,photo,
+18.7,raised,no,8,built up,35.5,photo,
+18.8,raised,no,8,built up,36.0,photo,
+18.9,raised,no,8,built up,36.0,photo,
+19.0,raised,no,8,built up,36.0,photo,
+19.1,raised,no,8,built up,36.0,photo,
+19.2,raised,no,8,built up,36.0,photo,
+19.3,raised,no,6,built up,55.0,photo,
+19.4,raised,no,6,built up,55.0,photo,
+19.5,raised,no,6,built up,55.0,photo,
+19.6,raised,no,6,built up,55.0,photo,
+19.7,raised,no,6,built up,55.0,photo,
+19.8,raised,no,6,built up,50.2,lines,
+19.9,raised,no,6,built up,50.2,lines,
+20.0,raised,no,6,built up,50.2,lines,
+20.1,raised,no,6,built up,50.2,lines,
+20.2,raised,no,6,built up,50.2,lines,
+20.3,raised,no,9,built up,46.5,photo,
+20.4,raised,no,9,built up,46.5,photo,
+20.5,raised,no,9,built up,46.5,photo,
+20.6,raised,no,9,built up,46.5,photo,
+20.7,raised,no,9,built up,46.5,photo,
+20.8,raised,no,8,built up,39.0,lines,
+20.9,raised,no,8,built up,39.0,lines,
+21.0,raised,no,8,built up,39.0,lines,
+21.1,raised,no,8,built up,39.0,lines,
+21.2,raised,no,8,built up,39.0,lines,
+21.3,raised,no,8,built up,40.0,lines,
+21.4,raised,no,8,built up,40.0,lines,
+21.5,raised,no,8,built up,40.0,lines,
+21.6,raised,no,8,built up,40.0,lines,
+21.7,raised,no,8,built up,40.0,lines,
+21.8,raised,no,8,built up,39.0,lines,
+21.9,raised,no,8,built up,39.0,lines,
+22.0,raised,no,8,built up,39.0,lines,
+22.1,raised,no,8,built up,39.0,lines,
+22.2,raised,no,8,built up,39.0,lines,
+22.3,raised,no,8,built up,43.0,lines,
+22.4,raised,no,8,built up,43.0,lines,
+22.5,raised,no,8,built up,43.0,lines,
+22.6,raised,no,8,built up,43.0,lines,
+22.7,raised,no,8,built up,43.0,lines,
+22.8,raised,no,6,built up,49.0,lines,
+22.9,raised,no,6,built up,49.0,lines,
+23.0,raised,no,6,built up,49.0,lines,
+23.1,raised,no,6,built up,49.0,lines,
+23.2,raised,no,6,built up,49.0,lines,
+23.3,raised,no,6,built up,25.0,lines,
+23.4,raised,no,6,built up,25.0,lines,
+23.5,raised,no,6,built up,25.0,lines,
+23.6,raised,no,6,built up,25.0,lines,
+23.7,raised,no,6,built up,25.0,lines,
+23.8,raised,no,8,built up,31.0,lines,
+23.9,raised,no,8,built up,31.0,lines,
+24.0,raised,no,8,built up,31.0,lines,
+24.1,raised,no,8,built up,31.0,lines,
+24.2,raised,no,8,built up,31.0,lines,
+24.3,raised,no,7,built up,29.0,lines,
+24.4,raised,no,7,built up,29.0,lines,
+24.5,raised,no,7,built up,29.0,lines,
+24.6,raised,no,7,built up,29.0,lines,
+24.7,raised,no,7,built up,29.0,lines,
+24.8,raised,no,6,built up,34.0,lines,
+24.9,raised,no,6,built up,34.0,lines,
+25.0,raised,no,6,built up,34.0,lines,
+25.1,raised,no,6,built up,34.0,lines,
+25.2,raised,no,6,built up,34.0,lines,
+25.3,raised,no,6,built up,60.0,lines,
+25.4,middle,no,6,built up,60.0,lines,10.1
+25.5,middle,no,6,built up,60.0,lines,10.1
+25.6,middle,no,6,built up,60.0,lines,10.1
+25.7,middle,no,6,built up,60.0,lines,10.1
+25.8,middle,no,6,built up,59.0,lines,9.6
+25.9,middle,no,6,built up,59.0,lines,9.6
+26.0,middle,no,6,built up,59.0,lines,9.6
+26.1,middle,no,6,built up,59.0,lines,9.6
+26.2,middle,no,6,built up,59.0,lines,9.6
+26.3,middle,no,6,built up,59.0,lines,9.6
+26.4,middle,no,6,built up,59.0,lines,9.6
+26.5,middle,yes,6,built up,59.0,lines,9.6
+26.6,middle,yes,6,built up,59.0,lines,9.6
+26.7,middle,yes,6,built up,59.0,lines,9.6
+26.8,middle,yes,6,built up,59.0,lines,9.6
+26.9,middle,yes,6,built up,59.0,lines,9.6
+27.0,middle,yes,6,built up,59.0,lines,9.6
+27.1,middle,yes,6,built up,59.0,lines,9.6
+27.2,middle,yes,6,built up,59.0,lines,9.6
+27.3,middle,yes,6,built up,60.0,lines,10.1
+27.4,middle,yes,6,built up,60.0,lines,10.1
+27.5,middle,yes,6,built up,60.0,lines,10.1
+27.6,middle,yes,6,built up,60.0,lines,10.1
+27.7,middle,yes,6,built up,60.0,lines,10.1
+27.8,middle,yes,6,built up,58.0,lines,9.1
+27.9,middle,yes,6,built up,58.0,lines,9.1
+28.0,middle,yes,6,built up,58.0,lines,9.1
+28.1,middle,yes,6,built up,58.0,lines,9.1
+28.2,middle,yes,6,built up,58.0,lines,9.1
+28.3,wide middle,yes,4,built up,83.0,lines,21.6
+28.4,wide middle,yes,4,built up,83.0,lines,21.6
+28.5,wide middle,yes,4,built up,83.0,lines,21.6
+28.6,wide middle,yes,4,built up,83.0,lines,21.6
+28.7,wide middle,yes,4,built up,83.0,lines,21.6
+28.8,wide middle,yes,4,built up,83.0,lines,21.6
+28.9,wide middle,yes,4,built up,83.0,lines,21.6
+29.0,wide middle,yes,4,built up,83.0,lines,21.6
+29.1,wide middle,yes,4,built up,83.0,lines,21.6
+29.2,wide middle,yes,4,built up,83.0,lines,21.6
+29.3,wide middle,yes,4,built up,83.0,lines,21.6
+29.4,wide middle,yes,4,built up,83.0,lines,21.6
+29.5,wide middle,yes,4,built up,83.0,lines,21.6
+29.6,wide middle,yes,4,built up,83.0,lines,21.6
+29.7,wide middle,yes,4,built up,83.0,lines,21.6
+29.8,wide middle,yes,4,open country,83.0,lines,21.6
+29.9,wide middle,yes,4,open country,83.0,lines,21.6
+30.0,wide middle,yes,4,open country,83.0,lines,21.6
+30.1,wide middle,yes,4,open country,83.0,lines,21.6
+30.2,wide middle,yes,4,open country,83.0,lines,21.6
+30.3,wide middle,yes,4,open country,83.0,lines,21.6
+30.4,wide middle,yes,4,open country,83.0,lines,21.6
+30.5,wide middle,yes,4,open country,83.0,lines,21.6
+30.6,wide middle,yes,4,open country,83.0,lines,21.6
+30.7,wide middle,yes,4,open country,83.0,lines,21.6
+30.8,wide middle,yes,4,open country,84.0,lines,22.1
+30.9,wide middle,yes,4,open country,84.0,lines,22.1
+31.0,wide middle,yes,4,open country,84.0,lines,22.1
+31.1,wide middle,yes,4,open country,84.0,lines,22.1
+31.2,wide middle,yes,4,open country,84.0,lines,22.1
+31.3,wide middle,yes,4,open country,82.0,lines,21.1
+31.4,wide middle,yes,4,open country,82.0,lines,21.1
+31.5,wide middle,yes,4,open country,82.0,lines,21.1
+31.6,wide middle,yes,4,open country,82.0,lines,21.1
+31.7,wide middle,yes,4,open country,82.0,lines,21.1
+31.8,wide middle,yes,4,open country,83.0,lines,21.6
+31.9,wide middle,yes,4,open country,83.0,lines,21.6
+32.0,wide middle,yes,4,open country,83.0,lines,21.6
+32.1,wide middle,yes,4,open country,83.0,lines,21.6
+32.2,wide middle,yes,4,open country,82.0,lines,21.1
+32.3,wide middle,yes,4,open country,82.0,lines,21.1
+32.4,wide middle,yes,4,open country,82.0,lines,21.1
+32.5,wide middle,yes,4,open country,82.0,lines,21.1
+32.6,wide middle,yes,4,open country,82.0,lines,21.1
+32.7,wide middle,yes,4,open country,82.0,lines,21.1
+32.8,wide middle,yes,4,open country,82.0,lines,21.1
+32.9,wide middle,yes,4,open country,82.0,lines,21.1
+33.0,wide middle,yes,4,open country,82.0,lines,21.1
+33.1,wide middle,yes,4,open country,82.0,lines,21.1
+33.2,wide middle,yes,4,open country,82.0,lines,21.1
+33.3,wide middle,yes,4,open country,82.0,lines,21.1
+33.4,wide middle,yes,4,open country,82.0,lines,21.1
+33.5,wide middle,yes,4,open country,82.0,lines,21.1
+33.6,wide middle,yes,4,open country,82.0,lines,21.1
+33.7,wide middle,yes,4,open country,83.0,lines,21.6
+33.8,wide middle,yes,4,open country,83.0,lines,21.6
+33.9,wide middle,yes,4,open country,83.0,lines,21.6
+34.0,wide middle,yes,4,open country,83.0,lines,21.6
+34.1,wide middle,yes,4,open country,83.0,lines,21.6
+34.2,river bridge,yes,4,open country,58.0,lines,
+34.3,river bridge,yes,4,open country,58.0,lines,
+34.4,river bridge,yes,4,open country,58.0,lines,
+34.5,river bridge,yes,4,open country,58.0,lines,
+34.6,river bridge,yes,4,open country,58.0,lines,
+34.7,river bridge,yes,4,open country,46.0,lines,
+34.8,river bridge,yes,4,open country,46.0,lines,
+34.9,river bridge,yes,4,open country,46.0,lines,
+35.0,river bridge,yes,4,open country,46.0,lines,
+35.1,river bridge,yes,4,open country,46.0,lines,
+35.2,river bridge,yes,4,open country,47.0,lines,
+35.3,river bridge,yes,4,open country,47.0,lines,
+35.4,river bridge,yes,4,open country,47.0,lines,
+35.5,river bridge,yes,4,open country,47.0,lines,
+35.6,river bridge,yes,4,open country,47.0,lines,
+35.7,river bridge,yes,4,open country,84.0,lines,
+35.8,river bridge,yes,4,open country,84.0,lines,
+35.9,river bridge,yes,4,open country,84.0,lines,
+36.0,river bridge,yes,4,open country,84.0,lines,
+36.1,wide middle,yes,4,open country,84.0,lines,22.1
+36.2,wide middle,yes,4,open country,81.5,lines,20.8
+36.3,wide middle,yes,4,open country,81.5,lines,20.8
+36.4,wide middle,yes,4,open country,81.5,lines,20.8
+36.5,wide middle,yes,4,open country,81.5,lines,20.8
+36.6,wide middle,yes,4,open country,81.5,lines,20.8
+36.7,wide middle,yes,4,open country,81.2,lines,20.7
+36.8,wide middle,yes,4,open country,81.2,lines,20.7
+36.9,wide middle,yes,4,open country,81.2,lines,20.7
+37.0,wide middle,yes,4,open country,81.2,lines,20.7
+37.1,wide middle,yes,4,open country,81.2,lines,20.7
+37.2,wide middle,yes,4,open country,81.5,lines,20.8
+37.3,wide middle,yes,4,open country,81.5,lines,20.8
+37.4,wide middle,yes,4,open country,81.5,lines,20.8
+37.5,wide middle,yes,4,open country,81.5,lines,20.8
+37.6,wide middle,yes,4,open country,81.5,lines,20.8
+37.7,wide middle,yes,4,open country,83.8,lines,22.0
+37.8,wide middle,yes,4,open country,83.8,lines,22.0
+37.9,wide middle,yes,4,open country,83.8,lines,22.0
+38.0,wide middle,yes,4,open country,83.8,lines,22.0
+38.1,wide middle,yes,4,open country,83.8,lines,22.0
+38.2,wide middle,yes,4,open country,82.0,lines,21.1
+38.3,wide middle,yes,4,open country,82.0,lines,21.1
+38.4,wide middle,yes,4,open country,82.0,lines,21.1
+38.5,wide middle,yes,4,open country,82.0,lines,21.1
+38.6,wide middle,yes,4,open country,82.0,lines,21.1
+38.7,wide middle,yes,4,open country,81.0,lines,20.6
+38.8,wide middle,yes,4,open country,81.0,lines,20.6
+38.9,wide middle,yes,4,open country,81.0,lines,20.6
+39.0,wide middle,yes,4,open country,81.0,lines,20.6
+39.1,wide middle,yes,4,open country,81.0,lines,20.6
+39.2,wide middle,yes,4,open country,83.0,lines,21.6
+39.3,wide middle,yes,4,open country,83.0,lines,21.6
+39.4,wide middle,yes,4,open country,83.0,lines,21.6
+39.5,wide middle,yes,4,open country,83.0,lines,21.6
+39.6,wide middle,yes,4,open country,83.0,lines,21.6
+39.7,wide middle,yes,4,open country,81.0,lines,20.6
+39.8,wide middle,yes,4,open country,81.0,lines,20.6
+39.9,wide middle,yes,4,open country,81.0,lines,20.6
+40.0,wide middle,yes,4,open country,81.0,lines,20.6
+40.1,wide middle,yes,4,open country,81.0,lines,20.6
+40.2,wide middle,yes,4,open country,83.0,lines,21.6
+40.3,wide middle,yes,4,open country,83.0,lines,21.6
+40.4,wide middle,yes,4,open country,83.0,lines,21.6
+40.5,wide middle,yes,4,open country,83.0,lines,21.6
+40.6,wide middle,yes,4,open country,83.0,lines,21.6
+40.7,wide middle,yes,4,open country,83.8,lines,22.0
+40.8,wide middle,yes,4,open country,83.8,lines,22.0
+40.9,wide middle,yes,4,open country,83.8,lines,22.0
+41.0,wide middle,yes,4,open country,83.8,lines,22.0
+41.1,wide middle,yes,4,open country,83.8,lines,22.0
+41.2,wide middle,yes,4,open country,82.5,lines,21.3
+41.3,wide middle,yes,4,open country,82.5,lines,21.3
+41.4,wide middle,yes,4,open country,82.5,lines,21.3
+41.5,wide middle,yes,4,open country,82.5,lines,21.3
+41.6,wide middle,yes,4,open country,82.5,lines,21.3
+41.7,wide middle,yes,4,open country,84.0,photo,22.1
+41.8,wide middle,yes,4,open country,84.0,photo,22.1
+41.9,wide middle,yes,4,open country,84.0,photo,22.1
+42.0,wide middle,yes,4,open country,84.0,photo,22.1
+42.1,wide middle,yes,4,open country,84.0,photo,22.1
+42.2,wide middle,yes,4,open country,83.0,photo,21.6
+42.3,wide middle,yes,4,open country,83.0,photo,21.6
+42.4,wide middle,yes,4,open country,83.0,photo,21.6
+42.5,wide middle,yes,4,open country,83.0,photo,21.6
+42.6,wide middle,yes,4,open country,83.0,photo,21.6
+42.7,wide middle,yes,4,open country,84.0,photo,22.1
+42.8,wide middle,yes,4,open country,84.0,photo,22.1
+42.9,wide middle,yes,4,open country,84.0,photo,22.1
+43.0,wide middle,yes,4,open country,84.0,photo,22.1
+43.1,wide middle,yes,4,open country,84.0,photo,22.1
+43.2,wide middle,yes,4,open country,85.0,photo,22.6
+43.3,wide middle,yes,4,open country,85.0,photo,22.6
+43.4,wide middle,yes,4,open country,85.0,photo,22.6
+43.5,wide middle,yes,4,open country,85.0,photo,22.6
+43.6,wide middle,yes,4,open country,85.0,photo,22.6
+43.7,wide middle,yes,4,open country,84.5,photo,22.3
+43.8,wide middle,yes,4,open country,84.5,photo,22.3
+43.9,wide middle,yes,4,open country,84.5,photo,22.3
+44.0,wide middle,yes,4,open country,84.5,photo,22.3
+44.1,wide middle,yes,4,open country,84.5,photo,22.3
+44.2,wide middle,yes,4,open country,85.5,photo,22.8
+44.3,wide middle,yes,4,open country,85.5,photo,22.8
+44.4,wide middle,yes,4,open country,85.5,photo,22.8
+44.5,wide middle,yes,4,open country,85.5,photo,22.8
+44.6,wide middle,yes,4,open country,85.5,photo,22.8
+44.7,wide middle,yes,4,open country,85.5,photo,22.8
+44.8,wide middle,yes,4,open country,85.5,photo,22.8
+44.9,wide middle,yes,4,open country,85.5,photo,22.8
+45.0,wide middle,yes,4,open country,85.5,photo,22.8
+45.1,wide middle,yes,4,open country,85.5,photo,22.8
+45.2,wide middle,yes,4,open country,85.0,photo,22.6
+45.3,wide middle,yes,4,open country,85.0,photo,22.6
+45.4,wide middle,yes,4,open country,85.0,photo,22.6
+45.5,wide middle,yes,4,open country,85.0,photo,22.6
+45.6,wide middle,yes,4,open country,85.0,photo,22.6
+45.7,wide middle,yes,4,open country,84.5,photo,22.3
+45.8,wide middle,yes,4,open country,84.5,photo,22.3
+45.9,wide middle,yes,4,open country,84.5,photo,22.3
+46.0,wide middle,yes,4,open country,84.5,photo,22.3
+46.1,wide middle,yes,4,open country,84.5,photo,22.3
+46.2,wide middle,yes,4,open country,84.5,photo,22.3
+46.3,wide middle,yes,4,open country,84.5,photo,22.3
+46.4,wide middle,yes,4,open country,84.5,photo,22.3
+46.5,wide middle,yes,4,open country,84.5,photo,22.3
+46.6,wide middle,yes,4,open country,84.5,photo,22.3
+46.7,wide middle,yes,4,open country,84.5,photo,22.3
+46.8,wide middle,yes,4,open country,84.5,photo,22.3
+46.9,wide middle,yes,4,open country,84.5,photo,22.3
+47.0,wide middle,yes,4,open country,84.5,photo,22.3
+47.1,wide middle,yes,4,open country,84.5,photo,22.3
+47.2,wide middle,yes,4,open country,84.5,photo,22.3
+47.3,wide middle,yes,4,open country,84.5,photo,22.3
+47.4,wide middle,yes,4,open country,84.5,photo,22.3
+47.5,wide middle,yes,4,open country,84.5,photo,22.3
+47.6,wide middle,yes,4,open country,84.5,photo,22.3
+47.7,wide middle,yes,4,open country,84.5,photo,22.3
+47.8,wide middle,yes,4,open country,84.5,photo,22.3
+47.9,wide middle,yes,4,open country,84.5,photo,22.3
+48.0,wide middle,yes,4,open country,84.5,photo,22.3
+48.1,wide middle,yes,4,open country,84.5,photo,22.3
+48.2,wide middle,yes,4,open country,84.5,photo,22.3
+48.3,wide middle,yes,4,open country,84.5,photo,22.3
+48.4,wide middle,yes,4,open country,84.5,photo,22.3
+48.5,wide middle,yes,4,open country,84.5,photo,22.3
+48.6,wide middle,yes,4,open country,84.5,photo,22.3
+48.7,wide middle,yes,4,open country,85.0,photo,22.6
+48.8,wide middle,yes,4,open country,85.0,photo,22.6
+48.9,wide middle,yes,4,open country,85.0,photo,22.6
+49.0,wide middle,yes,4,open country,85.0,photo,22.6
+49.1,wide middle,yes,4,open country,85.0,photo,22.6
+49.2,wide middle,yes,4,open country,85.0,photo,22.6
+49.3,wide middle,yes,4,open country,85.0,photo,22.6
+49.4,wide middle,yes,4,open country,85.0,photo,22.6
+49.5,wide middle,yes,4,open country,85.0,photo,22.6
+49.6,wide middle,yes,4,open country,85.0,photo,22.6
+49.7,wide middle,yes,4,open country,85.0,photo,22.6
+49.8,wide middle,yes,4,open country,85.0,photo,22.6
+49.9,wide middle,yes,4,open country,85.0,photo,22.6
+50.0,wide middle,yes,4,open country,85.0,photo,22.6
+50.1,wide middle,yes,4,open country,85.0,photo,22.6
+50.2,wide middle,yes,4,open country,84.5,photo,22.3
+50.3,wide middle,yes,4,open country,84.5,photo,22.3
+50.4,wide middle,yes,4,open country,84.5,photo,22.3
+50.5,wide middle,yes,4,open country,84.5,photo,22.3
+50.6,wide middle,yes,4,open country,84.5,photo,22.3
+50.7,wide middle,yes,4,open country,84.0,photo,22.1
+50.8,wide middle,yes,4,open country,84.0,photo,22.1
+50.9,wide middle,yes,4,open country,84.0,photo,22.1
+51.0,wide middle,yes,4,open country,84.0,photo,22.1
+51.1,wide middle,yes,4,open country,84.0,photo,22.1
+51.2,wide middle,yes,4,open country,84.5,photo,22.3
+51.3,wide middle,yes,4,open country,84.5,photo,22.3
+51.4,wide middle,yes,4,open country,84.5,photo,22.3
+51.5,wide middle,yes,4,open country,84.5,photo,22.3
+51.6,wide middle,yes,4,open country,84.5,photo,22.3
+51.7,wide middle,yes,4,open country,85.0,photo,22.6
+51.8,wide middle,yes,4,open country,85.0,photo,22.6
+51.9,wide middle,yes,4,open country,85.0,photo,22.6
+52.0,wide middle,yes,4,open country,85.0,photo,22.6
+52.1,wide middle,yes,4,open country,85.0,photo,22.6
+52.2,wide middle,yes,4,open country,85.5,photo,22.8
+52.3,wide middle,yes,4,open country,85.5,photo,22.8
+52.4,wide middle,yes,4,open country,85.5,photo,22.8
+52.5,wide middle,yes,4,open country,85.5,photo,22.8
+52.6,wide middle,yes,4,open country,85.5,photo,22.8
+52.7,wide middle,yes,4,open country,85.0,photo,22.6
+52.8,wide middle,yes,4,open country,85.0,photo,22.6
+52.9,wide middle,yes,4,open country,85.0,photo,22.6
+53.0,wide middle,yes,4,open country,85.0,photo,22.6
+53.1,wide middle,yes,4,open country,85.0,photo,22.6
+53.2,wide middle,yes,4,open country,85.0,photo,22.6
+53.3,wide middle,yes,4,open country,85.0,photo,22.6
+53.4,wide middle,yes,4,open country,85.0,photo,22.6
+53.5,wide middle,yes,4,open country,85.0,photo,22.6
+53.6,wide middle,yes,4,open country,85.0,photo,22.6
+53.7,wide middle,yes,4,open country,85.0,photo,22.6
+53.8,wide middle,yes,4,open country,85.0,photo,22.6
+53.9,wide middle,yes,4,open country,85.0,photo,22.6
+54.0,wide middle,yes,4,open country,85.0,photo,22.6
+54.1,wide middle,yes,4,open country,85.0,photo,22.6
+54.2,wide middle,yes,4,open country,85.5,photo,22.8
+54.3,wide middle,yes,4,open country,85.5,photo,22.8
+54.4,wide middle,yes,4,open country,85.5,photo,22.8
+54.5,wide middle,yes,4,open country,85.5,photo,22.8
+54.6,wide middle,yes,4,open country,85.5,photo,22.8
+54.7,wide middle,yes,4,open country,86.0,photo,23.1
+54.8,wide middle,yes,4,open country,86.0,photo,23.1
+54.9,wide middle,yes,4,open country,86.0,photo,23.1
+55.0,wide middle,yes,4,open country,86.0,photo,23.1
+55.1,wide middle,yes,4,open country,86.0,photo,23.1
+55.2,wide middle,yes,4,open country,86.0,photo,23.1
+55.3,wide middle,yes,4,open country,86.0,photo,23.1
+55.4,wide middle,yes,4,open country,86.0,photo,23.1
+55.5,wide middle,yes,4,open country,86.0,photo,23.1
+55.6,wide middle,yes,4,open country,86.0,photo,23.1
+55.7,wide middle,yes,4,open country,85.5,photo,22.8
+55.8,wide middle,yes,4,open country,85.5,photo,22.8
+55.9,wide middle,yes,4,open country,85.5,photo,22.8
+56.0,wide middle,yes,4,open country,85.5,photo,22.8
+56.1,wide middle,yes,4,open country,85.5,photo,22.8
+56.2,wide middle,yes,4,open country,85.5,photo,22.8
+56.3,wide middle,yes,4,open country,85.5,photo,22.8
+56.4,wide middle,yes,4,open country,85.5,photo,22.8
+56.5,wide middle,yes,4,open country,85.5,photo,22.8
+56.6,wide middle,yes,4,open country,85.5,photo,22.8
+56.7,wide middle,yes,4,open country,85.5,photo,22.8
+56.8,wide middle,yes,4,open country,85.5,photo,22.8
+56.9,wide middle,yes,4,open country,85.5,photo,22.8
+57.0,wide middle,yes,4,open country,85.5,photo,22.8
+57.1,wide middle,yes,4,open country,85.5,photo,22.8
+57.2,wide middle,yes,4,open country,85.5,photo,22.8
+57.3,wide middle,yes,4,open country,85.5,photo,22.8
+57.4,wide middle,yes,4,open country,85.5,photo,22.8
+57.5,wide middle,yes,4,open country,85.5,photo,22.8
+57.6,wide middle,yes,4,open country,85.5,photo,22.8
+57.7,wide middle,yes,4,open country,85.5,photo,22.8
+57.8,wide middle,yes,4,open country,85.5,photo,22.8
+57.9,wide middle,yes,4,open country,85.5,photo,22.8
+58.0,wide middle,yes,4,open country,85.5,photo,22.8
+58.1,wide middle,yes,4,open country,85.5,photo,22.8
+58.2,wide middle,yes,4,open country,83.5,photo,21.8
+58.3,wide middle,yes,4,open country,83.5,photo,21.8
+58.4,wide middle,yes,4,open country,83.5,photo,21.8
+58.5,wide middle,yes,4,open country,83.5,photo,21.8
+58.6,wide middle,yes,4,open country,83.5,photo,21.8
+58.7,wide middle,yes,4,open country,84.5,photo,22.3
+58.8,wide middle,yes,4,open country,84.5,photo,22.3
+58.9,wide middle,yes,4,open country,84.5,photo,22.3
+59.0,wide middle,yes,4,open country,84.5,photo,22.3
+59.1,wide middle,yes,4,open country,84.5,photo,22.3
+59.2,wide middle,yes,4,open country,85.0,photo,22.6
+59.3,wide middle,yes,4,open country,85.0,photo,22.6
+59.4,wide middle,yes,4,open country,85.0,photo,22.6
+59.5,wide middle,yes,4,open country,85.0,photo,22.6
+59.6,wide middle,yes,4,open country,85.0,photo,22.6
+59.7,wide middle,yes,4,open country,85.5,photo,22.8
+59.8,wide middle,yes,4,open country,85.5,photo,22.8
+59.9,wide middle,yes,4,open country,85.5,photo,22.8
+60.0,wide middle,yes,4,open country,85.5,photo,22.8
+60.1,wide middle,yes,4,open country,85.5,photo,22.8
+60.2,wide middle,yes,4,open country,84.5,photo,22.3
+60.3,wide middle,yes,4,open country,84.5,photo,22.3
+60.4,wide middle,yes,4,open country,84.5,photo,22.3
+60.5,wide middle,yes,4,open country,84.5,photo,22.3
+60.6,wide middle,yes,4,open country,84.5,photo,22.3
+60.7,wide middle,yes,4,open country,84.5,photo,22.3
+60.8,wide middle,yes,4,open country,84.5,photo,22.3
+60.9,wide middle,yes,4,open country,84.5,photo,22.3
+61.0,wide middle,yes,4,open country,84.5,photo,22.3
+61.1,wide middle,yes,4,open country,84.5,photo,22.3
+61.2,wide middle,yes,4,open country,72.0,lines,16.1
+61.3,wide middle,yes,4,open country,72.0,lines,16.1
+61.4,wide middle,yes,4,open country,72.0,lines,16.1
+61.5,middle,yes,4,open country,72.0,lines,16.1
+61.6,middle,yes,4,open country,72.0,lines,16.1
+61.7,middle,yes,6,open country,58.5,photo,9.3
+61.8,middle,yes,6,open country,58.5,photo,9.3
+61.9,middle,yes,6,open country,58.5,photo,9.3
+62.0,middle,yes,6,open country,58.5,photo,9.3
+62.1,middle,yes,6,open country,58.5,photo,9.3
+62.2,middle,yes,6,open country,59.0,lines,9.6
+62.3,middle,yes,6,open country,59.0,lines,9.6
+62.4,middle,yes,6,open country,59.0,lines,9.6
+62.5,middle,yes,6,open country,59.0,lines,9.6
+62.6,middle,yes,6,open country,59.0,lines,9.6
+62.7,middle,yes,6,open country,61.0,lines,10.6
+62.8,middle,yes,6,open country,61.0,lines,10.6
+62.9,middle,yes,6,open country,61.0,lines,10.6
+63.0,middle,yes,6,open country,61.0,lines,10.6
+63.1,middle,yes,6,open country,61.0,lines,10.6
+63.2,middle,yes,6,open country,59.0,photo,9.6
+63.3,middle,yes,6,open country,59.0,photo,9.6
+63.4,middle,yes,6,open country,59.0,photo,9.6
+63.5,middle,yes,6,open country,59.0,photo,9.6
+63.6,middle,yes,6,open country,59.0,photo,9.6
+63.7,middle,yes,6,open country,58.5,photo,9.3
+63.8,middle,yes,6,open country,58.5,photo,9.3
+63.9,middle,yes,6,open country,58.5,photo,9.3
+64.0,middle,yes,6,open country,58.5,photo,9.3
+64.1,middle,yes,6,open country,58.5,photo,9.3
+64.2,middle,yes,6,open country,58.5,photo,9.3
+64.3,middle,yes,6,open country,58.5,photo,9.3
+64.4,middle,yes,6,open country,58.5,photo,9.3
+64.5,middle,yes,6,open country,58.5,photo,9.3
+64.6,middle,yes,6,open country,58.5,photo,9.3
+64.7,middle,yes,6,open country,61.0,lines,10.6
+64.8,middle,yes,6,open country,61.0,lines,10.6
+64.9,middle,yes,6,open country,61.0,lines,10.6
+65.0,middle,yes,6,open country,61.0,lines,10.6
+65.1,middle,yes,6,open country,61.0,lines,10.6
+65.2,middle,yes,6,open country,62.0,lines,11.1
+65.3,middle,yes,6,open country,62.0,lines,11.1
+65.4,middle,yes,6,open country,62.0,lines,11.1
+65.5,middle,yes,6,open country,62.0,lines,11.1
+65.6,middle,yes,6,open country,62.0,lines,11.1
+65.7,middle,yes,6,open country,59.5,photo,9.8
+65.8,middle,yes,6,open country,59.5,photo,9.8
+65.9,middle,yes,6,open country,59.5,photo,9.8
+66.0,middle,yes,6,open country,59.5,photo,9.8
+66.1,middle,yes,6,open country,59.5,photo,9.8
+66.2,middle,yes,6,open country,59.0,photo,9.6
+66.3,middle,yes,6,open country,59.0,photo,9.6
+66.4,middle,yes,6,open country,59.0,photo,9.6
+66.5,middle,yes,6,open country,59.0,photo,9.6
+66.6,middle,yes,6,open country,59.0,photo,9.6
+66.7,middle,yes,6,open country,59.5,photo,9.8
+66.8,middle,yes,6,open country,59.5,photo,9.8
+66.9,middle,yes,6,open country,59.5,photo,9.8
+67.0,middle,yes,6,open country,59.5,photo,9.8
+67.1,middle,yes,6,open country,59.5,photo,9.8
+67.2,middle,yes,6,open country,59.0,photo,9.6
+67.3,middle,yes,6,open country,59.0,photo,9.6
+67.4,middle,yes,6,open country,59.0,photo,9.6
+67.5,middle,yes,6,open country,59.0,photo,9.6
+67.6,middle,yes,6,open country,59.0,photo,9.6
+67.7,middle,yes,6,open country,59.0,photo,9.6
+67.8,middle,yes,6,open country,59.0,photo,9.6
+67.9,middle,yes,6,open country,59.0,photo,9.6
+68.0,middle,yes,6,open country,59.0,photo,9.6
+68.1,middle,yes,6,open country,59.0,photo,9.6
+68.2,middle,yes,6,open country,59.5,photo,9.8
+68.3,middle,yes,6,open country,59.5,photo,9.8
+68.4,middle,yes,6,open country,59.5,photo,9.8
+68.5,middle,yes,6,open country,59.5,photo,9.8
+68.6,middle,yes,6,open country,59.5,photo,9.8
+68.7,middle,yes,6,open country,59.5,photo,9.8
+68.8,middle,yes,6,open country,59.5,photo,9.8
+68.9,middle,yes,6,open country,59.5,photo,9.8
+69.0,middle,yes,6,open country,59.5,photo,9.8
+69.1,middle,yes,6,open country,59.5,photo,9.8
+69.2,middle,yes,6,open country,59.0,photo,9.6
+69.3,middle,yes,6,open country,59.0,photo,9.6
+69.4,middle,yes,6,open country,59.0,photo,9.6
+69.5,middle,yes,6,open country,59.0,photo,9.6
+69.6,middle,yes,6,open country,59.0,photo,9.6
+69.7,middle,yes,6,open country,58.0,lines,9.1
+69.8,middle,yes,6,open country,58.0,lines,9.1
+69.9,middle,yes,6,open country,58.0,lines,9.1
+70.0,middle,yes,6,open country,58.0,lines,9.1
+70.1,middle,yes,6,open country,58.0,lines,9.1
+70.2,middle,yes,6,open country,61.0,photo,10.6
+70.3,middle,yes,6,open country,61.0,photo,10.6
+70.4,middle,yes,6,open country,61.0,photo,10.6
+70.5,middle,yes,6,open country,61.0,photo,10.6
+70.6,middle,yes,6,open country,61.0,photo,10.6
+70.7,middle,yes,6,open country,60.0,photo,10.1
+70.8,middle,yes,6,open country,60.0,photo,10.1
+70.9,middle,yes,6,open country,60.0,photo,10.1
+71.0,middle,yes,6,open country,60.0,photo,10.1
+71.1,wide middle,yes,6,open country,60.0,photo,10.1
+71.2,wide middle,yes,4,open country,84.0,lines,22.1
+71.3,wide middle,yes,4,open country,84.0,lines,22.1
+71.4,wide middle,yes,4,open country,84.0,lines,22.1
+71.5,wide middle,yes,4,open country,84.0,lines,22.1
+71.6,wide middle,yes,4,open country,84.0,lines,22.1
+71.7,wide middle,yes,4,open country,85.0,lines,22.6
+71.8,wide middle,yes,4,open country,85.0,lines,22.6
+71.9,wide middle,yes,4,open country,85.0,lines,22.6
+72.0,wide middle,yes,4,open country,85.0,lines,22.6
+72.1,wide middle,yes,4,open country,85.0,lines,22.6
+72.2,wide middle,yes,4,open country,85.0,lines,22.6
+72.3,wide middle,yes,4,open country,85.0,lines,22.6
+72.4,wide middle,yes,4,open country,85.0,lines,22.6
+72.5,wide middle,yes,4,open country,85.0,lines,22.6
+72.6,wide middle,yes,4,open country,85.0,lines,22.6
+72.7,wide middle,yes,4,open country,86.0,lines,23.1
+72.8,wide middle,yes,4,open country,86.0,lines,23.1
+72.9,wide middle,yes,4,open country,86.0,lines,23.1
+73.0,wide middle,yes,4,open country,86.0,lines,23.1
+73.1,wide middle,yes,4,open country,86.0,lines,23.1
+73.2,wide middle,yes,4,open country,85.0,lines,22.6
+73.3,wide middle,yes,4,open country,85.0,lines,22.6
+73.4,wide middle,yes,4,open country,85.0,lines,22.6
+73.5,wide middle,yes,4,open country,85.0,lines,22.6
+73.6,wide middle,yes,4,open country,85.0,lines,22.6
+73.7,wide middle,yes,4,open country,82.5,photo,21.3
+73.8,wide middle,yes,4,open country,82.5,photo,21.3
+73.9,wide middle,yes,4,open country,82.5,photo,21.3
+74.0,wide middle,yes,4,open country,82.5,photo,21.3
+74.1,wide middle,yes,4,open country,82.5,photo,21.3
+74.2,wide middle,yes,4,open country,85.0,lines,22.6
+74.3,wide middle,yes,4,open country,85.0,lines,22.6
+74.4,wide middle,yes,4,open country,85.0,lines,22.6
+74.5,wide middle,yes,4,open country,85.0,lines,22.6
+74.6,wide middle,yes,4,open country,85.0,lines,22.6
+74.7,wide middle,yes,4,open country,85.0,lines,22.6
+74.8,wide middle,yes,4,open country,85.0,lines,22.6
+74.9,wide middle,yes,4,open country,85.0,lines,22.6
+75.0,wide middle,yes,4,open country,85.0,lines,22.6
+75.1,wide middle,yes,4,open country,85.0,lines,22.6
+75.2,wide middle,yes,4,open country,85.0,lines,22.6
+75.3,wide middle,yes,4,open country,85.0,lines,22.6
+75.4,wide middle,yes,4,open country,85.0,lines,22.6
+75.5,wide middle,yes,4,open country,85.0,lines,22.6
+75.6,wide middle,yes,4,open country,85.0,lines,22.6
+75.7,wide middle,yes,4,open country,84.0,photo,22.1
+75.8,wide middle,yes,4,open country,84.0,photo,22.1
+75.9,wide middle,yes,4,open country,84.0,photo,22.1
+76.0,wide middle,yes,4,open country,84.0,photo,22.1
+76.1,wide middle,yes,4,open country,84.0,photo,22.1
+76.2,wide middle,yes,4,open country,84.0,lines,22.1
+76.3,wide middle,yes,4,open country,84.0,lines,22.1
+76.4,wide middle,yes,4,open country,84.0,lines,22.1
+76.5,wide middle,yes,4,open country,84.0,lines,22.1
+76.6,wide middle,yes,4,open country,84.0,lines,22.1
+76.7,wide middle,yes,4,open country,81.0,lines,20.6
+76.8,wide middle,yes,4,open country,81.0,lines,20.6
+76.9,wide middle,yes,4,open country,81.0,lines,20.6
+77.0,wide middle,yes,4,open country,81.0,lines,20.6
+77.1,wide middle,yes,4,open country,81.0,lines,20.6
+77.2,wide middle,yes,4,open country,79.0,lines,19.6
+77.3,wide middle,yes,4,open country,79.0,lines,19.6
+77.4,wide middle,yes,4,open country,79.0,lines,19.6
+77.5,wide middle,yes,4,open country,79.0,lines,19.6
+77.6,wide middle,yes,4,open country,79.0,lines,19.6
+77.7,wide middle,yes,4,open country,79.0,lines,19.6
+77.8,wide middle,yes,4,open country,79.0,lines,19.6
+77.9,wide middle,yes,4,open country,79.0,lines,19.6
+78.0,wide middle,yes,4,open country,79.0,lines,19.6
+78.1,wide middle,yes,4,open country,79.0,lines,19.6
+78.2,wide middle,yes,4,open country,78.0,lines,19.1
+78.3,wide middle,yes,4,open country,78.0,lines,19.1
+78.4,wide middle,yes,4,open country,78.0,lines,19.1
+78.5,wide middle,yes,4,open country,78.0,lines,19.1
+78.6,wide middle,yes,4,open country,78.0,lines,19.1
+78.7,wide middle,yes,4,open country,77.0,lines,18.6
+78.8,wide middle,yes,4,open country,77.0,lines,18.6
+78.9,wide middle,yes,4,open country,77.0,lines,18.6
+79.0,wide middle,yes,4,open country,77.0,lines,18.6
+79.1,wide middle,yes,4,open country,77.0,lines,18.6
+79.2,wide middle,yes,4,open country,75.0,lines,17.6
+79.3,wide middle,yes,4,open country,75.0,lines,17.6
+79.4,wide middle,yes,4,open country,75.0,lines,17.6
+79.5,wide middle,yes,4,open country,75.0,lines,17.6
+79.6,wide middle,yes,4,open country,75.0,lines,17.6
+79.7,wide middle,yes,4,open country,85.0,photo,22.6
+79.8,wide middle,yes,4,open country,85.0,photo,22.6
+79.9,wide middle,yes,4,open country,85.0,photo,22.6
+80.0,middle,yes,4,open country,60.0,photo,10.1
+80.1,middle,yes,4,open country,60.0,photo,10.1
+80.2,middle,yes,4,open country,60.0,photo,10.1
+80.3,middle,yes,4,open country,60.0,photo,10.1
+80.4,middle,yes,4,open country,60.0,photo,10.1
+80.5,middle,yes,4,open country,60.0,photo,10.1
+80.6,middle,yes,4,open country,60.0,photo,10.1
+80.7,middle,yes,4,open country,60.0,lines,10.1
+80.8,middle,yes,4,open country,60.0,lines,10.1
+80.9,middle,yes,4,open country,60.0,lines,10.1
+81.0,middle,yes,4,open country,60.0,lines,10.1
+81.1,middle,yes,4,open country,60.0,lines,10.1
+81.2,middle,yes,4,open country,60.0,lines,10.1
+81.3,middle,yes,4,open country,60.0,lines,10.1
+81.4,middle,yes,4,open country,60.0,lines,10.1
+81.5,middle,yes,4,open country,60.0,lines,10.1
+81.6,middle,yes,4,open country,60.0,lines,10.1
+81.7,middle,yes,4,open country,60.0,photo,10.1
+81.8,middle,yes,4,open country,60.0,photo,10.1
+81.9,middle,yes,4,open country,60.0,photo,10.1
+82.0,middle,yes,4,open country,60.0,photo,10.1
+82.1,middle,yes,4,open country,60.0,photo,10.1
+82.2,middle,yes,4,open country,60.0,lines,10.1
+82.3,middle,yes,4,open country,60.0,lines,10.1
+82.4,middle,yes,4,open country,60.0,lines,10.1
+82.5,middle,yes,4,open country,60.0,lines,10.1
+82.6,middle,yes,4,open country,60.0,lines,10.1
+82.7,middle,yes,4,open country,60.0,lines,10.1
+82.8,middle,yes,4,open country,60.0,lines,10.1
+82.9,middle,yes,4,open country,60.0,lines,10.1
+83.0,middle,yes,4,open country,60.0,lines,10.1
+83.1,middle,yes,4,open country,60.0,lines,10.1
+83.2,middle,yes,4,open country,60.0,photo,10.1
+83.3,middle,yes,4,open country,60.0,photo,10.1
+83.4,middle,yes,4,open country,60.0,photo,10.1
+83.5,middle,yes,4,open country,60.0,photo,10.1
+83.6,middle,yes,4,open country,60.0,photo,10.1
+83.7,middle,yes,4,open country,60.0,photo,10.1
+83.8,middle,yes,4,open country,60.0,photo,10.1
+83.9,middle,yes,4,open country,60.0,photo,10.1
+84.0,middle,yes,4,open country,60.0,photo,10.1
+84.1,middle,yes,4,open country,60.0,photo,10.1
+84.2,middle,yes,4,open country,60.0,photo,10.1
+84.3,middle,yes,4,open country,60.0,photo,10.1
+84.4,middle,yes,4,open country,60.0,photo,10.1
+84.5,middle,yes,4,open country,60.0,photo,10.1
+84.6,middle,yes,4,open country,60.0,photo,10.1
+84.7,middle,yes,4,open country,60.0,lines,10.1
+84.8,middle,yes,4,open country,60.0,lines,10.1
+84.9,middle,yes,4,open country,60.0,lines,10.1
+85.0,middle,yes,4,open country,60.0,lines,10.1
+85.1,middle,yes,4,open country,60.0,lines,10.1
+85.2,middle,yes,4,open country,60.0,photo,10.1
+85.3,middle,yes,4,open country,60.0,photo,10.1
+85.4,middle,yes,4,open country,60.0,photo,10.1
+85.5,middle,yes,4,open country,60.0,photo,10.1
+85.6,middle,yes,4,open country,60.0,photo,10.1
+85.7,middle,yes,4,open country,60.0,photo,10.1
+85.8,middle,yes,4,open country,60.0,photo,10.1
+85.9,middle,yes,4,open country,60.0,photo,10.1
+86.0,middle,yes,4,open country,60.0,photo,10.1
+86.1,middle,yes,4,open country,60.0,photo,10.1
+86.2,middle,yes,4,open country,60.0,photo,10.1
+86.3,middle,yes,4,open country,60.0,photo,10.1
+86.4,middle,yes,4,open country,60.0,photo,10.1
+86.5,middle,yes,4,open country,60.0,photo,10.1
+86.6,middle,yes,4,open country,60.0,photo,10.1
+86.7,middle,yes,4,open country,60.0,photo,10.1
+86.8,middle,yes,4,open country,60.0,photo,10.1
+86.9,middle,yes,4,open country,60.0,photo,10.1
+87.0,middle,yes,4,open country,60.0,photo,10.1
+87.1,middle,yes,4,open country,60.0,photo,10.1
+87.2,middle,yes,4,open country,60.0,photo,10.1
+87.3,middle,yes,4,open country,60.0,photo,10.1
+87.4,middle,yes,4,open country,60.0,photo,10.1
+87.5,middle,yes,4,open country,60.0,photo,10.1
+87.6,middle,yes,4,open country,60.0,photo,10.1
+87.7,middle,yes,4,open country,60.0,photo,10.1
+87.8,middle,yes,4,open country,60.0,photo,10.1
+87.9,middle,yes,4,open country,60.0,photo,10.1
+88.0,middle,yes,4,open country,60.0,photo,10.1
+88.1,middle,yes,4,open country,60.0,photo,10.1
+88.2,middle,yes,4,open country,60.0,photo,10.1
+88.3,middle,yes,4,open country,60.0,photo,10.1
+88.4,middle,yes,4,open country,60.0,photo,10.1
+88.5,middle,yes,4,open country,60.0,photo,10.1
+88.6,middle,yes,4,open country,60.0,photo,10.1
+88.7,middle,yes,4,open country,60.0,photo,10.1
+88.8,middle,yes,4,open country,60.0,photo,10.1
+88.9,middle,yes,4,open country,60.0,photo,10.1
+89.0,middle,yes,4,open country,60.0,photo,10.1
+89.1,middle,yes,4,open country,60.0,photo,10.1
+89.2,middle,yes,4,open country,60.0,photo,10.1
+89.3,middle,yes,4,open country,60.0,photo,10.1
+89.4,middle,yes,4,open country,60.0,photo,10.1
+89.5,middle,yes,4,open country,60.0,photo,10.1
+89.6,middle,yes,4,open country,60.0,photo,10.1
+89.7,middle,yes,4,open country,60.0,photo,10.1
+89.8,middle,yes,4,open country,60.0,photo,10.1
+89.9,middle,yes,4,open country,60.0,photo,10.1
+90.0,middle,yes,4,open country,60.0,photo,10.1
+90.1,middle,yes,4,open country,60.0,photo,10.1
+90.2,middle,yes,4,open country,60.0,photo,10.1
+90.3,middle,yes,4,open country,60.0,photo,10.1
+90.4,middle,yes,4,open country,60.0,photo,10.1
+90.5,middle,yes,4,open country,60.0,photo,10.1
+90.6,middle,yes,4,open country,60.0,photo,10.1
+90.7,middle,yes,4,open country,60.0,photo,10.1
+90.8,middle,yes,4,open country,60.0,photo,10.1
+90.9,middle,yes,4,open country,60.0,photo,10.1
+91.0,middle,yes,4,open country,60.0,photo,10.1
+91.1,tight middle,yes,4,open country,120.5,photo,40.3
+91.2,tight middle,yes,6,open country,74.0,photo,17.1
+91.3,tight middle,yes,6,open country,74.0,photo,17.1
+91.4,tight middle,yes,6,open country,74.0,photo,17.1
+91.5,tight middle,yes,6,open country,74.0,photo,17.1
+91.6,tight middle,yes,6,open country,74.0,photo,17.1
+91.7,tight middle,yes,6,open country,55.5,photo,7.8
+91.8,tight middle,yes,6,open country,55.5,photo,7.8
+91.9,tight middle,yes,6,open country,55.5,photo,7.8
+92.0,tight middle,yes,6,open country,55.5,photo,7.8
+92.1,tight middle,yes,6,open country,55.5,photo,7.8
+92.2,tight middle,yes,6,open country,55.0,lines,7.6
+92.3,tight middle,yes,6,open country,55.0,lines,7.6
+92.4,tight middle,yes,6,open country,55.0,lines,7.6
+92.5,tight middle,yes,6,open country,55.0,lines,7.6
+92.6,tight middle,yes,6,open country,55.0,lines,7.6
+92.7,tight middle,yes,6,open country,55.5,photo,7.8
+92.8,tight middle,yes,6,open country,55.5,photo,7.8
+92.9,tight middle,yes,6,open country,55.5,photo,7.8
+93.0,tight middle,yes,6,open country,55.5,photo,7.8
+93.1,tight middle,yes,6,open country,55.5,photo,7.8
+93.2,tight middle,yes,6,open country,56.0,photo,8.1
+93.3,tight middle,yes,6,open country,56.0,photo,8.1
+93.4,tight middle,yes,6,open country,56.0,photo,8.1
+93.5,tight middle,yes,6,open country,56.0,photo,8.1
+93.6,tight middle,yes,6,open country,56.0,photo,8.1
+93.7,tight middle,yes,6,open country,56.0,photo,8.1
+93.8,tight middle,yes,6,open country,56.0,photo,8.1
+93.9,tight middle,yes,6,open country,56.0,photo,8.1
+94.0,tight middle,yes,6,open country,56.0,photo,8.1
+94.1,tight middle,yes,6,open country,56.0,photo,8.1
+94.2,tight middle,yes,6,open country,59.5,photo,9.8
+94.3,tight middle,yes,6,open country,59.5,photo,9.8
+94.4,tight middle,yes,6,open country,59.5,photo,9.8
+94.5,tight middle,yes,6,open country,59.5,photo,9.8
+94.6,tight middle,yes,6,open country,59.5,photo,9.8
+94.7,tight middle,yes,6,open country,59.5,photo,9.8
+94.8,tight middle,no,6,open country,59.5,photo,9.8
+94.9,tight middle,no,6,open country,59.5,photo,9.8
+95.0,tight middle,no,6,open country,59.5,photo,9.8
+95.1,tight middle,no,6,open country,59.5,photo,9.8
+95.2,tight middle,no,6,built up,60.0,photo,10.1
+95.3,tight middle,no,6,built up,60.0,photo,10.1
+95.4,tight middle,no,6,built up,60.0,photo,10.1
+95.5,tight middle,no,6,built up,60.0,photo,10.1
+95.6,tight middle,no,6,built up,60.0,photo,10.1
+95.7,tight middle,no,6,built up,59.5,photo,9.8
+95.8,tight middle,no,6,built up,59.5,photo,9.8
+95.9,tight middle,no,6,built up,59.5,photo,9.8
+96.0,tight middle,no,6,built up,59.5,photo,9.8
+96.1,tight middle,no,6,built up,59.5,photo,9.8
+96.2,tight middle,no,6,built up,57.0,photo,8.6
+96.3,tight middle,no,6,built up,57.0,photo,8.6
+96.4,tight middle,no,6,built up,57.0,photo,8.6
+96.5,tight middle,no,6,built up,57.0,photo,8.6
+96.6,tight middle,no,6,built up,57.0,photo,8.6
+96.7,tight middle,no,6,built up,58.5,photo,9.3
+96.8,tight middle,no,6,built up,58.5,photo,9.3
+96.9,tight middle,no,6,built up,58.5,photo,9.3
+97.0,tight middle,no,6,built up,58.5,photo,9.3
+97.1,tight middle,no,6,built up,58.5,photo,9.3
+97.2,tight middle,no,6,built up,60.5,photo,10.3
+97.3,tight middle,no,6,built up,60.5,photo,10.3
+97.4,tight middle,no,6,built up,60.5,photo,10.3
+97.5,tight middle,no,6,built up,60.5,photo,10.3
+97.6,tight middle,no,6,built up,60.5,photo,10.3
+97.7,tight middle,no,6,built up,54.0,photo,7.1
+97.8,tight middle,no,6,built up,54.0,photo,7.1
+97.9,tight middle,no,6,built up,54.0,photo,7.1
+98.0,tight middle,no,6,built up,54.0,photo,7.1
+98.1,tight middle,no,6,built up,54.0,photo,7.1
+98.2,tight middle,no,6,built up,48.5,photo,4.3
+98.3,tight middle,no,6,built up,48.5,photo,4.3
+98.4,tight middle,no,6,built up,48.5,photo,4.3
+98.5,tight middle,no,6,built up,48.5,photo,4.3
+98.6,tight middle,no,6,built up,48.5,photo,4.3
+98.7,tight middle,no,6,built up,48.0,photo,4.1
+98.8,tight middle,no,6,built up,48.0,photo,4.1
+98.9,tight middle,no,6,built up,48.0,photo,4.1
+99.0,tight middle,no,6,built up,48.0,photo,4.1
+99.1,tight middle,no,6,built up,48.0,photo,4.1
+99.2,tight middle,no,6,built up,48.5,photo,4.3
+99.3,tight middle,no,6,built up,48.5,photo,4.3
+99.4,tight middle,no,6,built up,48.5,photo,4.3
+99.5,tight middle,no,6,built up,48.5,photo,4.3
+99.6,tight middle,no,6,built up,48.5,photo,4.3
+99.7,tight middle,no,6,built up,54.0,photo,7.1
+99.8,tight middle,no,6,built up,54.0,photo,7.1
+99.9,tight middle,no,6,built up,54.0,photo,7.1
+100.0,tight middle,no,6,built up,54.0,photo,7.1
+100.1,tight middle,no,6,built up,54.0,photo,7.1
+100.2,tight middle,no,6,built up,59.5,photo,9.8
+100.3,tight middle,no,6,built up,59.5,photo,9.8
+100.4,tight middle,no,6,built up,59.5,photo,9.8
+100.5,raised,no,6,built up,59.5,photo,
+100.6,raised,no,6,built up,59.5,photo,
+100.7,raised,no,5,built up,31.0,photo,
+100.8,raised,no,5,built up,31.0,photo,
+100.9,raised,no,5,built up,31.0,photo,
+101.0,raised,no,5,built up,31.0,photo,
+101.1,raised,no,5,built up,31.0,photo,
+101.2,raised,no,5,built up,30.0,photo,
+101.3,raised,no,5,built up,30.0,photo,
+101.4,raised,no,5,built up,30.0,photo,
+101.5,raised,no,5,built up,30.0,photo,
+101.6,raised,no,5,built up,30.0,photo,
+101.7,raised,no,7,built up,36.5,photo,
+101.8,raised,no,7,built up,36.5,photo,
+101.9,raised,no,7,built up,36.5,photo,
+102.0,raised,no,7,built up,36.5,photo,
+102.1,raised,no,7,built up,36.5,photo,
+102.2,raised,no,9,built up,27.5,photo,
+102.3,raised,no,9,built up,27.5,photo,
+102.4,raised,no,9,built up,27.5,photo,
+102.5,raised,no,9,built up,27.5,photo,
+102.6,raised,no,9,built up,27.5,photo,
+102.7,raised,no,8,built up,27.0,photo,
+102.8,raised,no,8,built up,27.0,photo,
+102.9,raised,no,8,built up,27.0,photo,
+103.0,raised,no,8,built up,27.0,photo,
+103.1,raised,no,8,built up,27.0,photo,
+103.2,raised,no,8,built up,27.0,photo,
+103.3,raised,no,8,built up,27.0,photo,
+103.4,raised,no,8,built up,27.0,photo,
+103.5,raised,no,8,built up,27.0,photo,
+103.6,raised,no,8,built up,27.0,photo,
+103.7,raised,no,8,built up,29.0,photo,
+103.8,raised,no,8,built up,29.0,photo,
+103.9,raised,no,8,built up,29.0,photo,
+104.0,raised,no,8,built up,29.0,photo,
+104.1,raised,no,8,built up,29.0,photo,
+104.2,raised,no,8,built up,27.0,photo,
+104.3,raised,no,8,built up,27.0,photo,
+104.4,raised,no,8,built up,27.0,photo,
+104.5,raised,no,8,built up,27.0,photo,
+104.6,raised,no,8,built up,27.0,photo,
+104.7,raised,no,8,built up,28.0,photo,
+104.8,raised,no,8,built up,28.0,photo,
+104.9,raised,no,8,built up,28.0,photo,
+105.0,raised,no,8,built up,28.0,photo,
+105.1,raised,no,8,built up,28.0,photo,
+105.2,raised,no,8,built up,31.0,photo,
+105.3,raised,no,8,built up,31.0,photo,
+105.4,raised,no,8,built up,31.0,photo,
+105.5,raised,no,8,built up,31.0,photo,
+105.6,raised,no,8,built up,31.0,photo,
+105.7,raised,no,2,built up,73.2,lines,
+105.8,raised,no,2,built up,73.2,lines,
+105.9,raised,no,2,built up,73.2,lines,
+106.0,raised,no,2,built up,73.2,lines,
+106.1,raised,no,2,built up,73.2,lines,
+106.2,raised,no,0,built up,187.0,lines,
+106.3,raised,no,0,built up,187.0,lines,
+106.4,raised,no,0,built up,187.0,lines,
+106.5,raised,no,0,built up,187.0,lines,
+106.6,raised,no,0,built up,187.0,lines,
+106.7,raised,no,0,built up,25.8,lines,
+106.8,raised,no,0,built up,25.8,lines,
+106.9,raised,no,0,built up,25.8,lines,
+107.0,raised,no,0,built up,25.8,lines,
+107.1,raised,no,0,built up,25.8,lines,
+107.2,raised,no,0,built up,73.5,lines,
+107.3,raised,no,0,built up,73.5,lines,
+107.4,raised,no,0,built up,73.5,lines,
+107.5,raised,no,0,built up,73.5,lines,
+107.6,raised,no,0,built up,73.5,lines,
+107.7,raised,no,4,built up,59.0,lines,
+107.8,raised,no,4,built up,59.0,lines,
+107.9,raised,no,4,built up,59.0,lines,
+108.0,raised,no,4,built up,59.0,lines,
+108.1,raised,no,4,built up,59.0,lines,
+108.2,raised,no,5,built up,22.0,photo,
+108.3,raised,no,5,built up,22.0,photo,
+108.4,raised,no,5,built up,22.0,photo,
+108.5,raised,no,5,built up,22.0,photo,
+108.6,raised,no,5,built up,22.0,photo,
+108.7,raised,no,6,built up,113.0,lines,
+108.8,raised,no,6,built up,113.0,lines,
+108.9,raised,no,6,built up,113.0,lines,
+109.0,raised,no,6,built up,113.0,lines,
+109.1,raised,no,6,built up,113.0,lines,
+109.2,raised,no,7,built up,11.5,photo,
+109.3,raised,no,7,built up,11.5,photo,
+109.4,raised,no,7,built up,11.5,photo,
+109.5,raised,no,7,built up,11.5,photo,
+109.6,raised,no,7,built up,11.5,photo,
+109.7,raised,no,8,built up,14.5,photo,
+109.8,raised,no,8,built up,14.5,photo,
+109.9,raised,no,8,built up,14.5,photo,
+110.0,raised,no,8,built up,14.5,photo,
+110.1,raised,no,8,built up,14.5,photo,
+110.2,raised,no,8,built up,9.0,lines,
+110.3,raised,no,8,built up,9.0,lines,
+110.4,raised,no,8,built up,9.0,lines,
+110.5,raised,no,8,built up,9.0,lines,
+110.6,raised,no,8,built up,9.0,lines,
+110.7,raised,no,6,built up,13.0,photo,
+110.8,raised,no,6,built up,13.0,photo,
+110.9,raised,no,6,built up,13.0,photo,
+111.0,raised,no,6,built up,13.0,photo,
+111.1,raised,no,6,built up,13.0,photo,
+111.2,raised,no,6,built up,13.5,photo,
+111.3,raised,no,6,built up,13.5,photo,
+111.4,raised,no,6,built up,13.5,photo,
+111.5,raised,no,6,built up,13.5,photo,
+111.6,raised,no,6,built up,13.5,photo,
+111.7,raised,no,6,built up,20.5,photo,
+111.8,raised,no,6,built up,20.5,photo,
+111.9,raised,no,6,built up,20.5,photo,
+112.0,raised,no,6,built up,20.5,photo,
+112.1,raised,no,6,built up,20.5,photo,
+112.2,raised,no,6,built up,19.0,photo,
+112.3,raised,no,6,built up,19.0,photo,
+112.4,raised,no,6,built up,19.0,photo,
+112.5,raised,no,6,built up,19.0,photo,
+112.6,raised,no,6,built up,19.0,photo,
+112.7,raised,no,6,built up,16.5,photo,
+112.8,raised,no,6,built up,16.5,photo,
+112.9,raised,no,6,built up,16.5,photo,
+113.0,raised,no,6,built up,16.5,photo,
+113.1,raised,no,6,built up,16.5,photo,
+113.2,raised,no,6,built up,18.5,photo,
+113.3,raised,no,6,built up,18.5,photo,
+113.4,raised,no,6,built up,18.5,photo,
+113.5,raised,no,6,built up,18.5,photo,
+113.6,raised,no,6,built up,18.5,photo,
+113.7,raised,no,6,built up,31.5,photo,
+113.8,raised,no,6,built up,31.5,photo,
+113.9,raised,no,6,built up,31.5,photo,
+114.0,raised,no,6,built up,31.5,photo,
+114.1,raised,no,6,built up,31.5,photo,
+114.2,raised,no,6,built up,35.0,photo,
+114.3,raised,no,6,built up,35.0,photo,
+114.4,raised,no,6,built up,35.0,photo,
+114.5,raised,no,6,built up,35.0,photo,
+114.6,raised,no,6,built up,35.0,photo,
+114.7,raised,no,6,built up,34.0,photo,
+114.8,raised,no,6,built up,34.0,photo,
+114.9,raised,no,6,built up,34.0,photo,
+115.0,raised,no,6,built up,34.0,photo,
+115.1,raised,no,6,built up,34.0,photo,
+115.2,raised,no,6,built up,33.5,photo,
+115.3,raised,no,6,built up,33.5,photo,
+115.4,raised,no,6,built up,33.5,photo,
+115.5,raised,no,6,built up,33.5,photo,
+115.6,raised,no,6,built up,33.5,photo,
+115.7,raised,no,6,built up,31.5,photo,
+115.8,raised,no,6,built up,31.5,photo,
+115.9,raised,no,6,built up,31.5,photo,
+116.0,raised,no,6,built up,31.5,photo,
+116.1,raised,no,6,built up,31.5,photo,
+116.2,raised,no,6,built up,33.0,photo,
+116.3,raised,no,6,built up,33.0,photo,
+116.4,raised,no,6,built up,33.0,photo,
+116.5,raised,no,6,built up,33.0,photo,
+116.6,raised,no,6,built up,33.0,photo,
+116.7,raised,no,7,built up,36.0,photo,
+116.8,raised,no,7,built up,36.0,photo,
+116.9,raised,no,7,built up,36.0,photo,
+117.0,raised,no,7,built up,36.0,photo,
+117.1,raised,no,7,built up,36.0,photo,
+117.2,raised,no,7,built up,36.0,photo,
+117.3,raised,no,7,built up,36.0,photo,
+117.4,raised,no,7,built up,36.0,photo,
+117.5,raised,no,7,built up,36.0,photo,
+117.6,raised,no,7,built up,36.0,photo,
+117.7,raised,no,8,built up,35.5,photo,
+117.8,raised,no,8,built up,35.5,photo,
+117.9,raised,no,8,built up,35.5,photo,
+118.0,raised,no,8,built up,35.5,photo,
+118.1,raised,no,8,built up,35.5,photo,
+118.2,raised,no,8,built up,40.5,photo,
+118.3,raised,no,8,built up,40.5,photo,
+118.4,raised,no,8,built up,40.5,photo,
+118.5,raised,no,8,built up,40.5,photo,
+118.6,raised,no,8,built up,40.5,photo,
+118.7,raised,no,8,built up,28.5,photo,
+118.8,raised,no,8,built up,28.5,photo,
+118.9,raised,no,8,built up,28.5,photo,
+119.0,raised,no,8,built up,28.5,photo,
+119.1,raised,no,8,built up,28.5,photo,
+119.2,raised,no,6,built up,27.5,photo,
+119.3,raised,no,6,built up,27.5,photo,
+119.4,raised,no,6,built up,27.5,photo,
+119.5,raised,no,6,built up,27.5,photo,
+119.6,raised,no,6,built up,27.5,photo,
+119.7,raised,no,8,built up,27.0,photo,
+119.8,raised,no,8,built up,27.0,photo,
+119.9,raised,no,8,built up,27.0,photo,
+120.0,raised,no,8,built up,27.0,photo,
+120.1,raised,no,8,built up,27.0,photo,
+120.2,raised,no,8,built up,27.0,photo,
+120.3,raised,no,8,built up,27.0,photo,
+120.4,raised,no,8,built up,27.0,photo,
+120.5,raised,no,8,built up,27.0,photo,
+120.6,raised,no,8,built up,27.0,photo,
+120.7,raised,no,8,built up,35.0,photo,
+120.8,raised,no,8,built up,35.0,photo,
+120.9,raised,no,8,built up,35.0,photo,
+121.0,raised,no,8,built up,35.0,photo,
+121.1,raised,no,8,built up,35.0,photo,
+121.2,raised,no,7,built up,35.0,photo,
+121.3,raised,no,7,built up,35.0,photo,
+121.4,raised,no,7,built up,35.0,photo,
+121.5,raised,no,7,built up,35.0,photo,
+121.6,raised,no,7,built up,35.0,photo,
+121.7,raised,no,7,built up,46.5,photo,
+121.8,raised,no,7,built up,46.5,photo,
+121.9,raised,no,7,built up,46.5,photo,
+122.0,raised,no,7,built up,46.5,photo,
+122.1,raised,no,7,built up,46.5,photo,
+122.2,raised,no,7,built up,56.0,photo,
+122.3,raised,no,7,built up,56.0,photo,
+122.4,raised,no,7,built up,56.0,photo,
+122.5,middle,no,7,built up,56.0,photo,8.1
+122.6,middle,no,7,built up,56.0,photo,8.1
+122.7,middle,no,6,built up,59.0,photo,9.6
+122.8,middle,no,6,built up,59.0,photo,9.6
+122.9,middle,no,6,built up,59.0,photo,9.6
+123.0,middle,no,6,built up,59.0,photo,9.6
+123.1,middle,no,6,built up,59.0,photo,9.6
+123.2,middle,no,6,built up,60.5,photo,10.3
+123.3,middle,no,6,built up,60.5,photo,10.3
+123.4,middle,no,6,built up,60.5,photo,10.3
+123.5,middle,no,6,built up,60.5,photo,10.3
+123.6,middle,no,6,built up,60.5,photo,10.3
+123.7,middle,no,6,built up,60.0,photo,10.1
+123.8,middle,no,6,built up,60.0,photo,10.1
+123.9,middle,no,6,built up,60.0,photo,10.1
+124.0,middle,no,6,built up,60.0,photo,10.1
+124.1,middle,no,6,built up,60.0,photo,10.1
+124.2,middle,no,6,built up,59.5,photo,9.8
+124.3,middle,no,6,built up,59.5,photo,9.8
+124.4,middle,no,6,built up,59.5,photo,9.8
+124.5,middle,no,6,built up,59.5,photo,9.8
+124.6,middle,no,6,built up,59.5,photo,9.8
+124.7,middle,no,6,built up,60.0,photo,10.1
+124.8,middle,no,6,built up,60.0,photo,10.1
+124.9,middle,no,6,built up,60.0,photo,10.1
+125.0,middle,no,6,built up,60.0,photo,10.1
+125.1,middle,no,6,built up,60.0,photo,10.1
+125.2,middle,no,6,built up,60.0,photo,10.1
+125.3,middle,no,6,built up,60.0,photo,10.1
+125.4,middle,no,6,built up,60.0,photo,10.1
+125.5,middle,no,6,built up,60.0,photo,10.1
+125.6,middle,no,6,built up,60.0,photo,10.1
+125.7,middle,no,6,built up,60.5,photo,10.3
+125.8,middle,no,6,built up,60.5,photo,10.3
+125.9,middle,no,6,built up,60.5,photo,10.3
+126.0,middle,no,6,built up,60.5,photo,10.3
+126.1,middle,no,6,built up,60.5,photo,10.3
+126.2,middle,no,6,built up,60.5,photo,10.3
+126.3,middle,no,6,built up,60.5,photo,10.3
+126.4,middle,no,6,built up,60.5,photo,10.3
+126.5,middle,no,6,built up,60.5,photo,10.3
+126.6,middle,no,6,built up,60.5,photo,10.3
+126.7,middle,no,6,built up,60.0,photo,10.1
+126.8,middle,no,6,built up,60.0,photo,10.1
+126.9,middle,no,6,built up,60.0,photo,10.1
+127.0,middle,no,6,built up,60.0,photo,10.1
+127.1,middle,no,6,built up,60.0,photo,10.1
+127.2,middle,no,6,built up,60.0,photo,10.1
+127.3,middle,no,6,built up,60.0,photo,10.1
+127.4,middle,no,6,built up,60.0,photo,10.1
+127.5,middle,no,6,built up,60.0,photo,10.1
+127.6,middle,no,6,built up,60.0,photo,10.1
+127.7,middle,no,6,built up,60.0,photo,10.1
+127.8,middle,no,6,built up,60.0,photo,10.1
+127.9,middle,no,6,built up,60.0,photo,10.1
+128.0,middle,no,6,built up,60.0,photo,10.1
+128.1,middle,no,6,built up,60.0,photo,10.1
+128.2,middle,no,6,built up,60.0,photo,10.1
+128.3,middle,no,6,built up,60.0,photo,10.1
+128.4,middle,no,6,built up,60.0,photo,10.1
+128.5,middle,no,6,built up,60.0,photo,10.1
+128.6,middle,no,6,built up,60.0,photo,10.1
+128.7,middle,no,6,built up,60.0,photo,10.1
+128.8,middle,no,6,built up,60.0,photo,10.1
+128.9,middle,no,6,built up,60.0,photo,10.1
+129.0,middle,no,6,built up,60.0,photo,10.1
+129.1,middle,no,6,built up,60.0,photo,10.1
+129.2,middle,no,6,built up,60.0,photo,10.1
+129.3,middle,no,6,built up,60.0,photo,10.1
+129.4,middle,no,6,built up,60.0,photo,10.1
+129.5,middle,no,6,built up,60.0,photo,10.1
+129.6,middle,no,6,built up,60.0,photo,10.1
+129.7,middle,no,6,built up,60.0,photo,10.1
+129.8,middle,no,6,built up,60.5,photo,10.3
+129.9,middle,no,6,built up,60.5,photo,10.3
+130.0,middle,no,6,built up,60.5,photo,10.3
+130.1,middle,no,6,built up,60.5,photo,10.3
+130.2,middle,no,6,built up,60.5,photo,10.3
+130.3,middle,no,6,built up,59.0,photo,9.6
+130.4,middle,no,6,built up,59.0,photo,9.6
+130.5,middle,no,6,built up,59.0,photo,9.6
+130.6,middle,no,6,built up,59.0,photo,9.6
+130.7,middle,no,6,built up,59.0,photo,9.6
+130.8,middle,no,6,built up,60.0,photo,10.1
+130.9,middle,no,6,built up,60.0,photo,10.1
+131.0,middle,no,6,built up,60.0,photo,10.1
+131.1,middle,no,6,built up,60.0,photo,10.1
+131.2,middle,no,6,built up,60.0,photo,10.1
+131.3,middle,no,6,built up,59.5,photo,9.8
+131.4,middle,no,6,built up,59.5,photo,9.8
+131.5,middle,no,6,built up,59.5,photo,9.8
+131.6,middle,no,6,built up,59.5,photo,9.8
+131.7,middle,no,6,built up,59.5,photo,9.8
+131.8,middle,no,6,open country,59.5,photo,9.8
+131.9,middle,no,6,open country,59.5,photo,9.8
+132.0,middle,no,6,open country,59.5,photo,9.8
+132.1,middle,no,6,open country,59.5,photo,9.8
+132.2,middle,no,6,open country,59.5,photo,9.8
+132.3,middle,no,6,open country,58.0,photo,9.1
+132.4,middle,no,6,open country,58.0,photo,9.1
+132.5,middle,no,6,open country,58.0,photo,9.1
+132.6,middle,no,6,open country,58.0,photo,9.1
+132.7,middle,no,6,open country,58.0,photo,9.1
+132.8,middle,no,6,open country,58.5,photo,9.3
+132.9,middle,no,6,open country,58.5,photo,9.3
+133.0,middle,no,6,open country,58.5,photo,9.3
+133.1,middle,no,6,open country,58.5,photo,9.3
+133.2,middle,no,6,open country,58.5,photo,9.3
+133.3,middle,no,6,open country,58.0,photo,9.1
+133.4,middle,no,6,open country,58.0,photo,9.1
+133.5,middle,no,6,open country,58.0,photo,9.1
+133.6,middle,no,6,open country,58.0,photo,9.1
+133.7,middle,no,6,open country,58.0,photo,9.1
+133.8,middle,no,6,open country,58.5,photo,9.3
+133.9,middle,no,6,open country,58.5,photo,9.3
+134.0,middle,no,6,open country,58.5,photo,9.3
+134.1,middle,no,6,open country,58.5,photo,9.3
+134.2,middle,no,6,open country,58.5,photo,9.3
+134.3,middle,no,6,open country,58.0,photo,9.1
+134.4,middle,no,6,open country,58.0,photo,9.1
+134.5,middle,no,6,open country,58.0,photo,9.1
+134.6,middle,no,6,open country,58.0,photo,9.1
+134.7,middle,no,6,open country,58.0,photo,9.1
+134.8,middle,no,6,open country,58.0,photo,9.1
+134.9,middle,no,6,open country,58.0,photo,9.1
+135.0,middle,no,6,open country,58.0,photo,9.1
+135.1,middle,no,6,open country,58.0,photo,9.1
+135.2,middle,no,6,open country,58.0,photo,9.1
+135.3,middle,no,6,open country,57.5,photo,8.8
+135.4,middle,no,6,open country,57.5,photo,8.8
+135.5,middle,no,6,open country,57.5,photo,8.8
+135.6,middle,no,6,open country,57.5,photo,8.8
+135.7,middle,no,6,open country,57.5,photo,8.8
+135.8,middle,no,6,open country,58.0,photo,9.1
+135.9,middle,no,6,open country,58.0,photo,9.1
+136.0,middle,no,6,open country,58.0,photo,9.1
+136.1,middle,no,6,open country,58.0,photo,9.1
+136.2,middle,no,6,open country,58.0,photo,9.1
+136.3,middle,no,6,open country,58.0,photo,9.1
+136.4,middle,no,6,open country,58.0,photo,9.1
+136.5,middle,no,6,open country,58.0,photo,9.1
+136.6,middle,no,6,open country,58.0,photo,9.1
+136.7,middle,no,6,open country,58.0,photo,9.1
+136.8,middle,no,6,open country,58.0,photo,9.1
+136.9,middle,no,6,open country,58.0,photo,9.1
+137.0,middle,no,6,open country,58.0,photo,9.1
+137.1,middle,no,6,open country,58.0,photo,9.1
+137.2,middle,no,6,open country,58.0,photo,9.1
+137.3,middle,no,6,open country,58.0,photo,9.1
+137.4,middle,no,6,open country,58.0,photo,9.1
+137.5,middle,no,6,open country,58.0,photo,9.1
+137.6,middle,no,6,open country,58.0,photo,9.1
+137.7,middle,no,6,open country,58.0,photo,9.1
+137.8,middle,no,6,open country,57.5,photo,8.8
+137.9,middle,no,6,open country,57.5,photo,8.8
+138.0,middle,no,6,open country,57.5,photo,8.8
+138.1,middle,no,6,open country,57.5,photo,8.8
+138.2,middle,no,6,open country,57.5,photo,8.8
+138.3,middle,no,6,open country,57.5,photo,8.8
+138.4,middle,no,6,open country,57.5,photo,8.8
+138.5,middle,no,6,open country,57.5,photo,8.8
+138.6,middle,no,6,open country,57.5,photo,8.8
+138.7,middle,no,6,open country,57.5,photo,8.8
+138.8,middle,no,6,open country,58.0,photo,9.1
+138.9,middle,no,6,open country,58.0,photo,9.1
+139.0,middle,no,6,open country,58.0,photo,9.1
+139.1,middle,no,6,open country,58.0,photo,9.1
+139.2,middle,yes,6,open country,58.0,photo,9.1
+139.3,middle,yes,6,open country,58.0,photo,9.1
+139.4,middle,yes,6,open country,58.0,photo,9.1
+139.5,middle,yes,6,open country,58.0,photo,9.1
+139.6,middle,yes,6,open country,58.0,photo,9.1
+139.7,middle,yes,6,open country,58.0,photo,9.1
+139.8,middle,yes,6,open country,58.0,photo,9.1
+139.9,middle,yes,6,open country,58.0,photo,9.1
+140.0,middle,yes,6,open country,58.0,photo,9.1
+140.1,middle,yes,6,open country,58.0,photo,9.1
+140.2,middle,yes,6,open country,58.0,photo,9.1
+140.3,middle,yes,6,open country,57.5,photo,8.8
+140.4,middle,yes,6,open country,57.5,photo,8.8
+140.5,middle,yes,6,open country,57.5,photo,8.8
+140.6,middle,yes,6,open country,57.5,photo,8.8
+140.7,middle,yes,6,open country,57.5,photo,8.8
+140.8,middle,yes,6,open country,57.0,photo,8.6
+140.9,middle,yes,6,open country,57.0,photo,8.6
+141.0,middle,yes,6,open country,57.0,photo,8.6
+141.1,middle,yes,6,open country,57.0,photo,8.6
+141.2,middle,yes,6,open country,57.0,photo,8.6
+141.3,middle,yes,6,open country,59.0,photo,9.6
+141.4,middle,yes,6,open country,59.0,photo,9.6
+141.5,middle,yes,6,open country,59.0,photo,9.6
+141.6,middle,yes,6,open country,59.0,photo,9.6
+141.7,middle,yes,6,open country,59.0,photo,9.6
+141.8,middle,yes,6,open country,60.5,photo,10.3
+141.9,middle,yes,6,open country,60.5,photo,10.3
+142.0,middle,yes,6,open country,60.5,photo,10.3
+142.1,middle,yes,6,open country,60.5,photo,10.3
+142.2,middle,yes,6,open country,60.5,photo,10.3
+142.3,middle,yes,6,open country,60.0,photo,10.1
+142.4,middle,yes,6,open country,60.0,photo,10.1
+142.5,middle,yes,6,open country,60.0,photo,10.1
+142.6,middle,yes,6,open country,60.0,photo,10.1
+142.7,middle,yes,6,open country,60.0,photo,10.1
+142.8,middle,yes,6,open country,60.0,photo,10.1
+142.9,middle,yes,6,open country,60.0,photo,10.1
+143.0,middle,yes,6,open country,60.0,photo,10.1
+143.1,middle,yes,6,open country,60.0,photo,10.1
+143.2,middle,yes,6,open country,60.0,photo,10.1
+143.3,middle,yes,6,open country,60.5,photo,10.3
+143.4,middle,yes,6,open country,60.5,photo,10.3
+143.5,middle,yes,6,open country,60.5,photo,10.3
+143.6,middle,yes,6,open country,60.5,photo,10.3
+143.7,middle,yes,6,open country,60.5,photo,10.3
+143.8,middle,yes,6,open country,60.5,photo,10.3
+143.9,middle,yes,6,open country,60.5,photo,10.3
+144.0,middle,yes,6,open country,60.5,photo,10.3
+144.1,middle,yes,6,open country,60.5,photo,10.3
+144.2,middle,yes,6,open country,60.5,photo,10.3
+144.3,middle,yes,6,open country,60.0,photo,10.1
+144.4,middle,yes,6,open country,60.0,photo,10.1
+144.5,middle,yes,6,open country,60.0,photo,10.1
+144.6,middle,yes,6,open country,60.0,photo,10.1
+144.7,middle,yes,6,open country,60.0,photo,10.1
+144.8,middle,yes,6,open country,60.0,photo,10.1
+144.9,middle,yes,6,open country,60.0,photo,10.1
+145.0,middle,yes,6,open country,60.0,photo,10.1
+145.1,middle,yes,6,open country,60.0,photo,10.1
+145.2,middle,yes,6,open country,60.0,photo,10.1
+145.3,middle,yes,6,open country,59.5,photo,9.8
+145.4,middle,yes,6,open country,59.5,photo,9.8
+145.5,middle,yes,6,open country,59.5,photo,9.8
+145.6,middle,yes,6,open country,59.5,photo,9.8
+145.7,middle,yes,6,open country,59.5,photo,9.8
+145.8,middle,yes,6,open country,60.5,photo,10.3
+145.9,middle,yes,6,open country,60.5,photo,10.3
+146.0,middle,yes,6,open country,60.5,photo,10.3
+146.1,middle,yes,6,open country,60.5,photo,10.3
+146.2,middle,yes,6,open country,60.5,photo,10.3
+146.3,middle,yes,6,open country,60.5,photo,10.3
+146.4,middle,yes,6,open country,60.5,photo,10.3
+146.5,middle,yes,6,open country,60.5,photo,10.3
+146.6,middle,yes,6,open country,60.5,photo,10.3
+146.7,middle,yes,6,open country,60.5,photo,10.3
+146.8,middle,yes,6,open country,60.0,photo,10.1
+146.9,middle,yes,6,open country,60.0,photo,10.1
+147.0,middle,yes,6,open country,60.0,photo,10.1
+147.1,middle,yes,6,open country,60.0,photo,10.1
+147.2,middle,yes,6,open country,60.0,photo,10.1
+147.3,middle,yes,6,open country,60.5,photo,10.3
+147.4,middle,yes,6,open country,60.5,photo,10.3
+147.5,middle,yes,6,open country,60.5,photo,10.3
+147.6,middle,yes,6,open country,60.5,photo,10.3
+147.7,middle,yes,6,open country,60.5,photo,10.3
+147.8,middle,yes,6,open country,60.5,photo,10.3
+147.9,middle,yes,6,open country,60.5,photo,10.3
+148.0,middle,yes,6,open country,60.5,photo,10.3
+148.1,middle,yes,6,open country,60.5,photo,10.3
+148.2,middle,yes,6,open country,60.5,photo,10.3
+148.3,middle,yes,6,open country,59.5,photo,9.8
+148.4,middle,yes,6,open country,59.5,photo,9.8
+148.5,middle,yes,6,open country,59.5,photo,9.8
+148.6,middle,yes,6,open country,59.5,photo,9.8
+148.7,middle,yes,6,open country,59.5,photo,9.8
+148.8,middle,yes,6,open country,59.5,photo,9.8
+148.9,middle,yes,6,open country,59.5,photo,9.8
+149.0,middle,yes,6,open country,59.5,photo,9.8
+149.1,middle,yes,6,open country,59.5,photo,9.8
+149.2,middle,yes,6,open country,59.5,photo,9.8
+149.3,middle,yes,6,open country,60.0,photo,10.1
+149.4,middle,yes,6,open country,60.0,photo,10.1
+149.5,middle,yes,6,open country,60.0,photo,10.1
+149.6,middle,yes,6,open country,60.0,photo,10.1
+149.7,middle,yes,6,open country,60.0,photo,10.1
+149.8,middle,yes,6,open country,60.0,photo,10.1
+149.9,middle,yes,6,open country,60.0,photo,10.1
+150.0,middle,yes,6,open country,60.0,photo,10.1
+150.1,middle,yes,6,open country,60.0,photo,10.1
+150.2,middle,yes,6,open country,60.0,photo,10.1
+150.3,middle,yes,6,open country,60.0,photo,10.1
+150.4,middle,yes,6,open country,60.0,photo,10.1
+150.5,middle,yes,6,open country,60.0,photo,10.1
+150.6,middle,yes,6,open country,60.0,photo,10.1
+150.7,middle,yes,6,open country,60.0,photo,10.1
+150.8,middle,yes,6,open country,60.5,photo,10.3
+150.9,middle,yes,6,open country,60.5,photo,10.3
+151.0,middle,yes,6,open country,60.5,photo,10.3
+151.1,middle,yes,6,open country,60.5,photo,10.3
+151.2,middle,yes,6,open country,60.5,photo,10.3
+151.3,middle,yes,6,open country,61.0,photo,10.6
+151.4,middle,yes,6,open country,61.0,photo,10.6
+151.5,middle,yes,6,open country,61.0,photo,10.6
+151.6,middle,yes,6,open country,61.0,photo,10.6
+151.7,middle,yes,6,open country,61.0,photo,10.6
+151.8,middle,yes,6,open country,61.0,photo,10.6
+151.9,middle,yes,6,open country,61.0,photo,10.6
+152.0,middle,yes,6,open country,61.0,photo,10.6
+152.1,middle,yes,6,open country,61.0,photo,10.6
+152.2,middle,yes,6,open country,61.0,photo,10.6
+152.3,middle,yes,6,open country,60.5,photo,10.3
+152.4,middle,yes,6,open country,60.5,photo,10.3
+152.5,middle,yes,6,open country,60.5,photo,10.3
+152.6,middle,yes,6,open country,60.5,photo,10.3
+152.7,middle,yes,6,open country,60.5,photo,10.3
+152.8,middle,yes,6,open country,60.5,photo,10.3
+152.9,middle,yes,6,open country,60.5,photo,10.3
+153.0,middle,yes,6,open country,60.5,photo,10.3
+153.1,middle,yes,6,open country,60.5,photo,10.3
+153.2,middle,yes,6,open country,60.5,photo,10.3
+153.3,middle,yes,6,open country,60.5,photo,10.3
+153.4,middle,yes,6,open country,60.5,photo,10.3
+153.5,middle,yes,6,open country,60.5,photo,10.3
+153.6,middle,yes,6,open country,60.5,photo,10.3
+153.7,middle,yes,6,open country,60.5,photo,10.3
+153.8,middle,yes,6,open country,61.5,photo,10.8
+153.9,middle,yes,6,open country,61.5,photo,10.8
+154.0,middle,yes,6,open country,61.5,photo,10.8
+154.1,middle,yes,6,open country,61.5,photo,10.8
+154.2,middle,yes,6,open country,61.5,photo,10.8
+154.3,middle,yes,6,open country,61.5,photo,10.8
+154.4,middle,yes,6,open country,61.5,photo,10.8
+154.5,middle,yes,6,open country,61.5,photo,10.8
+154.6,middle,yes,6,open country,61.5,photo,10.8
+154.7,middle,yes,6,open country,61.5,photo,10.8
+154.8,middle,yes,6,open country,61.0,photo,10.6
+154.9,middle,yes,6,open country,61.0,photo,10.6
+155.0,middle,yes,6,open country,61.0,photo,10.6
+155.1,middle,yes,6,open country,61.0,photo,10.6
+155.2,middle,yes,6,open country,61.0,photo,10.6
+155.3,middle,yes,6,open country,61.0,photo,10.6
+155.4,middle,yes,6,open country,61.0,photo,10.6
+155.5,middle,yes,6,open country,61.0,photo,10.6
+155.6,middle,yes,6,open country,61.0,photo,10.6
+155.7,middle,yes,6,open country,61.0,photo,10.6
+155.8,middle,yes,6,open country,61.0,photo,10.6
+155.9,middle,yes,6,open country,61.0,photo,10.6
+156.0,middle,yes,6,open country,61.0,photo,10.6
+156.1,middle,yes,6,open country,61.0,photo,10.6
+156.2,middle,yes,6,open country,61.0,photo,10.6
+156.3,middle,yes,6,open country,61.0,photo,10.6
+156.4,middle,yes,6,open country,61.0,photo,10.6
+156.5,middle,yes,6,open country,61.0,photo,10.6
+156.6,middle,yes,6,open country,61.0,photo,10.6
+156.7,middle,yes,6,open country,61.0,photo,10.6
+156.8,middle,yes,6,open country,61.0,photo,10.6
+156.9,middle,yes,6,open country,61.0,photo,10.6
+157.0,middle,yes,6,open country,61.0,photo,10.6
+157.1,middle,yes,6,open country,61.0,photo,10.6
+157.2,middle,yes,6,open country,61.0,photo,10.6
+157.3,middle,yes,6,open country,61.0,photo,10.6
+157.4,middle,yes,6,open country,61.0,photo,10.6
+157.5,middle,yes,6,open country,61.0,photo,10.6
+157.6,middle,yes,6,open country,61.0,photo,10.6
+157.7,middle,yes,6,open country,61.0,photo,10.6
+157.8,middle,yes,6,open country,58.5,photo,9.3
+157.9,middle,yes,6,open country,58.5,photo,9.3
+158.0,middle,yes,6,open country,58.5,photo,9.3
+158.1,middle,yes,6,open country,58.5,photo,9.3
+158.2,middle,yes,6,open country,58.5,photo,9.3
+158.3,middle,yes,6,open country,55.5,lines,7.8
+158.4,middle,yes,6,open country,55.5,lines,7.8
+158.5,middle,yes,6,open country,55.5,lines,7.8
+158.6,middle,yes,6,open country,55.5,lines,7.8
+158.7,middle,yes,6,open country,55.5,lines,7.8
+158.8,middle,yes,6,open country,56.5,lines,8.3
+158.9,middle,yes,6,open country,56.5,lines,8.3
+159.0,middle,yes,6,open country,56.5,lines,8.3
+159.1,middle,yes,6,open country,56.5,lines,8.3
+159.2,middle,yes,6,open country,56.5,lines,8.3
+159.3,middle,yes,6,open country,59.5,lines,9.8
+159.4,middle,yes,6,open country,59.5,lines,9.8
+159.5,middle,yes,6,open country,59.5,lines,9.8
+159.6,middle,yes,6,open country,59.5,lines,9.8
+159.7,middle,yes,6,open country,59.5,lines,9.8
+159.8,middle,yes,6,open country,56.5,lines,8.3
+159.9,middle,yes,6,open country,56.5,lines,8.3
+160.0,middle,yes,6,open country,56.5,lines,8.3
+160.1,middle,yes,6,open country,56.5,lines,8.3
+160.2,middle,yes,6,open country,56.5,lines,8.3
+160.3,middle,yes,6,open country,56.5,lines,8.3
+160.4,middle,yes,6,open country,56.5,lines,8.3
+160.5,middle,yes,6,open country,56.5,lines,8.3
+160.6,middle,yes,6,open country,56.5,lines,8.3
+160.7,middle,yes,6,open country,56.5,lines,8.3
+160.8,middle,yes,6,open country,56.5,lines,8.3
+160.9,middle,yes,6,open country,56.5,lines,8.3
+161.0,middle,yes,6,open country,56.5,lines,8.3
+161.1,middle,yes,6,open country,56.5,lines,8.3
+161.2,middle,yes,6,open country,56.5,lines,8.3
+161.3,middle,yes,6,open country,57.0,lines,8.6
+161.4,middle,yes,6,open country,57.0,lines,8.6
+161.5,middle,yes,6,open country,57.0,lines,8.6
+161.6,middle,yes,6,open country,57.0,lines,8.6
+161.7,middle,yes,6,open country,57.0,lines,8.6
+161.8,middle,yes,6,open country,56.0,lines,8.1
+161.9,middle,yes,6,open country,56.0,lines,8.1
+162.0,middle,yes,6,open country,56.0,lines,8.1
+162.1,middle,yes,6,open country,56.0,lines,8.1
+162.2,middle,yes,6,open country,56.0,lines,8.1
+162.3,middle,yes,6,open country,56.0,lines,8.1
+162.4,middle,yes,6,open country,56.0,lines,8.1
+162.5,middle,yes,6,open country,56.0,lines,8.1
+162.6,middle,yes,6,open country,56.0,lines,8.1
+162.7,middle,yes,6,open country,56.0,lines,8.1
+162.8,middle,yes,6,open country,60.0,photo,10.1
+162.9,middle,yes,6,open country,60.0,photo,10.1
+163.0,middle,yes,6,open country,60.0,photo,10.1
+163.1,middle,yes,6,open country,60.0,photo,10.1
+163.2,middle,yes,6,open country,60.0,photo,10.1
+163.3,middle,yes,6,open country,53.0,lines,6.6
+163.4,middle,yes,6,open country,53.0,lines,6.6
+163.5,middle,yes,6,open country,53.0,lines,6.6
+163.6,middle,yes,6,open country,53.0,lines,6.6
+163.7,middle,yes,6,open country,53.0,lines,6.6
+163.8,middle,yes,6,open country,56.2,lines,8.2
+163.9,middle,yes,6,open country,56.2,lines,8.2
+164.0,middle,yes,6,open country,56.2,lines,8.2
+164.1,middle,yes,6,open country,56.2,lines,8.2
+164.2,middle,yes,6,open country,56.2,lines,8.2
+164.3,middle,yes,6,open country,57.5,lines,8.8
+164.4,middle,yes,6,open country,57.5,lines,8.8
+164.5,middle,yes,6,open country,57.5,lines,8.8
+164.6,middle,yes,6,open country,57.5,lines,8.8
+164.7,middle,yes,6,open country,57.5,lines,8.8
+164.8,middle,yes,6,open country,58.5,lines,9.3
+164.9,middle,yes,6,open country,58.5,lines,9.3
+165.0,middle,yes,6,open country,58.5,lines,9.3
+165.1,middle,yes,6,open country,58.5,lines,9.3
+165.2,middle,yes,6,open country,58.5,lines,9.3
+165.3,middle,yes,6,open country,56.5,lines,8.3
+165.4,middle,yes,6,open country,56.5,lines,8.3
+165.5,middle,yes,6,open country,56.5,lines,8.3
+165.6,middle,yes,6,open country,56.5,lines,8.3
+165.7,middle,yes,6,open country,56.5,lines,8.3
+165.8,middle,yes,6,open country,57.5,lines,8.8
+165.9,middle,yes,6,open country,57.5,lines,8.8
+166.0,middle,yes,6,open country,57.5,lines,8.8
+166.1,middle,yes,6,open country,57.5,lines,8.8
+166.2,middle,yes,6,open country,57.5,lines,8.8
+166.3,middle,yes,6,open country,58.2,lines,9.2
+166.4,middle,yes,6,open country,58.2,lines,9.2
+166.5,middle,yes,6,open country,58.2,lines,9.2
+166.6,middle,yes,6,open country,58.2,lines,9.2
+166.7,middle,yes,6,open country,58.2,lines,9.2
+166.8,middle,yes,6,open country,58.5,lines,9.3
+166.9,middle,yes,6,open country,58.5,lines,9.3
+167.0,middle,yes,6,open country,58.5,lines,9.3
+167.1,middle,yes,6,open country,58.5,lines,9.3
+167.2,middle,yes,6,open country,58.5,lines,9.3
+167.3,middle,yes,6,open country,57.2,lines,8.7
+167.4,middle,yes,6,open country,57.2,lines,8.7
+167.5,middle,yes,6,open country,57.2,lines,8.7
+167.6,middle,yes,6,open country,57.2,lines,8.7
+167.7,middle,yes,6,open country,57.2,lines,8.7
+167.8,middle,yes,6,built up,58.0,lines,9.1
+167.9,middle,yes,6,built up,58.0,lines,9.1
+168.0,middle,yes,6,built up,58.0,lines,9.1
+168.1,middle,yes,6,built up,58.0,lines,9.1
+168.2,middle,yes,6,built up,58.0,lines,9.1
+168.3,middle,yes,6,built up,55.2,lines,7.7
+168.4,middle,yes,6,built up,55.2,lines,7.7
+168.5,middle,yes,6,built up,55.2,lines,7.7
+168.6,middle,yes,6,built up,55.2,lines,7.7
+168.7,middle,yes,6,built up,55.2,lines,7.7
+168.8,middle,yes,6,built up,56.5,lines,8.3
+168.9,middle,yes,6,built up,56.5,lines,8.3
+169.0,middle,yes,6,built up,56.5,lines,8.3
+169.1,middle,yes,6,built up,56.5,lines,8.3
+169.2,middle,yes,6,built up,56.5,lines,8.3
+169.3,middle,yes,6,built up,56.0,lines,8.1
+169.4,middle,yes,6,built up,56.0,lines,8.1
+169.5,middle,yes,6,built up,56.0,lines,8.1
+169.6,middle,yes,6,built up,56.0,lines,8.1
+169.7,middle,yes,6,built up,56.0,lines,8.1
+169.8,middle,yes,6,built up,55.5,lines,7.8
+169.9,middle,yes,6,built up,55.5,lines,7.8
+170.0,middle,yes,6,built up,55.5,lines,7.8
+170.1,middle,yes,6,built up,55.5,lines,7.8
+170.2,middle,yes,6,built up,55.5,lines,7.8
+170.3,middle,yes,6,built up,54.5,lines,7.3
+170.4,middle,yes,6,built up,54.5,lines,7.3
+170.5,middle,yes,6,built up,54.5,lines,7.3
+170.6,middle,yes,6,built up,54.5,lines,7.3
+170.7,middle,yes,6,built up,54.5,lines,7.3
+170.8,middle,yes,6,built up,60.5,photo,10.3
+170.9,middle,yes,6,built up,60.5,photo,10.3
+171.0,middle,yes,6,built up,60.5,photo,10.3
+171.1,middle,yes,6,built up,60.5,photo,10.3
+171.2,middle,yes,6,built up,60.5,photo,10.3
+171.3,middle,yes,6,built up,61.5,lines,10.8
+171.4,middle,yes,6,built up,61.5,lines,10.8
+171.5,middle,yes,6,built up,61.5,lines,10.8
+171.6,middle,yes,6,built up,61.5,lines,10.8
+171.7,middle,yes,6,built up,61.5,lines,10.8
+171.8,middle,yes,6,built up,60.5,photo,10.3
+171.9,middle,yes,6,built up,60.5,photo,10.3
+172.0,middle,yes,6,built up,60.5,photo,10.3
+172.1,middle,yes,6,built up,60.5,photo,10.3
+172.2,middle,yes,6,built up,60.5,photo,10.3
+172.3,middle,yes,6,built up,60.5,photo,10.3
+172.4,middle,yes,6,built up,60.5,photo,10.3
+172.5,middle,yes,6,built up,60.5,photo,10.3
+172.6,middle,yes,6,built up,60.5,photo,10.3
+172.7,middle,yes,6,built up,60.5,photo,10.3
+172.8,middle,yes,6,built up,60.0,photo,10.1
+172.9,middle,yes,6,built up,60.0,photo,10.1
+173.0,middle,yes,6,built up,60.0,photo,10.1
+173.1,middle,yes,6,built up,60.0,photo,10.1
+173.2,middle,yes,6,built up,60.0,photo,10.1
+173.3,middle,yes,6,built up,59.5,lines,9.8
+173.4,middle,yes,6,built up,59.5,lines,9.8
+173.5,middle,yes,6,built up,59.5,lines,9.8
+173.6,middle,yes,6,built up,59.5,lines,9.8
+173.7,middle,yes,6,built up,59.5,lines,9.8
+173.8,middle,yes,6,built up,58.5,lines,9.3
+173.9,middle,yes,6,built up,58.5,lines,9.3
+174.0,middle,yes,6,built up,58.5,lines,9.3
+174.1,middle,yes,6,built up,58.5,lines,9.3
+174.2,middle,yes,6,built up,58.5,lines,9.3
+174.3,middle,yes,6,built up,59.5,lines,9.8
+174.4,middle,yes,6,built up,59.5,lines,9.8
+174.5,middle,yes,6,built up,59.5,lines,9.8
+174.6,middle,yes,6,built up,59.5,lines,9.8
+174.7,middle,yes,6,built up,59.5,lines,9.8
+174.8,middle,yes,6,built up,59.5,lines,9.8
+174.9,middle,yes,6,built up,59.5,lines,9.8
+175.0,middle,yes,6,built up,59.5,lines,9.8
+175.1,middle,yes,6,built up,59.5,lines,9.8
+175.2,middle,yes,6,built up,59.5,lines,9.8
+175.3,middle,yes,6,built up,59.5,lines,9.8
+175.4,middle,yes,6,built up,59.5,lines,9.8
+175.5,middle,yes,6,built up,59.5,lines,9.8
+175.6,middle,yes,6,built up,59.5,lines,9.8
+175.7,middle,yes,6,built up,59.5,lines,9.8
+175.8,middle,yes,6,built up,59.5,lines,9.8
+175.9,middle,yes,6,built up,59.5,lines,9.8
+176.0,middle,yes,6,built up,59.5,lines,9.8
+176.1,middle,yes,6,built up,59.5,lines,9.8
+176.2,middle,yes,6,built up,59.5,lines,9.8
+176.3,middle,yes,6,built up,58.5,lines,9.3
+176.4,middle,yes,6,built up,58.5,lines,9.3
+176.5,middle,yes,6,built up,58.5,lines,9.3
+176.6,middle,yes,6,built up,58.5,lines,9.3
+176.7,middle,yes,6,built up,58.5,lines,9.3
+176.8,middle,yes,6,built up,58.5,lines,9.3
+176.9,middle,yes,6,built up,58.5,lines,9.3
+177.0,middle,yes,6,built up,58.5,lines,9.3
+177.1,middle,yes,6,built up,58.5,lines,9.3
+177.2,middle,yes,6,built up,58.5,lines,9.3
+177.3,middle,yes,6,built up,60.0,photo,10.1
+177.4,middle,yes,6,built up,60.0,photo,10.1
+177.5,middle,yes,6,built up,60.0,photo,10.1
+177.6,middle,yes,6,built up,60.0,photo,10.1
+177.7,middle,yes,6,built up,60.0,photo,10.1
+177.8,middle,yes,6,open country,59.5,lines,9.8
+177.9,middle,yes,6,open country,59.5,lines,9.8
+178.0,middle,yes,6,open country,59.5,lines,9.8
+178.1,middle,yes,6,open country,59.5,lines,9.8
+178.2,middle,yes,6,open country,59.5,lines,9.8
+178.3,middle,yes,6,open country,116.0,lines,38.1
+178.4,split roads,yes,6,open country,116.0,lines,
+178.5,split roads,yes,6,open country,116.0,lines,
+178.6,split roads,yes,6,open country,116.0,lines,
+178.7,split roads,yes,6,open country,116.0,lines,
+178.8,split roads,yes,6,open country,257.0,lines,
+178.9,split roads,yes,6,open country,257.0,lines,
+179.0,split roads,yes,6,open country,257.0,lines,
+179.1,split roads,yes,6,open country,257.0,lines,
+179.2,split roads,yes,6,open country,257.0,lines,
+179.3,split roads,yes,6,open country,395.0,lines,
+179.4,split roads,yes,6,open country,395.0,lines,
+179.5,split roads,yes,6,open country,395.0,lines,
+179.6,split roads,yes,6,open country,395.0,lines,
+179.7,split roads,yes,6,open country,395.0,lines,
+179.8,split roads,yes,6,open country,288.0,lines,
+179.9,split roads,yes,6,open country,288.0,lines,
+180.0,split roads,yes,6,open country,288.0,lines,
+180.1,split roads,yes,6,open country,288.0,lines,
+180.2,split roads,yes,6,open country,288.0,lines,
+180.3,split roads,yes,6,open country,155.0,lines,
+180.4,split roads,yes,6,open country,155.0,lines,
+180.5,split roads,yes,6,open country,155.0,lines,
+180.6,split roads,yes,6,open country,155.0,lines,
+180.7,split roads,yes,6,open country,155.0,lines,
+180.8,split roads,yes,6,open country,59.5,photo,
+180.9,middle,yes,6,open country,59.5,photo,9.8
+181.0,middle,yes,6,open country,59.5,photo,9.8
+181.1,middle,yes,6,open country,59.5,photo,9.8
+181.2,middle,yes,6,open country,59.5,photo,9.8
+181.3,middle,yes,6,open country,59.5,photo,9.8
+181.4,middle,yes,6,open country,59.5,photo,9.8
+181.5,middle,yes,6,open country,59.5,photo,9.8
+181.6,middle,yes,6,open country,59.5,photo,9.8
+181.7,middle,yes,6,open country,59.5,photo,9.8
+181.8,middle,yes,6,open country,60.0,photo,10.1
+181.9,middle,yes,6,open country,60.0,photo,10.1
+182.0,middle,yes,6,open country,60.0,photo,10.1
+182.1,middle,yes,6,open country,60.0,photo,10.1
+182.2,middle,yes,6,open country,60.0,photo,10.1
+182.3,middle,yes,6,open country,59.5,photo,9.8
+182.4,middle,yes,6,open country,59.5,photo,9.8
+182.5,middle,yes,6,open country,59.5,photo,9.8
+182.6,middle,yes,6,open country,59.5,photo,9.8
+182.7,middle,yes,6,open country,59.5,photo,9.8
+182.8,middle,yes,6,open country,59.5,photo,9.8
+182.9,middle,yes,6,open country,59.5,photo,9.8
+183.0,middle,yes,6,open country,59.5,photo,9.8
+183.1,middle,yes,6,open country,59.5,photo,9.8
+183.2,middle,yes,6,open country,59.5,photo,9.8
+183.3,middle,yes,6,open country,60.0,photo,10.1
+183.4,middle,yes,6,open country,60.0,photo,10.1
+183.5,middle,yes,6,open country,60.0,photo,10.1
+183.6,middle,yes,6,open country,60.0,photo,10.1
+183.7,middle,yes,6,open country,60.0,photo,10.1
+183.8,middle,yes,6,open country,59.5,photo,9.8
+183.9,middle,yes,6,open country,59.5,photo,9.8
+184.0,middle,yes,6,open country,59.5,photo,9.8
+184.1,middle,yes,6,open country,59.5,photo,9.8
+184.2,middle,yes,6,open country,59.5,photo,9.8
+184.3,middle,yes,6,open country,59.5,photo,9.8
+184.4,middle,yes,6,open country,59.5,photo,9.8
+184.5,middle,yes,6,open country,59.5,photo,9.8
+184.6,middle,yes,6,open country,59.5,photo,9.8
+184.7,middle,yes,6,open country,59.5,photo,9.8
+184.8,middle,yes,6,built up,59.5,photo,9.8
+184.9,middle,yes,6,built up,59.5,photo,9.8
+185.0,middle,yes,6,built up,59.5,photo,9.8
+185.1,middle,yes,6,built up,59.5,photo,9.8
+185.2,middle,yes,6,built up,59.5,photo,9.8
+185.3,middle,yes,6,built up,59.5,photo,9.8
+185.4,middle,yes,6,built up,59.5,photo,9.8
+185.5,middle,yes,6,built up,59.5,photo,9.8
+185.6,middle,yes,6,built up,59.5,photo,9.8
+185.7,middle,yes,6,built up,59.5,photo,9.8
+185.8,middle,yes,6,built up,59.5,photo,9.8
+185.9,middle,yes,6,built up,59.5,photo,9.8
+186.0,middle,yes,6,built up,59.5,photo,9.8
+186.1,middle,yes,6,built up,59.5,photo,9.8
+186.2,middle,yes,6,built up,59.5,photo,9.8
+186.3,middle,yes,6,built up,59.5,photo,9.8
+186.4,middle,yes,6,built up,59.5,photo,9.8
+186.5,middle,yes,6,built up,59.5,photo,9.8
+186.6,middle,yes,6,built up,59.5,photo,9.8
+186.7,middle,yes,6,built up,59.5,photo,9.8
+186.8,middle,yes,6,built up,60.0,photo,10.1
+186.9,middle,yes,6,built up,60.0,photo,10.1
+187.0,middle,yes,6,built up,60.0,photo,10.1
+187.1,middle,yes,6,built up,60.0,photo,10.1
+187.2,middle,yes,6,built up,60.0,photo,10.1
+187.3,middle,yes,6,open country,60.5,photo,10.3
+187.4,middle,yes,6,open country,60.5,photo,10.3
+187.5,middle,yes,6,open country,60.5,photo,10.3
+187.6,middle,yes,6,open country,60.5,photo,10.3
+187.7,middle,yes,6,open country,60.5,photo,10.3
+187.8,middle,yes,6,open country,60.0,photo,10.1
+187.9,middle,yes,6,open country,60.0,photo,10.1
+188.0,middle,yes,6,open country,60.0,photo,10.1
+188.1,middle,yes,6,open country,60.0,photo,10.1
+188.2,middle,yes,6,open country,60.0,photo,10.1
+188.3,middle,yes,6,open country,60.0,photo,10.1
+188.4,middle,yes,6,open country,60.0,photo,10.1
+188.5,middle,yes,6,open country,60.0,photo,10.1
+188.6,middle,yes,6,open country,60.0,photo,10.1
+188.7,middle,yes,6,open country,60.0,photo,10.1
+188.8,middle,yes,6,open country,60.0,photo,10.1
+188.9,middle,yes,6,open country,60.0,photo,10.1
+189.0,middle,yes,6,open country,60.0,photo,10.1
+189.1,middle,yes,6,open country,60.0,photo,10.1
+189.2,middle,yes,6,open country,60.0,photo,10.1
+189.3,middle,yes,6,open country,60.5,photo,10.3
+189.4,middle,yes,6,open country,60.5,photo,10.3
+189.5,middle,yes,6,open country,60.5,photo,10.3
+189.6,middle,yes,6,open country,60.5,photo,10.3
+189.7,middle,yes,6,open country,60.5,photo,10.3
+189.8,middle,yes,6,open country,60.0,photo,10.1
+189.9,middle,yes,6,open country,60.0,photo,10.1
+190.0,middle,yes,6,open country,60.0,photo,10.1
+190.1,middle,yes,6,open country,60.0,photo,10.1
+190.2,middle,yes,6,open country,60.0,photo,10.1
+190.3,middle,yes,6,open country,61.0,photo,10.6
+190.4,middle,yes,6,open country,61.0,photo,10.6
+190.5,middle,yes,6,open country,61.0,photo,10.6
+190.6,middle,yes,6,open country,61.0,photo,10.6
+190.7,middle,yes,6,open country,61.0,photo,10.6
+190.8,middle,yes,6,open country,60.5,photo,10.3
+190.9,middle,yes,6,open country,60.5,photo,10.3
+191.0,middle,yes,6,open country,60.5,photo,10.3
+191.1,middle,yes,6,open country,60.5,photo,10.3
+191.2,middle,yes,6,open country,60.5,photo,10.3
+191.3,middle,yes,6,open country,60.5,photo,10.3
+191.4,middle,yes,6,open country,60.5,photo,10.3
+191.5,middle,yes,6,open country,60.5,photo,10.3
+191.6,middle,yes,6,open country,60.5,photo,10.3
+191.7,middle,yes,6,open country,60.5,photo,10.3
+191.8,middle,yes,6,open country,58.5,photo,9.3
+191.9,middle,yes,6,open country,58.5,photo,9.3
+192.0,middle,yes,6,open country,58.5,photo,9.3
+192.1,middle,yes,6,open country,58.5,photo,9.3
+192.2,middle,yes,6,open country,58.5,photo,9.3
+192.3,middle,yes,6,open country,59.0,photo,9.6
+192.4,middle,yes,6,open country,59.0,photo,9.6
+192.5,middle,yes,6,open country,59.0,photo,9.6
+192.6,middle,yes,6,open country,59.0,photo,9.6
+192.7,middle,yes,6,open country,59.0,photo,9.6
+192.8,middle,yes,6,open country,59.5,photo,9.8
+192.9,middle,yes,6,open country,59.5,photo,9.8
+193.0,middle,yes,6,open country,59.5,photo,9.8
+193.1,middle,yes,6,open country,59.5,photo,9.8
+193.2,middle,yes,6,open country,59.5,photo,9.8
+193.3,middle,yes,6,open country,60.0,photo,10.1
+193.4,middle,yes,6,open country,60.0,photo,10.1
+193.5,middle,yes,6,open country,60.0,photo,10.1
+193.6,middle,yes,6,open country,60.0,photo,10.1
+193.7,middle,yes,6,open country,60.0,photo,10.1
+193.8,middle,yes,6,open country,59.5,photo,9.8
+193.9,middle,yes,6,open country,59.5,photo,9.8
+194.0,middle,yes,6,open country,59.5,photo,9.8
+194.1,middle,yes,6,open country,59.5,photo,9.8
+194.2,middle,yes,6,open country,59.5,photo,9.8
+194.3,middle,yes,6,open country,61.0,photo,10.6
+194.4,middle,yes,6,open country,61.0,photo,10.6
+194.5,middle,yes,6,open country,61.0,photo,10.6
+194.6,middle,yes,6,open country,61.0,photo,10.6
+194.7,middle,yes,6,open country,61.0,photo,10.6
+194.8,middle,yes,6,open country,61.0,photo,10.6
+194.9,middle,yes,6,open country,61.0,photo,10.6
+195.0,middle,yes,6,open country,61.0,photo,10.6
+195.1,middle,yes,6,open country,61.0,photo,10.6
+195.2,middle,yes,6,open country,61.0,photo,10.6
+195.3,middle,yes,6,open country,60.5,photo,10.3
+195.4,middle,yes,6,open country,60.5,photo,10.3
+195.5,middle,yes,6,open country,60.5,photo,10.3
+195.6,middle,yes,6,open country,60.5,photo,10.3
+195.7,middle,yes,6,open country,60.5,photo,10.3
+195.8,middle,yes,6,open country,60.5,lines,10.3
+195.9,middle,yes,6,open country,60.5,lines,10.3
+196.0,middle,yes,6,open country,60.5,lines,10.3
+196.1,middle,yes,6,open country,60.5,lines,10.3
+196.2,middle,yes,6,open country,60.5,lines,10.3
+196.3,middle,yes,6,open country,59.0,photo,9.6
+196.4,middle,yes,6,open country,59.0,photo,9.6
+196.5,middle,yes,6,open country,59.0,photo,9.6
+196.6,middle,yes,6,open country,59.0,photo,9.6
+196.7,middle,yes,6,open country,59.0,photo,9.6
+196.8,middle,yes,6,open country,59.5,photo,9.8
+196.9,middle,yes,6,open country,59.5,photo,9.8
+197.0,middle,yes,6,open country,59.5,photo,9.8
+197.1,middle,yes,6,open country,59.5,photo,9.8
+197.2,middle,yes,6,open country,59.5,photo,9.8
+197.3,middle,yes,6,open country,62.0,photo,11.1
+197.4,middle,yes,6,open country,62.0,photo,11.1
+197.5,middle,yes,6,open country,62.0,photo,11.1
+197.6,middle,yes,6,open country,62.0,photo,11.1
+197.7,middle,yes,6,open country,62.0,photo,11.1
+197.8,middle,yes,6,open country,58.5,photo,9.3
+197.9,middle,yes,6,open country,58.5,photo,9.3
+198.0,middle,yes,6,open country,58.5,photo,9.3
+198.1,middle,yes,6,open country,58.5,photo,9.3
+198.2,middle,yes,6,open country,58.5,photo,9.3
+198.3,middle,yes,6,open country,59.5,photo,9.8
+198.4,middle,yes,6,open country,59.5,photo,9.8
+198.5,middle,yes,6,open country,59.5,photo,9.8
+198.6,middle,yes,6,open country,59.5,photo,9.8
+198.7,middle,yes,6,open country,59.5,photo,9.8
+198.8,middle,yes,6,open country,59.5,photo,9.8
+198.9,middle,yes,6,open country,59.5,photo,9.8
+199.0,middle,yes,6,open country,59.5,photo,9.8
+199.1,middle,yes,6,open country,59.5,photo,9.8
+199.2,middle,yes,6,open country,59.5,photo,9.8
+199.3,middle,yes,6,open country,60.5,lines,10.3
+199.4,middle,yes,6,open country,60.5,lines,10.3
+199.5,middle,yes,6,open country,60.5,lines,10.3
+199.6,middle,yes,6,open country,60.5,lines,10.3
+199.7,middle,yes,6,open country,60.5,lines,10.3
+199.8,middle,yes,6,open country,62.5,lines,11.3
+199.9,middle,yes,6,open country,62.5,lines,11.3
+200.0,middle,yes,6,open country,62.5,lines,11.3
+200.1,middle,yes,6,open country,62.5,lines,11.3
+200.2,middle,yes,6,open country,62.5,lines,11.3
+200.3,middle,yes,6,open country,59.5,lines,9.8
+200.4,middle,yes,6,open country,59.5,lines,9.8
+200.5,middle,yes,6,open country,59.5,lines,9.8
+200.6,middle,yes,6,open country,59.5,lines,9.8
+200.7,middle,yes,6,open country,59.5,lines,9.8
+200.8,middle,yes,6,open country,62.0,lines,11.1
+200.9,middle,yes,6,open country,62.0,lines,11.1
+201.0,middle,yes,6,open country,62.0,lines,11.1
+201.1,middle,yes,6,open country,62.0,lines,11.1
+201.2,middle,yes,6,open country,62.0,lines,11.1
+201.3,middle,yes,6,open country,71.5,lines,15.8
+201.4,middle,yes,6,open country,71.5,lines,15.8
+201.5,middle,yes,6,open country,71.5,lines,15.8
+201.6,middle,yes,6,open country,71.5,lines,15.8
+201.7,middle,yes,6,open country,71.5,lines,15.8
+201.8,middle,yes,6,open country,62.5,lines,11.3
+201.9,middle,yes,6,open country,62.5,lines,11.3
+202.0,middle,yes,6,open country,62.5,lines,11.3
+202.1,middle,yes,6,open country,62.5,lines,11.3
+202.2,middle,yes,6,open country,62.5,lines,11.3
+202.3,middle,yes,6,open country,57.5,photo,8.8
+202.4,middle,yes,6,open country,57.5,photo,8.8
+202.5,middle,yes,6,open country,57.5,photo,8.8
+202.6,middle,yes,6,open country,57.5,photo,8.8
+202.7,middle,yes,6,open country,57.5,photo,8.8
+202.8,middle,yes,6,open country,60.5,photo,10.3
+202.9,middle,yes,6,open country,60.5,photo,10.3
+203.0,middle,yes,6,open country,60.5,photo,10.3
+203.1,middle,yes,6,open country,60.5,photo,10.3
+203.2,middle,yes,6,open country,60.5,photo,10.3
+203.3,middle,yes,6,open country,59.0,photo,9.6
+203.4,middle,yes,6,open country,59.0,photo,9.6
+203.5,middle,yes,6,open country,59.0,photo,9.6
+203.6,middle,yes,6,open country,59.0,photo,9.6
+203.7,middle,yes,6,open country,59.0,photo,9.6
+203.8,middle,yes,6,open country,60.5,photo,10.3
+203.9,middle,yes,6,open country,60.5,photo,10.3
+204.0,middle,yes,6,open country,60.5,photo,10.3
+204.1,middle,yes,6,open country,60.5,photo,10.3
+204.2,middle,yes,6,open country,60.5,photo,10.3
+204.3,middle,yes,6,open country,60.0,photo,10.1
+204.4,middle,yes,6,open country,60.0,photo,10.1
+204.5,middle,yes,6,open country,60.0,photo,10.1
+204.6,middle,yes,6,open country,60.0,photo,10.1
+204.7,middle,yes,6,open country,60.0,photo,10.1
+204.8,middle,yes,6,open country,60.0,photo,10.1
+204.9,middle,yes,6,open country,60.0,photo,10.1
+205.0,middle,yes,6,open country,60.0,photo,10.1
+205.1,middle,yes,6,open country,60.0,photo,10.1
+205.2,middle,yes,6,open country,60.0,photo,10.1
+205.3,middle,yes,6,open country,61.5,photo,10.8
+205.4,middle,yes,6,open country,61.5,photo,10.8
+205.5,middle,yes,6,open country,61.5,photo,10.8
+205.6,middle,yes,6,open country,61.5,photo,10.8
+205.7,middle,yes,6,open country,61.5,photo,10.8
+205.8,middle,yes,6,open country,60.5,photo,10.3
+205.9,middle,yes,6,open country,60.5,photo,10.3
+206.0,middle,yes,6,open country,60.5,photo,10.3
+206.1,middle,yes,6,open country,60.5,photo,10.3
+206.2,middle,yes,6,open country,60.5,photo,10.3
+206.3,middle,yes,6,open country,58.0,photo,9.1
+206.4,middle,yes,6,open country,58.0,photo,9.1
+206.5,middle,yes,6,open country,58.0,photo,9.1
+206.6,middle,yes,6,open country,58.0,photo,9.1
+206.7,middle,yes,6,open country,58.0,photo,9.1
+206.8,middle,yes,6,open country,62.0,photo,11.1
+206.9,middle,yes,6,open country,62.0,photo,11.1
+207.0,middle,yes,6,open country,62.0,photo,11.1
+207.1,middle,yes,6,open country,62.0,photo,11.1
+207.2,middle,yes,6,open country,62.0,photo,11.1
+207.3,middle,yes,6,open country,62.0,photo,11.1
+207.4,middle,yes,6,open country,62.0,photo,11.1
+207.5,middle,yes,6,open country,62.0,photo,11.1
+207.6,middle,yes,6,open country,62.0,photo,11.1
+207.7,middle,yes,6,open country,62.0,photo,11.1
+207.8,middle,yes,6,open country,62.0,photo,11.1
+207.9,middle,yes,6,open country,62.0,photo,11.1
+208.0,middle,yes,6,open country,62.0,photo,11.1
+208.1,middle,yes,6,open country,62.0,photo,11.1
+208.2,middle,yes,6,open country,62.0,photo,11.1
+208.3,middle,yes,6,open country,57.5,lines,8.8
+208.4,middle,yes,6,open country,57.5,lines,8.8
+208.5,middle,yes,6,open country,57.5,lines,8.8
+208.6,middle,yes,6,open country,57.5,lines,8.8
+208.7,middle,yes,6,open country,57.5,lines,8.8
+208.8,middle,yes,6,open country,61.5,photo,10.8
+208.9,middle,yes,6,open country,61.5,photo,10.8
+209.0,middle,yes,6,open country,61.5,photo,10.8
+209.1,middle,yes,6,open country,61.5,photo,10.8
+209.2,middle,yes,6,open country,61.5,photo,10.8
+209.3,middle,yes,6,open country,57.0,lines,8.6
+209.4,middle,yes,6,open country,57.0,lines,8.6
+209.5,middle,yes,6,open country,57.0,lines,8.6
+209.6,middle,yes,6,open country,57.0,lines,8.6
+209.7,middle,yes,6,open country,57.0,lines,8.6
+209.8,middle,yes,6,open country,60.0,lines,10.1
+209.9,middle,yes,6,open country,60.0,lines,10.1
+210.0,middle,yes,6,open country,60.0,lines,10.1
+210.1,middle,yes,6,open country,60.0,lines,10.1
+210.2,middle,yes,6,open country,60.0,lines,10.1
+210.3,middle,yes,6,open country,57.0,lines,8.6
+210.4,middle,yes,6,open country,57.0,lines,8.6
+210.5,middle,yes,6,open country,57.0,lines,8.6
+210.6,middle,yes,6,open country,57.0,lines,8.6
+210.7,middle,yes,6,open country,57.0,lines,8.6
+210.8,middle,yes,6,open country,55.0,lines,7.6
+210.9,middle,yes,6,open country,55.0,lines,7.6
+211.0,middle,yes,6,open country,55.0,lines,7.6
+211.1,middle,yes,6,open country,55.0,lines,7.6
+211.2,middle,yes,6,open country,55.0,lines,7.6
+211.3,middle,yes,6,open country,58.5,photo,9.3
+211.4,middle,yes,6,open country,58.5,photo,9.3
+211.5,middle,yes,6,open country,58.5,photo,9.3
+211.6,middle,yes,6,open country,58.5,photo,9.3
+211.7,middle,yes,6,open country,58.5,photo,9.3
+211.8,middle,yes,6,open country,61.0,photo,10.6
+211.9,middle,yes,6,open country,61.0,photo,10.6
+212.0,middle,yes,6,open country,61.0,photo,10.6
+212.1,middle,yes,6,open country,61.0,photo,10.6
+212.2,middle,yes,6,open country,61.0,photo,10.6
+212.3,middle,yes,6,open country,60.5,photo,10.3
+212.4,middle,yes,6,open country,60.5,photo,10.3
+212.5,middle,yes,6,open country,60.5,photo,10.3
+212.6,middle,yes,6,open country,60.5,photo,10.3
+212.7,middle,yes,6,open country,60.5,photo,10.3
+212.8,middle,yes,6,open country,60.5,photo,10.3
+212.9,middle,yes,6,open country,60.5,photo,10.3
+213.0,middle,yes,6,open country,60.5,photo,10.3
+213.1,middle,yes,6,open country,60.5,photo,10.3
+213.2,middle,yes,6,open country,60.5,photo,10.3
+213.3,middle,yes,6,open country,60.5,photo,10.3
+213.4,middle,yes,6,open country,60.5,photo,10.3
+213.5,middle,yes,6,open country,60.5,photo,10.3
+213.6,middle,yes,6,open country,60.5,photo,10.3
+213.7,middle,yes,6,open country,60.5,photo,10.3
+213.8,middle,yes,6,open country,60.0,photo,10.1
+213.9,middle,yes,6,open country,60.0,photo,10.1
+214.0,middle,yes,6,open country,60.0,photo,10.1
+214.1,middle,yes,6,open country,60.0,photo,10.1
+214.2,middle,yes,6,open country,60.0,photo,10.1
+214.3,middle,yes,6,built up,60.0,photo,10.1
+214.4,middle,yes,6,built up,60.0,photo,10.1
+214.5,middle,yes,6,built up,60.0,photo,10.1
+214.6,middle,yes,6,built up,60.0,photo,10.1
+214.7,middle,yes,6,built up,60.0,photo,10.1
+214.8,middle,yes,6,built up,60.0,photo,10.1
+214.9,middle,yes,6,built up,60.0,photo,10.1
+215.0,middle,yes,6,built up,60.0,photo,10.1
+215.1,middle,yes,6,built up,60.0,photo,10.1
+215.2,middle,yes,6,built up,60.0,photo,10.1
+215.3,middle,yes,6,built up,59.5,photo,9.8
+215.4,middle,yes,6,built up,59.5,photo,9.8
+215.5,middle,yes,6,built up,59.5,photo,9.8
+215.6,middle,yes,6,built up,59.5,photo,9.8
+215.7,middle,yes,6,built up,59.5,photo,9.8
+215.8,middle,yes,6,built up,60.0,photo,10.1
+215.9,middle,yes,6,built up,60.0,photo,10.1
+216.0,middle,yes,6,built up,60.0,photo,10.1
+216.1,middle,yes,6,built up,60.0,photo,10.1
+216.2,middle,yes,6,built up,60.0,photo,10.1
+216.3,middle,yes,6,built up,57.0,lines,8.6
+216.4,middle,yes,6,built up,57.0,lines,8.6
+216.5,middle,yes,6,built up,57.0,lines,8.6
+216.6,middle,yes,6,built up,57.0,lines,8.6
+216.7,middle,yes,6,built up,57.0,lines,8.6
+216.8,middle,yes,6,built up,60.0,photo,10.1
+216.9,middle,yes,6,built up,60.0,photo,10.1
+217.0,middle,yes,6,built up,60.0,photo,10.1
+217.1,middle,yes,6,built up,60.0,photo,10.1
+217.2,middle,yes,6,built up,60.0,photo,10.1
+217.3,middle,yes,6,built up,59.5,photo,9.8
+217.4,middle,yes,6,built up,59.5,photo,9.8
+217.5,middle,yes,6,built up,59.5,photo,9.8
+217.6,middle,yes,6,built up,59.5,photo,9.8
+217.7,middle,yes,6,built up,59.5,photo,9.8
+217.8,middle,yes,6,built up,59.0,lines,9.6
+217.9,middle,yes,6,built up,59.0,lines,9.6
+218.0,middle,yes,6,built up,59.0,lines,9.6
+218.1,middle,yes,6,built up,59.0,lines,9.6
+218.2,middle,yes,6,built up,59.0,lines,9.6
+218.3,middle,yes,6,built up,59.5,photo,9.8
+218.4,middle,yes,6,built up,59.5,photo,9.8
+218.5,middle,yes,6,built up,59.5,photo,9.8
+218.6,middle,yes,6,built up,59.5,photo,9.8
+218.7,middle,yes,6,built up,59.5,photo,9.8
+218.8,middle,yes,6,built up,59.0,photo,9.6
+218.9,middle,yes,6,built up,59.0,photo,9.6
+219.0,middle,yes,6,built up,59.0,photo,9.6
+219.1,middle,yes,6,built up,59.0,photo,9.6
+219.2,middle,yes,6,built up,59.0,photo,9.6
+219.3,middle,yes,8,built up,59.5,photo,9.8
+219.4,middle,yes,8,built up,59.5,photo,9.8
+219.5,middle,yes,8,built up,59.5,photo,9.8
+219.6,middle,yes,8,built up,59.5,photo,9.8
+219.7,middle,yes,8,built up,59.5,photo,9.8
+219.8,middle,yes,8,built up,75.0,lines,17.6
+219.9,middle,yes,8,built up,75.0,lines,17.6
+220.0,middle,yes,8,built up,75.0,lines,17.6
+220.1,middle,yes,8,built up,75.0,lines,17.6
+220.2,middle,yes,8,built up,75.0,lines,17.6
+220.3,middle,yes,6,built up,60.0,photo,10.1
+220.4,middle,yes,6,built up,60.0,photo,10.1
+220.5,middle,yes,6,built up,60.0,photo,10.1
+220.6,middle,yes,6,built up,60.0,photo,10.1
+220.7,middle,yes,6,built up,60.0,photo,10.1
+220.8,middle,yes,6,open country,59.0,photo,9.6
+220.9,middle,yes,6,open country,59.0,photo,9.6
+221.0,middle,yes,6,open country,59.0,photo,9.6
+221.1,middle,yes,6,open country,59.0,photo,9.6
+221.2,middle,yes,6,open country,59.0,photo,9.6
+221.3,middle,yes,6,open country,59.5,photo,9.8
+221.4,middle,yes,6,open country,59.5,photo,9.8
+221.5,middle,yes,6,open country,59.5,photo,9.8
+221.6,middle,yes,6,open country,59.5,photo,9.8
+221.7,middle,yes,6,open country,59.5,photo,9.8
+221.8,middle,yes,6,open country,59.5,photo,9.8
+221.9,middle,yes,6,open country,59.5,photo,9.8
+222.0,middle,yes,6,open country,59.5,photo,9.8
+222.1,middle,yes,6,open country,59.5,photo,9.8
+222.2,middle,yes,6,open country,59.5,photo,9.8
+222.3,middle,yes,6,built up,59.5,photo,9.8
+222.4,middle,yes,6,built up,59.5,photo,9.8
+222.5,middle,yes,6,built up,59.5,photo,9.8
+222.6,middle,yes,6,built up,59.5,photo,9.8
+222.7,middle,yes,6,built up,59.5,photo,9.8
+222.8,middle,yes,6,built up,59.5,photo,9.8
+222.9,middle,yes,6,built up,59.5,photo,9.8
+223.0,middle,yes,6,built up,59.5,photo,9.8
+223.1,middle,yes,6,built up,59.5,photo,9.8
+223.2,middle,yes,6,built up,59.5,photo,9.8
+223.3,middle,yes,6,built up,59.5,photo,9.8
+223.4,middle,yes,6,built up,59.5,photo,9.8
+223.5,middle,yes,6,built up,59.5,photo,9.8
+223.6,middle,yes,6,built up,59.5,photo,9.8
+223.7,middle,yes,6,built up,59.5,photo,9.8
+223.8,middle,yes,6,built up,59.0,photo,9.6
+223.9,middle,yes,6,built up,59.0,photo,9.6
+224.0,middle,yes,6,built up,59.0,photo,9.6
+224.1,middle,yes,6,built up,59.0,photo,9.6
+224.2,middle,yes,6,built up,59.0,photo,9.6
+224.3,middle,yes,6,built up,57.5,photo,8.8
+224.4,middle,yes,6,built up,57.5,photo,8.8
+224.5,middle,yes,6,built up,57.5,photo,8.8
+224.6,middle,yes,6,built up,57.5,photo,8.8
+224.7,middle,yes,6,built up,57.5,photo,8.8
+224.8,middle,yes,6,built up,59.0,photo,9.6
+224.9,middle,yes,6,built up,59.0,photo,9.6
+225.0,middle,yes,6,built up,59.0,photo,9.6
+225.1,middle,yes,6,built up,59.0,photo,9.6
+225.2,middle,yes,6,built up,59.0,photo,9.6
+225.3,middle,yes,6,built up,58.0,photo,9.1
+225.4,middle,yes,6,built up,58.0,photo,9.1
+225.5,middle,yes,6,built up,58.0,photo,9.1
+225.6,middle,yes,6,built up,58.0,photo,9.1
+225.7,middle,yes,6,built up,58.0,photo,9.1
+225.8,middle,yes,6,built up,56.5,photo,8.3
+225.9,middle,yes,6,built up,56.5,photo,8.3
+226.0,tight middle,yes,6,built up,56.5,photo,8.3
+226.1,tight middle,yes,6,built up,56.5,photo,8.3
+226.2,tight middle,yes,6,built up,56.5,photo,8.3
+226.3,tight middle,yes,6,built up,54.5,lines,7.3
+226.4,tight middle,yes,6,built up,54.5,lines,7.3
+226.5,tight middle,yes,6,built up,54.5,lines,7.3
+226.6,tight middle,yes,6,built up,54.5,lines,7.3
+226.7,tight middle,yes,6,built up,54.5,lines,7.3
+226.8,tight middle,yes,6,built up,56.0,photo,8.1
+226.9,tight middle,yes,6,built up,56.0,photo,8.1
+227.0,tight middle,yes,6,built up,56.0,photo,8.1
+227.1,tight middle,yes,6,built up,56.0,photo,8.1
+227.2,tight middle,yes,6,built up,56.0,photo,8.1
+227.3,tight middle,yes,6,built up,55.5,photo,7.8
+227.4,tight middle,yes,6,built up,55.5,photo,7.8
+227.5,tight middle,yes,6,built up,55.5,photo,7.8
+227.6,tight middle,yes,6,built up,55.5,photo,7.8
+227.7,tight middle,yes,6,built up,55.5,photo,7.8
+227.8,tight middle,yes,6,built up,56.5,photo,8.3
+227.9,tight middle,yes,6,built up,56.5,photo,8.3
+228.0,tight middle,yes,6,built up,56.5,photo,8.3
+228.1,tight middle,yes,6,built up,56.5,photo,8.3
+228.2,tight middle,yes,6,built up,56.5,photo,8.3
+228.3,tight middle,yes,6,built up,55.5,lines,7.8
+228.4,tight middle,yes,6,built up,55.5,lines,7.8
+228.5,tight middle,yes,6,built up,55.5,lines,7.8
+228.6,tight middle,yes,6,built up,55.5,lines,7.8
+228.7,tight middle,yes,6,built up,55.5,lines,7.8
+228.8,tight middle,yes,6,built up,53.5,photo,6.8
+228.9,tight middle,yes,6,built up,53.5,photo,6.8
+229.0,tight middle,yes,6,built up,53.5,photo,6.8
+229.1,tight middle,yes,6,built up,53.5,photo,6.8
+229.2,tight middle,yes,6,built up,53.5,photo,6.8
+229.3,tight middle,yes,6,built up,54.5,photo,7.3
+229.4,tight middle,yes,6,built up,54.5,photo,7.3
+229.5,tight middle,yes,6,built up,54.5,photo,7.3
+229.6,tight middle,yes,6,built up,54.5,photo,7.3
+229.7,tight middle,yes,6,built up,54.5,photo,7.3
+229.8,tight middle,yes,6,built up,53.5,photo,6.8
+229.9,tight middle,yes,6,built up,53.5,photo,6.8
+230.0,tight middle,yes,6,built up,53.5,photo,6.8
+230.1,tight middle,yes,6,built up,53.5,photo,6.8
+230.2,tight middle,yes,6,built up,53.5,photo,6.8
+230.3,tight middle,yes,6,built up,54.5,photo,7.3
+230.4,tight middle,yes,6,built up,54.5,photo,7.3
+230.5,tight middle,yes,6,built up,54.5,photo,7.3
+230.6,tight middle,yes,6,built up,54.5,photo,7.3
+230.7,tight middle,yes,6,built up,54.5,photo,7.3
+230.8,tight middle,yes,6,built up,55.5,photo,7.8
+230.9,tight middle,yes,6,built up,55.5,photo,7.8
+231.0,tight middle,yes,6,built up,55.5,photo,7.8
+231.1,tight middle,yes,6,built up,55.5,photo,7.8
+231.2,tight middle,yes,6,built up,55.5,photo,7.8
+231.3,tight middle,yes,8,built up,55.0,photo,7.6
+231.4,tight middle,no,8,built up,55.0,photo,7.6
+231.5,tight middle,no,8,built up,55.0,photo,7.6
+231.6,tight middle,no,8,built up,55.0,photo,7.6
+231.7,tight middle,no,8,built up,55.0,photo,7.6
+231.8,tight middle,no,8,built up,48.5,photo,4.3
+231.9,tight middle,no,8,built up,48.5,photo,4.3
+232.0,tight middle,no,8,built up,48.5,photo,4.3
+232.1,tight middle,no,8,built up,48.5,photo,4.3
+232.2,tight middle,no,8,built up,48.5,photo,4.3
+232.3,tight middle,no,8,built up,48.5,photo,4.3
+232.4,tight middle,no,8,built up,48.5,photo,4.3
+232.5,tight middle,no,8,built up,48.5,photo,4.3
+232.6,tight middle,no,8,built up,48.5,photo,4.3
+232.7,tight middle,no,8,built up,48.5,photo,4.3
+232.8,tight middle,no,8,built up,54.0,photo,7.1
+232.9,tight middle,no,8,built up,54.0,photo,7.1
+233.0,tight middle,no,8,built up,54.0,photo,7.1
+233.1,tight middle,no,8,built up,54.0,photo,7.1
+233.2,tight middle,no,8,built up,54.0,photo,7.1
+233.3,tight middle,no,8,built up,55.5,photo,7.8
+233.4,tight middle,no,8,built up,55.5,photo,7.8
+233.5,tight middle,no,8,built up,55.5,photo,7.8
+233.6,tight middle,no,8,built up,55.5,photo,7.8
+233.7,tight middle,no,8,built up,55.5,photo,7.8
+233.8,tight middle,no,8,built up,56.0,photo,8.1
+233.9,tight middle,no,8,built up,56.0,photo,8.1
+234.0,tight middle,no,8,built up,56.0,photo,8.1
+234.1,tight middle,no,8,built up,56.0,photo,8.1
+234.2,tight middle,no,8,built up,56.0,photo,8.1
+234.3,raised,no,8,built up,62.5,lines,
+234.4,raised,no,8,built up,62.5,lines,
+234.5,raised,no,8,built up,62.5,lines,
+234.6,raised,no,8,built up,62.5,lines,
+234.7,raised,no,8,built up,62.5,lines,
+234.8,raised,no,8,built up,16.5,photo,
+234.9,raised,no,8,built up,16.5,photo,
+235.0,raised,no,8,built up,16.5,photo,
+235.1,raised,no,8,built up,16.5,photo,
+235.2,raised,no,8,built up,16.5,photo,
+235.3,raised,no,8,built up,15.5,photo,
+235.4,raised,no,8,built up,15.5,photo,
+235.5,raised,no,8,built up,15.5,photo,
+235.6,raised,no,8,built up,15.5,photo,
+235.7,raised,no,8,built up,15.5,photo,
+235.8,raised,no,8,built up,15.5,photo,
+235.9,raised,no,8,built up,15.5,photo,
+236.0,raised,no,8,built up,15.5,photo,
+236.1,raised,no,8,built up,15.5,photo,
+236.2,raised,no,8,built up,15.5,photo,
+236.3,raised,no,8,built up,15.5,photo,
+236.4,raised,no,8,built up,15.5,photo,
+236.5,raised,no,8,built up,15.5,photo,
+236.6,raised,no,8,built up,15.5,photo,
+236.7,raised,no,8,built up,15.5,photo,
+236.8,raised,no,8,built up,15.5,photo,
+236.9,raised,no,8,built up,15.5,photo,
+237.0,raised,no,8,built up,15.5,photo,
+237.1,raised,no,8,built up,15.5,photo,
+237.2,raised,no,8,built up,15.5,photo,
+237.3,raised,no,8,built up,15.0,photo,
+237.4,raised,no,8,built up,15.0,photo,
+237.5,raised,no,8,built up,15.0,photo,
+237.6,raised,no,8,built up,15.0,photo,
+237.7,raised,no,8,built up,15.0,photo,
+237.8,raised,no,8,built up,16.0,photo,
+237.9,raised,no,8,built up,16.0,photo,
+238.0,raised,no,8,built up,16.0,photo,
+238.1,raised,no,8,built up,16.0,photo,
+238.2,raised,no,8,built up,16.0,photo,
+238.3,raised,no,6,built up,15.5,photo,
+238.4,raised,no,6,built up,15.5,photo,
+238.5,raised,no,6,built up,15.5,photo,
+238.6,raised,no,6,built up,15.5,photo,
+238.7,raised,no,6,built up,15.5,photo,
+238.8,raised,no,4,built up,79.5,lines,
+238.9,raised,no,4,built up,79.5,lines,
+239.0,raised,no,4,built up,79.5,lines,
+239.1,raised,no,4,built up,79.5,lines,
+239.2,raised,no,4,built up,79.5,lines,
+239.3,raised,no,8,built up,24.0,photo,
+239.4,raised,no,8,built up,24.0,photo,
+239.5,raised,no,8,built up,24.0,photo,
+239.6,raised,no,8,built up,24.0,photo,
+239.7,raised,no,8,built up,24.0,photo,
+239.8,raised,no,8,built up,36.5,lines,
+239.9,raised,no,8,built up,36.5,lines,
+240.0,raised,no,8,built up,36.5,lines,
+240.1,raised,no,8,built up,36.5,lines,
+240.2,raised,no,8,built up,36.5,lines,
+240.3,raised,no,8,built up,23.5,photo,
+240.4,raised,no,8,built up,23.5,photo,
+240.5,raised,no,8,built up,23.5,photo,
+240.6,raised,no,8,built up,23.5,photo,
+240.7,raised,no,8,built up,23.5,photo,
+240.8,raised,no,8,built up,23.5,photo,
+240.9,raised,no,8,built up,23.5,photo,
+241.0,raised,no,8,built up,23.5,photo,
+241.1,raised,no,8,built up,23.5,photo,
+241.2,raised,no,8,built up,23.5,photo,
+241.3,raised,no,8,built up,35.5,lines,
+241.4,raised,no,8,built up,35.5,lines,
+241.5,raised,no,8,built up,35.5,lines,
+241.6,raised,no,8,built up,35.5,lines,
+241.7,raised,no,8,built up,35.5,lines,
+241.8,raised,no,8,built up,23.5,photo,
+241.9,raised,no,8,built up,23.5,photo,
+242.0,raised,no,8,built up,23.5,photo,
+242.1,raised,no,8,built up,23.5,photo,
+242.2,raised,no,8,built up,23.5,photo,
+242.3,raised,no,8,built up,23.5,photo,
+242.4,raised,no,8,built up,23.5,photo,
+242.5,raised,no,8,built up,23.5,photo,
+242.6,raised,no,8,built up,23.5,photo,
+242.7,raised,no,8,built up,23.5,photo,
+242.8,raised,no,8,built up,36.5,lines,
+242.9,raised,no,8,built up,36.5,lines,
+243.0,raised,no,8,built up,36.5,lines,
+243.1,raised,no,8,built up,36.5,lines,
+243.2,raised,no,8,built up,36.5,lines,
+243.3,raised,no,8,built up,37.5,lines,
+243.4,raised,no,8,built up,37.5,lines,
+243.5,raised,no,8,built up,37.5,lines,
+243.6,raised,no,8,built up,37.5,lines,
+243.7,raised,no,8,built up,37.5,lines,
+243.8,raised,no,8,built up,281.5,lines,
+243.9,raised,no,8,built up,281.5,lines,
+244.0,raised,no,8,built up,281.5,lines,
+244.1,raised,no,8,built up,281.5,lines,
+244.2,raised,no,8,built up,281.5,lines,
+244.3,raised,no,7,built up,395.5,lines,
+244.4,raised,no,7,built up,395.5,lines,
+244.5,raised,no,7,built up,395.5,lines,
+244.6,raised,no,7,built up,395.5,lines,
+244.7,raised,no,7,built up,395.5,lines,
+244.8,raised,no,8,built up,29.5,photo,
+244.9,raised,no,8,built up,29.5,photo,
+245.0,raised,no,8,built up,29.5,photo,
+245.1,raised,no,8,built up,29.5,photo,
+245.2,raised,no,8,built up,29.5,photo,
+245.3,raised,no,6,built up,14.5,lines,
+245.4,raised,no,6,built up,14.5,lines,
+245.5,raised,no,6,built up,14.5,lines,
+245.6,raised,no,6,built up,14.5,lines,
+245.7,raised,no,6,built up,14.5,lines,
+245.8,raised,no,6,built up,14.5,photo,
+245.9,raised,no,6,built up,14.5,photo,
+246.0,raised,no,6,built up,14.5,photo,
+246.1,raised,no,6,built up,14.5,photo,
+246.2,raised,no,6,built up,14.5,photo,
+246.3,raised,no,6,built up,75.5,lines,
+246.4,raised,no,6,built up,75.5,lines,
+246.5,raised,no,6,built up,75.5,lines,
+246.6,raised,no,6,built up,75.5,lines,
+246.7,raised,no,6,built up,75.5,lines,
+246.8,raised,no,8,built up,42.5,lines,
+246.9,raised,no,8,built up,42.5,lines,
+247.0,raised,no,8,built up,42.5,lines,
+247.1,raised,no,8,built up,42.5,lines,
+247.2,raised,no,8,built up,42.5,lines,
+247.3,raised,no,6,built up,16.0,photo,
+247.4,raised,no,6,built up,16.0,photo,
+247.5,raised,no,6,built up,16.0,photo,
+247.6,raised,no,6,built up,16.0,photo,
+247.7,raised,no,6,built up,16.0,photo,
+247.8,raised,no,6,built up,16.0,photo,
+247.9,raised,no,6,built up,16.0,photo,
+248.0,raised,no,6,built up,16.0,photo,

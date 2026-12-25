@@ -1,0 +1,14 @@
+corner: light car, full tailwind, contactor 0.1 s: 0.90 mph  PASS
+corner: light car, full tailwind, contactor 0.2 s: 0.95 mph  PASS
+corner: light car, full tailwind, contactor 0.3 s: 1.01 mph  FAIL
+full car: 45 to 0 in 59 s and 1,934 ft, 0 to 45 in 36 s and 1,484 ft; stopping costs 43 s before any work. Whole run-in from 2,000 ft to touch: 92 s
+one stop on the way, drop the back block and pick up another: 2.6 min = 1.4% of a 138 mile trip; drop only: 1.1 min
+building 10 cars parked 40 ft apart, one after another: 5.1 min of moves (1.3 mph average, guess), done while the last box loads
+slope +0%, strings of 10: one every 33 s = 1,085 cars an hour each way
+slope +0%, strings of 5: one every 30 s = 603 cars an hour each way
+slope -3%, strings of 10: one every 77 s = 465 cars an hour each way
+slope -3%, strings of 5: one every 74 s = 243 cars an hour each way
+needed: 6,000 boxes a day x 1.25 for empties x 54% on I-71, half each way, twice the average at the peak (guess) = 169 cars an hour
+dead car, next car pushes, brake frees by remote: 22 min  PASS (30)
+dead car, worker must drive out and free it by hand: 52 min  FAIL (30)
+push a dead full car up 3%: 6,324 lb, wet rail gives the pusher 9,882 lb, motors 12,022

@@ -1,0 +1,181 @@
+{
+ "about": {
+  "value": "53 ft sister car, December 25, 2026. New rows for the shared sheet; no row already there changes",
+  "low": null,
+  "high": null,
+  "unit": "",
+  "why": "",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_length_ft": {
+  "value": 56.67,
+  "low": null,
+  "high": null,
+  "unit": "ft over the locks",
+  "why": "two 78 in noses on the 43.67 ft car, so boxes keep 44 in between them",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_wheelbase_ft": {
+  "value": 28,
+  "low": null,
+  "high": null,
+  "unit": "ft",
+  "why": "left alone: 36 ft would make the wheels rub 29% more in every curve and still not lock on a 300 ft one",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_car_lb": {
+  "value": 33072,
+  "low": 31418,
+  "high": 37040,
+  "unit": "lb empty",
+  "why": "1,627 lb of noses, plates, ties, sensor arms and cables on the 31,445 lb car. Range is a guess, as for that car",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_car_cg_in": {
+  "value": 24.5,
+  "low": 23,
+  "high": 26,
+  "unit": "in above rail, car alone",
+  "why": "range is a guess",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "box53_empty_lb": {
+  "value": 10300.0,
+  "low": 10200.0,
+  "high": 11070.0,
+  "unit": "lb",
+  "why": "steel 53 ft domestic box",
+  "source": "https://www.up.com/shipping/intermodal/emp/empcont ; high https://www.seabox.com/products/detail/SB5531.9-53ft-dry-freight"
+ },
+ "box53_full_lb": {
+  "value": 67200.0,
+  "low": null,
+  "high": null,
+  "unit": "lb",
+  "why": "same top weight as our 40 ft box",
+  "source": "https://www.up.com/shipping/intermodal/emp/empcont"
+ },
+ "box53_width_in": {
+  "value": 102.0,
+  "low": null,
+  "high": null,
+  "unit": "in",
+  "why": "3 in more a side",
+  "source": "https://www.seabox.com/products/detail/SB5531.9-53ft-dry-freight"
+ },
+ "box53_height_in": {
+  "value": 114.5,
+  "low": null,
+  "high": null,
+  "unit": "in",
+  "why": "1/2 in more",
+  "source": "https://www.seabox.com/products/detail/SB5531.9-53ft-dry-freight"
+ },
+ "box53_fitting_y_in": {
+  "value": 235.93,
+  "low": null,
+  "high": null,
+  "unit": "in from the middle",
+  "why": "its extra bottom fittings sit 40 ft apart and line up with ours",
+  "source": "https://www.discovercontainers.com/?p=8586"
+ },
+ "long_join_curve_ft": {
+  "value": 660,
+  "low": null,
+  "high": null,
+  "unit": "ft radius, tightest curve to join on",
+  "why": "the lock reaches 6 in sideways; long ends swing 12.1 in apart going into a 300 ft curve",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_locked_curve_ft": {
+  "value": 400,
+  "low": null,
+  "high": null,
+  "unit": "ft radius, tightest curve to pass while locked",
+  "why": "the lock's neck stops at 12 degrees",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_alone_curve_ft": {
+  "value": 300,
+  "low": null,
+  "high": null,
+  "unit": "ft radius, alone, class 2 track or better",
+  "why": "side push 0.98 of the wheel's load, limit 1.0, as for the 40 ft car",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_side_reach_300ft_in": {
+  "value": 61.1,
+  "low": null,
+  "high": null,
+  "unit": "in from the middle of the track, outside corner of the box, 300 ft curve",
+  "why": "40 ft car 52.1. On straight track 51",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_wind_rule_mph": {
+  "value": {
+   "slow_to_30_mph_at": 55,
+   "stop_at": 65
+  },
+  "low": null,
+  "high": null,
+  "unit": "mph gusts, empty box",
+  "why": "a third more side to catch wind. Parked it tips at 79",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_frame_strength_x": {
+  "value": 2.39,
+  "low": null,
+  "high": null,
+  "unit": "times under yield",
+  "why": "twice a full box and 50,000 lb at the lock",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_climb_mph": {
+  "value": 57.3,
+  "low": 32.7,
+  "high": null,
+  "unit": "mph up 3%, full box; low is with one battery dead",
+  "why": "motors have room to spare; the line's limit is 45",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_extra_usd": {
+  "value": 13400.0,
+  "low": 9800.0,
+  "high": 17600.0,
+  "unit": "$ a car, over the 40 ft car",
+  "why": "extra steel at the port engineer's $5 to $12 a pound (guess). Design and testing not priced",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_mile_cost_x": {
+  "value": 1.04,
+  "low": null,
+  "high": null,
+  "unit": "times the 40 ft car's cost a mile, light goods",
+  "why": "the inventor guessed 1.06",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "long_saving_light_pct": {
+  "value": 28,
+  "low": null,
+  "high": null,
+  "unit": "% below a truck, a pallet, running cost only",
+  "why": "26 pallets against 20",
+  "source": "https://rxo.com/resources/shipper/intermodal-containers/ ; work/car-engineer/long53/long53.py"
+ },
+ "port53_stand_usd": {
+  "value": 470000.0,
+  "low": 280000.0,
+  "high": 820000.0,
+  "unit": "$ a stand built for 53 ft boxes",
+  "why": "8% more than for 40 ft: 70 ft from stand to stand, not 57",
+  "source": "work/car-engineer/long53/long53.py with work/port-engineer/cost.py"
+ },
+ "long_cars_needed": {
+  "value": 410.0,
+  "low": 170.0,
+  "high": 660.0,
+  "unit": "cars, if every big project is built",
+  "why": "guess: washers, consumer goods and Amazon at 0.43 cars for each box a day",
+  "source": "work/car-engineer/long53/long53.py"
+ }
+}

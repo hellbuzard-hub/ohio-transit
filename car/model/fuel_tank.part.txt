@@ -1,0 +1,19 @@
+partdown 3
+part "Fuel tank" {
+  // Weight with 80 gallons aboard.
+  mass 760 lb
+  color "#d6dadc"
+  made by laser then bend then weld
+  or made by plasma then bend then weld
+
+  let u = 1 inch
+  sketch tank_plan on xz(-81 inch) { tank = rect(66 * u, 16 * u, center: [0, 30.6 * u], corner: 3.5 * u) }
+  tank = extrude(tank_plan, 26 inch, down: true)
+  tank_ends = chamfer(edges(tank.front + tank.back, tank.sides), 0.8 inch)
+  sketch strap_plan on xz(-86 inch) { straps = rect(67 * u, 17 * u, center: [0, 30.6 * u], corner: 4 * u) - rect(65.4 * u, 15.4 * u, center: [0, 30.6 * u], corner: 3.2 * u) }
+  strap = extrude(strap_plan, 2 inch, down: true)
+  other_strap = repeat(strap, count: 2, by: [0, 14 * u, 0])
+  filler = tube(along: [[30 * u, 94 * u, 36 * u], [35.6 * u, 94 * u, 42 * u]], d: 4 * u)
+  color strap + other_strap "#5a6166"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

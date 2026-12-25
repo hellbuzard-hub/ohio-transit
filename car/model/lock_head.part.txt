@@ -1,0 +1,16 @@
+partdown 3
+part "Corner lock head" {
+  material "4140 steel" (density: 7850 kg/m3)
+  color "#f2b91d"
+  bought
+  designation "Retractable container twist lock, turning head"
+
+  let u = 1 inch
+  // Lined up with the slot it slips in. Turned a quarter, it is meant to hold the box down.
+  sketch low on xy(0.12 inch) { foot = rect(2.1 * u, 4.1 * u, corner: 0.6 * u) }
+  sketch high on xy(2.6 inch) { tip = rect(1.1 * u, 2 * u, corner: 0.4 * u) }
+  head = loft([low, high])
+  sketch shank_plan on xy(-9 inch) { shank = circle(d: 1.4 * u) }
+  shank = extrude(shank_plan, 9.3 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,44 @@
+{
+ "cars need 10% more push at the wheels": {
+  "lowest_level": 0.247,
+  "engine_starts": 0,
+  "slowed_cars": 375,
+  "mean_mw": 58.1,
+  "peak_mw": 98.9
+ },
+ "cars need 20% more": {
+  "lowest_level": 0.099,
+  "engine_starts": 2,
+  "slowed_cars": 1041,
+  "mean_mw": 63.8,
+  "peak_mw": 107.2
+ },
+ "cars need 30% more": {
+  "lowest_level": -0.052,
+  "engine_starts": 259,
+  "slowed_cars": 1573,
+  "mean_mw": 69.0,
+  "peak_mw": 116.1
+ },
+ "wind at the car as strong as at 33 ft up, not 80% of it": {
+  "lowest_level": 0.231,
+  "engine_starts": 0,
+  "slowed_cars": 298,
+  "mean_mw": 54.5,
+  "peak_mw": 93.5
+ },
+ "old batteries, 48 of 60 kWh left": {
+  "lowest_level": 0.261,
+  "engine_starts": 0,
+  "slowed_cars": 225,
+  "mean_mw": 52.6,
+  "peak_mw": 89.7
+ },
+ "cars come onto I-71 at 50%, not 60%": {
+  "lowest_level": 0.252,
+  "engine_starts": 0,
+  "slowed_cars": 292,
+  "mean_mw": 52.6,
+  "peak_mw": 90.0
+ }
+}

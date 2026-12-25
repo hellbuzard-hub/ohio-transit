@@ -1,0 +1,43 @@
+partdown 3
+part "Alternator" {
+  // rough: a stand-in for a bought 150 kW machine.
+  mass 1050 lb
+  color "#d6dadc"
+  bought
+  designation "150 kW, 480 V three-phase alternator, single bearing, 1,800 rpm"
+
+  let u = 1 inch
+  let c = [0, 33 * u]
+  sketch flange_plan on xz(-22 inch) { flange = circle(d: 22 * u, center: c) }
+  flange = extrude(flange_plan, 1 inch, down: true)
+  sketch drum_plan on xz(-23 inch) {
+    body = circle(d: 19.4 * u)
+    fins = spin(rect(1.3 * u, 0.4 * u, center: [10 * u, 0]), count: 40)
+    outline = move(body + fins, by: c)
+  }
+  drum = extrude(drum_plan, 20 inch, down: true)
+  sketch ring_plan on xz(-29 inch) { ring = circle(d: 21.6 * u, center: c) }
+  ring = extrude(ring_plan, 1 inch, down: true)
+  sketch end_plan on xz(-43 inch) { end = circle(d: 21.6 * u, center: c) }
+  end_bell = extrude(end_plan, 5.4 inch, down: true)
+  end_rim = chamfer(edges(end_bell.back, end_bell.sides), 1.2 inch)
+  // Cooling air is drawn in here.
+  sketch slot_plan on xz(-47.7 inch) { slots = move(spin(slot(from: [4 * u, 0], to: [7.6 * u, 0], width: 1.1 * u), count: 14), by: c) }
+  slots = cut(slot_plan, depth: 0.8 inch)
+  sketch cap_plan on xz(-48.4 inch) { cap = circle(d: 5.6 * u, center: c) }
+  cap = extrude(cap_plan, 1.2 inch, down: true)
+  // The three heavy cables leave from this box.
+  sketch box_plan on xy(41 inch) { box = rect(14 * u, 13 * u, center: [0, 35.5 * u], corner: 0.8 * u) }
+  terminal_box = extrude(box_plan, 9.6 inch)
+  sketch lid_plan on xy(50.6 inch) { lid = rect(15 * u, 14 * u, center: [0, 35.5 * u], corner: 1 * u) }
+  lid = extrude(lid_plan, 0.8 inch)
+  sketch lid_bolt_plan on xy(51.4 inch) { bolts = repeat(ngon(6, across: 0.6 * u), at: grid(center: [0, 35.5 * u], count: [2, 3], step: [13 * u, 6 * u])) }
+  lid_bolts = extrude(lid_bolt_plan, 0.3 inch)
+  sketch foot_plan on xz(-26 inch) {
+    foot = polygon([[6 * u, 24.6 * u], [9.4 * u, 28 * u], [18.4 * u, 23.6 * u], [18.4 * u, 22 * u], [7 * u, 22 * u]])
+    feet = foot + mirror(foot, across: y)
+  }
+  feet = extrude(foot_plan, 16 inch, down: true)
+  color cap "#5a6166"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

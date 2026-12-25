@@ -1,0 +1,115 @@
+{
+ "within_miles": 5,
+ "lines": [
+  {
+   "miles": 0.26,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113714",
+   "to": "TAP137149"
+  },
+  {
+   "miles": 0.26,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113714",
+   "to": "TAP137148"
+  },
+  {
+   "miles": 0.88,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113607",
+   "to": "UNKNOWN113714"
+  },
+  {
+   "miles": 0.88,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113607",
+   "to": "UNKNOWN113714"
+  },
+  {
+   "miles": 0.89,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113714",
+   "to": "TAP137279"
+  },
+  {
+   "miles": 0.9,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113714",
+   "to": "TAP137280"
+  },
+  {
+   "miles": 0.91,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113607",
+   "to": "UNKNOWN113714"
+  },
+  {
+   "miles": 0.92,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113607",
+   "to": "UNKNOWN113714"
+  },
+  {
+   "miles": 1.03,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN112807",
+   "to": "UNKNOWN113714"
+  },
+  {
+   "miles": 1.03,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN112806",
+   "to": "UNKNOWN112807"
+  },
+  {
+   "miles": 1.03,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN112807",
+   "to": "UNKNOWN113714"
+  },
+  {
+   "miles": 1.03,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN112807",
+   "to": "UNKNOWN113714"
+  }
+ ],
+ "count": 66,
+ "source": "HIFLD Electric Power Transmission Lines, https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0"
+}

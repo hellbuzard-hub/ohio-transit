@@ -1,0 +1,17 @@
+partdown 3
+part "Axle bearing" {
+  material "52100 bearing steel" (density: 7850 kg/m3)
+  color "#c9ced1"
+  bought
+  designation "Sealed double tapered roller bearing, 7.2 in bore"
+
+  let u = 1 inch
+  sketch half on xz { ring = polygon([[38.2 * u, 3.6 * u], [46.9 * u, 3.6 * u], [46.9 * u, 5.25 * u], [38.2 * u, 5.25 * u]]) }
+  bearing = revolve(half, axis: x)
+  // Seal plate on the inner side keeps water and grit out.
+  sketch seal_plan on xz { seal = polygon([[37.3 * u, 3.62 * u], [38 * u, 3.62 * u], [38 * u, 6.6 * u], [37.3 * u, 6.6 * u]]) }
+  seal = revolve(seal_plan, axis: x)
+  sketch neck_plan on xz { neck = polygon([[37.9 * u, 3.62 * u], [38.3 * u, 3.62 * u], [38.3 * u, 5 * u], [37.9 * u, 5 * u]]) }
+  neck = revolve(neck_plan, axis: x)
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,25 @@
+partdown 3
+part "Power cabinet" {
+  mass 640 lb
+  color "#d6dadc"
+  bought
+  designation "Rectifier and four motor drives, 800 V DC, 300 A, liquid cooled"
+
+  let u = 1 inch
+  sketch box_plan on xy(22 inch) { box = rect(66 * u, 15 * u, center: [0, 64.5 * u], corner: 1 * u) }
+  box = extrude(box_plan, 32 inch)
+  // Doors on the engine side.
+  sketch door_plan on xz(-57 inch) { doors = repeat(rect(15 * u, 28 * u, corner: 0.8 * u), at: row(from: [-24 * u, 38 * u], to: [24 * u, 38 * u], count: 4)) }
+  doors = extrude(door_plan, 0.6 inch)
+  sketch handle_plan on xz(-56.4 inch) { handles = repeat(rect(0.9 * u, 5 * u, corner: 0.4 * u), at: row(from: [-18.6 * u, 38 * u], to: [29.4 * u, 38 * u], count: 4)) }
+  handles = extrude(handle_plan, 0.9 inch)
+  // Cooling ribs on both ends.
+  sketch rib_plan on yz(-33.6 inch) { ribs = repeat(rect(12 * u, 0.7 * u), at: row(from: [64.5 * u, 26 * u], to: [64.5 * u, 50 * u], count: 9)) }
+  ribs = extrude(rib_plan, 67.2 inch)
+  // Yellow triangles warn of high voltage.
+  sketch warn_plan on xz(-56.4 inch) { signs = repeat(polygon([[-2.4 * u, 0], [2.4 * u, 0], [0, 4.2 * u]], corner: 0.4 * u), at: row(from: [-24 * u, 45 * u], to: [24 * u, 45 * u], count: 4)) }
+  signs = extrude(warn_plan, 0.08 inch)
+  color handles "#2b3238"
+  color signs "#f2b91d"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

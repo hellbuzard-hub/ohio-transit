@@ -1,0 +1,358 @@
+{
+ "about": "Blind checker's own answers. Worked from spec/numbers.json alone by blind.py.",
+ "sheet_version": "d52a97575f3f",
+ "made": "2026-12-24T23:57:10",
+ "answers": {
+  "loaded_lb": {
+   "value": 111200,
+   "low": 106800.0,
+   "high": 115600.0,
+   "unit": "lb",
+   "what": "Loaded weight, car plus full box"
+  },
+  "hill_mph": {
+   "value": 22.05700895268559,
+   "low": 15.904321704043799,
+   "high": 27.575087042187246,
+   "unit": "mph",
+   "what": "Speed up a 3% hill, full box, engine + battery, motors at rating"
+  },
+  "stop_ft": {
+   "value": 742.9430947367348,
+   "low": 696.7430947367347,
+   "high": 841.9430947367348,
+   "unit": "ft",
+   "what": "Stopping distance from cruise, wet rail, with brake lag"
+  },
+  "cg_in": {
+   "value": 87.36690647482014,
+   "low": 74.05035971223022,
+   "high": 87.36690647482014,
+   "unit": "in above rail",
+   "what": "Loaded center of gravity, box full to the roof"
+  },
+  "wind_mph": {
+   "value": 90.94260991843336,
+   "low": 74.97643657733103,
+   "high": 108.49115738406924,
+   "unit": "mph",
+   "what": "Side wind that tips an empty box and its car, standing"
+  },
+  "box_top_stone_in": {
+   "value": 204,
+   "low": 204,
+   "high": 204,
+   "unit": "in",
+   "what": "Top of box above ground, stone track"
+  },
+  "box_top_slab_in": {
+   "value": 185.0,
+   "low": 185.0,
+   "high": 185.0,
+   "unit": "in",
+   "what": "Top of box above ground, slab track"
+  },
+  "lock_worst_lb": {
+   "value": 41742.85714285714,
+   "low": 11120.0,
+   "high": 83485.71428571428,
+   "unit": "lb",
+   "what": "Worst pull on a lock: front half pulls, back half brakes"
+  },
+  "bump_g": {
+   "value": 0.09025907929823132,
+   "low": 0.04512953964911566,
+   "high": 0.20057573177384735,
+   "unit": "g",
+   "what": "Bump at 1 mph, peak, one full car joining the string"
+  },
+  "kwh_per_mile_full": {
+   "value": 1.3997705365407913,
+   "low": 0.8896783347233933,
+   "high": 2.2750238503905504,
+   "unit": "kWh/mi",
+   "what": "Electricity per mile, one full car in the swarm"
+  },
+  "kwh_per_box_mile": {
+   "value": 1.6383553231863701,
+   "low": 1.0478530063909999,
+   "high": 2.6463368209853178,
+   "unit": "kWh/mi",
+   "what": "Electricity per box-mile, empty runs included"
+  },
+  "swarm_mw": {
+   "value": 56.523258649929765,
+   "low": 36.150928720489496,
+   "high": 91.29862032399346,
+   "unit": "MW",
+   "what": "Power for the whole swarm, day average"
+  },
+  "amps": {
+   "value": 2034.8373113974715,
+   "low": 1301.4334339376219,
+   "high": 3286.7503316637644,
+   "unit": "A",
+   "what": "Amps in the I-71 power line beside a grid connection, day average"
+  },
+  "strip_share": {
+   "value": 0.40380669098681443,
+   "low": 0.3009386030064389,
+   "high": 0.5239949373297463,
+   "unit": "share",
+   "what": "Share of the line that needs power strips, engines off"
+  },
+  "cooling_mw": {
+   "value": 5.86605888,
+   "low": 0.2737494144,
+   "high": 15.64282368,
+   "unit": "MW",
+   "what": "Cooling power, I-71, one pipe"
+  },
+  "berths": {
+   "value": 200.0,
+   "low": 141.1764705882353,
+   "high": 333.33333333333337,
+   "unit": "spots",
+   "what": "Loading spots, with busy hours and room to breathe"
+  },
+  "string_ft": {
+   "value": 436.70000000000005,
+   "low": 436.70000000000005,
+   "high": 436.70000000000005,
+   "unit": "ft",
+   "what": "String length"
+  }
+ },
+ "working": {
+  "loaded_lb": 111200,
+  "wheel_load_lb": 27800.0,
+  "hill_mph": 22.05700895268559,
+  "hill_engine_only_mph": 15.904321704043799,
+  "hill_all_out_mph": 27.575087042187246,
+  "hill_battery_only_mph": 11.976819915391857,
+  "hill_need_rim_kw": 224.09937091752334,
+  "hill_need_motor_hp_each": 76.66382818785725,
+  "hill_need_electric_kw": 253.99930101947038,
+  "pull_peak_lb": 5577.142857142857,
+  "hill_push_needed_lb": 3558.4,
+  "stop_brakes_only_ft": 676.9430947367348,
+  "stop_ft": 742.9430947367348,
+  "stop_1pct_down_ft": 818.1589941519276,
+  "stop_3pct_down_ft": 1033.061563909621,
+  "cg_in": 87.36690647482014,
+  "cg_dense_load_in": 74.05035971223022,
+  "wind_mph": 90.94260991843336,
+  "wind_moving_mph": 79.02884472631708,
+  "wind_box_not_locked_mph": 71.31254134264805,
+  "box_top_stone_in": 204,
+  "box_top_slab_in": 185.0,
+  "box_floor_stone_in": 90,
+  "box_floor_slab_in": 71.0,
+  "bridge_spare_stone_in": -12,
+  "bridge_spare_slab_in": 7.0,
+  "lock_worst_lb": 41742.85714285714,
+  "lock_dead_car_hill_lb": 3558.4,
+  "lock_dead_car_stop_lb": 11120.0,
+  "lock_tow_whole_string_hill_lb": 32025.600000000002,
+  "lock_brake_g_that_breaks_it": 0.12970195272353546,
+  "bump_avg_g": 0.04512953964911566,
+  "bump_g": 0.09025907929823132,
+  "bump_wall_avg_g": 0.10028786588692368,
+  "bump_force_lb": 10036.809617963323,
+  "kwh_per_mile_full": 1.3997705365407913,
+  "kwh_per_mile_car_only": 0.9543391465823154,
+  "kwh_per_box_mile": 1.6383553231863701,
+  "car_cruise_kw": 62.98967414433561,
+  "box_miles_per_day": 828000,
+  "swarm_mw": 56.523258649929765,
+  "swarm_peak_mw": 84.78488797489464,
+  "cars_moving": 958.3333333333334,
+  "i71_mw": 30.522559670962075,
+  "amps": 2034.8373113974715,
+  "amps_peak": 3052.2559670962073,
+  "amps_peak_one_out": 9156.767901288622,
+  "strip_share": 0.40380669098681443,
+  "longest_gap_mi": 16.534682808498037,
+  "miles_per_battery_cycle": 34.66720138948329,
+  "cooling_mw_per_pipe": 5.86605888,
+  "cooling_mw": 5.86605888,
+  "cooling_vs_i71": 0.1921876455722267,
+  "berths_flat_out": 100.0,
+  "berths": 200.0,
+  "string_ft": 436.70000000000005,
+  "i71_cars_per_hour_each_way": 47.916666666666664,
+  "split_gap_needed_s": 15.256713556617193,
+  "split_gap_needed_no_lag_s": 14.256713556617195,
+  "steepest_at_cruise_motors_pct": 1.1912103531504892,
+  "steepest_at_cruise_battery_pct": 0.43474593872901934,
+  "battery_life_mi": 173336.00694741643,
+  "battery_charge_rate": 3.3333333333333335,
+  "wind_on_bank_mph": 69.95585378341028,
+  "amps_peak_at_room": 7630.639917740519,
+  "cables_busy_hour": 0.8720731334560592,
+  "cables_busy_hour_one_out": 2.616219400368178,
+  "loaded_new_max_lb": 123366,
+  "hill_new_max_mph": 20.031960170971498
+ },
+ "added_by_me": {
+  "air": {
+   "low": 1.2,
+   "likely": 1.225,
+   "high": 1.32,
+   "unit": "kg/m3",
+   "source": "standard air at 59 F; high is a 10 F January day, by the gas law"
+  },
+  "gear_eff": {
+   "low": 0.97,
+   "likely": 0.98,
+   "high": 0.99,
+   "unit": "share",
+   "source": "guess: loss in one gear step, motor shaft to wheel rim"
+  },
+  "brake_lag_s": {
+   "low": 0.3,
+   "likely": 1.0,
+   "high": 2.5,
+   "unit": "s",
+   "source": "guess: time from 'stop' to brakes fully on; high is a train with air and electric brakes, https://www.era.europa.eu/system/files/2022-11/Introduction%20to%20ETCS%20braking%20curves.pdf"
+  },
+  "rail_head_in": {
+   "low": 2.7,
+   "likely": 3.0,
+   "high": 3.2,
+   "unit": "in",
+   "source": "guess: the wheels bear on the middle of the rail tops, one rail-top width wider than the gauge"
+  },
+  "side_push": {
+   "low": 1.2,
+   "likely": 1.5,
+   "high": 1.8,
+   "unit": "drag number",
+   "source": "wind tunnel, tall container wagons, wind square-on: about 1.5 and 1.8 read off the graphs, https://people.eng.unimelb.edu.au/imarusic/proceedings/16/Alam%20F.pdf"
+  },
+  "car_side_solid": {
+   "low": 0.3,
+   "likely": 0.5,
+   "high": 0.8,
+   "unit": "share",
+   "source": "guess: how much of the car's side below the box blocks wind"
+  },
+  "car_side_bottom_in": {
+   "low": 10,
+   "likely": 14,
+   "high": 20,
+   "unit": "in above rail",
+   "source": "guess"
+  },
+  "batt_round_trip": {
+   "low": 0.88,
+   "likely": 0.93,
+   "high": 0.96,
+   "unit": "share",
+   "source": "guess: energy back out of the battery over energy put in"
+  },
+  "batt_usable": {
+   "low": 0.6,
+   "likely": 0.8,
+   "high": 0.9,
+   "unit": "share",
+   "source": "guess: how much of the battery can be used daily"
+  },
+  "peak_hour": {
+   "low": 1.2,
+   "likely": 1.5,
+   "high": 2.0,
+   "unit": "x average hour",
+   "source": "guess"
+  },
+  "berth_busy": {
+   "low": 0.6,
+   "likely": 0.75,
+   "high": 0.85,
+   "unit": "share",
+   "source": "guess: how busy a loading spot can be before cars queue"
+  },
+  "pipes": {
+   "low": 1,
+   "likely": 1,
+   "high": 2,
+   "unit": "pipes",
+   "source": "guess: the sheet says 'per pipe' and never says how many"
+  },
+  "battery_cycles": {
+   "low": 2500,
+   "likely": 5000,
+   "high": 9000,
+   "unit": "full cycles",
+   "source": "low and high measured on this battery chemistry, charged over 2 hours, https://www.osti.gov/pages/servlets/purl/1650174 ; likely is a guess"
+  },
+  "bank_wind": {
+   "low": 1.0,
+   "likely": 1.3,
+   "high": 1.3,
+   "unit": "x wind on the flat",
+   "source": "on top of a 7 m bank, https://assets.publishing.service.gov.uk/media/547c9019ed915d4c10000177/R122009_090527_Containers.pdf"
+  },
+  "cable_amps": {
+   "low": 3500,
+   "likely": 3500,
+   "high": 3500,
+   "unit": "A",
+   "source": "rating of the Paris railway cable, https://www.nexans.com/success-stories/electrification-solutions/success-stories/superconducting-cables-to-strengthen-and-secure-the-power-supply-at-montparnasse-train-station/"
+  },
+  "box_new_max_lb": {
+   "low": 79366,
+   "likely": 79366,
+   "high": 79366,
+   "unit": "lb",
+   "source": "36,000 kg, today's limit for a 40 ft high-cube, https://cdn.standards.iteh.ai/samples/81611/d390bd2275d8473ebb13701cc77e0dfd/ISO-668-2020-Amd-1-2022.pdf"
+  }
+ },
+ "sheet_values_used": {
+  "box_full_lb": 67200,
+  "box_empty_lb": 8800,
+  "car_lb": 44000,
+  "car_cg_in": 36,
+  "length_ft": 43.67,
+  "wheelbase_ft": 23,
+  "width_in": 124.8,
+  "box_floor_in": 64,
+  "box_height_in": 114,
+  "wheel_in": 42,
+  "motor_hp": 55,
+  "motor_peak_lbft": 610,
+  "gear": 4,
+  "alternator_kw": 132,
+  "engine_to_wheel": 0.9,
+  "battery_kwh": 30,
+  "battery_kw": 100,
+  "bumper_stroke_in": 4,
+  "lock_strength_lb": 50000,
+  "string_cars": 10,
+  "cruise_mph": 45,
+  "switch_gap_s": 15,
+  "brake_g": 0.1,
+  "rolling": 0.002,
+  "hill_allowance": 0.001,
+  "cda_m2": 8.0,
+  "swarm_drag": 0.56,
+  "onboard_kw": 5,
+  "avg_trip_mi": 138,
+  "boxes_per_day": 6000,
+  "empty_run": 0.25,
+  "new_line_mi": 686,
+  "i71_mi": 243,
+  "i71_share": 0.54,
+  "rail_to_ground_in": 26,
+  "bridge_clear_ft": 16,
+  "feeder_volts": 1500,
+  "grid_connections": 5,
+  "cable_heat_w_per_m": 1.0,
+  "cooling_w_per_w": 15,
+  "port_minutes": 5,
+  "berth_minutes": 12,
+  "slab_in": 7.0,
+  "switch_move_s": 4.0,
+  "room_for_boxes": 15000.0
+ }
+}

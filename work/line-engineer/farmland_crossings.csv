@@ -1,0 +1,167 @@
+route_mile,what,name,lanes,vehicles_a_day,fix
+0.54,road,TR 271 YOUNG,2,788,road over
+1.54,road,TR 269 SEEDS,2,644,road over
+2.14,road,TR 270 RIDPATH,2,448,closed
+2.48,stream,Plum Run,,,bridge
+3.0,road,CR 262 HOOVER,2,2025,road over
+3.1,stream,Plum Run,,,bridge
+3.79,road,TR 266 BORROR,2,2026,road over
+4.09,stream,unnamed,,,culvert
+4.4,stream,unnamed,,,culvert
+4.68,road,TR 268 HINER,2,,road over
+5.0,stream,unnamed,,,culvert
+5.37,stream,unnamed,,,culvert
+5.46,road,SR 104 JACKSON,2,10468,road over
+6.57,stream,Scioto River,,,bridge
+6.82,stream,Big Walnut Creek,,,bridge
+8.22,stream,unnamed,,,culvert
+8.38,road,US 23 US 23,4,,line over
+9.3,road,SR 762 SR 762,2,5763,road over
+9.82,stream,unnamed,,,culvert
+9.88,road,TR 99 BULEN-PIERCE,2,670,road over
+10.35,railroad,"CSX Transportation, Inc. Northern Subdivision Main",,,line over
+10.9,road,CR 28 ASHVILLE,2,4458,road over
+11.41,road,TR 31 LOCKBOURNE EASTERN,2,819,road over
+12.19,road,TR 20 DUVALL,2,2789,road over
+12.32,stream,unnamed,,,culvert
+13.04,road,CR 7 WALNUT CREEK,2,2715,road over
+13.11,stream,Walnut Creek,,,bridge
+14.54,road,CR 85 GOODMAN,2,547,road over
+14.89,stream,Slate Run,,,bridge
+15.81,road,CR 8 WINCHESTER,2,1263,road over
+16.1,road,TR 93 PERRILL,2,177,closed
+16.1,stream,unnamed,,,culvert
+16.41,stream,unnamed,,,culvert
+16.51,stream,unnamed,,,culvert
+17.71,road,SR 674 SR 674,2,4363,road over
+17.91,stream,Big Run,,,bridge
+18.09,stream,unnamed,,,culvert
+18.15,stream,unnamed,,,culvert
+18.25,stream,unnamed,,,culvert
+18.8,road,CR 6 CEDAR HILL,2,788,road over
+18.99,stream,unnamed,,,culvert
+19.09,road,CR 39 LITHOPOLIS,2,4106,road over
+19.36,stream,unnamed,,,culvert
+19.43,road,CR 25 SALEM CHURCH,2,317,closed
+20.23,road,TR 186 SLOUGH,2,497,road over
+20.8,stream,unnamed,,,culvert
+21.12,stream,unnamed,,,culvert
+21.29,road,CR 23 WINCHESTER,2,2022,road over
+21.35,stream,unnamed,,,culvert
+21.74,stream,unnamed,,,culvert
+21.9,road,TR 107 AMANDA-NORTHERN,2,,closed
+22.43,stream,unnamed,,,culvert
+22.43,railroad,"old railroad bed, no owner on record",,,line over
+22.84,stream,unnamed,,,culvert
+22.89,road,CR 20 PICKERINGTON,2,1791,road over
+23.04,stream,Walnut Creek,,,bridge
+23.98,railroad,Indiana & Ohio Railway Logan Subdivison Branch,,,line over
+24.01,road,US 33 COLUMBUS-LANCASTER,4,46747,line over
+24.27,stream,unnamed,,,culvert
+24.96,road,CR 13 BASIL-WESTERN,2,1698,road over
+25.32,stream,unnamed,,,culvert
+25.98,road,CR 36 CARROLL-NORTHERN,2,2849,road over
+26.49,railroad,Kanawha River Railroad West Virginia Secondary District Branch,,,line over
+27.33,road,SR 256 REYNOLDSBURG-BALTIMORE,2,3108,road over
+27.41,road,CR 38 STOUDERTOWN,2,1923,road over
+27.91,road,TR 232 BICKEL CHURCH,2,194,closed
+29.08,stream,unnamed,,,culvert
+29.09,road,TR 226 STEMEN,2,,road over
+29.49,stream,Poplar Creek,,,bridge
+29.57,stream,Poplar Creek,,,bridge
+29.66,road,TR 235 POPLAR CREEK,2,95,closed
+30.3,road,SR 204 BLACKLICK-EASTERN,2,4540,road over
+31.16,stream,unnamed,,,culvert
+32.03,road,CR 83 BLACKLICK,2,1823,road over
+33.08,road,TR 36 PALMER,2,454,closed
+33.56,road,IR 70 IR 70,4,52990,line over
+34.43,road,US 40 NATIONAL,4,9947,road over
+34.43,railroad,"old railroad bed, no owner on record",,,line over
+34.56,stream,unnamed,,,culvert
+35.19,stream,South Fork Licking River,,,bridge
+35.23,road,TR 30 REFUGEE,2,4304,road over
+36.56,stream,unnamed,,,culvert
+37.01,stream,unnamed,,,culvert
+37.02,railroad,Columbus & Ohio River Railroad C&N Subdivision Main,,,line over
+37.2,stream,unnamed,,,culvert
+37.3,road,CR 34 BLACKS,2,2037,road over
+37.39,stream,unnamed,,,culvert
+38.0,road,TR 82218 MERIDIAN,2,,closed
+38.07,stream,unnamed,,,culvert
+38.1,road,CR 39 YORK,2,2704,road over
+38.37,stream,unnamed,,,culvert
+38.51,road,TR 138 BEECHER,2,411,closed
+38.96,road,SR 16 COLUMBUS,2,10663,road over
+39.19,road,CR 39 YORK,2,1357,road over
+39.25,road,TR 706 CARRY BACK,2,,closed
+39.39,stream,unnamed,,,culvert
+39.55,stream,unnamed,,,culvert
+39.83,stream,unnamed,,,culvert
+40.43,road,TR 150 HOLLOW,2,,closed
+40.45,stream,unnamed,,,culvert
+40.68,stream,unnamed,,,culvert
+40.83,road,TR 42 WATKINS,2,,closed
+40.91,stream,unnamed,,,culvert
+41.3,road,TR 148 WESLEYAN CHURCH,2,,road over
+41.51,stream,unnamed,,,culvert
+41.99,stream,unnamed,,,culvert
+42.23,road,CR 25 MORSE,2,507,road over
+42.66,stream,unnamed,,,culvert
+42.86,road,SR 310 HAZELTON-ETNA,2,7711,road over
+43.03,stream,Moots Run,,,bridge
+43.46,stream,Simpson Run,,,bridge
+44.35,road,TR 29 PATTERSON,2,410,closed
+44.4,stream,Pet Run,,,bridge
+44.5,road,CR 162 WORTHINGTON,2,3181,road over
+44.78,road,SR 161 SR 161,4,45402,line over
+45.23,road,TR 90 BEAVER,2,288,closed
+46.25,road,CR 41 MINK,2,4859,road over
+47.02,stream,Duncan Run,,,bridge
+47.49,road,TR 89 MILLER,2,410,closed
+48.14,road,CR 26 CLOVER VALLEY,2,472,road over
+48.18,road,TR 63 GREEN CHAPEL,2,391,closed
+48.44,stream,Kiber Run,,,bridge
+48.86,stream,Kiber Run,,,bridge
+49.0,road,US 62 JOHNSTOWN-UTICA,2,13478,road over
+49.54,road,CR 33 DUNCAN PLAINS,2,1542,road over
+50.4,road,TR 59 EDWARDS,1,638,road over
+51.59,road,TR 58 BLAMER,2,,road over
+52.24,stream,South Fork Rattlesnake Creek,,,bridge
+52.54,road,SR 37 JOHNSTOWN-ALEXANDRIA,2,4540,road over
+53.7,stream,unnamed,,,culvert
+54.27,road,CR 4 WESTLEY CHAPEL,2,,closed
+54.43,road,CR 51 COUNTY LINE,2,,road over
+54.82,stream,unnamed,,,culvert
+55.42,stream,East Fork Rattlesnake Creek,,,bridge
+56.06,road,TR 43 MURPHY,2,,road over
+56.6,stream,North Fork Rattlesnake Creek,,,bridge
+57.08,stream,unnamed,,,culvert
+57.09,road,CR 44 HARTFORD,2,573,road over
+57.83,stream,unnamed,,,culvert
+58.21,railroad,"old railroad bed, no owner on record",,,line over
+58.28,road,CR 46 MEREDITH STATE,2,,closed
+58.36,stream,Perfect Creek,,,bridge
+58.39,road,US 36 US 36,2,6937,road over
+58.53,road,CR 24 OLD 3C,2,195,closed
+58.85,road,CR 16 CONDIT,2,2161,road over
+59.37,stream,unnamed,,,culvert
+60.08,stream,Culver Creek,,,bridge
+60.24,road,CR 48 CENTERBURG,2,474,road over
+61.37,road,TR 50 PATRICK,2,,closed
+61.48,stream,Sugar Creek,,,bridge
+61.72,stream,Big Walnut Creek,,,bridge
+61.77,road,TR 54 PLANTATION,2,,road over
+63.02,road,SR 656 SR 656,2,2805,road over
+63.23,stream,unnamed,,,culvert
+63.31,road,SR 521 SR 521,2,2451,road over
+63.62,stream,unnamed,,,culvert
+63.97,stream,unnamed,,,culvert
+64.25,stream,unnamed,,,culvert
+64.62,road,SR 61 SR 61,2,5341,road over
+64.73,stream,unnamed,,,culvert
+64.96,road,CR 65 KILBOURNE,2,,closed
+65.0,stream,unnamed,,,culvert
+65.08,stream,Little Walnut Creek,,,bridge
+66.01,road,CR 15 CR 15,2,656,road over
+66.3,stream,unnamed,,,culvert
+66.43,stream,Indigo Creek,,,bridge

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1080" width="1200" height="1080" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="1080" fill="#ffffff"/>
+<text x="40" y="58" font-size="44" fill="#111827" text-anchor="start" font-weight="700">Two ways to feed the cars, at the same scale</text>
+<text x="40" y="100" font-size="28" fill="#111827" text-anchor="start">Either way there are two of these, one on each side of the tracks, 4 ft down (guess).</text>
+<circle cx="270.0" cy="440.0" r="181.7" fill="#e5e7eb" stroke="#374151" stroke-width="7"/>
+<circle cx="270.0" cy="440.0" r="123.0" fill="#93c5fd" stroke="#374151" stroke-width="6"/>
+<circle cx="270.0" cy="510.6" r="40.7" fill="#d6b38a" stroke="none" stroke-width="0"/>
+<circle cx="270.0" cy="510.6" r="37.3" fill="#c2703d" stroke="none" stroke-width="0"/>
+<circle cx="270.0" cy="510.6" r="33.6" fill="#1f2937" stroke="none" stroke-width="0"/>
+<circle cx="270.0" cy="510.6" r="32.2" fill="#f5f5f4" stroke="none" stroke-width="0"/>
+<circle cx="270.0" cy="510.6" r="28.5" fill="#1f2937" stroke="none" stroke-width="0"/>
+<circle cx="270.0" cy="510.6" r="27.1" fill="#c2703d" stroke="none" stroke-width="0"/>
+<text x="270" y="178" font-size="34" fill="#1d4ed8" text-anchor="middle" font-weight="700">Superconducting</text>
+<line x1="330.0" y1="380.0" x2="480.0" y2="296.0" stroke="#111827" stroke-width="2.5"/>
+<text x="486" y="304" font-size="24" fill="#111827" text-anchor="start">liquid nitrogen,</text>
+<text x="486" y="335" font-size="24" fill="#111827" text-anchor="start">minus 341 F</text>
+<line x1="421.8" y1="442.0" x2="480.0" y2="396.0" stroke="#111827" stroke-width="2.5"/>
+<text x="486" y="404" font-size="24" fill="#111827" text-anchor="start">empty jacket, no air,</text>
+<text x="486" y="435" font-size="24" fill="#111827" text-anchor="start">keeps the heat out</text>
+<line x1="300.4" y1="506.6" x2="480.0" y2="496.0" stroke="#111827" stroke-width="2.5"/>
+<text x="486" y="504" font-size="24" fill="#111827" text-anchor="start">88 superconducting</text>
+<text x="486" y="535" font-size="24" fill="#111827" text-anchor="start">tapes out, 88 back,</text>
+<text x="486" y="565" font-size="24" fill="#111827" text-anchor="start">over a copper core</text>
+<line x1="88.3" y1="675.0" x2="451.7" y2="675.0" stroke="#111827" stroke-width="2.5"/>
+<line x1="88.3" y1="663.0" x2="88.3" y2="687.0" stroke="#111827" stroke-width="2.5"/>
+<line x1="451.7" y1="663.0" x2="451.7" y2="687.0" stroke="#111827" stroke-width="2.5"/>
+<text x="270" y="711" font-size="26" fill="#111827" text-anchor="middle" font-weight="700">7.9 in outside</text>
+<text x="270" y="743" font-size="24" fill="#111827" text-anchor="middle">pipe inside: 5.1 in. Cable: 1.8 in</text>
+<circle cx="965.0" cy="440.0" r="190.9" fill="#ffffff" stroke="#374151" stroke-width="14.72"/>
+<circle cx="965.0" cy="567.5" r="52.7" fill="#374151" stroke="#111827" stroke-width="1.5"/>
+<circle cx="965.0" cy="567.5" r="42.8" fill="#f5f5f4" stroke="none" stroke-width="0"/>
+<circle cx="965.0" cy="567.5" r="25.7" fill="#a8b0ba" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="912.3" cy="476.3" r="52.7" fill="#374151" stroke="#111827" stroke-width="1.5"/>
+<circle cx="912.3" cy="476.3" r="42.8" fill="#f5f5f4" stroke="none" stroke-width="0"/>
+<circle cx="912.3" cy="476.3" r="25.7" fill="#a8b0ba" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="1017.7" cy="476.3" r="52.7" fill="#374151" stroke="#111827" stroke-width="1.5"/>
+<circle cx="1017.7" cy="476.3" r="42.8" fill="#f5f5f4" stroke="none" stroke-width="0"/>
+<circle cx="1017.7" cy="476.3" r="25.7" fill="#a8b0ba" stroke="#6b7280" stroke-width="1.5"/>
+<text x="965" y="178" font-size="34" fill="#c2570c" text-anchor="middle" font-weight="700">Ordinary</text>
+<text x="965" y="214" font-size="25" fill="#111827" text-anchor="middle">three aluminum cables, 2.3 in each</text>
+<line x1="767.2" y1="675.0" x2="1162.8" y2="675.0" stroke="#111827" stroke-width="2.5"/>
+<line x1="767.2" y1="663.0" x2="767.2" y2="687.0" stroke="#111827" stroke-width="2.5"/>
+<line x1="1162.8" y1="663.0" x2="1162.8" y2="687.0" stroke="#111827" stroke-width="2.5"/>
+<text x="965" y="711" font-size="26" fill="#111827" text-anchor="middle" font-weight="700">8.6 in plastic pipe</text>
+<text x="40" y="800" font-size="26" fill="#4b5563" text-anchor="start"></text>
+<text x="365" y="800" font-size="26" fill="#1d4ed8" text-anchor="start" font-weight="700">Superconducting</text>
+<text x="805" y="800" font-size="26" fill="#c2570c" text-anchor="start" font-weight="700">Ordinary</text>
+<line x1="40.0" y1="814.0" x2="1160.0" y2="814.0" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="40" y="848" font-size="26" fill="#4b5563" text-anchor="start">Volts</text>
+<text x="365" y="848" font-size="26" fill="#111827" text-anchor="start">1,500, one-way current (DC)</text>
+<text x="805" y="848" font-size="26" fill="#111827" text-anchor="start">34,500, three-phase (AC)</text>
+<line x1="40.0" y1="862.0" x2="1160.0" y2="862.0" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="40" y="896" font-size="26" fill="#4b5563" text-anchor="start">Most amps in January</text>
+<text x="365" y="896" font-size="26" fill="#111827" text-anchor="start">11,970 in the two together</text>
+<text x="805" y="896" font-size="26" fill="#111827" text-anchor="start">319 in each</text>
+<line x1="40.0" y1="910.0" x2="1160.0" y2="910.0" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="40" y="944" font-size="26" fill="#4b5563" text-anchor="start">Goes with it</text>
+<text x="365" y="944" font-size="26" fill="#111827" text-anchor="start">21 cooling stations, 12 mi apart</text>
+<text x="805" y="944" font-size="26" fill="#111827" text-anchor="start">47 transformers and rectifiers</text>
+<line x1="40.0" y1="958.0" x2="1160.0" y2="958.0" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="40" y="992" font-size="26" fill="#4b5563" text-anchor="start">Power lost, day and night</text>
+<text x="365" y="992" font-size="26" fill="#111827" text-anchor="start">20.5 MW, to stay cold</text>
+<text x="805" y="992" font-size="26" fill="#111827" text-anchor="start">0.3 MW, as heat</text>
+<line x1="40.0" y1="1006.0" x2="1160.0" y2="1006.0" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="40" y="1040" font-size="26" fill="#4b5563" text-anchor="start">Cable, a mile</text>
+<text x="365" y="1040" font-size="26" fill="#111827" text-anchor="start">$15.1M (one real price)</text>
+<text x="805" y="1040" font-size="26" fill="#111827" text-anchor="start">$1.5M</text>
+</svg>

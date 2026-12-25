@@ -1,0 +1,210 @@
+{
+ "about": "Car engineer, wave 1, final. Every value is worked out by the script named in its source (python3 work/car-engineer/check_car.py runs them all). Axes as in car/model: x across, y along, z up from the top of the rail, origin mid-car, inches.",
+ "car_lb": {
+  "value": 30841,
+  "low": 29299,
+  "high": 34542,
+  "unit": "lb, empty, with locks, 60 kWh battery, pickup and track brakes",
+  "why": "was 44,000. Hollow side beams outside the wheels, 33 in wheels, smaller motors with more gearing, a four-cylinder engine. The range is a guess: 5% under to 12% over",
+  "source": "work/car-engineer/weigh.py"
+ },
+ "car_cg_in": {
+  "value": 24,
+  "low": 23,
+  "high": 26,
+  "unit": "in above rail, car alone",
+  "why": "was 36. Everything heavy hangs low between the axles. The range is a guess",
+  "source": "work/car-engineer/weigh.py"
+ },
+ "box_floor_in": {
+  "value": 46,
+  "unit": "in above rail, new wheels, empty box; 2.2 in lower under a full box, 1.0 in higher with no box",
+  "status": "settled",
+  "why": "was 64. On slab track (rail 7 in above ground) only 3 of 235 bridges over I-71 are too low, against 73 for 64 in. About 42 in is the lowest that works, but it costs 1,865 lb of steel and saves 1 bridge",
+  "source": "work/car-engineer/height.py"
+ },
+ "wheelbase_ft": {
+  "value": 28,
+  "unit": "ft, axle to axle (axles at y = -168 and +168 in)",
+  "status": "settled",
+  "why": "was 23. Five feet more cuts the overhang from axle to box corner from 98 in to 68 in, so the side beams bend 30% less. The car ends also swing less on curves: 4.5 in on a 300 ft curve, against 5.8.",
+  "source": "work/car-engineer/first_pass.py"
+ },
+ "wheel_in": {
+  "value": 33,
+  "unit": "in",
+  "status": "settled",
+  "why": "was 42. The ordinary 33 in freight wheel. Lower floor, lighter, and more pull from the same motor.",
+  "source": "work/car-engineer/first_pass.py"
+ },
+ "width_in": {
+  "value": 96,
+  "unit": "in",
+  "status": "settled",
+  "why": "was 124.8 over the motors. The motors move inside the wheels, so nothing on the car is wider than the box. With one pickup shoe folded out the car reaches 68 in from the middle of the track on that side only.",
+  "source": "layout"
+ },
+ "length_ft": {
+  "value": 43.67,
+  "unit": "ft, lock face to lock face (y = -262 to +262 in)",
+  "status": "settled",
+  "why": "unchanged. The frame ends at y = 246.",
+  "source": "car/model/frame.part.txt"
+ },
+ "motor_hp": {
+  "value": 127,
+  "unit": "hp each, all day at climbing speed (30 mph)",
+  "why": "was 55, too small for the 212 kW climb. Cascadia SS-250-115: 312 N.m and 190 kW all day; at 30 mph the torque is the limit",
+  "source": "work/car-engineer/motors.py, https://18ee8201-0d88-4084-82c8-3d41854c8186.filesusr.com/ugd/c4c070_212f3e832f4f4ac18a15605e7b51ff69.pdf"
+ },
+ "motor_peak_lbft": {
+  "value": 435,
+  "unit": "lb-ft each",
+  "why": "was 610. Less torque from the motor, but 9.5 to 1 gears and smaller wheels give over twice the pull at the rail",
+  "source": "work/car-engineer/motors.py, https://18ee8201-0d88-4084-82c8-3d41854c8186.filesusr.com/ugd/c4c070_212f3e832f4f4ac18a15605e7b51ff69.pdf"
+ },
+ "gear": {
+  "value": 9.5,
+  "unit": "to 1, two steps",
+  "why": "was 4",
+  "source": "work/car-engineer/car.py gears()"
+ },
+ "alternator_kw": {
+  "value": 93,
+  "unit": "kW",
+  "why": "was 132. A 142 hp engine is the tallest that fits under a 46 in floor (31 in; the 173 hp one is 41.8 in). Alone it holds 45 mph on the level but only 12 mph up 3%, so climbs need the battery",
+  "source": "work/car-engineer/motors.py, https://www.cat.com/en_US/products/new/power-systems/industrial/industrial-diesel-engines/1000022861.html"
+ },
+ "battery_kwh": {
+  "value": 60,
+  "unit": "kWh",
+  "why": "was 30. The power engineer's size; carried at 1,300 lb. Gives 20 minutes at 30 mph up 3%",
+  "source": "work/car-engineer/motors.py and work/power-engineer/numbers.json"
+ },
+ "battery_kw": {
+  "value": 250,
+  "unit": "kW in and out",
+  "why": "was 100. Needed for the climb, and to take 191 kW back when the motors hold the car down a 3% hill",
+  "source": "work/car-engineer/motors.py and work/power-engineer/numbers.json"
+ },
+ "brake_g": {
+  "value": 0.1,
+  "low": 0.03,
+  "high": 0.18,
+  "unit": "g, wheel brakes alone (low: wet leaves; high: dry rail)",
+  "why": "no change. Wet rail sets it, not the brake",
+  "source": "work/car-engineer/brakes.py, https://www.era.europa.eu/system/files/2023-08/070108_R252006_Prt.pdf"
+ },
+ "brake_g_with_track_brakes": {
+  "value": 0.155,
+  "low": 0.139,
+  "unit": "g, wheel brakes and four magnetic track brakes, wet rail",
+  "why": "new. Brings the slow brake on a 3% hill from 1,066 ft to 721 ft or less. Rests on a guess: the shoes must rub with a grip of 0.062 or more. Keep brake_g at 0.10 until that is tested",
+  "source": "work/car-engineer/brakes.py; shoe pull https://railway-news.com/download/brakes-with-a-system-hanning-kahl/"
+ },
+ "frame_strength_x": {
+  "value": 2.53,
+  "unit": "times under yield, twice a full box and a 50,000 lb push (the pull is a little easier)",
+  "why": "19,780 psi in 50,000 psi steel; the job asks for 2",
+  "source": "work/car-engineer/frame.py"
+ },
+ "wheel_load_lb": {
+  "value": 24510,
+  "high": 27870,
+  "newest_box_high": 31520,
+  "unit": "lb on one wheel, full box (high: 60% of the load at one end; newest: the same with a 79,366 lb box)",
+  "why": "for the track and bridge sums. The P-33 wheel takes 32,875",
+  "source": "work/car-engineer/weigh.py"
+ },
+ "wind_rule_mph": {
+  "value": {
+   "slow_to_30_mph_at": 65,
+   "stop_at": 75
+  },
+  "unit": "mph gusts, for a car with an empty box",
+  "why": "in the stricter moving test an empty box has 10% of its load left on the light wheels at 65 mph, short of the 75 target. At 30 mph it reaches 77. Parked, it tips at 87",
+  "source": "work/car-engineer/ride.py"
+ },
+ "track_class": {
+  "value": 4,
+  "unit": "federal track class on the main line; class 2 or better on 300 ft factory curves",
+  "why": "45 mph freight is not allowed on class 3 (40 mph). On class 1 factory curves the side push passes the safe limit",
+  "source": "work/car-engineer/ride.py, https://www.law.cornell.edu/cfr/text/49/213.9"
+ },
+ "springs_lb_in": {
+  "value": [
+   2200.0,
+   8500.0,
+   8000.0
+  ],
+  "unit": "lb/in at each wheel, soft up to the middle number in lb, then the last",
+  "why": "soft for a light car, stiff for a full one",
+  "source": "work/car-engineer/ride.py"
+ },
+ "lock_height_by_load_in": {
+  "value": {
+   "no_box": 35.5,
+   "empty_box": 34.5,
+   "full_box": 32.2
+  },
+  "unit": "in above rail, middle of the lock, new wheels (1 in less on worn ones)",
+  "why": "for the lock engineer: the full-box height is lower than the 32.75 agreed on December 24, and two cars can differ by up to 4.3 in",
+  "source": "work/car-engineer/ride.py"
+ },
+ "lock_pocket": {
+  "value": {
+   "x_in": [
+    -24,
+    24
+   ],
+   "y_in": [
+    200,
+    270
+   ],
+   "z_in": [
+    23,
+    47
+   ]
+  },
+  "unit": "in, car axes, +y end; the other end is the same turned around",
+  "status": "settled",
+  "why": "exactly the space the lock engineer asked for, and it is empty. The lock bolts to a flat plate on the frame at y = 200, on the centerline, 12 by 12 in, middle 34.5 in above the rail with an empty box, 32.2 under a full one. The frame takes 50,000 lb in use, 100,000 lb with no lasting bend and 150,000 lb without breaking, up to 7 degrees to one side (frame.py).",
+  "source": "work/lock-engineer/numbers.json"
+ },
+ "pickup_room": {
+  "value": {
+   "right_side": {
+    "x_in": [
+     48,
+     68
+    ],
+    "y_in": [
+     150,
+     186
+    ],
+    "z_in": [
+     3,
+     18
+    ]
+   },
+   "left_side": {
+    "x_in": [
+     -68,
+     -48
+    ],
+    "y_in": [
+     -186,
+     -150
+    ],
+    "z_in": [
+     3,
+     18
+    ]
+   }
+  },
+  "unit": "in, car axes",
+  "status": "settled",
+  "why": "one shoe arm on each side, at opposite corners, so the car works whichever way round it runs. Each arm is bolted to the axle bearing housing, which does not bounce on the springs, so the shoe keeps its height above the rail. It reaches the power engineer's strip (center 62 in from the middle of the track, touched from below, 10 in above the rail) and folds up inside the 96 in width when not in use.",
+  "source": "work/power-engineer/numbers.json"
+ }
+}

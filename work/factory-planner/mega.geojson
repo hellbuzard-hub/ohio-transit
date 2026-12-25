@@ -1,0 +1,217 @@
+{
+ "type": "FeatureCollection",
+ "about": "Plans, not named shippers. Boxes are guesses.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.1433,
+     41.8008
+    ]
+   },
+   "properties": {
+    "name": "Perry",
+    "kind": "nuclear",
+    "what": "4 AP1000 reactors beside the one running",
+    "acres": 648,
+    "megawatts": 4468,
+    "boxes_out": 0,
+    "boxes_in": 0,
+    "why_here": "A reactor runs here now, a second was begun, and Lake Erie cools it",
+    "missing": "An owner willing to build, a licence, a lake water permit, and power lines south",
+    "easy_ground_pct_of_9_sq_mi": null,
+    "sources": [
+     "https://www.energy.gov/sites/prod/files/EIS-0476-FEIS_Part1-2012.pdf",
+     "https://web.mit.edu/kshirvan/www/research/ANP201%20TR%20CANES.pdf",
+     "https://en.wikipedia.org/wiki/Perry_Nuclear_Generating_Station"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.6,
+     39.605
+    ]
+   },
+   "properties": {
+    "name": "Jeffersonville",
+    "kind": "steel",
+    "what": "10 million ton electric arc furnace mill",
+    "acres": 4500,
+    "megawatts": 711,
+    "boxes_out": 391,
+    "boxes_in": 85,
+    "why_here": "The flattest ground of six sites, on the line, by a 345 kV station",
+    "missing": "Land from many farm owners, about 15 million gallons of water a day, and iron by rail",
+    "easy_ground_pct_of_9_sq_mi": 98,
+    "sources": [
+     "https://services2.arcgis.com/MlJ0G8iWUyC7jAmu/arcgis/rest/services/OhioStatewidePacels_full_view/FeatureServer/0",
+     "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+     "https://nucor.com/westvirginia"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.712,
+     40.1149
+    ]
+   },
+   "properties": {
+    "name": "New Albany",
+    "kind": "chips",
+    "what": "8 chip factories and a wafer plant",
+    "acres": 1600,
+    "megawatts": 1751,
+    "boxes_out": 24,
+    "boxes_in": 48,
+    "why_here": "Intel is building here and the line stops here",
+    "missing": "Customers for the chips, about 770 more acres, water and power",
+    "easy_ground_pct_of_9_sq_mi": null,
+    "sources": [
+     "https://www.kbtx.com/2026/11/24/tsmc-arizona-offers-look-what-could-come-brazos-county/",
+     "https://www.nist.gov/system/files/documents/2025/11/07/2025_1105_MicronNY_FEIS_Final.pdf",
+     "https://services2.arcgis.com/MlJ0G8iWUyC7jAmu/arcgis/rest/services/OhioStatewidePacels_full_view/FeatureServer/0"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.555,
+     41.945
+    ]
+   },
+   "properties": {
+    "name": "Conneaut",
+    "kind": "turned down",
+    "what": "steel mill, runner-up",
+    "acres": 4500,
+    "megawatts": 711,
+    "boxes_out": 0,
+    "boxes_in": 0,
+    "why_here": "Lake water, an ore dock and rail",
+    "missing": "Much of the old U.S. Steel shore is now park land, and it is 56 miles in a straight line from our nearest stop, Lordstown",
+    "easy_ground_pct_of_9_sq_mi": 61,
+    "sources": [
+     "https://services2.arcgis.com/MlJ0G8iWUyC7jAmu/arcgis/rest/services/OhioStatewidePacels_full_view/FeatureServer/0",
+     "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.125,
+     41.45
+    ]
+   },
+   "properties": {
+    "name": "Lorain",
+    "kind": "turned down",
+    "what": "steel mill",
+    "acres": 4500,
+    "megawatts": 711,
+    "boxes_out": 0,
+    "boxes_in": 0,
+    "why_here": "Old steel town with a lake port",
+    "missing": "The mill land is split and far too small, with homes around it",
+    "easy_ground_pct_of_9_sq_mi": 73,
+    "sources": [
+     "https://services2.arcgis.com/MlJ0G8iWUyC7jAmu/arcgis/rest/services/OhioStatewidePacels_full_view/FeatureServer/0",
+     "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.0,
+     39.01
+    ]
+   },
+   "properties": {
+    "name": "Piketon",
+    "kind": "turned down",
+    "what": "steel mill",
+    "acres": 4500,
+    "megawatts": 711,
+    "boxes_out": 0,
+    "boxes_in": 0,
+    "why_here": "Big federal site with rail",
+    "missing": "Promised to a 10,000 MW data center, hilly, and not on our line",
+    "easy_ground_pct_of_9_sq_mi": 22,
+    "sources": [
+     "https://wtop.com/national/2026/03/trump-officials-announce-10-gigawatt-data-center-gas-plants-for-former-ohio-uranium-site/",
+     "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.862,
+     40.18
+    ]
+   },
+   "properties": {
+    "name": "Conesville",
+    "kind": "turned down",
+    "what": "steel mill",
+    "acres": 4500,
+    "megawatts": 711,
+    "boxes_out": 0,
+    "boxes_in": 0,
+    "why_here": "River water, a 345 kV station, rail, near our Coshocton stop",
+    "missing": "Only 500 acres on offer now, and hills round it. Good for a smaller mill",
+    "easy_ground_pct_of_9_sq_mi": 19,
+    "sources": [
+     "https://conesvilleindustrialpark.com/utilities/",
+     "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.825,
+     38.59
+    ]
+   },
+   "properties": {
+    "name": "Haverhill",
+    "kind": "turned down",
+    "what": "steel mill",
+    "acres": 4500,
+    "megawatts": 711,
+    "boxes_out": 0,
+    "boxes_in": 0,
+    "why_here": "Ohio River water and barges",
+    "missing": "Split owners, hills behind, not on our line",
+    "easy_ground_pct_of_9_sq_mi": 52,
+    "sources": [
+     "https://services2.arcgis.com/MlJ0G8iWUyC7jAmu/arcgis/rest/services/OhioStatewidePacels_full_view/FeatureServer/0",
+     "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+    ]
+   }
+  }
+ ]
+}

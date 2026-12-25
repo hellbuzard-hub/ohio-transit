@@ -1,0 +1,30 @@
+what happens,hardest pull lb,hardest push lb,kind,"cars for the pull (F full, E empty box, N no box)",cars for the push
+"1 Normal hard stop, 0.1 g, each car weighs its load",13754,14109,normal running,FFFFFFFFFF,FFFFFFFFFF
+"2a Emergency stop, spring brakes, same force on every car (today's car)",52768,53399,"emergency stop, today's brakes",FFFFFNNNNN,NNNNNFFFFF
+"2b Emergency stop, spring brakes cut back to match each car's load",14411,14766,"emergency stop, brakes matched to load",FFFFFFFFFF,FFFFFFFFFF
+"3b One car with no brakes, normal hard stop, the other nine brake unevenly",22185,22546,a fault,FFFFFFFFFF,FFFFFFFFFF
+"3d One car with no brakes, emergency stop, the other nine brake unevenly",36512,36863,a fault,FNNNNNNNNN,NNNNNNNNNF
+"3a One car with no brakes, normal hard stop, the other nine brake evenly",9924,10223,a fault,FNNNNNNNNN,NNNNNNNNNF
+"3c One car with no brakes, emergency stop, the other nine brake evenly",32260,32512,a fault,FNNNNNNNNN,NNNNNNNNNF
+"4a Brakes grab on one car at 45 mph (today's spring brake, 15% strong)",14386,14604,a fault,FFFFFFFFFE,EFFFFFFFFF
+"4b One axle seizes at 45 mph, dry rail",18136,18328,a fault,FFFFFFFFFF,FFFFFFFFFF
+"4c All wheels of one car lock at 45 mph, dry rail (takes bigger brakes than today's)",35832,36018,a fault,FFFFFFFFFF,FFFFFFFFFF
+"5a Tow three dead full cars up 3%, standing start, motors flat out",24914,24914,towing,EEEEEEEFFF,FFFEEEEEEE
+"5b Three full cars die at once, climbing 3% at 20 mph",20871,20933,a fault,EEEEEEEFFF,FFFEEEEEEE
+"6a Middle lock lets go at 45 mph up 3%, then a normal hard stop",4359,12106,a fault,NNNNNFFFFF,FFFFFFFFFF
+"6a Middle lock lets go at 45 mph up 3%, then a normal hard stop: where the two halves touch",4015,14008,a fault,NNNNNFFFFF,FFFFFFFFFF
+"6b Middle lock lets go at 45 mph down 3%, then an emergency stop (today's car)",4037,52217,a fault,NNNNNFFFFF,NNNNNFFFFF
+"6b Middle lock lets go at 45 mph down 3%, then an emergency stop (today's car): where the two halves touch",0,53158,a fault,,NNNNNFFFFF
+7 Join at 1 mph,18658,23329,joining,FFFFF < FFFFF,FFFFF < FFFFF
+8 Join at 2 mph,25097,41532,joining too fast,FFFFF < FFFFF,FFFFF < FFFFF
+
+two cars meet,"springs soak up, mph","sleeves fold but frames safe up to, mph"
+full car into a bare car,4.1,11.6
+full car into a full car,2.8,8.0
+full car into nine locked full cars,2.1,6.0
+
+push on a bare car,"neck angle, deg","push it can stand, lb","worst planned push, lb","emergency stop with unmatched brakes, lb"
+"main line curve, 5,000 ft",2.7,202283,24914,53399
+"turnout, 500 ft",6.4,85334,24914,53399
+"factory curve, 300 ft",9.1,60120,24914,53399
+"300 ft S curve, no straight",11.8,46488,24914,53399

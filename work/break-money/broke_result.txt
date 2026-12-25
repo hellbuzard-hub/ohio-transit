@@ -1,0 +1,67 @@
+0. CHECK: the model gives back the settled numbers
+   truck $523 (523), swarm, public pays the line, ports at both doors $265 (265), saving with swap yards 33% (33%)
+
+1. THE 33% SAVING, one leg kicked out at a time (10,000 a day, public pays the line, middle of 60,000 draws)
+   as settled                                                           33%
+   no swap yards: ordinary truck legs at the city ends ($258)           18%
+   every box needs one swap-yard leg                                    24%
+   every box needs one ordinary truck leg                               -1%
+   cars run 35% extra empty miles, not 8% (cars owned held)             29%
+   cars run 74% extra empty miles, as the named freight does            24%
+   trucks run 17% empty, not 33%                                        19%
+   the car costs about $680,000, not $380,000                           27%
+   track upkeep and control room at the money engineer's high           27%
+   light goods counted by the pallet: 20 in ours, 26 in a truck         13%
+   diesel at $3.00 a gallon, not $4.60                                  27%
+   against a driverless truck, $0.85 a mile fee                         26%
+   against a driverless truck, $0.25 a mile fee (guess)                  2%
+   only 1,000 boxes a day turn up, whole line                          -80%
+   only 3,000 boxes a day turn up, whole line                            5%
+   only 6,000 boxes a day turn up, whole line                           25%
+   two together: trucks 17% empty and no swap yards                      0%
+   two together: pallets and driverless at $0.85                         4%
+
+2. THE FREIGHT AGAINST THE GATES
+   named today (guess) 92; today's freight that could ride (guess) 1,240; mega projects, if built (guess) 1,670; ALL of it 3,002
+   settled I-71 break-even (4,410)                 4,410 boxes a day; all we can see is 68% of it
+   with city legs by swap yard                     5,959 boxes a day; all we can see is 50% of it
+   95-mile trips instead of 135                    6,187 boxes a day; all we can see is 49% of it
+   95-mile trips and swap yards                    9,741 boxes a day; all we can see is 31% of it
+   build costs 45% more                            6,399 boxes a day; all we can see is 47% of it
+   build doubles                                   8,982 boxes a day; all we can see is 33% of it
+   driverless, $0.25 fee                           9,293 boxes a day; all we can see is 32% of it
+   swap yards, 45% overrun                         8,731 boxes a day; all we can see is 34% of it
+   the 2,200 gate: at 2,200 a day I-71 repays 50% of its yearly bill (interest at 5%), 37% with swap yards. Its own basis is no interest, 50 years
+   half of today's freight that could ride, 620 a day, covers the upkeep (505) and nothing else
+   the build planner's 94-mile first piece ($2.3B), every box riding all 94 miles unless it says 60, ports at both doors: no interest, 50 years 927 a day; 5% interest, 40 years 2,247 a day; 5%, 45% overrun 3,087 a day; 5%, 60-mile trips 3,449 a day
+
+3. WHAT THE PUBLIC GIVES EACH BOX, against what each box saves
+   public part $21.4B at 5% over 40 years = $1,247M a year
+    3,000 a day: the public pays $1,386 a box and the box saves $24
+    6,000 a day: the public pays $693 a box and the box saves $133
+   10,000 a day: the public pays $416 a box and the box saves $173
+   15,000 a day: the public pays $277 a box and the box saves $188
+   the same help with no line: paying every one of 10,000 boxes a day $173 straight off its truck bill costs $519M a year, 42% of the line's yearly bill, and stops the day the freight does
+   boxes a day where savings equal the public's yearly bill, whole line, swap yards: 24,011 (guide only: cost a box held at the 10,000 figure)
+
+4. THE BILL
+   rail average overrun, 45%                line and power x 1.45: the bill goes from $24.8B to $34.4B; the high figure in the sheet is $45.0B
+   double, as the Dutch freight line did    line and power x 2.04: the bill goes from $24.8B to $46.9B; the high figure in the sheet is $45.0B
+   interest at 5% while building, no price rises: +$3.6B
+   prices up 3% a year to the year of spending (guess): +$11.0B, and with interest +$16.5B, so $41B in the dollars of the day
+
+5. WHO PAYS
+   half federal, as planned                                 Ohio owes $10.7B, $696M a year, $58 an Ohioan, 55% of the room under the 5% debt limit
+   half federal, 45% overrun falls on Ohio                  Ohio owes $20.2B, $1,315M a year, $111 an Ohioan, 103% of the room under the 5% debt limit
+   federal share stops at $1.635B, the Brent Spence grant   Ohio owes $19.8B, $1,286M a year, $108 an Ohioan, 101% of the room under the 5% debt limit
+   Washington pays its half, then takes it back             Ohio owes $21.4B, $1,392M a year, $117 an Ohioan, 109% of the room under the 5% debt limit
+
+6. JOBS
+   10,000 a day: about 6,336 truck-driving jobs replaced, about 1,260 come back on the short city legs (6 legs a day a driver, guess), 1,407 to run the line: -3,669
+   3,002 a day: about 1,902 truck-driving jobs replaced, about 378 come back on the short city legs (6 legs a day a driver, guess)
+
+7. SMALLEST THINGS
+   wheel and lock rigs, then a vote   $9M (build-planner)
+   stage 1, 12 cars at Conesville     $106M (54 to 220): a test, pays nothing back
+   stage 2, borrowed track            $156M; pays back at 241 a day (108 to 863) against 92 named
+   one new track between two plants, boxes a day to pay back: 15 miles 622, 25 miles 614, 35 miles 610, 45 miles 608; biggest named pair ships 27, the hypothetical steel mill 476

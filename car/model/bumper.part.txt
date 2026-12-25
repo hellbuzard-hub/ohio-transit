@@ -1,0 +1,23 @@
+partdown 3
+part "Bumper" {
+  material "A572 grade 50 steel" (density: 7850 kg/m3)
+  color "#5a6166"
+  bought
+  designation "Energy-absorbing side buffer, 16 in, 4 in stroke"
+
+  let u = 1 inch
+  // why: the box hangs over the base, so the bumpers reach past it and cars touch here, never box to box.
+  sketch flange_plan on xz { flange = rect(10 * u, 5.8 * u, corner: 0.8 * u) }
+  flange = extrude(flange_plan, 0.8 inch)
+  sketch sleeve_plan on xz(0.8 inch) { sleeve = circle(d: 6.4 * u) }
+  sleeve = extrude(sleeve_plan, 7.4 inch)
+  sketch stem_plan on xz(8.2 inch) { stem = circle(d: 5 * u) }
+  stem = extrude(stem_plan, 5 inch)
+  sketch pad_plan on xz(13.2 inch) { pad = circle(d: 12 * u) }
+  pad = extrude(pad_plan, 1.2 inch)
+  sketch face_plan on xz(14.4 inch) { face = circle(d: 11.4 * u) }
+  rubber_face = extrude(face_plan, 1.6 inch)
+  soft_edge = fillet(edges(rubber_face.end, rubber_face.sides), 0.8 inch)
+  color rubber_face "#20282e"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

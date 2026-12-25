@@ -1,0 +1,16 @@
+partdown 3
+part "Camera and radar window" {
+  mass 45 lb
+  color "#20282e"
+  bought
+  designation "Heated window with four cameras and a radar behind it"
+
+  let u = 1 inch
+  sketch window_plan on xz(9.5 inch) { window = rect(33.8 * u, 3.8 * u, center: [0, -5.8 * u], corner: 1.1 * u) }
+  window = extrude(window_plan, 0.35 inch)
+  // Camera lenses behind the glass.
+  sketch lens_plan on xz(9.85 inch) { lenses = repeat(circle(d: 2 * u) - circle(d: 1.2 * u), at: [[-13.6 * u, -5.8 * u], [-9.4 * u, -5.8 * u], [9.4 * u, -5.8 * u], [13.6 * u, -5.8 * u]]) }
+  lenses = extrude(lens_plan, 0.15 inch)
+  frame back = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  color lenses "#8b9196"
+}

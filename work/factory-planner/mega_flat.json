@@ -1,0 +1,44 @@
+{
+ "Jeffersonville": {
+  "cells": 576,
+  "easy_pct": 98,
+  "easy_acres_of_5760": 5660,
+  "low_ft": 1025,
+  "high_ft": 1073
+ },
+ "Conesville": {
+  "cells": 576,
+  "easy_pct": 19,
+  "easy_acres_of_5760": 1080,
+  "low_ft": 717,
+  "high_ft": 1062
+ },
+ "Conneaut": {
+  "cells": 576,
+  "easy_pct": 61,
+  "easy_acres_of_5760": 3530,
+  "low_ft": 568,
+  "high_ft": 747
+ },
+ "Haverhill": {
+  "cells": 576,
+  "easy_pct": 52,
+  "easy_acres_of_5760": 3000,
+  "low_ft": 509,
+  "high_ft": 911
+ },
+ "Piketon": {
+  "cells": 576,
+  "easy_pct": 22,
+  "easy_acres_of_5760": 1280,
+  "low_ft": 524,
+  "high_ft": 862
+ },
+ "Lorain": {
+  "cells": 576,
+  "easy_pct": 73,
+  "easy_acres_of_5760": 4210,
+  "low_ft": 567,
+  "high_ft": 685
+ }
+}

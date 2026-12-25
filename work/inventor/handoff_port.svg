@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="Arial,sans-serif" font-size="17" fill="#1d2733"><rect width="1200" height="720" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#b4431c"/></marker></defs>
+<text x="40" y="45" font-size="25" text-anchor="start" fill="#1d2733" font-weight="bold">Handoff port and the 53 ft box</text>
+<text x="40" y="75" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Trucks that only cross Ohio trade boxes at one end of the line and turn for home. No local truck leg is added.</text>
+<rect x="230" y="200" width="740" height="12" fill="#9aa7b3" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="230" y="226" width="740" height="12" fill="#9aa7b3" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="420" y="190" width="70" height="32" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="494" y="190" width="70" height="32" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="568" y="190" width="70" height="32" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="642" y="190" width="70" height="32" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="716" y="190" width="70" height="32" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="480" y="218" width="70" height="28" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="554" y="218" width="70" height="28" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="628" y="218" width="70" height="28" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/>
+<text x="600" y="165" font-size="17" text-anchor="middle" fill="#1d2733" font-weight="normal">227 miles by line, 205 by road, about 5 hours, nobody aboard</text>
+<rect x="170" y="180" width="60" height="80" fill="#dfe6ec" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="970" y="180" width="60" height="80" fill="#dfe6ec" stroke="#1d2733" stroke-width="1.5"/>
+<text x="200" y="285" font-size="16" text-anchor="middle" fill="#1d2733" font-weight="normal">South port, mile 26.5</text>
+<text x="1000" y="285" font-size="16" text-anchor="middle" fill="#1d2733" font-weight="normal">North port, mile 231.4</text>
+<rect x="30" y="190" width="34" height="26" fill="#54687c" stroke="#1d2733" stroke-width="1.5"/><rect x="68" y="190" width="80" height="26" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/><circle cx="38" cy="221" r="5" fill="#1d2733"/><circle cx="58" cy="221" r="5" fill="#1d2733"/><circle cx="90" cy="221" r="5" fill="#1d2733"/><circle cx="135" cy="221" r="5" fill="#1d2733"/>
+<rect x="30" y="235" width="34" height="26" fill="#54687c" stroke="#1d2733" stroke-width="1.5"/><rect x="68" y="235" width="80" height="26" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/><circle cx="38" cy="266" r="5" fill="#1d2733"/><circle cx="58" cy="266" r="5" fill="#1d2733"/><circle cx="90" cy="266" r="5" fill="#1d2733"/><circle cx="135" cy="266" r="5" fill="#1d2733"/>
+<rect x="1050" y="190" width="34" height="26" fill="#54687c" stroke="#1d2733" stroke-width="1.5"/><rect x="1088" y="190" width="80" height="26" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/><circle cx="1058" cy="221" r="5" fill="#1d2733"/><circle cx="1078" cy="221" r="5" fill="#1d2733"/><circle cx="1110" cy="221" r="5" fill="#1d2733"/><circle cx="1155" cy="221" r="5" fill="#1d2733"/>
+<rect x="1050" y="235" width="34" height="26" fill="#54687c" stroke="#1d2733" stroke-width="1.5"/><rect x="1088" y="235" width="80" height="26" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/><circle cx="1058" cy="266" r="5" fill="#1d2733"/><circle cx="1078" cy="266" r="5" fill="#1d2733"/><circle cx="1110" cy="266" r="5" fill="#1d2733"/><circle cx="1155" cy="266" r="5" fill="#1d2733"/>
+<text x="30" y="325" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Driver from Kentucky</text>
+<text x="30" y="347" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">goes home tonight</text>
+<text x="1170" y="325" font-size="17" text-anchor="end" fill="#1d2733" font-weight="normal">Driver from the north-east</text>
+<text x="1170" y="347" font-size="17" text-anchor="end" fill="#1d2733" font-weight="normal">goes home tonight</text>
+<text x="40" y="378" font-size="20" text-anchor="start" fill="#1d2733" font-weight="bold">The car, side view, to scale</text>
+<line x1="50" y1="500" x2="560" y2="500" stroke="#54687c" stroke-width="3"/>
+<rect x="60" y="468.56666666666666" width="358.094" height="10" fill="#54687c" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="75.006" y="390.6666666666667" width="328.0" height="77.89999999999999" fill="#e8a33d" stroke="#1d2733" stroke-width="1.5"/>
+<text x="239.047" y="435.6166666666667" font-size="17" text-anchor="middle" fill="#1d2733" font-weight="normal">40 ft, 20 pallets</text>
+<circle cx="124.24700000000001" cy="488.725" r="11.274999999999999" fill="#1d2733"/>
+<circle cx="353.847" cy="488.725" r="11.274999999999999" fill="#1d2733"/>
+<text x="600" y="442" font-size="18" text-anchor="start" fill="#1d2733" font-weight="bold">Today: 40 ft box</text>
+<line x1="50" y1="620" x2="560" y2="620" stroke="#54687c" stroke-width="3"/>
+<rect x="60" y="588.5666666666667" width="464.69399999999996" height="10" fill="#54687c" stroke="#1d2733" stroke-width="1.5"/>
+<rect x="75.006" y="510.66666666666674" width="434.59999999999997" height="77.89999999999999" fill="#4f9d8b" stroke="#1d2733" stroke-width="1.5"/>
+<text x="292.347" y="555.6166666666667" font-size="17" text-anchor="middle" fill="#1d2733" font-weight="normal">53 ft, 26 pallets</text>
+<circle cx="136.547" cy="608.725" r="11.274999999999999" fill="#1d2733"/>
+<circle cx="448.14699999999993" cy="608.725" r="11.274999999999999" fill="#1d2733"/>
+<text x="600" y="562" font-size="18" text-anchor="start" fill="#1d2733" font-weight="bold">Idea: 53 ft box</text>
+<text x="600" y="468" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Light goods, 138 miles: $18.3 a pallet, 11% under a truck</text>
+<text x="600" y="492" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Car 43.67 ft long</text>
+<text x="600" y="588" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Light goods, 138 miles: $14.6 a pallet, 28% under a truck</text>
+<text x="600" y="612" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">Car about 56.7 ft long, axles about 38 ft apart (guesses)</text>
+<text x="40" y="670" font-size="17" text-anchor="start" fill="#1d2733" font-weight="normal">A handoff pays only past 171 road miles, so it works end to end and nowhere shorter. Most that could switch: about 1,100 a day (600 to 1,700, guess).</text>
+<text x="40" y="698" font-size="14" text-anchor="start" fill="#54687c" font-weight="normal">Source: work/inventor/ideas.py</text>
+</svg>

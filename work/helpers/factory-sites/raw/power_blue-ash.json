@@ -1,0 +1,115 @@
+{
+ "within_miles": 5,
+ "lines": [
+  {
+   "miles": 0.59,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113919",
+   "to": "TAP137605"
+  },
+  {
+   "miles": 0.84,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113764",
+   "to": "UNKNOWN113919"
+  },
+  {
+   "miles": 1.75,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113918",
+   "to": "TAP137604"
+  },
+  {
+   "miles": 1.75,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "TAP137605",
+   "to": "PORT UNION SUBSTATION"
+  },
+  {
+   "miles": 1.8,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113922",
+   "to": "TAP137605"
+  },
+  {
+   "miles": 2.02,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113918",
+   "to": "PORT UNION SUBSTATION"
+  },
+  {
+   "miles": 2.3,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113921",
+   "to": "TAP137604"
+  },
+  {
+   "miles": 2.48,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113921",
+   "to": "FOSTER"
+  },
+  {
+   "miles": 2.51,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113921",
+   "to": "UNKNOWN155513"
+  },
+  {
+   "miles": 2.57,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113920",
+   "to": "TAP137604"
+  },
+  {
+   "miles": 3.19,
+   "kv": 345,
+   "class": "345",
+   "owner": "DUKE ENERGY",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113672",
+   "to": "PORT UNION SUBSTATION"
+  },
+  {
+   "miles": 3.2,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113672",
+   "to": "UNKNOWN113917"
+  }
+ ],
+ "count": 21,
+ "source": "HIFLD Electric Power Transmission Lines, https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0"
+}

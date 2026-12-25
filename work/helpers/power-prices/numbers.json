@@ -1,0 +1,115 @@
+{
+  "about": "Power-prices helper, December 25 2026. No number in spec/numbers.json needs to change because of this work. These are prices for the power engineer, all in 2026 US dollars, written by to_2026.py. 'source' is where the likely value comes from; low and high have their own links in prices.csv.",
+  "price_sc_cable_musd_per_mile": {
+    "value": 31.2,
+    "low": 12.2,
+    "high": 41.2,
+    "unit": "million 2026 $ per mile",
+    "why": "Superconducting cable, whole job at 1 km scale: cable, ends, cooling, laying. Likely = Shingal, Korea, built 2019 (1 km, 23 kV, about 1,255 A). High = AmpaCity, Essen, 2013 (1 km, 10 kV, about 2,310 A). Low = a maker's 2010 paper estimate for a 1,000-mile, 5,000 MW line; nothing that long was ever built. No built cable is longer than about 1 km. Ours must carry 5,400 to 10,800 A, more than any of these.",
+    "source": "https://snf.ieeecsc.org/files/ieeecsc/slides/AP5-1-INV_C-Lee_SNF%20presentation.PDF"
+  },
+  "price_sc_cable_alone_musd_per_mile": {
+    "value": 15.1,
+    "low": 7.54,
+    "high": 30.2,
+    "unit": "million 2026 $ per mile",
+    "why": "Superconducting cable alone, no cooling plant. Only one project splits its price: Shingal, 7.2 of its 14.9 million dollars was cable.",
+    "source": "https://snf.ieeecsc.org/files/ieeecsc/slides/AP5-1-INV_C-Lee_SNF%20presentation.PDF"
+  },
+  "price_sc_first_test_musd": {
+    "value": 26.1,
+    "low": 10.3,
+    "high": 78.6,
+    "unit": "million 2026 $ in all",
+    "why": "First short test line, whole project (180 to 610 m built so far). Low = SuperRail, Paris, 2022. High = Long Island, 2008. Likely = the middle of four: Paris, Columbus (2006), Chicago (2021), Long Island. Most of this is fixed cost, so it hardly depends on length.",
+    "source": "https://www.energy.gov/oe/articles/columbus-hts-power-cable and https://www.eenews.net/articles/supercooled-ill-power-lines-could-redefine-the-grid/"
+  },
+  "price_cooling_station_10kw_musd": {
+    "value": 8.2,
+    "low": 4.1,
+    "high": 12.3,
+    "unit": "million 2026 $ each",
+    "why": "Cooling plant: one station, 10 kW of cooling at about 69 K, with a back-up cooler. One real price only: Shingal's cooling plant was 6.3 million dollars in 2019.",
+    "source": "https://snf.ieeecsc.org/files/ieeecsc/slides/AP5-1-INV_C-Lee_SNF%20presentation.PDF"
+  },
+  "cooling_w_per_w_found": {
+    "value": 15.0,
+    "low": 12.5,
+    "high": 22.0,
+    "unit": "W of electricity per W of heat removed",
+    "why": "Cooling plant: power used. Low = maker's design figure: 125 kW in for 10 kW of cooling at 70 K (2014).",
+    "source": "guess: the value in spec/numbers.json"
+  },
+  "price_buried_dc_musd_per_mile": {
+    "value": 13.5,
+    "low": 9.33,
+    "high": 17.7,
+    "unit": "million 2026 $ per mile",
+    "why": "Ordinary buried DC line at grid scale (1,250 to 2,100 MW) with its converter stations. High = Champlain Hudson, 339 miles, built, power flowing since June 2026. Low = SOO Green, 349 miles beside a railroad, a 2019 plan. Both carry 15 to 65 times what I-71 needs.",
+    "source": "guess: halfway between low and high"
+  },
+  "price_buried_ac_grid_musd_per_mile": {
+    "value": 4.97,
+    "low": 1.57,
+    "high": 15.7,
+    "unit": "million 2026 $ per mile",
+    "why": "Ordinary buried AC cable at grid voltage (69 kV and up), rural. A 2013 range for overhead lines moved underground, quoted by DOE in 2024. I could not open the MISO cost guide.",
+    "source": "guess: the middle of the range on a ratio scale"
+  },
+  "price_buried_feeder_musd_per_mile": {
+    "value": 1.54,
+    "low": 0.217,
+    "high": 2.76,
+    "unit": "million 2026 $ per mile",
+    "why": "Ordinary buried cable at railway voltage (15 to 35 kV, three-phase), rural. All three are overhead lines moved underground. A new cable laid in the track's own trench should sit near the low end (guess).",
+    "source": "https://www.energy.gov/sites/default/files/2024-11/111524_Undergrounding_Transmission_and_Distribution_Lines.pdf"
+  },
+  "price_grid_connection_musd": {
+    "value": 11.2,
+    "low": 8.49,
+    "high": 18.3,
+    "unit": "million 2026 $ each",
+    "why": "Grid connection with its substation, 20 to 40 MW, AC side only. Low = railway substation plus utility tie from the FRA report. Likely = new 138 kV yard plus two 40 MVA transformers; high = the same at 345 kV. The yard prices are second-hand. No price found for the rectifier that turns it into 1,500 V DC at this size: add it.",
+    "source": "https://www.irecruit.co/guides/substation-construction-cost"
+  },
+  "price_strip_overhead_musd_per_track_mile": {
+    "value": 1.02,
+    "low": 0.569,
+    "high": 7.0,
+    "unit": "million 2026 $ per track-mile",
+    "why": "Power strip over the track (overhead line), per mile of track. Low and likely are poles and wire only. High = Caltrain as built (2024), all electric work with substations. UK main lines, all in: 2.1 to 2.5.",
+    "source": "https://www.railwayage.com/wp-content/uploads/2026/10/CB-Framework-Rail-Electrification-Options.pdf"
+  },
+  "price_strip_third_rail_musd_per_track_mile": {
+    "value": 1.02,
+    "low": 0.569,
+    "high": 2.47,
+    "unit": "million 2026 $ per track-mile",
+    "why": "Power strip beside the track (third rail), per mile of track. NOT FOUND. These three are overhead-line prices standing in for a third rail.",
+    "source": "guess: no third-rail price found; set equal to overhead poles and wire"
+  },
+  "price_battery_60kwh_usd": {
+    "value": 30000.0,
+    "low": 7503.0,
+    "high": 66741.0,
+    "unit": "2026 $ each",
+    "why": "Railway battery, 60 kWh, takes 250 kW: price. Low = ordinary North American pack price, end of 2025 (125 $ per kWh in 2026 $). High = the price per kWh of a whole railway battery car in the FRA report.",
+    "source": "guess: 500 $ per kWh; no price found for a fast-charge railway pack"
+  },
+  "battery_60kwh_lb": {
+    "value": 1945.0,
+    "low": 1203.0,
+    "high": 2756.0,
+    "unit": "lb each",
+    "why": "Railway battery, 60 kWh, takes 250 kW: weight. Low = 110 Wh per kg, the top of the range for fast-charge (titanate) cells. A lighter iron-phosphate pack wears out sooner.",
+    "source": "guess: 68 Wh per kg, a figure a search showed for ABB's railway pack; the page would not open"
+  },
+  "battery_60kwh_full_charges": {
+    "value": 20000.0,
+    "low": 2500.0,
+    "high": 45000.0,
+    "unit": "full charges",
+    "why": "Railway battery, 60 kWh, takes 250 kW: full charges before it wears out. Low = iron-phosphate cells (2,500 to 9,000). Likely = Toshiba titanate cells, 'over 20,000'. High = small high-power titanate cells.",
+    "source": "https://spectrum.ieee.org/lto-battery-lithium-ion-toshiba"
+  }
+}

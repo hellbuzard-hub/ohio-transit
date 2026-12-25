@@ -1,0 +1,47 @@
+1. WHAT REAL MAGLEV LINES COST (prices of their day, not raised for inflation)
+  Changsha, China                $   48M a mile =  1.9 to  4.8 times our track   (ordinary magnets, 75 mph top, trial runs 2015)
+  Shanghai, China                $   70M a mile =  2.8 to  7.0 times our track   (ordinary magnets, fast, built 2001-03)
+  Los Angeles ports, freight     $  100M a mile =  4.0 to 10.0 times our track   (quote, 2007: 'more than $100 million a mile')
+  Tokyo to Nagoya, Japan         $  413M a mile = 16.5 to 41.3 times our track   (superconducting, October 2025 forecast)
+  Baltimore to Washington        $  752M a mile = 30.1 to 75.2 times our track   (superconducting, quote, cancelled August 2025)
+  Our steel track guess: $10M to $25M a mile (sim/costs.py)
+
+2. ENERGY AT 45 MPH, ONE FULL CAR IN THE SWARM (111,200 lb, 29.2 tons of goods)
+  Steel wheels (today's design)                     1.39 kWh a car-mile = 0.048 kWh a ton-mile of goods (0.025 per ton of everything), +0%
+  Floating for free (cannot be beaten)              0.90 kWh a car-mile = 0.031 kWh a ton-mile of goods (0.016 per ton of everything), -35%
+  Ordinary magnets, Shanghai kind                   2.85 kWh a car-mile = 0.098 kWh a ton-mile of goods (0.051 per ton of everything), +105%
+  Superconducting, Japan's kind (on rubber at 45)   2.62 kWh a car-mile = 0.090 kWh a ton-mile of goods (0.047 per ton of everything), +88%
+  Push at the wheel: rolling 990 N, hills 495 N, air 1,088 N. Rolling is 38% of it.
+  Floating by ordinary magnets draws 86 kW a car. Rolling on steel takes 22 kW of a car's 62 kW.
+
+3. IS FLOATING WORTH IT HERE
+  Car-miles a year at 6,000 boxes a day: 378 million
+  Power saved if floating cost nothing: 186 GWh a year = $13M at 7 cents, $19M at 10 cents, $28M at 15 cents
+  Extra to build, cheapest real maglev ($48M a mile) over our track, 686 miles: $16B to $26B
+  That debt at 4% over 40 years: $807M to $1,327M a year, 29 to 102 times the most power it could save
+
+4. THE FIRST MILE OF SUPERCONDUCTING LINE
+  Current: 5,390 A in normal running, 10,780 A beside a dead grid connection, at 1,500 V DC
+  Power through the test line: 8.1 MW and 16.2 MW
+  sheet     : 1.0 W/m a pipe, 15 W/W: heat 5.2 kW, plug 77 kW for the mile, 30 W a metre of line, 12 MW for I-71 = $10M a year
+  pass      : 1.5 W/m a pipe, 20 W/W: heat 6.8 kW, plug 135 kW for the mile, 60 W a metre of line, 23 MW for I-71 = $21M a year
+  worst seen: 1.9 W/m a pipe, 22 W/W: heat 8.1 kW, plug 177 kW for the mile, 84 W a metre of line, 33 MW for I-71 = $29M a year
+  Cooler off: 1.5 kg of liquid nitrogen a metre warms 10 K in 2.9 to 5.7 hours at 1.5 W/m (pipe size is a guess)
+  A week with no cooler: boil off 20,468 kg = 6,676 gallons of liquid nitrogen for the mile
+  Stations 25 miles apart: each pipe needs 1.48 kg/s = 110 L a minute, so no more than 1.2 bar lost a mile
+  Copper instead, 2,000 mm2 each way: loses 146 V of 1,500 and 786 kW in one mile at 5,390 A
+  Essen: $17.5M a km in 2014 = $28.2M a mile, about $38M in 2026 dollars
+  Columbus, 2006: $11.8M for 200 m = $59,000 a metre. Essen: $17,500 a metre
+  Test cost, low   : cable and cooling $30M + power supply, strip, tests and two years of running $10M = $40M
+  Test cost, likely: cable and cooling $38M + power supply, strip, tests and two years of running $22M = $60M
+  Test cost, high  : cable and cooling $57M + power supply, strip, tests and two years of running $40M = $97M
+  Time: about 18 months to build, 24 months running = 3.5 years
+
+5. SITE PICK (screens: within 1 mile of I-71, 58 ft of room in the middle, making goods now, grid feed known)
+  L-H Battery (Honda), Jeffersonville      mile  67.2,  0.7 mi off, room 59.5 ft, YYYY  power: not published; two 345 kV lines, two transformers
+  Ford Cleveland Engine No. 1, Brook Park  mile 238.5,  0.2 mi off, room 15.5 ft, YnYn  power: not found
+  Anheuser-Busch brewery, Columbus         mile 118.5,  0.6 mi off, room 40.5 ft, YnYn  power: not found
+  Cleveland-Cliffs Mansfield Works         mile 172.5,  4.9 mi off, room 60.5 ft, nYYn  power: not found; two electric steel furnaces
+  Intel Ohio One, New Albany               mile 126.0, 12.5 mi off, room 60.5 ft, nYnY  power: up to 500 MW when it runs, 2030 or later
+  L-H Battery flat out: 40 GWh of cells a year at 20 to 65 kWh per kWh = 91 to 297 MW (a sum, not a meter reading; part may be gas heat)
+  PICK: L-H Battery (Honda), Jeffersonville

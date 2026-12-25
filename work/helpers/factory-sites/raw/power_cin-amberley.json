@@ -1,0 +1,115 @@
+{
+ "within_miles": 5,
+ "lines": [
+  {
+   "miles": 0.11,
+   "kv": 345,
+   "class": "345",
+   "owner": "DUKE ENERGY",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113763",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 0.11,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY",
+   "status": "IN SERVICE",
+   "from": "TAP137607",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 0.89,
+   "kv": 345,
+   "class": "345",
+   "owner": "DUKE ENERGY",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113672",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 0.9,
+   "kv": 345,
+   "class": "345",
+   "owner": "DUKE ENERGY",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113672",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 1.57,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "TAP166941",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 1.57,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN112865",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 1.57,
+   "kv": 345,
+   "class": "345",
+   "owner": "DUKE ENERGY",
+   "status": "IN SERVICE",
+   "from": "MIAMI",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 1.57,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN112867",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 1.57,
+   "kv": 345,
+   "class": "345",
+   "owner": "NOT AVAILABLE",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN130552",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 1.57,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "ROCHELLE",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 1.57,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113760",
+   "to": "TERMINAL"
+  },
+  {
+   "miles": 2.09,
+   "kv": 138,
+   "class": "100-161",
+   "owner": "DUKE ENERGY OHIO INC",
+   "status": "IN SERVICE",
+   "from": "UNKNOWN113764",
+   "to": "TAP137607"
+  }
+ ],
+ "count": 33,
+ "source": "HIFLD Electric Power Transmission Lines, https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0"
+}

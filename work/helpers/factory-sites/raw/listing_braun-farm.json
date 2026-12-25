@@ -1,0 +1,424 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/159DA01B-7B50-451B-909C-BA237EFF54F8",
+ "details": {
+  "name": "Braun Farm",
+  "street1": "198 S Cleveland Ave",
+  "cityName": "Westerville",
+  "countyName": "Franklin County",
+  "zipcode": "43081",
+  "minSize": 1393920,
+  "maxSize": 1393920,
+  "dateAdded": "2025-08-15T05:58:16.053Z",
+  "dateModified": "2026-11-03T05:05:00.927Z",
+  "description": "<h4><strong>Property Summary</strong></h4><ul><li><p><strong>Address:</strong> Cooper Road and Cleveland Avenue, Westerville, Ohio</p></li><li><p><strong>Total Land Size:</strong> 32.374 acres. Neighboring 7.5 acre parcel that is currently listed for sale but owned by a separate entity would bring the site to a contiguous 40 acres. Otterbein University controls 25 acres on the north side of Cooper Road adjacent to the site, which could also be available for development.&nbsp;</p></li><li><p><strong>Current Zoning:</strong> The property is zoned as PD (Planned Development District). This flexible zoning allows for corporate investment with the potential for supporting uses and amenities.</p></li><li><p><strong>Development District:</strong> The property is situated along Westerville&apos;s &quot;Medical Mile,&quot; Cleveland Avenue, connecting prominent business districts to regional interstate highways.&nbsp;</p></li></ul><h4><strong>Location Highlights</strong></h4><p style=\"\">The site offers excellent connectivity and proximity to major commercial and residential hubs.</p><ul><li><p><strong>Gateway Location:</strong> The property is strategically located at a primary gateway to Westerville.</p></li><li><p><strong>Highway Access:</strong> It offers quick and easy access to the Columbus highway system, situated less than one mile from the I-270 interchange at Cleveland Avenue.</p></li><li><p><strong>Proximity to Key Destinations:</strong> The site is positioned conveniently near several major regional hubs:</p><ul><li><p><strong>Uptown Westerville:</strong> Under 1 mile</p></li><li><p><strong>John Glenn International Airport (CMH):</strong> 12 miles</p></li><li><p><strong>Downtown Columbus:</strong> 11 miles</p></li></ul></li></ul>",
+  "isFeatured": 0,
+  "lat": 40.1193974485596,
+  "lng": -82.9473614952454
+ },
+ "attributes": [
+  {
+   "group": "Availability",
+   "name": "For Sale",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Ownership",
+   "value": "LIfestyle Communities",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Number of Owners",
+   "value": "1",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Date Property is Available",
+   "value": "Immediate",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Parcel ID #(s)",
+   "value": "080-003191-00",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Lot Size",
+   "value": "32.3",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Total Acres",
+   "value": "32.3",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Current Use",
+   "value": "Farm Land",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Former Use",
+   "value": "Farm Land",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Zoning",
+   "value": "Planned Development",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Flood Plain",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Jobs Hub",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Incentives",
+   "name": "TIF District",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Highway",
+   "value": "I-270",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Highway",
+   "value": "1",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Highway 2",
+   "value": "I-71",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Highway 2",
+   "value": "2.3",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Interstate",
+   "value": "I-270",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Interstate",
+   "value": "1",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Interstate 2",
+   "value": "I-71",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Interstate 2",
+   "value": "2.3",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Airport",
+   "value": "John Glenn International",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Airport",
+   "value": "12",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Airport 2",
+   "value": "Rickenbacker",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Airport 2",
+   "value": "27.7",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest International Airport",
+   "value": "John Glenn International",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to International Airport",
+   "value": "12",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Served by Public Transportation",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Transportation Description",
+   "value": "Central Ohio Transit Authority",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail at Property",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Nearest Distribution Electric Line Size (KVA)",
+   "value": "9000",
+   "label": null,
+   "suffix": "KVA"
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Provider",
+   "value": "Columbus Southern Power",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Volts",
+   "value": "13200",
+   "label": null,
+   "suffix": "V"
+  },
+  {
+   "group": "Utilities",
+   "name": "Power Phases",
+   "value": "3",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to the electric substation",
+   "value": "0.3",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Utilities",
+   "name": "Dual Electric Feeds",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Redundant Power",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Additional Electric Details",
+   "value": "<p>The City of Westerville proudly operates its own Electric Utility, unique among all other municipalities in the Columbus Region. The City does not generate power, but serves as the local power distributor, offering competitive rates (currently about $0.82 on the $1 compared with AEP customers), unparalleled responsive service, and innovative programs. The City&rsquo;s Electric Division offers a wide range of programs and incentives targeted at energy efficiency and conservation, many of which are in alignment with the corporate sustainability goals, and are always open to designing customized solutions specific to the Company&rsquo;s interests.</p><p>The City&apos;s BusinessWISE (Westerville Incentive Savings for Efficiency) program offers commercial and industrial electric customers incentives for electrical energy efficiency improvement projects. These incentives can be offered as part of a new build project, as well as existing retrofits.&nbsp;</p><p style=&quot;&quot;>Many companies have established sustainability goals as a key component of their real estate strategies. The City would work with the Company&apos;s selected Developer and develop a scope of work, covering the cost of design consulting services specific to evaluating project details related to designing energy efficient or carbon neutral facilities.</p>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Provider",
+   "value": "Westerville",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Line Size",
+   "value": "12",
+   "label": null,
+   "suffix": "in"
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Provider",
+   "value": "Columbus",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Line Size",
+   "value": "12",
+   "label": null,
+   "suffix": "in"
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Type",
+   "value": "Sanitary",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Waste Water Treatment Provider",
+   "value": "Columbus",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Fiber Service to Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Fiber Provider",
+   "value": "WeConnect Fiber and Data Center",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Maximum Data Bandwidth",
+   "value": "110gbps",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Utility Comments",
+   "value": "<p dir=&quot;ltr&quot;>When you combine the robust, professionally managed power, security, and environmental infrastructure of the City-owned WeConnect Data Center with the lightning-fast, dedicated connection of Fiber Internet available throughout Westerville, you create an unparalleled technological foundation for your business.</p><p dir=&quot;ltr&quot;>This unique, local combination empowers you to:</p><ul><li dir=&quot;ltr&quot;><p dir=&quot;ltr&quot;>Focus on your core business goals, not costly IT infrastructure headaches.</p></li><li dir=&quot;ltr&quot;><p dir=&quot;ltr&quot;>Protect your valuable data and ensure business continuity with expert-managed systems.</p></li><li dir=&quot;ltr&quot;><p dir=&quot;ltr&quot;>Eliminate direct costs for HVAC, power, and fire suppression related to your IT equipment.</p></li><li dir=&quot;ltr&quot;><p dir=&quot;ltr&quot;>Enable seamless collaboration and boost employee productivity across your Westerville team.</p></li><li dir=&quot;ltr&quot;><p dir=&quot;ltr&quot;>Scale your operations with confidence, knowing your infrastructure is locally supported.</p></li><li dir=&quot;ltr&quot;><p dir=&quot;ltr&quot;>Gain a significant competitive edge right here in the Central Ohio market.</p></li></ul>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Phase I Environmental Site Assessment Completed",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Phase II ESA Completed",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Geotechnical Study Completed",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Wetlands Delineation Completed",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Archeological Study Completed",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Endangered Species Study Completed",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": [
+  "Westerville_Overview_Aug 2025_Braun Farm.pdf",
+  "Braun Farm - Cooper Rd Marketing Brochure.pdf",
+  "Westerville Community Overview"
+ ]
+}

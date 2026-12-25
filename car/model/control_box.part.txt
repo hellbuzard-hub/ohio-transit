@@ -1,0 +1,17 @@
+partdown 3
+part "Driving computers" {
+  mass 160 lb
+  color "#d6dadc"
+  bought
+  designation "Two driving computers that check each other, plus a separate brake controller"
+
+  let u = 1 inch
+  sketch box_plan on xy(38.5 inch) { boxes = repeat(rect(17 * u, 20 * u, corner: 1 * u), at: row(from: [-20 * u, -94 * u], to: [20 * u, -94 * u], count: 3)) }
+  boxes = extrude(box_plan, 12 inch)
+  sketch fin_plan on xy(50.5 inch) { fins = repeat(repeat(rect(0.5 * u, 18 * u), at: row(from: [-7 * u, 0], to: [7 * u, 0], count: 8)), at: row(from: [-20 * u, -94 * u], to: [20 * u, -94 * u], count: 3)) }
+  fins = extrude(fin_plan, 1.4 inch)
+  sketch rail_plan on xy(36.9 inch) { rails = rect(79.8 * u, 3 * u, center: [0, -101 * u]) + rect(79.8 * u, 3 * u, center: [0, -87 * u]) }
+  rails = extrude(rail_plan, 1.7 inch)
+  color rails "#5a6166"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

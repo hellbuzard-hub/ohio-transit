@@ -1,0 +1,190 @@
+{
+ "i71_engines_off": {
+  "value": true,
+  "unit": "",
+  "why": "no engine starts on three January days, nor with any one of 8 grid connections or 47 strips out. Lowest battery on the worst car: 26% with everything on, 28% with a connection out, 15% with a strip out",
+  "source": "work/power-engineer/power_sim.py --all"
+ },
+ "battery_kwh": {
+  "value": 60,
+  "unit": "kWh",
+  "low": 45,
+  "high": 60,
+  "why": "crosses a dead strip on the hardest of 341 January days. The 30 kWh battery fails on a middling day",
+  "source": "work/power-engineer/power_sim.py --all"
+ },
+ "battery_kw": {
+  "value": 250,
+  "unit": "kW in and out",
+  "low": 200,
+  "high": 300,
+  "why": "fills the battery on the 2-mile strips at 45 mph",
+  "source": "work/power-engineer/power_sim.py"
+ },
+ "battery_lb": {
+  "value": 1945,
+  "unit": "lb",
+  "low": 1203,
+  "high": 2756,
+  "why": "titanate kind, 68 Wh per kg. Replaces my first guess of 1,300. The cheap iron phosphate kind weighs less but wears out in about a year here",
+  "source": "guess, from the helper's prices.csv; life from https://spectrum.ieee.org/lto-battery-lithium-ion-toshiba"
+ },
+ "battery_charges": {
+  "value": 20000,
+  "unit": "full charges",
+  "low": 2500,
+  "high": 45000,
+  "why": "about 7.0 years at 150,000 miles a year",
+  "source": "https://spectrum.ieee.org/lto-battery-lithium-ion-toshiba"
+ },
+ "pickup_kit_lb": {
+  "value": 640,
+  "unit": "lb per car",
+  "low": 450,
+  "high": 900,
+  "why": "two fold-out arms, 120 lb each, and a 1,500 to 800 volt converter, 400 lb",
+  "source": "guess"
+ },
+ "car_lb_change": {
+  "value": 405,
+  "unit": "lb to add to car/weigh.py's sum",
+  "why": "battery 1,945 and pickup kit 640, where weigh.py now has 780 and 1,400",
+  "source": "sum"
+ },
+ "grid_connections": {
+  "value": 8,
+  "unit": "on I-71",
+  "why": "at miles 10, 24, 67, 100, 130, 175, 210, 235. Any one can fail",
+  "source": "work/power-engineer/power_sim.py --all"
+ },
+ "grid_connection_mw": {
+  "value": 30,
+  "unit": "MW each",
+  "why": "the busiest one gives 21 MW, or 26 with another one out",
+  "source": "work/power-engineer/power_sim.py --all"
+ },
+ "strips_i71": {
+  "value": 47,
+  "unit": "strips of 2 miles, both tracks",
+  "why": "94 route-miles, 39% of the line. Positions in strips.geojson",
+  "source": "work/power-engineer/place_strips.py"
+ },
+ "strip_station_mw": {
+  "value": 5,
+  "unit": "MW, in two halves",
+  "why": "one half on each cable",
+  "source": "work/power-engineer/power_sim.py"
+ },
+ "strip_volts": {
+  "value": 1500,
+  "unit": "V DC",
+  "why": "the most a low rail beside the track normally carries. Not changed",
+  "source": "https://en.wikipedia.org/wiki/List_of_railway_electrification_systems"
+ },
+ "strip_center_in": {
+  "value": 62,
+  "unit": "in from the middle of the track, on the side between the two tracks",
+  "why": "not changed",
+  "source": "car/model part files"
+ },
+ "strip_contact_in": {
+  "value": 10,
+  "unit": "in above the rail, touched from below",
+  "why": "not changed",
+  "source": "https://cbsnews.com/newyork/news/investigators-examine-unique-feature-of-metro-north-third-rail-after-accident"
+ },
+ "start_level_pct": {
+  "value": 60,
+  "unit": "% battery before a car may enter I-71",
+  "why": "a rule for swarm-control and port-engineer. In the simulation ports had to top up 0 to 41 cars a day. New cars and cars from lines without strips need it too",
+  "source": "my rule"
+ },
+ "cable_volts": {
+  "value": 34500,
+  "unit": "V AC, three-phase",
+  "why": "two ordinary buried cables, one on each side of the tracks",
+  "source": "https://cabletechsupport.southwire.com/tile/26/spec/80214/?country=US"
+ },
+ "feeder_volts": {
+  "value": 1500,
+  "unit": "V DC",
+  "why": "not changed. For the superconducting cable and the strips only. The ordinary cables run at 34,500",
+  "source": "https://snf.ieeecsc.org/files/ieeecsc/slides/Berger%20annotated%20presentation.pdf"
+ },
+ "feeder_ka_january": {
+  "value": 12.0,
+  "unit": "thousand amps, both superconducting cables together",
+  "why": "16.6 beside a lost grid connection. The sheet works out 5.4",
+  "source": "work/power-engineer/cable.py"
+ },
+ "cable_heat_w_per_m": {
+  "value": 1.75,
+  "unit": "W/m per pipe",
+  "low": 1.15,
+  "high": 2.05,
+  "why": "1.6 measured in real pipes, plus 0.15 for joints and pumps (guess)",
+  "source": "https://indico.cern.ch/event/663949/sessions/275479/attachments/1709921/2756321/Noe-Cables-2018-08-31-print.pdf"
+ },
+ "cooling_w_per_w": {
+  "value": 15,
+  "unit": "W of power per W of heat",
+  "low": 12.5,
+  "high": 22,
+  "why": "value not changed. Low is a maker's figure, high is Essen",
+  "source": "https://nsc.jp.nipponsanso.com/Portals/0/resources/jp/rd/giho/pdf/33/tnscgiho33_02.pdf"
+ },
+ "cooling_stations_if_all_superconducting": {
+  "value": 21,
+  "unit": "on I-71",
+  "why": "one every 12.3 miles, so that any one can fail. 20.5 MW of power day and night",
+  "source": "work/power-engineer/cable.py"
+ },
+ "i71_mw_january": {
+  "value": 53.9,
+  "unit": "MW, average of the coldest day",
+  "why": "47.2 on a middling January day, 43.1 on a mild one. The sheet works out 32",
+  "source": "work/power-engineer/power_sim.py"
+ },
+ "i71_peak_mw_january": {
+  "value": 92,
+  "unit": "MW, busiest 15 minutes",
+  "why": "the sheet works out 81",
+  "source": "work/power-engineer/power_sim.py"
+ },
+ "kwh_mi_january": {
+  "value": 2.27,
+  "unit": "kWh a car-mile at the strip",
+  "why": "1.98 on a middling January day, 1.81 on a mild one. Counts battery losses, cold, hills, wind, a 45,680 lb car and full 67,200 lb boxes",
+  "source": "work/power-engineer/power_sim.py"
+ },
+ "i71_drag_seen": {
+  "value": 0.71,
+  "unit": "of solo drag, on I-71 at 6,000 boxes a day",
+  "why": "a note for traffic-engineer, who owns swarm_drag (0.56). Cars drive alone near each hub and when their battery is low",
+  "source": "work/power-engineer/traffic.py and power_sim.py"
+ },
+ "power_line_ordinary_musd": {
+  "value": 1256,
+  "unit": "million 2026 dollars",
+  "low": 358,
+  "high": 2619,
+  "why": "all of I-71: strips, stations, cables, grid connections",
+  "source": "work/power-engineer/costs.py"
+ },
+ "power_line_superconducting_musd": {
+  "value": 8569,
+  "unit": "million 2026 dollars",
+  "low": 4280,
+  "high": 17588,
+  "why": "the same job, superconducting all the way",
+  "source": "work/power-engineer/costs.py"
+ },
+ "power_line_mix_musd": {
+  "value": 1365,
+  "unit": "million 2026 dollars",
+  "low": 422,
+  "high": 2813,
+  "why": "my pick: ordinary cable, one superconducting mile, an empty pipe for later",
+  "source": "work/power-engineer/costs.py"
+ }
+}

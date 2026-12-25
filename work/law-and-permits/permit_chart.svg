@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 696" font-family="Arial,sans-serif" font-size="15"><rect width="1200" height="696" fill="#fff"/>
+<text x="20" y="32" font-size="22" font-weight="bold">Who has to say yes, and how long (years from today)</text>
+<text x="20" y="54" fill="#555">Dark = likely time. Light = if it runs late. Odds are guesses. Red = could kill the plan.</text>
+<line x1="455" y1="70" x2="455" y2="648" stroke="#ddd"/><text x="455" y="668" text-anchor="middle" fill="#555">0</text>
+<line x1="517" y1="70" x2="517" y2="648" stroke="#ddd"/><text x="517" y="668" text-anchor="middle" fill="#555">1</text>
+<line x1="579" y1="70" x2="579" y2="648" stroke="#ddd"/><text x="579" y="668" text-anchor="middle" fill="#555">2</text>
+<line x1="641" y1="70" x2="641" y2="648" stroke="#ddd"/><text x="641" y="668" text-anchor="middle" fill="#555">3</text>
+<line x1="703" y1="70" x2="703" y2="648" stroke="#ddd"/><text x="703" y="668" text-anchor="middle" fill="#555">4</text>
+<line x1="765" y1="70" x2="765" y2="648" stroke="#ddd"/><text x="765" y="668" text-anchor="middle" fill="#555">5</text>
+<line x1="827" y1="70" x2="827" y2="648" stroke="#ddd"/><text x="827" y="668" text-anchor="middle" fill="#555">6</text>
+<line x1="889" y1="70" x2="889" y2="648" stroke="#ddd"/><text x="889" y="668" text-anchor="middle" fill="#555">7</text>
+<line x1="951" y1="70" x2="951" y2="648" stroke="#ddd"/><text x="951" y="668" text-anchor="middle" fill="#555">8</text>
+<line x1="1013" y1="70" x2="1013" y2="648" stroke="#ddd"/><text x="1013" y="668" text-anchor="middle" fill="#555">9</text>
+<line x1="1075" y1="70" x2="1075" y2="648" stroke="#ddd"/><text x="1075" y="668" text-anchor="middle" fill="#555">10</text>
+<line x1="1137" y1="70" x2="1137" y2="648" stroke="#ddd"/><text x="1137" y="668" text-anchor="middle" fill="#555">11</text>
+<text x="20" y="96">Ohio lawmakers: the line law</text><text x="441" y="96" text-anchor="end" fill="#333">45%</text>
+<rect x="455.0" y="80" width="124.0" height="22" fill="#b9d3ea"/><rect x="455.0" y="80" width="62.0" height="22" fill="#1f5f99"/>
+<text x="20" y="142">Rail commission: own it</text><text x="441" y="142" text-anchor="end" fill="#333">70%</text>
+<rect x="517.0" y="126" width="62.0" height="22" fill="#b9d3ea"/><rect x="517.0" y="126" width="31.0" height="22" fill="#1f5f99"/>
+<text x="20" y="188">Surface board: certificate, study</text><text x="441" y="188" text-anchor="end" fill="#333">55%</text>
+<rect x="548.0" y="172" width="372.0" height="22" fill="#b9d3ea"/><rect x="548.0" y="172" width="217.0" height="22" fill="#1f5f99"/>
+<text x="20" y="234">Federal highways: use of I-71</text><text x="441" y="234" text-anchor="end" fill="#333">45%</text>
+<rect x="765.0" y="218" width="93.0" height="22" fill="#f2b8b5"/><rect x="765.0" y="218" width="46.5" height="22" fill="#b3261e"/>
+<text x="20" y="280">ODOT: lease of the middle</text><text x="441" y="280" text-anchor="end" fill="#333">65%</text>
+<rect x="517.0" y="264" width="93.0" height="22" fill="#b9d3ea"/><rect x="517.0" y="264" width="62.0" height="22" fill="#1f5f99"/>
+<text x="20" y="326">State utility board: bridges, side room</text><text x="441" y="326" text-anchor="end" fill="#333">75%</text>
+<rect x="548.0" y="310" width="124.0" height="22" fill="#b9d3ea"/><rect x="548.0" y="310" width="62.0" height="22" fill="#1f5f99"/>
+<text x="20" y="372">Farmland, 66.5 miles</text><text x="441" y="372" text-anchor="end" fill="#333">80%</text>
+<rect x="765.0" y="356" width="217.0" height="22" fill="#b9d3ea"/><rect x="765.0" y="356" width="124.0" height="22" fill="#1f5f99"/>
+<text x="20" y="418">Power siting board: big feeds</text><text x="441" y="418" text-anchor="end" fill="#333">85%</text>
+<rect x="548.0" y="402" width="124.0" height="22" fill="#b9d3ea"/><rect x="548.0" y="402" width="77.5" height="22" fill="#1f5f99"/>
+<text x="20" y="464">Streams and wetlands</text><text x="441" y="464" text-anchor="end" fill="#333">85%</text>
+<rect x="548.0" y="448" width="124.0" height="22" fill="#b9d3ea"/><rect x="548.0" y="448" width="62.0" height="22" fill="#1f5f99"/>
+<text x="20" y="510">Short line: test on its track</text><text x="441" y="510" text-anchor="end" fill="#333">40%</text>
+<rect x="455.0" y="494" width="186.0" height="22" fill="#b9d3ea"/><rect x="455.0" y="494" width="62.0" height="22" fill="#1f5f99"/>
+<text x="20" y="556">Federal rail agency: tests</text><text x="441" y="556" text-anchor="end" fill="#333">65%</text>
+<rect x="517.0" y="540" width="155.0" height="22" fill="#b9d3ea"/><rect x="517.0" y="540" width="86.8" height="22" fill="#1f5f99"/>
+<text x="20" y="602">Federal rail agency: nobody aboard</text><text x="441" y="602" text-anchor="end" fill="#333">35%</text>
+<rect x="603.8" y="586" width="496.0" height="22" fill="#f2b8b5"/><rect x="603.8" y="586" width="248.0" height="22" fill="#b3261e"/>
+</svg>

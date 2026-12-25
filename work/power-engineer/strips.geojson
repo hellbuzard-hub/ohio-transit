@@ -1,0 +1,1534 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.4976,
+39.12354
+]
+},
+"properties": {
+"i71_mile": 3.0,
+"kind": "power strip",
+"name": "Strip 1",
+"from_mile": 2.0,
+"to_mile": 4.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 2.5,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.44291,
+39.15294
+]
+},
+"properties": {
+"i71_mile": 7.0,
+"kind": "power strip",
+"name": "Strip 2",
+"from_mile": 6.0,
+"to_mile": 8.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 2.9,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.38619,
+39.19272
+]
+},
+"properties": {
+"i71_mile": 11.5,
+"kind": "power strip",
+"name": "Strip 3",
+"from_mile": 10.5,
+"to_mile": 12.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.9,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.35729,
+39.26523
+]
+},
+"properties": {
+"i71_mile": 17.0,
+"kind": "power strip",
+"name": "Strip 4",
+"from_mile": 16.0,
+"to_mile": 18.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.4,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.28756,
+39.32238
+]
+},
+"properties": {
+"i71_mile": 22.5,
+"kind": "power strip",
+"name": "Strip 5",
+"from_mile": 21.5,
+"to_mile": 23.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.23475,
+39.38017
+]
+},
+"properties": {
+"i71_mile": 27.5,
+"kind": "power strip",
+"name": "Strip 6",
+"from_mile": 26.5,
+"to_mile": 28.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 3.1,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.14422,
+39.41337
+]
+},
+"properties": {
+"i71_mile": 33.0,
+"kind": "power strip",
+"name": "Strip 7",
+"from_mile": 32.0,
+"to_mile": 34.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.7,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.04967,
+39.44076
+]
+},
+"properties": {
+"i71_mile": 38.5,
+"kind": "power strip",
+"name": "Strip 8",
+"from_mile": 37.5,
+"to_mile": 39.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.5,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.95985,
+39.47796
+]
+},
+"properties": {
+"i71_mile": 44.0,
+"kind": "power strip",
+"name": "Strip 9",
+"from_mile": 43.0,
+"to_mile": 45.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.9,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.85827,
+39.51464
+]
+},
+"properties": {
+"i71_mile": 50.0,
+"kind": "power strip",
+"name": "Strip 10",
+"from_mile": 49.0,
+"to_mile": 51.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.76211,
+39.54283
+]
+},
+"properties": {
+"i71_mile": 55.5,
+"kind": "power strip",
+"name": "Strip 11",
+"from_mile": 54.5,
+"to_mile": 56.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.5,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.67492,
+39.58397
+]
+},
+"properties": {
+"i71_mile": 61.0,
+"kind": "power strip",
+"name": "Strip 12",
+"from_mile": 60.0,
+"to_mile": 62.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.5,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.57348,
+39.63594
+]
+},
+"properties": {
+"i71_mile": 67.5,
+"kind": "power strip",
+"name": "Strip 13",
+"from_mile": 66.5,
+"to_mile": 68.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.8,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.48049,
+39.68431
+]
+},
+"properties": {
+"i71_mile": 73.5,
+"kind": "power strip",
+"name": "Strip 14",
+"from_mile": 72.5,
+"to_mile": 74.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.3829,
+39.72723
+]
+},
+"properties": {
+"i71_mile": 79.5,
+"kind": "power strip",
+"name": "Strip 15",
+"from_mile": 78.5,
+"to_mile": 80.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.3,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.29925,
+39.75964
+]
+},
+"properties": {
+"i71_mile": 84.5,
+"kind": "power strip",
+"name": "Strip 16",
+"from_mile": 83.5,
+"to_mile": 85.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.4,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.20346,
+39.8054
+]
+},
+"properties": {
+"i71_mile": 90.5,
+"kind": "power strip",
+"name": "Strip 17",
+"from_mile": 89.5,
+"to_mile": 91.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.5,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.10816,
+39.83113
+]
+},
+"properties": {
+"i71_mile": 96.0,
+"kind": "power strip",
+"name": "Strip 18",
+"from_mile": 95.0,
+"to_mile": 97.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 3.9,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.07519,
+39.85558
+]
+},
+"properties": {
+"i71_mile": 98.5,
+"kind": "power strip",
+"name": "Strip 19",
+"from_mile": 97.5,
+"to_mile": 99.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 3.9,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.01016,
+39.93315
+]
+},
+"properties": {
+"i71_mile": 105.0,
+"kind": "power strip",
+"name": "Strip 20",
+"from_mile": 104.0,
+"to_mile": 106.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.4,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.98528,
+39.99137
+]
+},
+"properties": {
+"i71_mile": 110.5,
+"kind": "power strip",
+"name": "Strip 21",
+"from_mile": 109.5,
+"to_mile": 111.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.9,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.9886,
+40.07269
+]
+},
+"properties": {
+"i71_mile": 116.5,
+"kind": "power strip",
+"name": "Strip 22",
+"from_mile": 115.5,
+"to_mile": 117.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.97077,
+40.14286
+]
+},
+"properties": {
+"i71_mile": 121.5,
+"kind": "power strip",
+"name": "Strip 23",
+"from_mile": 120.5,
+"to_mile": 122.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.4,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.92877,
+40.22842
+]
+},
+"properties": {
+"i71_mile": 128.0,
+"kind": "power strip",
+"name": "Strip 24",
+"from_mile": 127.0,
+"to_mile": 129.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.7,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.91948,
+40.30733
+]
+},
+"properties": {
+"i71_mile": 133.5,
+"kind": "power strip",
+"name": "Strip 25",
+"from_mile": 132.5,
+"to_mile": 134.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.8,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.84497,
+40.36272
+]
+},
+"properties": {
+"i71_mile": 139.0,
+"kind": "power strip",
+"name": "Strip 26",
+"from_mile": 138.0,
+"to_mile": 140.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.7,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.80518,
+40.43962
+]
+},
+"properties": {
+"i71_mile": 145.0,
+"kind": "power strip",
+"name": "Strip 27",
+"from_mile": 144.0,
+"to_mile": 146.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.8,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.72594,
+40.49152
+]
+},
+"properties": {
+"i71_mile": 150.5,
+"kind": "power strip",
+"name": "Strip 28",
+"from_mile": 149.5,
+"to_mile": 151.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.66484,
+40.5367
+]
+},
+"properties": {
+"i71_mile": 155.0,
+"kind": "power strip",
+"name": "Strip 29",
+"from_mile": 154.0,
+"to_mile": 156.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.59255,
+40.59208
+]
+},
+"properties": {
+"i71_mile": 160.5,
+"kind": "power strip",
+"name": "Strip 30",
+"from_mile": 159.5,
+"to_mile": 161.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.54305,
+40.65336
+]
+},
+"properties": {
+"i71_mile": 165.5,
+"kind": "power strip",
+"name": "Strip 31",
+"from_mile": 164.5,
+"to_mile": 166.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.48859,
+40.71097
+]
+},
+"properties": {
+"i71_mile": 170.5,
+"kind": "power strip",
+"name": "Strip 32",
+"from_mile": 169.5,
+"to_mile": 171.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.43829,
+40.75377
+]
+},
+"properties": {
+"i71_mile": 174.5,
+"kind": "power strip",
+"name": "Strip 33",
+"from_mile": 173.5,
+"to_mile": 175.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.8,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.37526,
+40.80604
+]
+},
+"properties": {
+"i71_mile": 179.5,
+"kind": "power strip",
+"name": "Strip 34",
+"from_mile": 178.5,
+"to_mile": 180.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.29042,
+40.83905
+]
+},
+"properties": {
+"i71_mile": 184.5,
+"kind": "power strip",
+"name": "Strip 35",
+"from_mile": 183.5,
+"to_mile": 185.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.21012,
+40.87591
+]
+},
+"properties": {
+"i71_mile": 189.5,
+"kind": "power strip",
+"name": "Strip 36",
+"from_mile": 188.5,
+"to_mile": 190.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.4,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.13985,
+40.91208
+]
+},
+"properties": {
+"i71_mile": 194.0,
+"kind": "power strip",
+"name": "Strip 37",
+"from_mile": 193.0,
+"to_mile": 195.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.5,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.06004,
+40.9622
+]
+},
+"properties": {
+"i71_mile": 199.5,
+"kind": "power strip",
+"name": "Strip 38",
+"from_mile": 198.5,
+"to_mile": 200.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.98457,
+40.99768
+]
+},
+"properties": {
+"i71_mile": 204.5,
+"kind": "power strip",
+"name": "Strip 39",
+"from_mile": 203.5,
+"to_mile": 205.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 2.6,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.89803,
+41.02749
+]
+},
+"properties": {
+"i71_mile": 209.5,
+"kind": "power strip",
+"name": "Strip 40",
+"from_mile": 208.5,
+"to_mile": 210.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.4,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.83152,
+41.08779
+]
+},
+"properties": {
+"i71_mile": 215.0,
+"kind": "power strip",
+"name": "Strip 41",
+"from_mile": 214.0,
+"to_mile": 216.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.79058,
+41.14484
+]
+},
+"properties": {
+"i71_mile": 219.5,
+"kind": "power strip",
+"name": "Strip 42",
+"from_mile": 218.5,
+"to_mile": 220.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.3,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.80027,
+41.24464
+]
+},
+"properties": {
+"i71_mile": 226.5,
+"kind": "power strip",
+"name": "Strip 43",
+"from_mile": 225.5,
+"to_mile": 227.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.3,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.80821,
+41.29484
+]
+},
+"properties": {
+"i71_mile": 230.0,
+"kind": "power strip",
+"name": "Strip 44",
+"from_mile": 229.0,
+"to_mile": 231.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 5.0,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.82044,
+41.37342
+]
+},
+"properties": {
+"i71_mile": 235.5,
+"kind": "power strip",
+"name": "Strip 45",
+"from_mile": 234.5,
+"to_mile": 236.5,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.7,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.79341,
+41.4385
+]
+},
+"properties": {
+"i71_mile": 241.0,
+"kind": "power strip",
+"name": "Strip 46",
+"from_mile": 240.0,
+"to_mile": 242.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 4.9,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.70516,
+41.45622
+]
+},
+"properties": {
+"i71_mile": 246.0,
+"kind": "power strip",
+"name": "Strip 47",
+"from_mile": 245.0,
+"to_mile": 247.0,
+"tracks": 2,
+"station_mw": 5,
+"january_peak_mw": 2.5,
+"note": "point is the middle of the strip"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.40521,
+39.15288
+]
+},
+"properties": {
+"i71_mile": 9.5,
+"kind": "grid connection",
+"name": "unnamed 345 kV station near Cincinnati",
+"utility": "not shown on the map",
+"kv": "345/138",
+"miles_from_i71": 1.23,
+"size_mw": 30,
+"january_peak_mw": 5.2,
+"source": "https://www.openstreetmap.org/way/28358003"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.27217,
+39.33689
+]
+},
+"properties": {
+"i71_mile": 23.8,
+"kind": "grid connection",
+"name": "unnamed station near Mason",
+"utility": "not shown on the map",
+"kv": "138",
+"miles_from_i71": 0.47,
+"size_mw": 30,
+"january_peak_mw": 10.8,
+"source": "https://www.openstreetmap.org/way/25037288"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.57968,
+39.63016
+]
+},
+"properties": {
+"i71_mile": 67.1,
+"kind": "grid connection",
+"name": "Fayette (Jeffersonville)",
+"utility": "AES Ohio",
+"kv": "345/138",
+"miles_from_i71": 0.23,
+"size_mw": 30,
+"january_peak_mw": 13.2,
+"source": "https://www.openstreetmap.org/way/1434505579"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.05063,
+39.87298
+]
+},
+"properties": {
+"i71_mile": 100.3,
+"kind": "grid connection",
+"name": "White Road (Grove City)",
+"utility": "AEP Ohio",
+"kv": "138",
+"miles_from_i71": 0.12,
+"size_mw": 30,
+"january_peak_mw": 11.6,
+"source": "https://www.openstreetmap.org/way/170509410"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.90996,
+40.26145
+]
+},
+"properties": {
+"i71_mile": 130.3,
+"kind": "grid connection",
+"name": "Berkshire (Delaware County)",
+"utility": "not shown on the map",
+"kv": "138/34/13",
+"miles_from_i71": 0.93,
+"size_mw": 30,
+"january_peak_mw": 17.2,
+"source": "https://www.openstreetmap.org/way/179559744"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.46592,
+40.7779
+]
+},
+"properties": {
+"i71_mile": 174.7,
+"kind": "grid connection",
+"name": "unnamed station near Mansfield",
+"utility": "not shown on the map",
+"kv": "138",
+"miles_from_i71": 2.2,
+"size_mw": 30,
+"january_peak_mw": 20.8,
+"source": "https://www.openstreetmap.org/way/339129223"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.88565,
+41.0253
+]
+},
+"properties": {
+"i71_mile": 210.0,
+"kind": "grid connection",
+"name": "Seville",
+"utility": "FirstEnergy",
+"kv": "138/69",
+"miles_from_i71": 0.43,
+"size_mw": 30,
+"january_peak_mw": 15.7,
+"source": "https://www.openstreetmap.org/way/287991890"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.81675,
+41.37257
+]
+},
+"properties": {
+"i71_mile": 235.4,
+"kind": "grid connection",
+"name": "Elden (Strongsville)",
+"utility": "Illuminating Company",
+"kv": "138",
+"miles_from_i71": 0.21,
+"size_mw": 30,
+"january_peak_mw": 8.3,
+"source": "https://www.openstreetmap.org/way/87965418"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.58017,
+39.63331
+]
+},
+"properties": {
+"i71_mile": 67.1,
+"kind": "cooling station",
+"name": "First mile, Jeffersonville",
+"option": "the mix (my pick)",
+"note": "cools the one-mile superconducting test line"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.4976,
+39.12354
+]
+},
+"properties": {
+"i71_mile": 3.0,
+"kind": "cooling station",
+"name": "Cooling station 1",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.36634,
+39.24048
+]
+},
+"properties": {
+"i71_mile": 15.2,
+"kind": "cooling station",
+"name": "Cooling station 2",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.23803,
+39.37879
+]
+},
+"properties": {
+"i71_mile": 27.3,
+"kind": "cooling station",
+"name": "Cooling station 3",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-84.03229,
+39.44611
+]
+},
+"properties": {
+"i71_mile": 39.5,
+"kind": "cooling station",
+"name": "Cooling station 4",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.83097,
+39.52416
+]
+},
+"properties": {
+"i71_mile": 51.6,
+"kind": "cooling station",
+"name": "Cooling station 5",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.63117,
+39.60636
+]
+},
+"properties": {
+"i71_mile": 63.8,
+"kind": "cooling station",
+"name": "Cooling station 6",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.4421,
+39.70236
+]
+},
+"properties": {
+"i71_mile": 75.9,
+"kind": "cooling station",
+"name": "Cooling station 7",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.24376,
+39.78681
+]
+},
+"properties": {
+"i71_mile": 88.0,
+"kind": "cooling station",
+"name": "Cooling station 8",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-83.05304,
+39.87327
+]
+},
+"properties": {
+"i71_mile": 100.2,
+"kind": "cooling station",
+"name": "Cooling station 9",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.9945,
+40.01586
+]
+},
+"properties": {
+"i71_mile": 112.4,
+"kind": "cooling station",
+"name": "Cooling station 10",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.94923,
+40.18177
+]
+},
+"properties": {
+"i71_mile": 124.5,
+"kind": "cooling station",
+"name": "Cooling station 11",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.87688,
+40.34008
+]
+},
+"properties": {
+"i71_mile": 136.7,
+"kind": "cooling station",
+"name": "Cooling station 12",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.74993,
+40.47502
+]
+},
+"properties": {
+"i71_mile": 148.8,
+"kind": "cooling station",
+"name": "Cooling station 13",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.58773,
+40.59832
+]
+},
+"properties": {
+"i71_mile": 161.0,
+"kind": "cooling station",
+"name": "Cooling station 14",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.45673,
+40.73912
+]
+},
+"properties": {
+"i71_mile": 173.1,
+"kind": "cooling station",
+"name": "Cooling station 15",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.27826,
+40.84326
+]
+},
+"properties": {
+"i71_mile": 185.2,
+"kind": "cooling station",
+"name": "Cooling station 16",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.09086,
+40.94329
+]
+},
+"properties": {
+"i71_mile": 197.4,
+"kind": "cooling station",
+"name": "Cooling station 17",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.89633,
+41.02815
+]
+},
+"properties": {
+"i71_mile": 209.6,
+"kind": "cooling station",
+"name": "Cooling station 18",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.787,
+41.17609
+]
+},
+"properties": {
+"i71_mile": 221.7,
+"kind": "cooling station",
+"name": "Cooling station 19",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.81766,
+41.34913
+]
+},
+"properties": {
+"i71_mile": 233.8,
+"kind": "cooling station",
+"name": "Cooling station 20",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-81.70516,
+41.45622
+]
+},
+"properties": {
+"i71_mile": 246.0,
+"kind": "cooling station",
+"name": "Cooling station 21",
+"option": "only if superconducting is built all the way",
+"kilowatts": 104
+}
+}
+]
+}

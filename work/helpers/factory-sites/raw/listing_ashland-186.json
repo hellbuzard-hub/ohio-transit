@@ -1,0 +1,107 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/FEBEC654-244E-4B0B-B1EE-B678C621A0C9",
+ "details": {
+  "name": "58.64 AC Development Site",
+  "street1": "1414 Montgomery Rd",
+  "cityName": "Ashland",
+  "countyName": "Ashland County",
+  "zipcode": "44805",
+  "minSize": 2554358,
+  "maxSize": 2554358,
+  "dateAdded": "2026-11-18T16:53:04.223Z",
+  "dateModified": "2026-12-23T02:06:06.670Z",
+  "description": "<p>Located near the High Profile I-71 Exit in Ashland</p>",
+  "isFeatured": 0,
+  "lat": 40.8561002,
+  "lng": -82.2630625
+ },
+ "attributes": [
+  {
+   "group": "Availability",
+   "name": "For Sale",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Sale Price",
+   "value": "6900000",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Property Description",
+   "value": "<ul><li>58.64 AC Available For Sale</li><li>Join Culvers, 7 Brew and a future hotel near the I-71 Ashland interchange</li><li>Zoned: M-4 (Industrial and Business Park District), CED Overlay District</li><li>The site is located near the high profile Ashland I-71 exit across from the Goasis travel center</li><li>All utilities to the site: city water, sewer, gas, electric</li><li>Ashland is conveniently located halfway between Cleveland and Columbus</li><li>Neighboring retailers and restaurants include Walmart, Home Depot, Buehlers, McDonalds, Wendys, Taco Bell, Dunkin Donuts, Chipotle and many more</li></ul>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Zoning",
+   "value": "M-4 (Industrial and Business Park District), CED Overlay District",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric at Site",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Provider",
+   "value": "Ohio Edison",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas at Site",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water at Site",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer at Site",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Other",
+   "name": "Property Source URL",
+   "value": "https://resimplifi.link/v1/f94c9d0a-5b10-4a0c-8412-eada8ae4eac1?i=9a936d93-e281-402e-b7d6-09c59f702e63&c=Jobs+Ohio&m=partner",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Additional Contact",
+   "name": "Name",
+   "value": "Vince Mingo",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Additional Contact",
+   "name": "Email",
+   "value": "vince.mingo@cbre.com",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": [
+  "Brochure"
+ ]
+}

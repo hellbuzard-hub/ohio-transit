@@ -1,0 +1,107 @@
+{
+ "what": "one full box off, nothing going wrong, from timing.py",
+ "steps": [
+  {
+   "step": "Car rolls the last 20 ft and stops",
+   "start_s": 0,
+   "end_s": 18.78,
+   "car_busy": true
+  },
+  {
+   "step": "Brakes set, car and port agree by radio",
+   "start_s": 18.78,
+   "end_s": 20.78,
+   "car_busy": true
+  },
+  {
+   "step": "Carts look for the four corner holes",
+   "start_s": 20.78,
+   "end_s": 23.78,
+   "car_busy": true
+  },
+  {
+   "step": "Empty arms reach across the car's two ends",
+   "start_s": 23.78,
+   "end_s": 31.89,
+   "car_busy": true
+  },
+  {
+   "step": "Arms come down to the holes",
+   "start_s": 31.89,
+   "end_s": 36.22,
+   "car_busy": true
+  },
+  {
+   "step": "Pins go in",
+   "start_s": 36.22,
+   "end_s": 39.22,
+   "car_busy": true
+  },
+  {
+   "step": "Car's four box locks open",
+   "start_s": 39.22,
+   "end_s": 42.22,
+   "car_busy": true
+  },
+  {
+   "step": "Lift half an inch, weigh it, check nothing moves inside",
+   "start_s": 42.22,
+   "end_s": 46.85,
+   "car_busy": true
+  },
+  {
+   "step": "Lift clear of the car",
+   "start_s": 46.85,
+   "end_s": 54.35,
+   "car_busy": true
+  },
+  {
+   "step": "Draw the box in over the aisle",
+   "start_s": 54.35,
+   "end_s": 66.52,
+   "car_busy": true
+  },
+  {
+   "step": "Car sees it is clear and may go",
+   "start_s": 66.52,
+   "end_s": 68.52,
+   "car_busy": true
+  },
+  {
+   "step": "Roll along to the stand",
+   "start_s": 68.52,
+   "end_s": 68.52,
+   "car_busy": false
+  },
+  {
+   "step": "Reach out over the stand",
+   "start_s": 68.52,
+   "end_s": 80.52,
+   "car_busy": false
+  },
+  {
+   "step": "Set the box down",
+   "start_s": 80.52,
+   "end_s": 90.64,
+   "car_busy": false
+  },
+  {
+   "step": "Stand's four locks shut",
+   "start_s": 90.64,
+   "end_s": 93.64,
+   "car_busy": false
+  },
+  {
+   "step": "Pins out",
+   "start_s": 93.64,
+   "end_s": 95.64,
+   "car_busy": false
+  },
+  {
+   "step": "Arms come home",
+   "start_s": 95.64,
+   "end_s": 103.64,
+   "car_busy": false
+  }
+ ]
+}

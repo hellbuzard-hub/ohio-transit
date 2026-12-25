@@ -1,0 +1,23 @@
+partdown 3
+part "Wheelset" {
+  material "Class C wheel steel" (density: 7850 kg/m3)
+  color "#8b9196"
+  bought
+  designation "42 in wheelset, 8.8 in wheel seat, axle 104 in long"
+
+  param tread_d = 42 inch in 38..42 inch "Wheel diameter"
+  let u = 1 inch
+  let r = tread_d / 2
+  // Both wheels are pressed on one solid axle, so their coned treads steer the pair to the middle of the track.
+  sketch half on xz {
+    axle = polygon([[-52 * u, 0], [52 * u, 0], [52 * u, 3.5 * u], [48.2 * u, 3.5 * u], [48.2 * u, 3.6 * u], [37 * u, 3.6 * u], [36 * u, 4.4 * u], [24.5 * u, 4.4 * u], [22 * u, 4 * u], [-22 * u, 4 * u], [-24.5 * u, 4.4 * u], [-36 * u, 4.4 * u], [-37 * u, 3.6 * u], [-48.2 * u, 3.6 * u], [-48.2 * u, 3.5 * u], [-52 * u, 3.5 * u]])
+    wheel = polygon([[25.6 * u, 3 * u], [33.4 * u, 3 * u], [33.4 * u, 6 * u], [31.4 * u, 7 * u], [29.6 * u, 11 * u], [30.3 * u, r - 3.4 * u], [32.4 * u, r - 2.6 * u], [32.4 * u, r - 0.15 * u], [28.4 * u, r + 0.05 * u], [27.9 * u, r + 1 * u], [26.7 * u, r + 1 * u], [26.7 * u, r - 2.6 * u], [28.7 * u, r - 3.7 * u], [28 * u, 11 * u], [27.6 * u, 7 * u], [25.6 * u, 6 * u]], corner: 0.35 * u)
+    both = axle + wheel + mirror(wheel, across: y)
+  }
+  set = revolve(half, axis: x)
+  frame disc_right = place(origin: [13 * u, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame disc_left = place(origin: [-13 * u, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame gear_right = place(origin: [50.1 * u, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame gear_left = place(origin: [-50.1 * u, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame center = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

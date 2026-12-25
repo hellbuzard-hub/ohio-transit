@@ -1,0 +1,94 @@
+{
+ "saving_pct_when_flipped": {
+  "as settled": 33,
+  "no swap yards: ordinary truck legs at the city ends ($258)": 18,
+  "every box needs one swap-yard leg": 24,
+  "every box needs one ordinary truck leg": -1,
+  "cars run 35% extra empty miles, not 8% (cars owned held)": 29,
+  "cars run 74% extra empty miles, as the named freight does": 24,
+  "trucks run 17% empty, not 33%": 19,
+  "the car costs about $680,000, not $380,000": 27,
+  "track upkeep and control room at the money engineer's high": 27,
+  "light goods counted by the pallet: 20 in ours, 26 in a truck": 13,
+  "diesel at $3.00 a gallon, not $4.60": 27,
+  "against a driverless truck, $0.85 a mile fee": 26,
+  "against a driverless truck, $0.25 a mile fee (guess)": 2,
+  "only 1,000 boxes a day turn up, whole line": -80,
+  "only 3,000 boxes a day turn up, whole line": 5,
+  "only 6,000 boxes a day turn up, whole line": 25,
+  "two together: trucks 17% empty and no swap yards": 0,
+  "two together: pallets and driverless at $0.85": 4
+ },
+ "break_even_i71": {
+  "settled I-71 break-even (4,410)": 4410,
+  "with city legs by swap yard": 5959,
+  "95-mile trips instead of 135": 6187,
+  "95-mile trips and swap yards": 9741,
+  "build costs 45% more": 6399,
+  "build doubles": 8982,
+  "driverless, $0.25 fee": 9293,
+  "swap yards, 45% overrun": 8731
+ },
+ "first_piece_94mi": {
+  "no interest, 50 years": 927,
+  "5% interest, 40 years": 2247,
+  "5%, 45% overrun": 3087,
+  "5%, 60-mile trips": 3449
+ },
+ "public_usd_a_box_vs_saving": {
+  "3000": [
+   1386,
+   24
+  ],
+  "6000": [
+   693,
+   133
+  ],
+  "10000": [
+   416,
+   173
+  ],
+  "15000": [
+   277,
+   188
+  ]
+ },
+ "bill_busd": {
+  "rail average overrun, 45%": 34.4,
+  "double, as the Dutch freight line did": 46.9,
+  "interest_while_building_busd": 3.6,
+  "price_rises_and_interest_busd": 16.5
+ },
+ "who_pays": {
+  "half federal, as planned": [
+   10.7,
+   696,
+   58,
+   55
+  ],
+  "half federal, 45% overrun falls on Ohio": [
+   20.2,
+   1315,
+   111,
+   103
+  ],
+  "federal share stops at $1.635B, the Brent Spence grant": [
+   19.8,
+   1286,
+   108,
+   101
+  ],
+  "Washington pays its half, then takes it back": [
+   21.4,
+   1392,
+   117,
+   109
+  ]
+ },
+ "jobs_10000": {
+  "driving_replaced": 6336,
+  "short_leg_drivers": 1260,
+  "line": 1407,
+  "net": -3669
+ }
+}

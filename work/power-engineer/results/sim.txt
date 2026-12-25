@@ -1,0 +1,21 @@
+A JANUARY DAY ON I-71, 6,000 BOXES A DAY, ENGINES OFF
+hardest car: lowest battery level of any car, full solo test cars included. traffic: the same for the ordinary traffic.
+engines: cars whose battery fell to 10%, so the engine had to start. slowed: cars that held 35 mph for a while to save power.
+                                                                                hardest car  traffic  engines  slowed  MW avg   peak   grid  strip    amps drop%
+  January 29, 2021, middling day, all on                            41% at mile  99.4 south      41%        0       0    47.2     81     18    5.0     305   3.4
+  January 30, 2019, coldest day, all on                             26% at mile  61.9 south      26%        0      30    53.9     92     21    5.0     319   3.6
+  January 13, 2024, hardest day, all on                             30% at mile  61.9 south      30%        0      38    51.7     89     19    5.0     308   3.3
+  a mild day, for the yearly sums, all on                           42% at mile  99.4 south      42%        0       0    43.1     75     16    5.0     292   3.1
+  hardest day, grid connection at mile 175 out                      30% at mile  61.9 south      30%        0      38    51.7     89     25    5.0     415   9.6
+  hardest day, strip 44 (mile 230) dead all day                     15% at mile 227.5 south      15%        0     446    52.5     88     20    5.0     320   3.7
+  superconducting line, coldest day, all on                         26% at mile  61.9 south      26%        0      30    53.9     92     21    5.0  11,970   0.0
+  superconducting line, coldest day, mile 175 out                   26% at mile  61.9 south      26%        0      30    53.9     92     26    5.0  15,603   0.0
+  superconducting line, coldest day, a cooling station out          26% at mile  61.9 south      26%        0      30    53.9     92     21    5.0  11,970   0.0
+
+PROOF  i71_engines_off, all day, three January days, everything on: True. Lowest battery 26%, 0 engine starts
+PROOF  the worst grid connection out, 10 minutes of switching in the morning rush: True. Lowest battery 30%, 0 engine starts
+PROOF  the worst strip dead all day: True. Lowest battery 15%, 0 engine starts
+PROOF  superconducting line, one grid connection out: True. Lowest battery 26%, 0 engine starts
+PROOF  superconducting line, one cooling station out (every connection held to 16,700 A): True. Lowest battery 26%, 0 engine starts
+       34.5 kV cables: 415 A at most, 550 allowed. 9.6% of the volts lost at worst. 0.26 MW lost as heat on average
+       all of it: True

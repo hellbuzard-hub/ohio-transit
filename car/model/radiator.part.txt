@@ -1,0 +1,35 @@
+partdown 3
+part "Radiator and fans" {
+  mass 420 lb
+  color "#d6dadc"
+  bought
+  designation "Cooling pack for a 200 hp engine, motors and battery, two 24 in electric fans"
+
+  let u = 1 inch
+  sketch case_plan on xz(72 inch) { case = rect(66 * u, 32 * u, center: [0, 38 * u], corner: 1.5 * u) }
+  case = extrude(case_plan, 8 inch, down: true)
+  // Cooling fins face the outside.
+  sketch core_plan on xz(72 inch) { core = rect(60 * u, 26 * u, center: [0, 38 * u], corner: 0.6 * u) }
+  core = cut(core_plan, depth: 0.9 inch)
+  sketch fin_plan on xz(71.9 inch) { fins = repeat(rect(60.4 * u, 0.45 * u), at: row(from: [0, 26.4 * u], to: [0, 49.6 * u], count: 17)) }
+  fins = extrude(fin_plan, 1.4 inch, down: true)
+  sketch bar_plan on xz(71.9 inch) { bars = repeat(rect(0.8 * u, 26.4 * u), at: row(from: [-20 * u, 38 * u], to: [20 * u, 38 * u], count: 3)) }
+  bars = extrude(bar_plan, 1.2 inch, down: true)
+  // Two round fans pull the air through, toward the engine.
+  sketch shroud_plan on xz(64 inch) { shrouds = repeat(circle(d: 27 * u) - circle(d: 25 * u), at: [[-16 * u, 38 * u], [16 * u, 38 * u]]) }
+  shrouds = extrude(shroud_plan, 4 inch, down: true)
+  sketch blade_plan on xz(64.1 inch) {
+    fan = spin(slot(from: [3 * u, 0], to: [10.6 * u, 1.6 * u], width: 2.2 * u, end_width: 3.4 * u), count: 7) + circle(d: 7 * u)
+    fans = repeat(fan, at: [[-16 * u, 38 * u], [16 * u, 38 * u]])
+  }
+  fans = extrude(blade_plan, 1.9 inch, down: true)
+  // Guard bars keep hands out of the fans.
+  sketch guard_plan on xz(60.7 inch) {
+    ring = circle(d: 26 * u) - circle(d: 25.3 * u) + circle(d: 18.4 * u) - circle(d: 17.7 * u) + circle(d: 11 * u) - circle(d: 10.3 * u) + spin(rect(12.6 * u, 0.6 * u, center: [6.3 * u, 0]), count: 6)
+    guards = repeat(ring, at: [[-16 * u, 38 * u], [16 * u, 38 * u]])
+  }
+  guards = extrude(guard_plan, 0.7 inch, down: true)
+  color fins + bars "#5a6166"
+  color fans "#2b3238"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

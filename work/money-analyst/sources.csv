@@ -1,0 +1,40 @@
+number,low,likely,high,unit,source or guess
+atri_2025,2.336,2.336,2.336,"$/mile, truck's own cost, 2025",https://truckingresearch.org/2026/07/new-atri-report-details-accelerating-costs-and-low-profitability-despite-cuts/
+truck_mile,2.34,2.5,2.75,"$/mile, December 2026","guess: ATRI $1.854 without fuel up 2%, plus $0.48 of fuel scaled from $3.67 to $4.60 a gallon (Midwest, https://www.eia.gov/petroleum/gasdiesel/)"
+truck_empty,0.17,0.33,0.5,"share of truck miles run empty, short in-state trips","guess, sim/costs.py"
+truck_dwell,0,60,120,"$/trip, driver and truck time at docks beyond the average in ATRI",guess
+driver_mile,1.02,1.05,1.08,"$/mile, wages and benefits","81.8 + 21 cents in 2025, https://truckinginfo.com/news/trucking-fleets-faced-record-operating-costs-during-third-year-of-freight-recession, up 2% (guess)"
+robot_today,0.85,0.85,1.0,"$/mile, driverless service fee from 2027","'$0.85 or more', https://www.investing.com/news/transcripts/aurora-at-goldman-sachs-conference-driverless-trucking-shifts-to-scale-93CH-4897020"
+robot_later,0.1,0.25,0.5,"$/mile, driverless fee once it is common","guess, sim/costs.py"
+car_with_engine,250000.0,400000.0,700000.0,$/car,"guess, sim/costs.py"
+engine_out,30000.0,50000.0,80000.0,$/car taken off,"guess, lead"
+battery_in,20000.0,30000.0,45000.0,"$/car, second 60 kWh battery","work/power-engineer, range a guess"
+car_years,12,15,20,years a car lasts,guess; was 12
+car_repairs,0.15,0.25,0.45,"$/car-mile, with one battery change; no engine",guess; a truck's repairs and tires are $0.265 (ATRI)
+insurance,0.03,0.06,0.15,$/car-mile,guess; a truck's is $0.106 (https://www.freightwaves.com/news/trucking-costs-outpaced-consumer-inflation-in-25-atri)
+kwh_mile,1.5,1.68,2.11,kWh/car-mile from the strips,work/lead/power_route; high is the coldest day
+kwh_price,0.08,0.1024,0.14,$/kWh,"Ohio industrial, 2026 to October, https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_b; range guess"
+track_upkeep,60000.0,120000.0,250000.0,$/line-mile/year,"guess; US freight railroads spend about $25 billion a year on 134,000 miles, $187,000 a mile, on upkeep AND rebuilding, https://www.aar.org/wp-content/uploads/2023/06/AAR-Investments-Fact-Sheet.pdf"
+control_mile,20000.0,35000.0,80000.0,"$/line-mile/year, control room, safety, radio","guess: 225 people (build-planner) at $100,000"
+power_upkeep,0.01,0.015,0.025,share of the power system's price a year,"guess, power-engineer"
+port_stand,260000.0,470000.0,760000.0,$/stand,work/port-engineer/cost.py
+stand_run,3700.0,7800.0,15900.0,"$/stand/year, upkeep and watching","worked out from work/port-engineer/cost.py: machine x 3-5% + $20-80k, over 8 stands"
+leg_plain,180,258,350,$/short truck leg,"guess, sim/costs.py and work/inventor"
+leg_yard,103,133,170,$/leg with a swap yard,"guess, work/inventor/report.md"
+rate,0.04,0.05,0.06,interest a year,"top-rated state bonds on December 24, 2026: 4.70% for 20 years, 5.10% for 30, https://www.hennionandwalsh.com/other-investments/municipal-market-yields/; range guess. The rest of the project uses 4%"
+"truck price, 25-50 / 50-100 / 100-200 miles",365 / 504 / 712,428 / 641 / 848,"558 / 740 / 1,000","$/trip, container bids at Columbus, Dec 2025 to Dec 2026, chassis extra",https://drayrates.gatewaylines.com/port/columbus
+"truck price, grain, 25 / 100 / 200 miles",,7.26 / 4.67 / 3.66,,"$/mile per truckload, North Central, Q2 2026",https://ams-prod.azureedge.us/sites/default/files/media/GTOR2ndQtr2026.pdf
+miles a truck runs a year,,86000,,miles,https://www.fleetowner.com/perspectives/ideaxchange/blog/55395622/three-takeaways-from-atris-2026-trucking-cost-analysis-for-fleet-operators
+"pavement / crash / jams and noise, 80,000 lb truck, rural interstate",,12.7 / 0.88 / 2.42,,"cents/mile, year 2000",https://rosap.ntl.bts.gov/view/dot/13475/dot_13475_DS1.pdf table ES-6
+Ohio diesel tax,,0.47,,"$/gallon, on holiday to January 2, 2027",https://content.govdelivery.com/accounts/OHTAX/bulletins/42d9a3d (search summary only)
+Ohioans,,11901242,,"people, July 2026",https://www.agc.org/sites/default/files/users/user21902/state%20population%20estimates%20&%20rankings%202026_V2.pdf (search summary only)
+Ohio debt payments against the 5% limit,,2.23,5,"% of general fund and lottery, FY2026",https://www.ohiotreasurerbonds.com/the-state-of-ohio/i630 ; https://codes.ohio.gov/ohio-constitution/section-8.17
+"Ohio general fund, FY2026",,46.07,,$ billion,https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/infographics-grf-budget-july-2026.pdf (figure from work/chatgpt/mega_funding.answer.md)
+May 2025 voter-approved bonds,,2.5,,"$ billion over 10 years, 67.8% yes",https://ballotpedia.org/Ohio_Local_Public_Infrastructure_Bond_Amendment_(May_2025) (search summary only)
+Brent Spence Bridge federal grants,,1.635,,"$ billion: 1.385 bridge program, 0.25 Mega",https://enotrans.org/article/biden-administration-gives-1-6-billion-for-bridge-project-sought-by-mcconnell-portman/
+Hudson tunnel federal money,,12,,"$ billion, 6.88 of it one transit grant, some of it loans",https://www.cbsnews.com/newyork/news/gateway-tunnel-project-funding ; loan part from work/chatgpt/mega_funding.answer.md
+Mega grants,,60,80,"% of cost from Mega, % federal in all; freight rail and states fit",https://www.law.cornell.edu/uscode/text/49/6701
+RRIF rail loans,,35,,"$ billion limit for the whole country, states may borrow, rate at least the Treasury's",https://www.law.cornell.edu/uscode/text/49/22402
+"BUILD grants, FY2027",,145,,"$ million for the whole country, $25 million most for one, due February 28, 2027",https://www.hdrinc.com/node/11694
+federal transport programs extended,,,,"to March 19, 2027",https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm division F
+"cuts to Mega, CRISI and others",50,,100,% below the 2021 law's level,https://www.hklaw.com/en/insights/publications/2026/12/the-36-billion-cliff-push-restore-transportation-funding

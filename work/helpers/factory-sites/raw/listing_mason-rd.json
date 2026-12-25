@@ -1,0 +1,719 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/5405B529-F039-47AF-9A43-0D2743E9EBCC",
+ "details": {
+  "name": "Mason Research and Development Park",
+  "street1": "State Route 741, Mason Research Parkway, US 42",
+  "cityName": "Mason",
+  "countyName": "Warren County",
+  "zipcode": "45040",
+  "minSize": 2178000,
+  "maxSize": 4356000,
+  "dateAdded": "2025-11-06T07:51:23.830Z",
+  "dateModified": "2026-11-24T06:10:19.800Z",
+  "description": "<p>The Mason Research and Development Park is in the 1,100 acre Mason Technology District. Featuring advanced manufacturing, med tech &amp; technology sectors and global headquarter locations. Amenities, collaborative environment, multiple sites available.</p><p>The Mason Research and Development Park is in a high profile innovation corridor. The Park, located on State Route 741; a major North-South arterial, is a connector to both I-75 and I-71. Technology &amp; Engineering companies consistently select Mason because of easy access for attracting top talent from the urban cores of Cincinnati, Dayton, and Columbus.</p>",
+  "isFeatured": 0,
+  "lat": 39.3889219253695,
+  "lng": -84.2822173793457
+ },
+ "attributes": [
+  {
+   "group": "Availability",
+   "name": "For Sale",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Sale Price",
+   "value": "0",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Sale Price per acre",
+   "value": "0",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Sale price per SF",
+   "value": "0",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Sale Terms",
+   "value": "Negotiable",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Ownership",
+   "value": "City of Mason",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Ownership Type",
+   "value": "Government",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Number of Owners",
+   "value": "1",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Parcel ID #(s)",
+   "value": "12262000030; 12201510050; 12202000150; 12421000112; 12202000161; 12204000160, 1127764, 1148974, 1148613, 1137212 ",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Total Developable Acres",
+   "value": "230",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Maximum Contiguous Developable Acres",
+   "value": "100",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Divisible",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Current Use",
+   "value": "Light Industrial/Vacant",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Former Use",
+   "value": "Agricultural",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Zoning",
+   "value": "PUD",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Flood Zone",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Flood Plain",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Percent in Flood Plain",
+   "value": "4.65",
+   "label": null,
+   "suffix": "%"
+  },
+  {
+   "group": "Site Details",
+   "name": "Flood Plain Comments",
+   "value": "The floodplain area of the R&D Park is located in the north west corner of the park and is planned to be utilized and enhanced with walking trails as permitted.",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Eight-Hour Ozone",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Particulate Matter (PM 2.5)",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Sulfur Dioxide (1-Hour SO2)",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Lead",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: NOX",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: CO",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Separate Mineral Rights",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Business Near Site",
+   "value": "<p>Advanced Manufacturing, Biohealth</p>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Noise Restrictions",
+   "value": "Mason Codified Ordinance 5.11",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Taxes",
+   "value": "City of Mason",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Build to Suit Opportunity",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Certified",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Certification Type",
+   "value": "Site Ohio Phase I",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Topography",
+   "value": "Flat and partially cleared",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Industrial Park Platted",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Land Use",
+   "value": "Light Industrial",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Permits",
+   "value": "City of Mason",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Highway",
+   "value": "SR 741",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Highway",
+   "value": "0",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "4 Lane",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Interstate",
+   "value": "I-71",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Interstate",
+   "value": "2.9",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Interstate 2",
+   "value": "I-75",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Interstate 2",
+   "value": "8.1",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Airport",
+   "value": "Cincinnati International Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Airport",
+   "value": "39.6",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Airport 2",
+   "value": "Dayton International Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Airport 2",
+   "value": "44",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Airport 3",
+   "value": "John Glenn Columbus International Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Airport 3",
+   "value": "92",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest International Airport",
+   "value": "Cincinnati International Airport",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to International Airport",
+   "value": "39.6",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Port Name",
+   "value": "Port of Cincinnati",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Port",
+   "value": "28.9",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail at Property",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Rail",
+   "value": "0",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail Provider(s)",
+   "value": "Genessee and Wyoming",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Rail Type",
+   "value": "Single Rail",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Nearest Distribution Electric Line (<69KV)",
+   "value": "0",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Nearest Distribution Electric Line Size (KVA)",
+   "value": "12.47",
+   "label": null,
+   "suffix": "KVA"
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Provider",
+   "value": "Duke Energy Ohio",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Nearest Transmission Electric Line (69KV or greater)",
+   "value": "0",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to the electric substation",
+   "value": "4.5",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Natural Gas Distribution Line",
+   "value": "0",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas Provider",
+   "value": "Duke Energy",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas Line Size",
+   "value": "8 in",
+   "label": null,
+   "suffix": "in"
+  },
+  {
+   "group": "Utilities",
+   "name": "Natural Gas Distribution Line Pressure ",
+   "value": "15 psig",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to water",
+   "value": "1,000 ft",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Provider",
+   "value": "Greater Cincinnati Water Works",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Line Size",
+   "value": "12 in",
+   "label": null,
+   "suffix": "in"
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Main Pressure",
+   "value": "84",
+   "label": null,
+   "suffix": "psi"
+  },
+  {
+   "group": "Utilities",
+   "name": "Total Water Capacity at Site",
+   "value": "250,000",
+   "label": null,
+   "suffix": "GPD"
+  },
+  {
+   "group": "Utilities",
+   "name": "Excess Water Capacity at Site",
+   "value": "250,000",
+   "label": null,
+   "suffix": "GPD"
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Sewer Line",
+   "value": "1000",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Provider",
+   "value": "City of Mason Public",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Total Sewer Capacity at Site",
+   "value": "250,000",
+   "label": null,
+   "suffix": "GPD"
+  },
+  {
+   "group": "Utilities",
+   "name": "Excess Sewer Capacity at Site",
+   "value": "250,000",
+   "label": null,
+   "suffix": "GPD"
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Line Size",
+   "value": "12",
+   "label": null,
+   "suffix": "in"
+  },
+  {
+   "group": "Utilities",
+   "name": "Fiber Service to Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to Fiber Line",
+   "value": "0",
+   "label": null,
+   "suffix": "feet"
+  },
+  {
+   "group": "Utilities",
+   "name": "Fiber Provider",
+   "value": "Alta Fiber/Cincinnati Bell",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Telecom",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Telecom Provider",
+   "value": "Cincinnati Bell",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Distance to telecom",
+   "value": "0",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Phase I Environmental Site Assessment Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Phase I ESA Date",
+   "value": "2012",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Phase II ESA Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Phase II ESA Date",
+   "value": "2014",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Environmental Study Comments",
+   "value": "See documents",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Geotechnical Study Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Geotechnical Study Date",
+   "value": "2010, 2014, 2015",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Wetlands Delineation Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Jurisdictional Determination Complete (Y/N)",
+   "value": "Y",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Archeological Study Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Endangered Species Study Completed",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Due Diligence",
+   "name": "Endangered Species Study Date",
+   "value": "2019",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": [
+  "Flood Plain Map - Mason R& D Park - 11.6.25",
+  "Utility Map - Mason R&D Park - 11.6.25",
+  "Covenants and Restrictions - Mason R&D Park - 11.6.25",
+  "Archaeology Report - Mason R&D Park - 11.6.25"
+ ]
+}

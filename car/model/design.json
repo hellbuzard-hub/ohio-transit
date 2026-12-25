@@ -1,0 +1,6 @@
+{"v":1,"createdOnFiles":{"v":1,"at":"2026-12-24T22:50:00Z"},"title":"Self-powered container carrier","units":"imperial","couldInjure":true,"risks":["injury"],"suggest":[
+ {"title":"Try it","about":"Drive a full box down the line"},
+ {"title":"Test frame","about":"Do the deck arms hold a full box?"},
+ {"title":"Compare hills","about":"Speed on hills, box full or empty"},
+ {"title":"Simulate stop","about":"Estimate: stopping from 45 mph"},
+ {"title":"Build it","about":"Weld the frame and buy the rest"}]}

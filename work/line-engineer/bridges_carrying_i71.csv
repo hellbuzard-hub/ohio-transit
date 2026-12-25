@@ -1,0 +1,199 @@
+i71_mile,crosses,under,kind,length_ft,length_from,cross_section,base_plan
+0.0,OHIO RIVER BRENT SPENCE,water,bridge,1736,record,raised,no
+0.06,USR 42,road and railroad,bridge,3043,record,raised,no
+0.56,PLUM ST PEDESTRIAN WALK,path,bridge,67,record,raised,no
+1.14,BROADWAY,road,bridge,541,record,raised,no
+1.61,EGLSN AVE;I471*SB;STS..,road,bridge,1038,record,raised,no
+1.96,RAMP=US22&3*E TO IR 71 N,road,bridge,280,record,raised,no
+2.48,EDEN PRK ENT;FLORENC AVE,road,bridge,1158,record,raised,no
+4.5,VICTORY PARKWAY,road,bridge,221,record,raised,no
+6.55,HIRES LANE UNDER I-71,road,pipe,25,record,raised,no
+7.53,DUCK CREEK,water,pipe,13,record,raised,no
+7.91,SR562*ESR562IR71*N RAMPS,road,bridge,625,record,raised,no
+8.05,DUCK CREEK,water,pipe,27,record,raised,no
+8.68,TRIBUTARY DUCK CREEK,water,pipe,13,record,raised,no
+8.68,HIGHLAND AVENUE,water,pipe,14,record,raised,no
+9.68,C331(RED BANK ROAD),road,bridge,163,record,raised,no
+10.68,STEWART ROAD,road,bridge,288,record,raised,no
+11.79,CR 269(KENWOOD ROAD),road,bridge,204,record,raised,no
+12.76,CR 101(GALBRAITH ROAD),road,bridge,148,record,raised,no
+13.52,TRIBUTARY SYCAMORE CREEK,water,pipe,11,record,raised,no
+15.73,TRIB N BR SYCAMORE CREEK,water,pipe,22,record,raised,no
+15.81,PFEIFFER ROAD,road,bridge,180,record,raised,no
+18.22,CR266(KEMPER ROAD),road,bridge,214,record,raised,no
+18.87,TRIBUTARY POLK RUN,water,pipe,11,record,raised,no
+19.28,POLK RUN,water,pipe,11,record,raised,no
+19.86,FIELDS ERTEL RD,road,bridge,293,record,raised,no
+19.97,MASON-MONTGOMERY,road,bridge,304,record,raised,no
+21.34,SIMPSON CREEK,water,pipe,14,record,raised,no
+23.5,WESTERN ROW ROAD,road,bridge,181,record,raised,no
+26.46,C15(C38);MUDDY CREEK,road and water,bridge,278,record,middle,no
+26.69,ABANDONED RAILWAY,railroad,bridge,131,record,middle,yes
+27.45,TURTLE CR T72(TURTCR RD),road and water,bridge,323,record,middle,yes
+28.31,SR 48,road,bridge,301,record,wide middle,yes
+29.71,BEE RUN,water,pipe,11,record,wide middle,yes
+35.04,ACC DR;LIT MIAMI R;BKWAY,water,bridge,2252,record,river bridge,yes
+38.55,GUM RUN,water,bridge,73,record,wide middle,yes
+40.59,FLAT FORK,water,pipe,30,record,wide middle,yes
+47.26,TRIBUTARY DUTCH CREEK,water,pipe,20,record,wide middle,yes
+54.28,ANDERSON FORK,water,bridge,114,record,wide middle,yes
+56.15,GRASSY RUN,water,bridge,81,record,wide middle,yes
+60.02,W BRANCH RATTLESNAKE CRK,water,bridge,73,record,wide middle,yes
+61.84,GRASSY BRANCH,water,bridge,80,record,middle,yes
+62.04,CR-13,road,bridge,96,record,middle,yes
+64.25,Bike Path,path,pipe,16,record,middle,yes
+64.57,RATTLESNAKE CREEK,water,bridge,122,record,middle,yes
+65.32,SR-435,road,bridge,235,record,middle,yes
+66.58,MISSOURI BRANCH,water,pipe,14,record,middle,yes
+67.0,MISSOURI DITCH,water,pipe,14,record,middle,yes
+68.74,SUGAR CREEK,water,bridge,187,record,middle,yes
+68.87,Indiana & Ohio Railway,ground,bridge,138,record,middle,yes
+71.46,PAINT CREEK,water,bridge,135,record,wide middle,yes
+72.52,BROCK DITCH,water,pipe,21,record,wide middle,yes
+74.67,EAST FORK PAINT CREEK,water,bridge,110,record,wide middle,yes
+77.12,THOMPSON CREEK,water,bridge,67,record,wide middle,yes
+78.38,YATES DITCH,water,pipe,13,record,wide middle,yes
+79.38,N FORK PAINT CREEK,water,bridge,93,record,wide middle,yes
+80.77,Mud Run,water,bridge,100,guess,middle,yes
+82.31,GALBREATH DITCH,water,pipe,14,record,middle,yes
+82.52,Dyer Road,water,pipe,100,guess,middle,yes
+82.88,Bradford Creek,water,bridge,100,guess,middle,yes
+84.94,Deer Creek,water,bridge,100,guess,middle,yes
+87.77,CHILDERS DITCH,water,pipe,17,record,middle,yes
+88.35,Opossum Run,water,bridge,100,guess,middle,yes
+92.6,Big Darby Creek,water,bridge,312,record,tight middle,yes
+94.03,I&OR,railroad,bridge,164,record,tight middle,yes
+94.15,US-62,road,bridge,176,record,tight middle,yes
+97.07,HARRIS RUN,water,pipe,13,record,tight middle,no
+98.9,PATZER DITCH,water,pipe,17,record,tight middle,no
+100.07,MULBERRY RUN,water,pipe,17,record,tight middle,no
+100.1,CR-134 (WHITE ROAD),road,bridge,118,record,tight middle,no
+100.18,GROVE CITY CREEK,water,pipe,17,record,tight middle,no
+101.49,BROWN RUN,water,pipe,10,record,raised,no
+101.55,OV RP IR 71NB TO IR270EB,road,bridge,132,record,raised,no
+101.68,OVER IR 270,road,bridge,326,record,raised,no
+102.42,MARSH RUN,water,pipe,16,record,raised,no
+102.82,BIG RUN CREEK,water,bridge,99,record,raised,no
+103.41,RANCID DITCH,water,pipe,19,record,raised,no
+103.86,OVER FRANK RD,road,bridge,313,record,raised,no
+105.43,OVER GREELAWN AVE,road,bridge,211,record,raised,no
+105.44,OVER GREENLAWN AVE,road,bridge,211,record,raised,no
+106.09,I-70/I-71/SR-315 InterX,water,bridge,100,guess,raised,no
+106.24,Utility Access,other,bridge,171,record,raised,no
+107.9,OVER RAMP TO I-71NB,water,bridge,100,guess,raised,no
+108.08,RMP IR71SB TO IR70EB,road,bridge,247,record,raised,no
+109.02,RAMPS X3 & X2,road,bridge,212,record,raised,no
+109.07,IR 71 SB OVER RAMP V3,road,bridge,83,record,raised,no
+109.37,OVER JACK GIBBS BLVD.,road,bridge,158,record,raised,no
+109.61,"NS RR IR 670 & RAMPB,C,F",road and railroad,bridge,624,record,raised,no
+109.81,RAMP OVER SECOND AVE,road,bridge,140,record,raised,no
+109.81,OVER SECOND AVE,road,bridge,139,record,raised,no
+111.14,17TH AVE,road,bridge,148,record,raised,no
+111.81,Hiawatha Park Dr,road,bridge,166,record,raised,no
+114.51,COOKE RD,road,bridge,175,record,raised,no
+115.57,MORSE RD,road,bridge,175,record,raised,no
+117.52,SR-161,road,bridge,172,record,raised,no
+118.95,BISON RUN,water,pipe,13,record,raised,no
+120.89,OVER WORTHINGTON-GALENA,road,bridge,138,record,raised,no
+123.41,OVER BALE-KENYON RD TR10,road,bridge,147,record,middle,no
+123.82,ALUM CREEK,water,bridge,293,record,middle,no
+124.03,CR 21 (AFRICA RD.),road,bridge,134,record,middle,no
+124.49,OVER TR 109(BIG WALNUT),road,bridge,132,record,middle,no
+126.67,TR 105 (PLUMB RD.),road,bridge,93,record,middle,no
+135.67,W. BRANCH LITTLE WALNT C,water,pipe,17,record,middle,no
+137.05,W. BRANCH LITTLE WALNT C,water,pipe,16,record,middle,no
+139.09,INDIGO CREEK,water,pipe,17,record,middle,no
+141.19,TR-216 (CRALL RD.),road,bridge,83,record,middle,yes
+142.48,SAMPLE DITCH,water,pipe,10,record,middle,yes
+145.23,BIG WALNUT CREEK,water,bridge,120,record,middle,yes
+145.73,OVER TR-232 (KAUFMAN RD.,road,bridge,144,record,middle,yes
+150.35,KOKOSING RIVER,water,bridge,103,record,middle,yes
+151.8,SYLVESTER RUN,water,pipe,13,record,middle,yes
+153.68,OWL CREEK,water,bridge,79,record,middle,yes
+155.81,OVER CR 22&KOKOSING RIVE,road and water,bridge,256,record,middle,yes
+156.95,TR-95 & KOKOSING R.,road and water,bridge,153,record,middle,yes
+158.47,LOST RUN,water,pipe,13,record,middle,yes
+161.27,RIC-546-0382,road,bridge,193,record,middle,yes
+162.49,CEDAR FORK CREEK,water,bridge,256,record,middle,yes
+163.56,DRY RUN,water,pipe,12,record,middle,yes
+164.52,CLEAR FORK MOHICAN RIVER,water,bridge,120,record,middle,yes
+164.63,OVER RIC-T35-0024CLEARFK,road and water,bridge,137,record,middle,yes
+164.8,OVER BIKE PATH,path,bridge,120,record,middle,yes
+165.25,OVER RIC-97-0631,road,bridge,152,record,middle,yes
+165.3,DRY RUN,water,pipe,18,record,middle,yes
+166.84,TR 328,road,bridge,116,record,middle,yes
+168.79,OVER RIC-13-1084,road,bridge,415,record,middle,yes
+169.0,RIC-139-0415CH-HANLEY RD,road,bridge,135,record,middle,yes
+172.65,Norfolk Southern Railway,railroad,bridge,199,record,middle,yes
+173.33,ROCKY FORK CREEK,water,bridge,245,record,middle,yes
+173.52,OVER RIC-285 -0068     C,road,bridge,141,record,middle,yes
+174.55,DITCH,water,pipe,19,record,middle,yes
+176.87,OVER RIC-30-1718,road,bridge,401,record,middle,yes
+177.19,Over CR 92-Crider Rd,road,bridge,117,record,middle,yes
+178.72,OVER ASD-603-643&OVERFLO,road and water,bridge,362,record,split roads,yes
+179.33,TRIB CHARLES MILL LAKE,water,pipe,14,record,split roads,yes
+181.89,OVER ASD-1095 -1642    C,road,bridge,142,record,middle,yes
+182.9,INDIAN CREEK,water,pipe,11,record,middle,yes
+183.38,JAMISON CREEK,water,pipe,27,record,middle,yes
+186.2,TRIBUTARY JEROME FORK,water,pipe,12,record,middle,yes
+186.54,HESS DITCH,water,bridge,118,record,middle,yes
+186.82,JEROME FORK,water,bridge,127,record,middle,yes
+187.87,KATOTAWA CREEK,water,bridge,122,record,middle,yes
+191.93,OVER ASD-0251-1115 CH,road,bridge,129,record,middle,yes
+193.01,OVER ASD-175-1075REDHAWC,road and water,bridge,224,record,middle,yes
+194.96,MUDDY FORK,water,bridge,184,record,middle,yes
+201.19,DITCH,water,pipe,12,record,middle,yes
+201.62,OVER CON-070-0332      C,road,bridge,160,record,middle,yes
+202.33,OVER ABANDONED RR/WETLAN,railroad and water,bridge,451,record,middle,yes
+202.61,LITTLE KILLBUCK CREEK,water,bridge,110,record,middle,yes
+205.42,OVER W.& L.E. R/R,railroad,bridge,173,record,middle,yes
+206.37,OVER CSXT R/R,railroad,bridge,185,record,middle,yes
+207.39,OVER CAMEL CREEK,water,bridge,110,record,middle,yes
+209.29,OVER MED-97-0507  CH,road,bridge,123,record,middle,yes
+209.92,OVER IR-76,road,bridge,419,record,middle,yes
+210.11,OVER CHIPPEWA DITCH,water,bridge,118,record,middle,yes
+210.61,OVER MED-040-0080/CSXT R,road and railroad,bridge,253,record,middle,yes
+215.62,W.BRANCH OF ROCKY RIVER,water,pipe,18,record,middle,yes
+216.5,MED-162-1957,road,bridge,161,record,middle,yes
+217.0,MED-CR49/W.BR.ROCKY RIVE,road and water,bridge,236,record,middle,yes
+217.7,TR-60(RIDGEWOOD RD),road,bridge,145,record,middle,yes
+218.87,OVER MED-018-1549,road,bridge,177,record,middle,yes
+220.7,OVER MED-271-0010,road,bridge,210,record,middle,yes
+221.2,OVER MED-066-0020 CH,road,bridge,112,record,middle,yes
+221.94,ROCKY RIVER,water,bridge,220,record,middle,yes
+222.92,OVER MED-3-1704/PLUM CRK,road,bridge,232,record,middle,yes
+226.04,OVER MED-303-0916,road,bridge,191,record,tight middle,yes
+228.16,HEALEY CREEK,water,pipe,12,record,tight middle,yes
+229.71,CR 105 (DRAKE RD),road,bridge,156,record,tight middle,yes
+231.0,Creek,water,pipe,12,record,tight middle,yes
+232.05,METRO PK DR ROCKY RIVER,road and water,bridge,297,record,tight middle,no
+232.56,ALBION RD,road,bridge,126,record,tight middle,no
+232.69,I-80 OHIO TURNPIKE,road,bridge,313,record,tight middle,no
+233.92,CR 67 (SPRAGUE RD),road,bridge,157,record,tight middle,no
+234.1,BALDWIN CREEK,water,pipe,35,record,tight middle,no
+234.25,US-42 (PEARL ROAD),road,bridge,245,record,tight middle,no
+234.51,CR 299 (FOWLES RD),road,bridge,160,record,raised,no
+234.74,BIG CREEK PKWY,road,bridge,162,record,raised,no
+234.81,STREAM 0.1M N BIG CREEK,water,pipe,436,record,raised,no
+235.08,CSX RR,railroad,bridge,259,record,raised,no
+235.39,CR 27 (BAGLEY RD),road,bridge,155,record,raised,no
+237.07,HOLLAND RD,road,bridge,157,record,raised,no
+237.28,SYLVIA DR,road,bridge,128,record,raised,no
+237.56,SNOW RD,road,bridge,175,record,raised,no
+237.85,CSX RAILROAD,railroad,bridge,214,record,raised,no
+237.95,HUMMEL RD,road,bridge,156,record,raised,no
+238.65,SR 17  BROOKPARK RD,road,bridge,180,record,raised,no
+238.71,STREAM,water,pipe,19,record,raised,no
+238.82,I-480 (CUY-480-0854),road,bridge,258,record,raised,no
+238.92,NSC RR & RTA91,railroad,bridge,1169,record,raised,no
+238.92,"NSC,RTA91, AIRPT FRWY",road and railroad,bridge,1382,record,raised,no
+239.85,PURITAS AVE,road,bridge,106,record,raised,no
+240.19,NSC RR & RTA89,railroad,bridge,226,record,raised,no
+240.44,W 154 ST,road,bridge,114,record,raised,no
+240.58,W 150 ST,road,bridge,194,record,raised,no
+241.62,W BRANCH OF BIG CREEK,water,pipe,39,record,raised,no
+242.1,STREAM,water,pipe,20,record,raised,no
+242.66,WEST BR BIG CREEK (CHEVY,water,pipe,16,record,raised,no
+245.11,Norfolk Southern RR,railroad,bridge,147,record,raised,no
+246.65,SR 176(1328)JENNINGS FWY,road,bridge,1811,record,raised,no
+247.63,IR490-RAMP-ES&IR90-1463R,road,bridge,467,record,raised,no

@@ -1,0 +1,19 @@
+{
+ "_status": "December 25, 2026. New entries only. Run build.py, then check_build.py. Car and stand counts are the lead's, from work/lead/ten/load.json at 10:10.",
+ "stage1_musd": {"value": 106, "low": 54, "high": 220, "unit": "$ million", "why": "rebuilt from parts, 12 cars, 4.5 years. Was $15 to $40 million", "source": "guess, work/build-planner/build.py"},
+ "stage1_first_year_musd": {"value": 9.0, "low": 4.4, "high": 19.3, "unit": "$ million", "why": "rigs and agreements only, no car", "source": "guess, build.py"},
+ "stage2_musd": {"value": 156, "low": 95, "high": 262, "unit": "$ million", "why": "53 cars and 60 stands on borrowed track. Was $0.5 to $1 billion", "source": "guess, build.py"},
+ "i71_opens_year": {"value": 2039.3, "low": 2036.6, "high": 2044.0, "unit": "year", "why": "law engineer's leave to build, then 3 work fronts at 20 miles a year each. docs/plan.md says 2036", "source": "guess, build.py"},
+ "ten_thousand_ready_year": {"value": 2046.2, "low": 2041.3, "high": 2055.5, "unit": "year", "why": "loop and two city ends built, 4 work fronts, started only after I-71 has carried real freight for 90 days. docs/plan.md says 2041", "source": "guess, build.py"},
+ "built_once_musd": {"value": 19358, "low": 13866, "high": 34197, "unit": "$ million", "why": "track, bridges, cables, power strips, empty pipe for 695 miles: 227 on I-71, 443 loop, 25 city ends", "source": "line and power engineers' prices, scaled by length; build.py"},
+ "added_for_10000_musd": {"value": 5222, "low": 2874, "high": 10292, "unit": "$ million", "why": "4,333 cars, 3,620 stands, power stations and grid connections. Bought in batches as freight comes", "source": "build.py"},
+ "added_for_15000_musd": {"value": 8129, "low": 4499, "high": 15961, "unit": "$ million", "why": "7,333 cars, 5,350 stands and more power", "source": "build.py"},
+ "signed_boxes_before_i71": {"value": 2200, "low": 2200, "high": 4500, "unit": "boxes a day under contract", "why": "stop rule. Pays the track back in 50 years with no interest; 4,500 at 3.5%. Uses the sheet's old 31% saving", "source": "build.py"},
+ "signed_boxes_before_loop": {"value": 6500, "low": 6500, "high": 13800, "unit": "boxes a day riding or under contract", "why": "same sum for the whole line", "source": "build.py"},
+ "breakdown_miles_needed": {"value": 100000, "unit": "car-miles for each breakdown that blocks the track", "why": "1.5 million car-miles a day at 10,000 boxes, so still 15 dead cars a day", "source": "choice, build.py"},
+ "steel_tons_10000": {"value": 806000, "unit": "tons", "why": "359,000 rail, 272,000 rebar, 94,000 bridges, the rest cars and ports", "source": "counted from sizes, several guessed; build.py"},
+ "concrete_cy_10000": {"value": 4234000, "unit": "cubic yards", "why": "1,288,000 of it on I-71", "source": "slab size is a guess; build.py"},
+ "jobs_building": {"value": 5571, "low": 3788, "high": 7353, "unit": "workers on site, loop years", "why": "4,178 in the I-71 years", "source": "guess: 30% of cost is pay; build.py"},
+ "jobs_car_plant": {"value": 660, "low": 412, "high": 1154, "unit": "jobs at 750 cars a year", "why": "$455 thousand of output a job", "source": "https://fred.stlouisfed.org/data/IPUEN336510T300000000 and https://fred.stlouisfed.org/data/IPUEN336510W200000000; car price is a guess"},
+ "jobs_running": {"value": 1407, "low": 844, "high": 2251, "unit": "jobs at 10,000 a day", "source": "guess, build.py"}
+}

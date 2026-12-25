@@ -1,0 +1,307 @@
+[
+ {
+  "kind": "nuclear",
+  "name": "Nuclear plant",
+  "place": "Perry, on Lake Erie northeast of Cleveland",
+  "at": [
+   -81.1433,
+   41.8008
+  ],
+  "off": [
+   0,
+   0
+  ],
+  "label": [
+   -20,
+   4,
+   "right"
+  ],
+  "what": "Four large reactors, enough to run the steel mill, the chip plants and the whole line with one reactor down for fuel. The biggest problem is finding an owner to carry the cost.",
+  "facts": [
+   [
+    "Power",
+    "4,468 megawatts"
+   ],
+   [
+    "Cost, a guess",
+    "$42 billion ($28 to $52 billion)"
+   ],
+   [
+    "Time to build, a guess",
+    "about 14 years"
+   ],
+   [
+    "Power line south",
+    "232 miles, superconducting and buried beside our track: $5.6 to $14.4 billion. Towers would cost about $3.7 billion"
+   ]
+  ]
+ },
+ {
+  "kind": "steel",
+  "name": "Steel mill",
+  "place": "Jeffersonville, right beside the line",
+  "at": [
+   -83.5897,
+   39.6207
+  ],
+  "off": [
+   17,
+   21
+  ],
+  "label": [
+   20,
+   6,
+   "left"
+  ],
+  "what": "10 million tons a year, made by melting scrap with electricity. The ground is flat, but the land would have to be pieced together from farms, and nobody has asked the owners. The biggest problem is water: about 15 million gallons a day.",
+  "facts": [
+   [
+    "Land",
+    "about 4,500 acres"
+   ],
+   [
+    "Power",
+    "711 megawatts on average"
+   ],
+   [
+    "Cost, a guess",
+    "$13 billion ($9 to $19 billion)"
+   ],
+   [
+    "Containers out, a guess",
+    "about 390 a day"
+   ]
+  ]
+ },
+ {
+  "kind": "chips",
+  "name": "Chip plants",
+  "place": "New Albany, beside Intel, where the line already stops",
+  "at": [
+   -82.712,
+   40.098
+  ],
+  "off": [
+   17,
+   -30
+  ],
+  "label": [
+   19,
+   -2,
+   "left"
+  ],
+  "what": "Eight chip factories, four times what Intel is building there now, and a plant that slices the silicon wafers. The biggest problem is finding customers for that many chips.",
+  "facts": [
+   [
+    "Land",
+    "about 1,600 acres"
+   ],
+   [
+    "Power",
+    "1,751 megawatts on average"
+   ],
+   [
+    "Cost, a guess",
+    "$160 billion ($112 to $212 billion)"
+   ],
+   [
+    "Containers in and out, a guess",
+    "about 70 a day"
+   ]
+  ],
+  "tag": [
+   "Chip",
+   "plants"
+  ]
+ },
+ {
+  "kind": "washers",
+  "name": "Whirlpool, four times bigger",
+  "tag": [
+   "Whirlpool"
+  ],
+  "place": "Clyde, 4 miles south of the line between Toledo and Cleveland",
+  "at": [
+   -82.9815,
+   41.3087
+  ],
+  "off": [
+   -16,
+   30
+  ],
+  "label": [
+   17,
+   5,
+   "left"
+  ],
+  "what": "The plant grows to four times its size and output. It makes washers, other consumer goods and electric motors, including the four motors in each of our cars. It would make more washers than all of America buys in a year, so many would be sold abroad.",
+  "facts": [
+   [
+    "Washers a year",
+    "about 16 million, up from 4 million"
+   ],
+   [
+    "Cost of growing",
+    "about $2.7 billion (2 to 5)"
+   ],
+   [
+    "Factory floor",
+    "about 9.6 million square feet"
+   ],
+   [
+    "Jobs",
+    "about 12,000, if each worker makes what they do now"
+   ],
+   [
+    "Containers of washers out",
+    "about 560 a day, or 420 in longer 53 ft boxes"
+   ],
+   [
+    "Motors our cars need",
+    "19,065 with spares, about a week's work"
+   ]
+  ]
+ },
+ {
+  "kind": "hangar",
+  "name": "Lockheed Martin and RTX",
+  "tag": [
+   "Lockheed Martin",
+   "and RTX"
+  ],
+  "place": "In or near Toledo",
+  "at": [
+   -83.5379,
+   41.6528
+  ],
+  "off": [
+   -74,
+   10
+  ],
+  "label": [
+   0,
+   33,
+   "center"
+  ],
+  "what": "Two large plants making military goods. Parts and metal come in by the line like any other freight. Tomahawk missiles can ride it too, but never with nobody aboard: they go in a guarded string, with people in the first and last cars, empty cars between, and a missile car with no motors, batteries or radio.",
+  "facts": [
+   [
+    "Shock in our worst touch",
+    "0.7 mph; the rail test is 8"
+   ],
+   [
+    "Clear land round the loading place",
+    "about 30 acres"
+   ],
+   [
+    "Who must say yes first",
+    "the Navy, the Defense Department and two federal transport agencies"
+   ]
+  ]
+ },
+ {
+  "kind": "parcels",
+  "name": "Amazon",
+  "place": "Toledo, Cleveland, Columbus, Dayton and Cincinnati",
+  "what": "A very large center in each of the five cities, with factories next door that make Amazon's own brands: paper goods, soap, mattresses, pet food. Amazon hasn't agreed to this. It ships in 53 ft boxes, so we're designing a longer car to carry them.",
+  "facts": [
+   [
+    "Centers",
+    "five, about 3 million square feet each"
+   ],
+   [
+    "Factory sites",
+    "five, about 1 million square feet each"
+   ],
+   [
+    "Containers between cities",
+    "about 400 a day (150 to 850)"
+   ]
+  ],
+  "spots": [
+   {
+    "at": [
+     -83.5379,
+     41.6528
+    ],
+    "off": [
+     40,
+     -15
+    ]
+   },
+   {
+    "at": [
+     -81.68,
+     41.42
+    ],
+    "off": [
+     24,
+     -16
+    ]
+   },
+   {
+    "at": [
+     -82.98,
+     39.86
+    ],
+    "off": [
+     -3,
+     26
+    ]
+   },
+   {
+    "at": [
+     -84.19,
+     39.86
+    ],
+    "off": [
+     -36,
+     20
+    ]
+   },
+   {
+    "at": [
+     -84.43,
+     39.25
+    ],
+    "off": [
+     -24,
+     -8
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "water",
+  "name": "Water plant",
+  "place": "Columbus, with pipes beside the track to the mill and the chip plants",
+  "at": [
+   -82.98,
+   39.86
+  ],
+  "off": [
+   78,
+   -21
+  ],
+  "label": [
+   15,
+   5,
+   "left"
+  ],
+  "what": "It takes water the city has already used, cleans it again and pipes it out. Columbus treats 179 million gallons a day and has said it could recycle 40 million of them, so far only for data centers. The two projects need about 37 million, so no lake has to be given up. Lake Erie can't supply them anyway: a law called the Great Lakes Compact keeps its water near the lake. Projects on the lake side can still use it.",
+  "facts": [
+   [
+    "Water needed",
+    "about 37 million gallons a day"
+   ],
+   [
+    "Pipe",
+    "about 74 miles, 30 and 36 inches across"
+   ],
+   [
+    "Cost",
+    "about $0.9 billion (0.5 to 1.8)"
+   ]
+  ]
+ }
+]

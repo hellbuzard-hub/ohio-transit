@@ -1,0 +1,14 @@
+partdown 3
+part "Deck plate" {
+  material "A36 steel" (density: 7850 kg/m3)
+  color "#8b9196"
+  made by laser then weld
+  or made by plasma then weld
+
+  param half = 178 inch in 170..178 inch "Middle to end"
+  let u = 1 inch
+  // why: a steel deck between the machinery and the box is meant to hold back heat, oil and flame.
+  sketch plan on xy { plate = rect(79.6 * u, 2 * half) }
+  plate = extrude(plan, 0.1875 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

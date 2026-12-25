@@ -1,0 +1,26 @@
+from,to,boxes_per_day,what,project,source
+Jeffersonville,Columbus South,54.8,steel coil,steel,guess
+Jeffersonville,Columbus North,47.0,steel coil,steel,guess
+Jeffersonville,Cleveland,58.7,"steel coil, some to go on by lake, river or rail",steel,guess
+Jeffersonville,Toledo,54.8,"steel coil, some to go on by lake, river or rail",steel,guess
+Jeffersonville,Sidney-Anna,35.2,steel coil,steel,guess
+Jeffersonville,Dayton,31.3,steel coil,steel,guess
+Jeffersonville,Cincinnati,39.1,"steel coil, some to go on by lake, river or rail",steel,guess
+Jeffersonville,Findlay,19.6,steel coil,steel,guess
+Jeffersonville,Sandusky-Norwalk,15.7,steel coil,steel,guess
+Jeffersonville,Lordstown,15.7,steel coil,steel,guess
+Jeffersonville,Mansfield,11.7,steel coil,steel,guess
+Jeffersonville,Mingo Junction,7.8,"steel coil, some to go on by lake, river or rail",steel,guess
+Cleveland,Jeffersonville,25.5,"steel scrap, riding back in the coil boxes",steel,guess
+Columbus South,Jeffersonville,21.2,"steel scrap, riding back in the coil boxes",steel,guess
+Cincinnati,Jeffersonville,17.0,"steel scrap, riding back in the coil boxes",steel,guess
+Toledo,Jeffersonville,12.7,"steel scrap, riding back in the coil boxes",steel,guess
+Dayton,Jeffersonville,8.5,"steel scrap, riding back in the coil boxes",steel,guess
+Cleveland,Columbus North,16.8,"chip factory supplies, spare parts and packing; nothing dangerous",chips,guess
+Columbus North,Cleveland,8.4,"empty packing, scrap parts, plain waste",chips,guess
+Toledo,Columbus North,12.0,"chip factory supplies, spare parts and packing; nothing dangerous",chips,guess
+Columbus North,Toledo,6.0,"empty packing, scrap parts, plain waste",chips,guess
+Cincinnati,Columbus North,12.0,"chip factory supplies, spare parts and packing; nothing dangerous",chips,guess
+Columbus North,Cincinnati,6.0,"empty packing, scrap parts, plain waste",chips,guess
+Dayton,Columbus North,7.2,"chip factory supplies, spare parts and packing; nothing dangerous",chips,guess
+Columbus North,Dayton,3.6,"empty packing, scrap parts, plain waste",chips,guess

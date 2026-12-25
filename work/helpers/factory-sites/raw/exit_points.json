@@ -1,0 +1,46 @@
+{
+ "mtsterling-84": {
+  "lat": 39.76163,
+  "lon": -83.30807,
+  "i71_mile": 84.2,
+  "miles_from_i71": 0.36,
+  "road": "SR 56",
+  "road_name": null,
+  "exits_found": [
+   "84"
+  ]
+ },
+ "marengo-140": {
+  "lat": 40.36644,
+  "lon": -82.8301,
+  "i71_mile": 139.8,
+  "miles_from_i71": 0.35,
+  "road": "SR 61",
+  "road_name": "State Route 61",
+  "exits_found": [
+   "140"
+  ]
+ },
+ "mtgilead-151": {
+  "lat": 40.49359,
+  "lon": -82.71153,
+  "i71_mile": 151.2,
+  "miles_from_i71": 0.36,
+  "road": "SR 95",
+  "road_name": "State Route 95",
+  "exits_found": [
+   "151"
+  ]
+ },
+ "mansfield-173": {
+  "lat": 40.7416,
+  "lon": -82.46337,
+  "i71_mile": 172.9,
+  "miles_from_i71": 0.35,
+  "road": "SR 39",
+  "road_name": "Lucas Road",
+  "exits_found": [
+   "173"
+  ]
+ }
+}

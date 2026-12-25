@@ -1,0 +1,42 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/56B869A7-9D46-4C56-8007-E67138324F1C",
+ "details": {
+  "name": "",
+  "street1": "350 Center St",
+  "cityName": "Seville",
+  "countyName": "Medina County",
+  "zipcode": "44273",
+  "minSize": 4181760,
+  "maxSize": 4181760,
+  "dateAdded": "2026-02-20T12:09:10.280Z",
+  "dateModified": "2026-10-20T04:41:51.557Z",
+  "description": null,
+  "isFeatured": 0,
+  "lat": 41.030429,
+  "lng": -81.859203
+ },
+ "attributes": [
+  {
+   "group": "Site Details",
+   "name": "Total Acres",
+   "value": "96",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Jobs Hub",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Provider",
+   "value": "Ohio Edison",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": []
+}

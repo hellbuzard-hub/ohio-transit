@@ -1,0 +1,137 @@
+partdown 3
+part "Welded frame" {
+  material "A572 grade 50 steel" (density: 7850 kg/m3)
+  color "#ee6420"
+  made by laser then bend then weld then coat
+  or made by plasma then bend then weld then coat
+
+  param deck_z = 63 inch in 60..67 inch "Top of deck above the rail"
+  param base_half = 175 inch in 168..190 inch "Middle to end of the base"
+  param tip_half = 246 inch in 242..252 inch "Middle to end of the deck arms"
+  param axle_y = 138 inch in 132..144 inch "Middle to axle"
+  param axle_z = 21 inch in 19..21 inch "Axle height"
+  param belly_z = 16 inch in 14..18 inch "Belly above the rail"
+  param arch_r = 25 inch in 24..26 inch "Wheel arch radius"
+  param plate = 0.25 inch in 0.1875..0.5 inch "Base side plate"
+  param cap_plate = 0.75 inch in 0.5..1.25 inch "Deck beam top and arm plate"
+  param side_w = 7.25 inch in 6.5..7.25 inch "Base side width"
+  param beam_wall = 0.375 inch in 0.25..0.5 inch "Cross beam wall"
+  let u = 1 inch
+  let in_x = 40 * u
+  let low = deck_z - 10 * u
+  let tip_low = deck_z - 6.5 * u
+
+  // why: the box is longer than the base, so two slim deck beams reach out to its corners.
+  sketch beam_plan on yz(in_x) { outline = polygon([[-tip_half, tip_low], [-base_half - 3 * u, low], [base_half + 3 * u, low], [tip_half, tip_low], [tip_half, deck_z], [-tip_half, deck_z]]) }
+  beam = extrude(beam_plan, 10 inch)
+  // The deep base sides carry the wheels and the machinery between them.
+  let base_side = formula(g, is: offset(rect(2 * base_half, low + 0.5 * u - belly_z, center: [0, (low + 0.5 * u + belly_z) / 2], corner: [3 * u, 3 * u, 0, 0]) - circle(r: arch_r, center: [axle_y, axle_z]) - circle(r: arch_r, center: [-axle_y, axle_z]) - rect(2 * arch_r, 12 * u, center: [axle_y, axle_z - 6 * u]) - rect(2 * arch_r, 12 * u, center: [-axle_y, axle_z - 6 * u]) - rect(150 * u, low - 5 * u - belly_z - 6 * u, center: [0, (low - 5 * u + belly_z + 6 * u) / 2], corner: 5 * u), -g))
+  sketch base_plan on yz(in_x) { outline = base_side(0) }
+  base = extrude(base_plan, side_w)
+  // Both are closed boxes of welded plate, not solid bars.
+  sketch beam_void_plan on yz(in_x + 10 * u - 0.375 * u) { outline = polygon([[-tip_half + 0.5 * u, tip_low + cap_plate], [-base_half + 12 * u, low + cap_plate], [-base_half + 13 * u, low + 0.5 * u], [base_half - 13 * u, low + 0.5 * u], [base_half - 12 * u, low + cap_plate], [tip_half - 0.5 * u, tip_low + cap_plate], [tip_half - 0.5 * u, deck_z - cap_plate], [-tip_half + 0.5 * u, deck_z - cap_plate]]) }
+  beam_void = cut(beam_void_plan, depth: 9.25 inch)
+  sketch base_void_plan on yz(in_x + side_w - plate) { outline = base_side(plate) }
+  base_void = cut(base_void_plan, depth: side_w - 2 * plate)
+  other_side = mirror(beam + base, across: yz)
+  other_voids = mirror(beam_void + base_void, across: yz)
+
+  // Square tubes tie the two sides together.
+  sketch tube_plan on yz(-in_x) {
+    ring = rect(6 inch, 6 inch, corner: 0.75 inch) - rect(6 inch - 2 * beam_wall, 6 inch - 2 * beam_wall, corner: 0.4 inch)
+    high = repeat(ring, at: mirrored([[27 * u, deck_z - 3 * u], [76 * u, deck_z - 3 * u], [axle_y - 26 * u, deck_z - 3 * u], [axle_y, deck_z - 3 * u], [base_half - 4 * u, deck_z - 3 * u], [207 * u, deck_z - 3 * u]], across: y))
+    deep = repeat(ring, at: mirrored([[77 * u, belly_z + 3 * u], [axle_y - 26.5 * u, belly_z + 3 * u], [base_half - 5 * u, belly_z + 4 * u]], across: y))
+    tubes = high + deep
+  }
+  tubes = extrude(tube_plan, 2 * in_x)
+  // The end beam joins the two arms, holds the bumpers and squares up the corner locks.
+  sketch end_plan on yz(-in_x) {
+    ring = rect(9 inch, 6.4 inch, center: [tip_half - 4.5 * u, deck_z - 3.2 * u], corner: 0.75 inch) - rect(8 inch, 5.4 inch, center: [tip_half - 4.5 * u, deck_z - 3.2 * u], corner: 0.4 inch)
+    both = ring + mirror(ring, across: y)
+  }
+  end_beams = extrude(end_plan, 2 * in_x)
+
+  // Ears hold the pivot pin of each drive arm.
+  sketch ear_plan on yz(in_x) {
+    ear = slot(from: [axle_y - 33 * u, axle_z], to: [axle_y - 20 * u, axle_z], width: 9 * u) - circle(d: 3 inch, center: [axle_y - 20 * u, axle_z])
+    ears = ear + mirror(ear, across: y)
+  }
+  ears_in = extrude(ear_plan, 1.25 inch)
+  ears_out = extrude(ear_plan, 1.25 inch, from: side_w - 1.25 * u)
+  // Each wheel spring pushes up on one of these seats.
+  sketch seat_plan on xy(axle_z + arch_r - 1.25 * u) {
+    seat = rect(10.7 * u, 11 * u, center: [41.85 * u, axle_y], corner: 0.75 * u)
+    seats = seat + mirror(seat, across: x)
+  }
+  seats = extrude(seat_plan, 1.5 inch)
+  sketch gusset_plan on xz(-axle_y - 3.25 * u) { gusset = polygon([[36.6 * u, axle_z + arch_r], [in_x + 0.1 * u, axle_z + arch_r], [in_x + 0.1 * u, low - 0.5 * u], [39 * u, low - 0.5 * u]]) }
+  gusset = extrude(gusset_plan, 0.5 inch)
+  gussets = repeat(gusset, at: [[0, 0, 0], [0, -6 * u, 0], [0, -2 * axle_y, 0], [0, -2 * axle_y + 6 * u, 0]])
+  // Hidden plates carry the spring load straight up into the deck beam.
+  sketch post_plan on xy(axle_z + arch_r - 0.4 * u) {
+    pair = repeat(rect(side_w - 0.2 * u, 0.5 * u), at: [[in_x + side_w / 2, axle_y - 3.5 * u], [in_x + side_w / 2, axle_y + 3.5 * u]])
+    posts = pair + mirror(pair, across: x)
+  }
+  posts = extrude(post_plan, low + 0.2 * u - axle_z - arch_r + 0.4 * u)
+  // The box stands on these pads, and the locks rise through them.
+  sketch pad_plan on xy(deck_z - 0.1 * u) {
+    pad = rect(10 * u, 10 * u, center: [45 * u, 235 * u])
+    pads = pad + mirror(pad, across: x)
+  }
+  pads = extrude(pad_plan, 1.1 inch)
+  // Upper eyes of the shock absorbers.
+  sketch damper_ear_plan on yz(41.7 inch) {
+    ear = slot(from: [axle_y + 11.5 * u, axle_z + 20 * u], to: [axle_y + 11.5 * u, axle_z + 24 * u], width: 4 * u) - circle(d: 1.3 * u, center: [axle_y + 11.5 * u, axle_z + 20 * u])
+    ears = ear + mirror(ear, across: y)
+  }
+  damper_ears = extrude(damper_ear_plan, 1 inch)
+  // Rails carry the battery at the front and the fuel tank at the rear.
+  sketch bay_plan on xy(belly_z + 2 * u) {
+    rail = rect(3 * u, 28.7 * u, center: [24 * u, 94.25 * u])
+    rails = rail + mirror(rail, across: x)
+  }
+  bay_rails = extrude(bay_plan, 4 inch)
+  other_fittings = mirror(damper_ears + bay_rails + ears_in + ears_out + seats + gusset + gussets + posts + pads, across: yz)
+  lock_wells = hole(pads.top, at: [[44.47 * u, 235.93 * u], [44.47 * u, -235.93 * u], [-44.47 * u, 235.93 * u], [-44.47 * u, -235.93 * u]], d: 4.6 inch)
+  // A dead car can be pulled home by this eye.
+  sketch eye_plan on yz(-0.6 inch) {
+    eye = polygon([[tip_half - 9 * u, deck_z - 6 * u], [tip_half, deck_z - 6 * u], [tip_half - 1 * u, deck_z - 13 * u], [tip_half - 6 * u, deck_z - 13 * u]], corner: [0, 0, 2 * u, 2 * u]) - circle(d: 2.5 inch, center: [tip_half - 3.6 * u, deck_z - 10.6 * u])
+    eyes = eye + mirror(eye, across: y)
+  }
+  tow_eyes = extrude(eye_plan, 1.2 inch)
+  // Jack the car up here.
+  sketch jack_plan on xy(belly_z - 1 * u) { jacks = repeat(rect(7 * u, 8 * u, corner: 0.75 * u), at: mirrored([[in_x + side_w / 2, 95 * u]], across: both)) }
+  jack_pads = extrude(jack_plan, 1.05 inch)
+
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  // Right rear and left front share one hand of drive arm, the other two the mirrored one.
+  frame corner_a = spin(place(origin: [0, axle_y, axle_z], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame corner_b = spin(place(origin: [0, -axle_y, axle_z], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame rear_axle = place(origin: [0, axle_y, axle_z], z: [1, 0, 0], x: [0, 1, 0])
+  frame front_axle = place(origin: [0, -axle_y, axle_z], z: [1, 0, 0], x: [0, 1, 0])
+  frame box_seat = place(origin: [0, 0, deck_z + 1 * u], z: [0, 0, 1], x: [1, 0, 0])
+  frame locks = axis(lock_wells, at: pads.top)
+  frame springs_a = spin(place(origin: [42.25 * u, axle_y, axle_z + 10 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame springs_b = spin(place(origin: [42.25 * u, -axle_y, axle_z + 10 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame dampers_a = spin(place(origin: [44.6 * u, axle_y + 11.5 * u, axle_z + 1 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame dampers_b = spin(place(origin: [44.6 * u, -axle_y - 11.5 * u, axle_z + 1 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame pins_a = spin(place(origin: [in_x + side_w, axle_y - 20 * u, axle_z], z: [1, 0, 0], x: [0, 1, 0]), count: 2, about: z)
+  frame pins_b = spin(place(origin: [in_x + side_w, -axle_y + 20 * u, axle_z], z: [1, 0, 0], x: [0, 1, 0]), count: 2, about: z)
+  frame brakes_a = spin(place(origin: [13 * u, axle_y, axle_z], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame brakes_b = spin(place(origin: [-13 * u, axle_y, axle_z], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame hatches_a = spin(place(origin: [in_x + side_w, 94.5 * u, 35 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame hatches_b = spin(place(origin: [in_x + side_w, -94.5 * u, 35 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame stripes = spin(place(origin: [in_x + 10 * u, 0, deck_z - 5 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame base_ends = spin(place(origin: [0, -base_half, 0], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame bumpers_a = spin(place(origin: [32 * u, -tip_half, deck_z - 3.6 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame bumpers_b = spin(place(origin: [-32 * u, -tip_half, deck_z - 3.6 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame lamps_a = spin(place(origin: [22.6 * u, -tip_half - 10 * u, deck_z - 5.8 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame lamps_b = spin(place(origin: [-22.6 * u, -tip_half - 10 * u, deck_z - 5.8 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame scanners = spin(place(origin: [0, -tip_half - 2.9 * u, deck_z + 1.56 * u], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+  frame deck_seat = place(origin: [0, 0, deck_z], z: [0, 0, 1], x: [1, 0, 0])
+  frame shaft_rr = place(origin: [50.1 * u, axle_y, axle_z + 13.75 * u], z: [1, 0, 0], x: [0, 1, 0])
+  frame shaft_rl = place(origin: [-50.1 * u, axle_y, axle_z + 13.75 * u], z: [-1, 0, 0], x: [0, 1, 0])
+  frame shaft_fr = place(origin: [50.1 * u, -axle_y, axle_z + 13.75 * u], z: [1, 0, 0], x: [0, 1, 0])
+  frame shaft_fl = place(origin: [-50.1 * u, -axle_y, axle_z + 13.75 * u], z: [-1, 0, 0], x: [0, 1, 0])
+  frame ends = spin(place(origin: [0, -tip_half, deck_z], z: [0, 0, 1], x: [1, 0, 0]), count: 2, about: z)
+}

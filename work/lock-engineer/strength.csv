@@ -1,0 +1,19 @@
+part,where,ksi_at_50000_lb,steel,stays_bent_at_lb,breaks_at_lb,note
+Hook plate,"worst spot, at (0.1, -1.0) in from the main pin",53.7,"4340 forged steel, condition V",114700,202500,"stress model, 10,245 points; hook gives 20 thousandths of an inch"
+Hook plate,"side of the hook, checked by hand as a curved bar",44.1,"4340 forged steel, condition V",139800,246700,"1.35 = curved-bar factor for this bend (guess, usual tables)"
+Link,two legs,16.0,"4340 forged steel, condition V",384600,452500,
+Link,"bar, bending",36.3,"4340 forged steel, condition V",169700,339500,
+Link pin,bending,44.7,"4340 forged steel, condition V",138000,276000,
+Main pin,"bending, held close to the plate by the bosses",33.8,"4340 forged steel, condition V",182200,364500,
+Nose,top and bottom webs beside the main pin,10.1,AAR Grade E cast steel,493100,593200,"2.5 = crowding round the hole (guess, usual tables)"
+Nose,"back wall, where the neck rod pulls",22.7,AAR Grade E cast steel,220000,396900,
+Neck rod,plain part,24.2,"4340 forged steel, condition V",254900,299800,1.3 = thread and shoulder (guess)
+Eye,beside the bearing,26.0,"4340 forged steel, condition V",236700,278400,
+Pivot pin,bending,25.7,"4340 forged steel, condition V",239700,479500,
+Fork,lugs beside the pin,24.7,"4340 forged steel, condition V",249600,293700,
+Pull rod,through the ring spring,20.7,"4340 forged steel, condition V",297900,350400,
+Spring housing,"tube at the flange, pulled 7.7 degrees off straight",31.5,AAR Grade E cast steel,158900,229400,
+Housing flange,between tube and bolts,23.9,AAR Grade E cast steel,209500,378100,
+Eight 3/4 in bolts,"worst bolt, pulled 7.7 degrees off straight",39.7,Grade 8 bolt,151100,188800,"13,263 lb on it"
+Plunger,side load in its guide,17.0,"4340 forged steel, condition V",363500,513200,
+Neck rod,planned break,46.0,"4340 forged steel, condition V",134000,157500.0,"parts at 149,625 to 165,375 lb on purpose"

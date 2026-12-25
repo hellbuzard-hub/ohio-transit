@@ -1,0 +1,30 @@
+partdown 3
+part "Power pack skid" {
+  material "A36 steel" (density: 7850 kg/m3)
+  color "#5a6166"
+  made by saw then weld then coat
+
+  param half = 74 inch in 73..74 inch "Middle to end of rails"
+  let u = 1 inch
+  // The whole power pack sits on this skid, so it unbolts and slides out sideways in one piece.
+  sketch rail_plan on xz(half) {
+    rail = rect(5 * u, 4 * u, center: [16 * u, 20 * u], corner: 0.4 * u) - rect(4.4 * u, 3.4 * u, center: [16 * u, 20 * u], corner: 0.2 * u)
+    rails = rail + mirror(rail, across: y)
+  }
+  rails = extrude(rail_plan, 2 * half, down: true)
+  sketch cross_plan on yz(-14 inch) {
+    ring = rect(4 * u, 3.4 * u, corner: 0.4 * u) - rect(3.4 * u, 2.8 * u, corner: 0.2 * u)
+    crosses = repeat(ring, at: [[-66 * u, 19.8 * u], [-28 * u, 19.8 * u], [54 * u, 19.8 * u], [68 * u, 19.8 * u]])
+  }
+  crosses = extrude(cross_plan, 28 inch)
+  // End plates bolt to the frame's low cross tubes.
+  sketch plate_plan on xz(half) { plates = rect(9 * u, 5.8 * u, center: [16 * u, 19 * u], corner: 0.5 * u) + rect(9 * u, 5.8 * u, center: [-16 * u, 19 * u], corner: 0.5 * u) }
+  plates_front = extrude(plate_plan, 0.6 inch, down: true)
+  sketch plate_back_plan on xz(-half + 0.6 * u) { plates = rect(9 * u, 5.8 * u, center: [16 * u, 19 * u], corner: 0.5 * u) + rect(9 * u, 5.8 * u, center: [-16 * u, 19 * u], corner: 0.5 * u) }
+  plates_back = extrude(plate_back_plan, 0.6 inch, down: true)
+  // Rubber mounts under the engine's four feet.
+  sketch mount_plan on xy(22 inch) { mounts = repeat(circle(d: 4 * u), at: mirrored([[15.6 * u, -15 * u], [15.6 * u, 14 * u]], across: y)) }
+  mounts = extrude(mount_plan, 3.4 inch)
+  color mounts "#2b3238"
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

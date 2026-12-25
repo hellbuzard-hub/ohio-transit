@@ -1,0 +1,19 @@
+partdown 3
+part "Coil spring" {
+  material "Chrome vanadium spring steel" (density: 7850 kg/m3)
+  color "#4d545a"
+  bought
+  designation "Compression spring, 9.5 in outside x 1.9 in wire x 16.2 in free"
+
+  param height = 13.75 inch in 11.5..16.2 inch "Height under a full box"
+  let wire = 1.9 inch
+  let grind = 0.35 inch
+  let tight = 1.95 inch
+  let rise = height - wire + 2 * grind
+  let open_pitch = (rise - 1.25 * tight) / 4.25
+  coil = tube(along: helix(d: 7.6 inch, pitch: [tight, tight, open_pitch, open_pitch, tight, tight], turns: [0.5, 0.25, 4, 0.25, 0.5], about: place(origin: [0, 0, wire / 2 - grind], z: [0, 0, 1])), d: wire)
+  // Ground flat at both ends so it stands square.
+  flat_foot = cut(below: xy)
+  flat_top = cut(above: xy(height))
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

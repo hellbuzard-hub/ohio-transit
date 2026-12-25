@@ -1,0 +1,78 @@
+
+1. BUILDING COST, $ million per mile (guideway only: no bridges, walls, fences, power or land unless the source folds them in)
+                                                       low      likely        high
+  two stone tracks                                     3.8         6.2        10.1
+  two slab tracks (stone x 1.28, 1.30, 1.50)           4.9         8.1        15.1
+  two paved lanes                                      3.5         6.1         9.8
+  cross-checks: new 2-lane rural highway $6.4M (Iowa 2026); double stone track $3.02M direct in 2010,
+    or $4.66M with that source's add-ons; a guided busway in England, 9.5 million pounds a mile in 2013
+
+2. ENERGY, kWh per car-mile (full car of 111,200 lb at 45 mph in the swarm)
+                                                       low      likely        high
+  steel wheel (rolling 0.0010, 0.0020, 0.0024)        1.14        1.39        1.49
+  truck tires (rolling 0.0045, 0.0060, 0.0080)        2.00        2.37        2.86
+  tires need 71% more energy (likely); from 35% (best tire, worst rail) to 151% (worst tire, best rail)
+
+3. TIRES PER CAR (fewest that carry it, in fours: two pairs an axle)
+  full car                      tire                           tires axles lb an axle of rating  road wear, legal truck = 1
+  goal car, 38,000 lb           G pair, 5,675 lb                  20     5     21,040       93%                         2.8
+  goal car, 38,000 lb           G pair at 45 mph, +7%             20     5     21,040       87%                         2.8
+  goal car, 38,000 lb           H pair at 45 mph, +7%             16     4     26,300       93%                         5.4
+  sheet car, 44,000 lb          G pair, 5,675 lb                  20     5     22,240       98%                         3.4
+  sheet car, 44,000 lb          G pair at 45 mph, +7%             20     5     22,240       92%                         3.4
+  sheet car, 44,000 lb          H pair at 45 mph, +7%             16     4     27,800       98%                         6.7
+  car today, 45,680 lb          G pair, 5,675 lb                  20     5     22,576       99%                         3.7
+  car today, 45,680 lb          G pair at 45 mph, +7%             20     5     22,576       93%                         3.7
+  car today, 45,680 lb          H pair at 45 mph, +7%             16     4     28,220      100%                         7.1
+  used below: 16 (fewest that can carry the goal car), 24 and 24 (axles kept under the 20,000 lb Interstate limit)
+  with 24 tires on 6 axles the sheet car wears the road like 2.0 legal trucks; on 4 axles, like 6.7
+
+4. TRAFFIC AT 6,000 BOXES A DAY: 690,000 car-miles a year on each mile of I-71 (1,150 cars a day each way), 17.2 million tons a year a track
+  20 years of that on 6 axles, every loaded box at its limit, is 38 million standard axle loads a lane; Ohio's manual works an example with 17.8 million
+
+   KEEPING THE GUIDEWAY UP, $ thousand per mile a year (renewal only; snow, checks and staff are not counted for either)
+                                                       low      likely        high
+  two slab tracks: new rail, clips, grinding            27          54         126
+  two lanes: repave 2, 3 or 6 times, rebuild           109         159         292
+
+5. RUNNING COST, $ per car-mile at 6,000 boxes a day (only the parts that differ: energy, wheels or tires, guideway renewal)
+                                                       low      likely        high
+  track: energy                                      0.080       0.139       0.223
+  track: steel wheels                                0.002       0.008       0.032
+  track: guideway renewal                            0.039       0.078       0.183
+  TRACK, total                                        0.12        0.22        0.44
+  lane: energy                                       0.140       0.237       0.430
+  lane: tires (16, 24, 24 a car)                     0.036       0.067       0.100
+  lane: guideway renewal                             0.158       0.230       0.424
+  LANE, total                                         0.33        0.53        0.95
+  TRACK, $ thousand per mile a year                     83         155         302
+  LANE, $ thousand per mile a year                     230         368         658
+
+6. WHOLE COST, $ thousand per mile a year, likely numbers (building spread at 4% over 40 years, plus running)
+   boxes a day  slab track    lane  track saves  running gap is worth  extras track can afford  = one new road bridge every
+         1,000         466     502           35          $2.7M a mile             $0.7M a mile                    9.0 miles
+         3,000         505     572           67          $3.3M a mile             $1.3M a mile                    4.8 miles
+         6,000         562     676          114          $4.2M a mile             $2.3M a mile                    2.8 miles
+        15,000         735     991          256          $7.0M a mile             $5.1M a mile                    1.2 miles
+  slab track likely costs $2.0M a mile more to build than a lane; its cheaper running is worth more than that at every level above
+  at 6,000 a day on all 243 miles, track saves $28M a year
+  like for like at 6,000 a day, track against lane: all low $329k against $405k, all likely $562k against $676k, all high $1,066k against $1,152k
+  but the spreads overlap: a lane at its best ($405k) beats track at its worst ($1,066k)
+  energy and tires alone cost a lane $0.157 a car-mile more, worth $2.1M a mile at 6,000 a day: that alone cancels the building gap; repaving decides it
+  a lane adds $53 to each box's 138-mile trip: $367 becomes $420, so 31% cheaper than a truck becomes 21% (target 25%)
+
+7. STOPPING FROM 45 MPH, ft (braking can be no harder than the grip)
+                                                         flat, 0.3 s    3% downhill, 1.5 s
+  steel on wet rail, the sheet's 0.1 g (guess)                   697                 1,066
+  steel on the worst rail, grip 0.05                           1,373                 3,483
+  tire, wet road, designers' 11.2 ft/s2                          214                   312
+  tire, dusting of wet snow, grip 0.35                           213                   310
+  tire, packed snow, grip 0.2 (guess)                            358                   497
+  tire, ice, grip 0.1 (guess)                                    697                 1,066
+  the law's limit for a loaded truck on a dry test road is 175 ft; rail grip is usually 0.35 to 0.5 and can fall to 0.05
+
+8. RETAINING WALL, all-in (wall, digging, footing, backfill, drains, coping, testing), $ per sq ft of wall face, 2018: Suburban (low bidder) 71, J D Williamson 82, Great Lakes 99, Shelly & Sands 97
+
+PROOF (the two 'done when' lines)
+  BUILD $M per mile, low / likely / high:  slab track 4.9 / 8.1 / 15.1   lane 3.5 / 6.1 / 9.8
+  RUN $ per car-mile, low / likely / high: slab track 0.12 / 0.22 / 0.44   lane 0.33 / 0.53 / 0.95

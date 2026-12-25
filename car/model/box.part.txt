@@ -1,0 +1,78 @@
+partdown 3
+part "40 ft shipping container" {
+  // why: this is the load, so its mass is the most a standard 40 ft box may weigh when full.
+  mass 67200 lb
+  com [0, 0, 57 inch]
+  color "#1d4b87"
+  bought
+  designation "40 ft high-cube container, 40 ft x 8 ft x 9 ft 6 in"
+
+  param length = 480 inch in 480..480 inch "Length"
+  param height = 114 inch in 102..114 inch "Height"
+  let u = 1 inch
+  let waves = 42
+  let pitch = 10.95 inch
+  let run = waves * pitch / 2
+  // Pressed waves stiffen the thin steel sides, as on any real box.
+  sketch wall_plan on xy(5 inch) {
+    body = rect(95.1 * u, length - 6 * u)
+    groove = polygon([[47.7 * u, -5.05 * u], [47.7 * u, 0.45 * u], [46.1 * u, -0.85 * u], [46.1 * u, -3.75 * u]])
+    grooves = repeat(groove, at: row(from: [0, -run + 8.2 * u], to: [0, run - pitch + 8.2 * u], count: waves))
+    front = repeat(polygon([[-1.35 * u, -237.2 * u], [4.15 * u, -237.2 * u], [2.85 * u, -235.6 * u], [-0.05 * u, -235.6 * u]]), at: row(from: [-36 * u, 0], to: [33.3 * u, 0], count: 8))
+    outline = body - grooves - mirror(grooves, across: y) - front
+  }
+  walls = extrude(wall_plan, height - 9 * u)
+  // Corner posts, rails and sills make the load-bearing frame.
+  sketch post_plan on xy(2 inch) {
+    post = rect(6 * u, 6.4 * u, center: [45 * u, 236.8 * u])
+    posts = post + mirror(post, across: x) + mirror(post, across: y) + mirror(mirror(post, across: x), across: y)
+  }
+  posts = extrude(post_plan, height - 4 * u)
+  sketch rail_plan on xz(length / 2 - 1.5 * u) {
+    low = rect(2.4 * u, 6.2 * u, center: [46.7 * u, 3.8 * u])
+    high = rect(2.4 * u, 3 * u, center: [46.7 * u, height - 2.2 * u])
+    rails = low + high + mirror(low, across: y) + mirror(high, across: y)
+  }
+  rails = extrude(rail_plan, length - 3 * u, down: true)
+  sketch sill_plan on yz(-46 inch) {
+    sill = rect(2.4 * u, 6 * u, center: [238.3 * u, 3.7 * u]) + rect(2.4 * u, 4.6 * u, center: [238.3 * u, height - 3 * u])
+    sills = sill + mirror(sill, across: y)
+  }
+  sills = extrude(sill_plan, 92 inch)
+  sketch floor_plan on xy(0.7 inch) { floor = rect(92 * u, 472 * u) }
+  floor = extrude(floor_plan, 5 inch)
+  sketch roof_plan on xy(height - 4.6 * u) { roof = rect(93 * u, 474 * u) }
+  roof = extrude(roof_plan, 3.9 inch)
+  // Shallow roof waves shed water.
+  sketch roof_wave_plan on yz(43 inch) { waves = repeat(polygon([[-2.6 * u, height - 0.5 * u], [2.6 * u, height - 0.5 * u], [1.6 * u, height - 1.5 * u], [-1.6 * u, height - 1.5 * u]]), at: row(from: [-228 * u, 0], to: [228 * u, 0], count: 53)) }
+  roof_waves = cut(roof_wave_plan, depth: 86 inch)
+  // Eight cast corners: the only places a box may be held or lifted.
+  sketch casting_plan on xy {
+    corner = rect(6.4 * u, 7 * u, center: [44.8 * u, 236.5 * u])
+    corners = corner + mirror(corner, across: x) + mirror(corner, across: y) + mirror(mirror(corner, across: x), across: y)
+  }
+  low_castings = extrude(casting_plan, 4.65 inch)
+  sketch high_casting_plan on xy(height - 4.65 * u) {
+    corner = rect(6.4 * u, 7 * u, center: [44.8 * u, 236.5 * u])
+    corners = corner + mirror(corner, across: x) + mirror(corner, across: y) + mirror(mirror(corner, across: x), across: y)
+  }
+  high_castings = extrude(high_casting_plan, 4.65 inch)
+  let lock_spots = [[44.47 * u, 235.93 * u], [44.47 * u, -235.93 * u], [-44.47 * u, 235.93 * u], [-44.47 * u, -235.93 * u]]
+  sketch mouth_plan on xy(1.2 inch) { mouths = repeat(slot(from: [0, -1.2 * u], to: [0, 1.2 * u], width: 2.5 * u), at: lock_spots) }
+  lock_mouths = cut(mouth_plan, depth: 1.2 inch)
+  sketch room_plan on xy(4.2 inch) { rooms = repeat(rect(5 * u, 5.6 * u, corner: 0.6 * u), at: lock_spots) }
+  lock_rooms = cut(room_plan, depth: 3.05 inch)
+  sketch top_mouth_plan on xy(height) { mouths = repeat(slot(from: [0, -1.2 * u], to: [0, 1.2 * u], width: 2.5 * u), at: lock_spots) }
+  top_mouths = cut(top_mouth_plan, depth: 3 inch)
+  // Doors at the rear, with their four lock rods.
+  sketch door_plan on xz(-237 inch) { doors = rect(43 * u, 100 * u, center: [-21.8 * u, 57 * u], corner: 0.8 * u) + rect(43 * u, 100 * u, center: [21.8 * u, 57 * u], corner: 0.8 * u) }
+  doors = extrude(door_plan, 1.4 inch, down: true)
+  sketch panel_plan on xz(-238.4 inch) { panels = repeat(rect(36 * u, 5 * u, corner: 0.6 * u), at: mirrored(row(from: [21.8 * u, 20 * u], to: [21.8 * u, 94 * u], count: 5), across: y)) }
+  panels = extrude(panel_plan, 0.5 inch, down: true)
+  sketch rod_plan on xy(5 inch) { rods = repeat(circle(d: 1.4 * u), at: [[-33 * u, 238.95 * u], [-10 * u, 238.95 * u], [10 * u, 238.95 * u], [33 * u, 238.95 * u]]) }
+  rods = extrude(rod_plan, height - 10 * u)
+  sketch handle_plan on xz(-238.3 inch) { handles = repeat(rect(14 * u, 1.2 * u, corner: 0.4 * u), at: [[-27 * u, 46 * u], [-16 * u, 42 * u], [16 * u, 46 * u], [27 * u, 42 * u]]) }
+  handles = extrude(handle_plan, 1.2 inch, down: true)
+  color rods + handles "#c2c7ca"
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

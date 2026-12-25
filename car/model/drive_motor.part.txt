@@ -1,0 +1,36 @@
+partdown 3
+part "Drive motor" {
+  material "Aluminum housing with copper and steel inside" (density: 4700 kg/m3)
+  color "#d6dadc"
+  bought
+  designation "Permanent magnet servo traction motor, 55 hp continuous, 610 lb-ft peak, 800 V, with position encoder"
+
+  param body_d = 20 inch in 16..20 inch "Motor diameter"
+  param centers = 13.75 inch in 13.75..13.75 inch "Axle to motor shaft"
+  let u = 1 inch
+  let mid = [0, centers]
+  sketch back_plan on yz(52.75 inch) { ring = circle(d: body_d, center: mid) - circle(d: 3.2 * u, center: mid) }
+  back_ring = extrude(back_plan, 1.1 inch)
+  // Fins shed the motor's heat into the passing air.
+  sketch core_plan on yz(53.8 inch) {
+    body = circle(d: body_d - 2 * u)
+    fins = spin(rect(1.2 * u, 0.34 * u, center: [body_d / 2 - 0.72 * u, 0]), count: 48)
+    outline = move(body + fins, by: mid)
+  }
+  core = extrude(core_plan, 6.3 inch)
+  sketch front_plan on yz(60 inch) { ring = circle(d: body_d, center: mid) }
+  front_ring = extrude(front_plan, 1 inch)
+  front_rim = chamfer(edges(front_ring.end, front_ring.sides), 0.4 inch)
+  // The motor's shaft end carries its gear in here.
+  sketch bore_plan on yz(55 inch) { bore = circle(d: 3.2 * u, center: mid) }
+  shaft_bore = cut(bore_plan, depth: 3 inch)
+  sketch cap_plan on yz(61 inch) { cap = circle(d: 13 * u, center: mid) }
+  cap = extrude(cap_plan, 0.7 inch, draft: 25 deg)
+  // The encoder tells the controller exactly how far the wheel has turned.
+  sketch encoder_plan on yz(61.7 inch) { encoder = circle(d: 4.4 * u, center: mid) }
+  encoder = extrude(encoder_plan, 0.7 inch)
+  sketch bolt_plan on yz(61 inch) { bolts = repeat(ngon(6, across: 0.95 * u), at: ring(center: mid, d: body_d - 2.4 * u, count: 12)) }
+  bolts = extrude(bolt_plan, 0.42 inch)
+  color encoder "#2b3238"
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

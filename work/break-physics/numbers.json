@@ -1,0 +1,10 @@
+{
+  "about": "Changes break-physics asks for. Only the lead edits spec/numbers.json.",
+  "start_charge": {"value": 0.75, "unit": "least battery charge on leaving port", "status": "design", "owner": "swarm-control", "was": 0.60, "note": "NEW on the sheet; 0.60 sits in work/lead/power_route/common.py. 3 strips dead, packs aged to 80%: 10.4% left, not -0.2%. fixes.py"},
+  "axle_mount_lb_per_in": {"value": 40000, "unit": "lb/in fore and aft, each axle bearing", "status": "design", "owner": "car-engineer", "low": 34000, "note": "NEW. Was a guess inside ride_model.py. Under 34,000 badly worn wheels sway below 55 mph. No self-steering mount. fixes.py"},
+  "sharpest_main_curve_ft": {"value": 2144, "unit": "ft radius", "status": "model", "owner": "line-engineer", "high": 2524, "note": "NEW. Farmland; I-71 is 3,800. The car was tested at 1,350. curves.py, check_line.py"},
+  "port_curve_grip": {"value": 0.3, "unit": "most friction allowed on curves under 1,000 ft", "status": "design", "owner": "line-engineer", "note": "NEW. Needs grease. Side push over load falls from 0.98 to 0.59. wear.py"},
+  "iced_strips_stop": {"value": 4, "unit": "iced strips in a row at which no car leaves port", "status": "design", "owner": "swarm-control", "note": "NEW. 6 in a row still leaves 11.5%, 8 runs flat. batteries.py"},
+  "blackout_wait_h": {"value": 3.8, "unit": "hours the emptiest car can wait on a dead strip, coldest day, new packs", "status": "model", "owner": "power-engineer", "low": 0, "note": "NEW. 0 with packs aged to 80%. cold.py"},
+  "slab_dip_stop_in": {"value": 2, "unit": "in of settling over 15 ft at which cars stop", "status": "design", "owner": "line-engineer", "note": "NEW. Slow at 1 in. loads.py"}
+}

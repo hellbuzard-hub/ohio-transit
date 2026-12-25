@@ -1,0 +1,326 @@
+{
+ "link": "https://properties.zoomprospector.com/OHIO/property/site/A254A8B9-FB80-474C-BB16-A8435E4BAF9D",
+ "details": {
+  "name": "North Nelson Avenue",
+  "street1": "N Nelson Avenue",
+  "cityName": "Wilmington",
+  "countyName": "Clinton County",
+  "zipcode": "45177",
+  "minSize": 21823560,
+  "maxSize": 21823560,
+  "dateAdded": "2023-10-31T12:51:36.370Z",
+  "dateModified": "2026-11-03T08:41:58.377Z",
+  "description": "<p>Amazing piece of property consisting of approximately 501 acres. Not often do you find this large of track being offered in a single piece. Frontage on multiple major roads including state, county and city roads including the St Rt 73 bypass, North Nelson, US 68, old 73/Wayne Rd. Call for details.</p>",
+  "isFeatured": 0,
+  "lat": 39.4583071959496,
+  "lng": -83.8527389920654
+ },
+ "attributes": [
+  {
+   "group": "Availability",
+   "name": "For Sale",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Sale Price",
+   "value": "14478900",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Sale Price per acre",
+   "value": "28900",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Ownership",
+   "value": "LT Land Development/JTL Properties",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Availability",
+   "name": "Number of Owners",
+   "value": "1",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Parcel ID #(s)",
+   "value": "270010908000000, 270011002000000, 290151501000600, 290151602000000 270011002000100, 270011003000000, 27001111000000, 270011106000000, 290151301000000, 290151501000100, 290151501000300, 290151501000400, 290151501000500, ",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Lot Size",
+   "value": "501",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Total Acres",
+   "value": "501",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Total Developable Acres",
+   "value": "462.16",
+   "label": null,
+   "suffix": "acres"
+  },
+  {
+   "group": "Site Details",
+   "name": "Current Use",
+   "value": "Agricultural",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Former Use",
+   "value": "Agricultural",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Zoning",
+   "value": "Light Industrial (City)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Flood Plain",
+   "value": "No",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Eight-Hour Ozone",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment:  Particulate Matter (PM 2.5)",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Sulfur Dioxide (1-Hour SO2)",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: Lead",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: NOX",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Attainment: CO",
+   "value": "Attainment",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Site Details",
+   "name": "Business Near Site",
+   "value": "<p>Clinton County Community Action, Ohio Living Cape May, Wilmington Church of the Nazarene, Wilmington High School</p>",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Highway",
+   "value": "OH 73",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Highway",
+   "value": "1.9",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "4 Lane",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Interstate",
+   "value": "I-71",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Interstate",
+   "value": "6.0",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest Airport",
+   "value": "Wilmington Air Park (ILN)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Nearest Airport",
+   "value": "7.2",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Airport 2",
+   "value": "Cincinnati-Northern Kentucky International Airport (CVG)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Airport 2",
+   "value": "63.3",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Airport 3",
+   "value": "John Glenn Columbus International Airport (CMH)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to Airport 3",
+   "value": "69.3",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Nearest International Airport",
+   "value": "Dayton International Airport (DAY)",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Distance to International Airport",
+   "value": "45.7",
+   "label": null,
+   "suffix": "miles"
+  },
+  {
+   "group": "Transportation",
+   "name": "Served by Public Transportation",
+   "value": "1",
+   "label": "Yes",
+   "suffix": ""
+  },
+  {
+   "group": "Transportation",
+   "name": "Transportation Description",
+   "value": "Wilmington City Transit",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Electric Provider",
+   "value": "Dayton Power & Light",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Gas Provider",
+   "value": "CenterPoint Energy",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Water Provider",
+   "value": "City of Wilmington",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer at Site",
+   "value": "Yes",
+   "label": null,
+   "suffix": ""
+  },
+  {
+   "group": "Utilities",
+   "name": "Sewer Provider",
+   "value": "City of Wilmington",
+   "label": null,
+   "suffix": ""
+  }
+ ],
+ "papers": [
+  "North Nelson Avenue (property record card).pdf",
+  "North Nelson Avenue (Crexi flyer).pdf",
+  "North Nelson Avenue (FEMA flood map).pdf"
+ ]
+}

@@ -1,0 +1,44 @@
+group,part,count,lb_each,lb_total,height_in,how,source
+Frame,"Side beams, welded box 12 x 19 in, 1/2 in top and bottom, 1/4 in sides",2,2782,5564,35.9,count,
+Frame,"Stiffener plates inside the side beams, 1/4 in, 14 a side",2,165,330,36,count,
+Frame,"Cross beams outside the axle, carries the lock, 10 x 14 x 0.3125 in",2,302,605,35.0,count,
+Frame,"Cross beams inside the axle, 10 x 14 x 0.25 in",2,243,487,35.0,count,
+Frame,"Center beams over the axles, 12 x 12 x 5/16 in",2,182,365,34.5,count,
+Frame,"Lock plates and their gussets, 1 in",2,98,196,34.5,count,
+Frame,"Ties over the machinery, 6 x 4 x 1/4 in tube",5,98,492,41.0,count,
+Frame,"Wheel covers, 1/8 in sheet",2,111,221,42.1,count,
+Frame,"Hangers that carry the machinery, 3 x 3 and 4 x 3 x 1/4 in tube",7,111,776,14.4,count,
+Frame,"Rails under the machinery, 3 x 3 x 1/4 in tube, bolted in long holes so they slide",2,204,409,11.2,count,
+Frame,"Drip pan under engine and tank, 1/8 in aluminum",1,73,73,6.7,count,
+Frame,"Heat shield over the engine, 16 gauge steel",1,110,110,43.2,count,
+Frame,Corner pads and twist locks,4,64,256,45.5,count,car/weigh.py
+Wheels and axles,"Wheels, 33 in, thick rim (AAR P-33)",4,684,2738,16.5,count,"sizes: AAR M-107/M-208 Fig. B.9, https://ldz.lv/sites/default/files/iepirkumi/Wheel%20metal_2.pdf"
+Wheels and axles,"Axles, 7 1/4 in, 6 1/2 x 12 bearings' size",2,1188,2376,16.5,count,
+"Springs, bearings, arms","Springs, two nests a wheel, soft coil with a stiff coil inside",4,150,600,19.6,count,
+"Springs, bearings, arms","Bearing arms, cast iron, with rubber pivot",4,240,960,12.6,count,
+"Springs, bearings, arms","Axle bearings, 6 1/2 x 12",4,95,380,16.5,guess,
+"Springs, bearings, arms",Dampers,4,25,100,19.5,guess,
+Motors and gears,"Servo motors, Cascadia SS-250-115",4,126,504,17.0,sheet,57 kg: https://18ee8201-0d88-4084-82c8-3d41854c8186.filesusr.com/ugd/c4c070_212f3e832f4f4ac18a15605e7b51ff69.pdf
+Motors and gears,"Gears, shafts and bearings, 9.5 to 1 in two steps",4,208,830,16.5,count,
+Motors and gears,"Gear cases, cast iron, with torque link",4,175,700,16.4,count,
+Brakes,"Brake discs, 520 x 75 mm, vented iron",4,168,671,16.5,count,size the caliper takes: https://railway-news.com/download/brakes-with-a-system-hanning-kahl/
+Brakes,"Brake calipers, spring-applied",4,187,748,17.0,sheet,"85 kg, stand-in (Svendborg BSFI 300) for the Hanning & Kahl HYS 658: https://hvhindustrial.com/pdfs/BSFI-300-MonoSpring.pdf"
+Brakes,"Magnetic track brakes, 70 kN pull each, with lifting gear",4,180,720,8.9,guess,
+Brakes,"Brake oil pumps, controller, valves, pipes",1,207,207,19.9,sheet,two pumps 32 kg each: https://railway-news.com/download/brakes-with-a-system-hanning-kahl/ ; the rest guess
+Engine and power,"Engine, Cat C3.6 diesel, 142 hp",1,840,840,23,sheet,https://www.cat.com/en_US/products/new/power-systems/industrial/industrial-diesel-engines/1000022861.html
+Engine and power,"Exhaust cleaner, pipes, muffler, additive tank",1,230,230,30.7,guess,
+Engine and power,Air filter,1,45,45,31.0,guess,car/model/air_filter.part.txt
+Engine and power,"Generator, Danfoss EM-PMI375-T800",1,503,503,21.0,sheet,"210 kg: https://assets.danfoss.com/documents/161618/AI269157546702zh-000101.pdf (plus 40 lb coupling, guess)"
+Engine and power,Cooling pack: radiator and fans,1,300,300,26.5,guess,
+Engine and power,Fuel tank with 50 gal,1,445,445,17.1,count,
+Engine and power,"Battery, 60 kWh, 250 kW",1,1300,1300,20.6,other,work/power-engineer/numbers.json
+Engine and power,Power cabinet: rectifier and four motor drives,1,640,640,25.8,guess,car/model/power_cabinet.part.txt
+Engine and power,"Voltage converter for the pickup, 1,500 to 800 V",1,400,400,23.0,other,work/power-engineer/numbers.json
+Engine and power,"Computers and radio, two sets",1,160,160,26.7,guess,car/model/control_box.part.txt
+Engine and power,"Backup battery, 24 volts, for track brakes and computers",1,110,110,17.5,guess,
+"Pickup, sensors, plows, locks, covers","Pickup shoe arms, one each side",2,120,240,10.8,other,work/power-engineer/numbers.json
+"Pickup, sensors, plows, locks, covers","Sensor pods: radar, laser scanner, cameras, lamps",4,105,420,36.5,guess,car/model/sensor_end.part.txt
+"Pickup, sensors, plows, locks, covers",Snow plows,2,222,444,13.1,count,
+"Pickup, sensors, plows, locks, covers",End locks,2,450,900,34.5,other,"work/lock-engineer/numbers.json (not drawn, its pocket is left empty)"
+"Pickup, sensors, plows, locks, covers","Side covers, lamps, steps",1,162,162,19.2,guess,car/weigh.py
+Allowance,"Allowance: wiring, pipes, welds, bolts, paint, oil and coolant, 8%",1,2285,2285,24.0,guess,

@@ -1,0 +1,25 @@
+{
+ "within_miles": 5,
+ "lines": [
+  {
+   "miles": 3.77,
+   "kv": 345,
+   "class": "345",
+   "owner": "DAYTON POWER AND LIGHT CO.",
+   "status": "IN SERVICE",
+   "from": "GREENE",
+   "to": "BEATTY"
+  },
+  {
+   "miles": 4.22,
+   "kv": 765,
+   "class": "735 AND ABOVE",
+   "owner": "AMERICAN ELECTRIC POWER CO., INC",
+   "status": "IN SERVICE",
+   "from": "FLATLICK",
+   "to": "MARYSVILLE"
+  }
+ ],
+ "count": 2,
+ "source": "HIFLD Electric Power Transmission Lines, https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0"
+}

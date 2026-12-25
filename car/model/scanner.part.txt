@@ -1,0 +1,24 @@
+partdown 3
+part "Laser scanner and radio" {
+  mass 9 lb
+  color "#d6dadc"
+  bought
+  designation "360 degree laser scanner with 5.9 GHz car-to-car radio antenna"
+
+  let u = 1 inch
+  sketch base_plan on xy(-0.65 inch) { base = circle(d: 5.6 * u) }
+  base = extrude(base_plan, 1.25 inch)
+  sketch glass_plan on xy(0.6 inch) { glass = circle(d: 5 * u) }
+  glass = extrude(glass_plan, 1.6 inch)
+  sketch cap_plan on xy(2.2 inch) { cap = circle(d: 5.6 * u) }
+  cap = extrude(cap_plan, 0.7 inch)
+  cap_edge = fillet(edges(cap.top, cap.sides), 0.4 inch)
+  // Radio blade.
+  sketch blade_plan on yz(5.2 inch) { blade = polygon([[-2 * u, -0.7 * u], [2.2 * u, -0.7 * u], [1.8 * u, 3.4 * u], [0.6 * u, 3.4 * u]], corner: 0.3 * u) }
+  blade = extrude(blade_plan, 0.6 inch)
+  sketch foot_plan on xy(-0.65 inch) { foot = rect(8 * u, 3.4 * u, center: [3 * u, 0], corner: 0.8 * u) }
+  foot = extrude(foot_plan, 0.4 inch)
+  color glass "#20282e"
+  color blade "#20282e"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

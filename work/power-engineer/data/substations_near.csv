@@ -1,0 +1,98 @@
+i71_mile,miles_from_i71,name,top_kv,all_kv,operator,lon,lat,osm_link
+1.2,2.87,,138,138,,-84.48785,39.05967,https://www.openstreetmap.org/way/36870265
+1.3,1.34,,138,138,,-84.48001,39.09344,https://www.openstreetmap.org/way/33159984
+1.3,1.35,,138,138,,-84.48835,39.0842,https://www.openstreetmap.org/way/746898455
+2.2,1.3,,138,138,,-84.47654,39.1086,https://www.openstreetmap.org/way/1294918510
+7.9,2.43,,138,138,,-84.4535,39.19532,https://www.openstreetmap.org/way/43541420
+8.3,0.62,,138,138,Duke Energy,-84.42217,39.15705,https://www.openstreetmap.org/way/61358906
+9.5,1.23,,345,345;138,,-84.40521,39.15288,https://www.openstreetmap.org/way/28358003
+14.3,2.46,,138,138,Duke Energy,-84.31998,39.22766,https://www.openstreetmap.org/way/28040915
+18.8,0.56,,138,138,,-84.3257,39.27531,https://www.openstreetmap.org/way/27668230
+19.8,1.19,,138,138,,-84.33363,39.30441,https://www.openstreetmap.org/way/106045160
+20.1,0.59,,138,138,,-84.30654,39.28854,https://www.openstreetmap.org/way/732224486
+21.2,0.33,,138,138,,-84.30474,39.30917,https://www.openstreetmap.org/way/35092411
+21.4,0.9,,138,138,,-84.28086,39.30594,https://www.openstreetmap.org/way/34227900
+22.4,2.3,Foster Substation,345,345;138,Duke Energy,-84.2494,39.30602,https://www.openstreetmap.org/way/27927002
+23.8,0.47,,138,138,,-84.27217,39.33689,https://www.openstreetmap.org/way/25037288
+25.7,1.66,,138,138,,-84.28348,39.37676,https://www.openstreetmap.org/way/98411632
+28.3,1.44,,138,138,,-84.2277,39.40354,https://www.openstreetmap.org/way/32252610
+67.1,0.23,Fayette Substation,345,345;138,AES Ohio,-83.57968,39.63016,https://www.openstreetmap.org/way/1434505579
+67.4,0.56,,138,138,,-83.57246,39.62752,https://www.openstreetmap.org/way/1434505597
+97.2,1.62,Zuber Substation,138,138;13,,-83.06322,39.82908,https://www.openstreetmap.org/way/170504492
+97.7,2.06,Beatty Substation,345,345;138;69,American Electric Power,-83.11857,39.86236,https://www.openstreetmap.org/way/1317050227
+100.3,0.12,White Road Substation,138,138,AEP Ohio,-83.05063,39.87298,https://www.openstreetmap.org/way/170509410
+101.6,1.46,McComb Substation,138,138,,-83.06251,39.90312,https://www.openstreetmap.org/way/170523357
+102.8,0.26,,138,138;69,,-83.02304,39.90194,https://www.openstreetmap.org/way/515642209
+104.5,2.13,Marion Substation,138,138;40,AEP Ohio,-82.97151,39.92239,https://www.openstreetmap.org/way/103883164
+106.0,1.59,Reaver Substation,138,138;13,,-83.04271,39.939,https://www.openstreetmap.org/way/1492873354
+106.3,0.27,Sullivant Transition Station,138,138,AEP Ohio,-83.01717,39.95421,https://www.openstreetmap.org/way/172665479
+106.5,1.02,City of Columbus West Substation,138,138,,-83.01744,39.96642,https://www.openstreetmap.org/way/174123662
+106.9,0.05,Canal Street Substation,138,138;13,AEP Ohio,-83.00373,39.95403,https://www.openstreetmap.org/way/38022186
+108.1,0.23,Mound Street Substation,138,138;13,AEP Ohio,-82.97834,39.9564,https://www.openstreetmap.org/way/584869461
+108.7,0.77,Gay Street Substation,138,138;13,AEP Ohio,-82.99769,39.96436,https://www.openstreetmap.org/way/784062684
+109.1,1.19,Vine Substation,138,138;13,AEP Ohio,-83.00613,39.97107,https://www.openstreetmap.org/way/174122283
+109.8,0.52,,138,138,,-82.99411,39.98081,https://www.openstreetmap.org/way/174128301
+110.0,0.33,St. Clair Avenue Substation,138,138;13,AEP Ohio,-82.97867,39.98473,https://www.openstreetmap.org/way/174128305
+110.3,2.47,Hess Street Substation,138,138;13,AEP Ohio,-83.03231,39.98965,https://www.openstreetmap.org/way/793019756
+112.2,1.95,OSU Substation,138,138;13,AEP Ohio,-83.02263,39.9965,https://www.openstreetmap.org/way/372894872
+112.3,2.45,West Campus Substation,138,138,AEP Ohio,-83.0363,39.99998,https://www.openstreetmap.org/way/465243841
+112.9,2.69,Kenny Substation,138,138;13,American Electric Power,-83.04592,40.02488,https://www.openstreetmap.org/way/544665796
+113.4,0.09,Clinton Substation,138,138,AEP Ohio,-82.99607,40.02981,https://www.openstreetmap.org/way/365387624
+116.4,0.75,Karl Road Substation,138,138,AEP Ohio,-82.97592,40.06751,https://www.openstreetmap.org/way/465937986
+118.0,0.84,Diamond Innovations Substation,138,138,,-83.00197,40.09642,https://www.openstreetmap.org/way/952040071
+118.4,0.97,Huntley Substation,138,138;69;13;13,AEP Ohio,-83.00189,40.10393,https://www.openstreetmap.org/way/361248871
+119.2,1.28,,138,138,,-82.99987,40.11759,https://www.openstreetmap.org/way/1556419765
+121.4,0.99,Westar Substation,138,138,,-82.95205,40.14086,https://www.openstreetmap.org/way/488953399
+121.4,1.62,Polaris Substation,138,138;34,,-83.00136,40.14412,https://www.openstreetmap.org/way/325632726
+122.0,2.61,Genoa Substation,138,138;69;34,,-82.92106,40.14566,https://www.openstreetmap.org/relation/21360014
+123.0,2.71,Maliszewski Substation,765,765;138,American Electric Power,-83.01145,40.18157,https://www.openstreetmap.org/way/33170755
+130.3,0.93,Berkshire Substation,138,138;34;13,,-82.90996,40.26145,https://www.openstreetmap.org/way/179559744
+130.3,2.99,Sunbury Substation,138,138,,-82.87098,40.25908,https://www.openstreetmap.org/way/561171312
+144.5,2.1,,138,138,,-82.8428,40.45348,https://www.openstreetmap.org/way/334621730
+165.2,2.85,,138,138;69,,-82.49532,40.63368,https://www.openstreetmap.org/way/946166781
+167.7,2.04,,138,138,,-82.55949,40.69724,https://www.openstreetmap.org/way/90779117
+174.7,2.2,,138,138,,-82.46592,40.7779,https://www.openstreetmap.org/way/339129223
+182.2,2.18,,138,138;69,,-82.35131,40.85187,https://www.openstreetmap.org/way/1481249935
+186.1,2.05,,138,138;69,,-82.29217,40.87179,https://www.openstreetmap.org/way/90776897
+210.0,0.43,Seville Substation,138,138;69,FirstEnergy,-81.88565,41.0253,https://www.openstreetmap.org/way/287991890
+210.5,0.46,Ryan Road Substation,138,138;69,City of Seville,-81.87637,41.0298,https://www.openstreetmap.org/way/287991896
+216.1,2.71,Ryan Substation,138,138,FirstEnergy,-81.86593,41.11994,https://www.openstreetmap.org/way/287991901
+220.7,2.56,Granger Substation,138,138;12,FirstEnergy,-81.737,41.15799,https://www.openstreetmap.org/way/86822239
+225.0,1.08,Stoney Substation,138,138;12,FirstEnergy,-81.77346,41.22627,https://www.openstreetmap.org/way/288252805
+230.8,0.07,,138,138,FirstEnergy,-81.8103,41.3071,https://www.openstreetmap.org/way/393543026
+232.7,1.85,,138,138,FirstEnergy,-81.85163,41.33064,https://www.openstreetmap.org/way/393543028
+234.2,0.83,Fowles Substation,138,138,ATSI,-81.83437,41.35334,https://www.openstreetmap.org/way/86821374
+234.5,1.99,Dunkirk Substation,138,138,Illuminating Comapny,-81.8569,41.35354,https://www.openstreetmap.org/way/87934056
+235.4,0.21,Elden Substation,138,138,Illuminating Company,-81.81675,41.37257,https://www.openstreetmap.org/way/87965418
+236.6,1.3,Eaton Substation,138,138,Illuminating Comapny,-81.8411,41.39006,https://www.openstreetmap.org/way/87989326
+237.5,1.52,Cleveland Hopkins Airport Substation,138,138,Illuminating Comapny,-81.84606,41.39812,https://www.openstreetmap.org/way/1319990550
+237.5,1.92,,138,138,Illuminating Comapny,-81.853,41.39538,https://www.openstreetmap.org/way/1319990553
+237.5,1.94,,138,138,Illuminating Comapny,-81.85329,41.39528,https://www.openstreetmap.org/way/1319990552
+237.5,2.05,IX Center Substation,138,138,Illuminating Comapny,-81.85574,41.39619,https://www.openstreetmap.org/way/53757570
+237.8,2.64,,138,138,,-81.86817,41.40721,https://www.openstreetmap.org/way/464367645
+237.8,2.79,,138,138,,-81.87104,41.40628,https://www.openstreetmap.org/way/1000551542
+238.0,1.75,Hummel Substation,138,138,FirstEnergy,-81.78478,41.40824,https://www.openstreetmap.org/way/82714115
+238.2,0.45,Ford Brookpark Substation,138,138,Illuminating Company,-81.82629,41.41187,https://www.openstreetmap.org/way/87989333
+241.2,1.93,GMC Parma Substation,138,138,,-81.77603,41.41336,https://www.openstreetmap.org/way/479765475
+242.4,1.32,Plain Dealer Brooklyn Substation,138,138,Illuminating Comapny,-81.76911,41.42615,https://www.openstreetmap.org/way/87965447
+242.8,1.54,Fox Substation,345,345;138,The Illuminating Company,-81.75602,41.42377,https://www.openstreetmap.org/way/87965397
+242.8,1.63,Furlong Substation,138,138,The Illuminating Company,-81.75608,41.42246,https://www.openstreetmap.org/way/1316845693
+243.5,0.43,Clinton/Graham/Grovewood Substation,138,138,Illuminating Comapny,-81.74828,41.45503,https://www.openstreetmap.org/way/87973018
+244.7,0.38,Ridge Road Substation,138,138,Cleveland Public Power,-81.73199,41.45649,https://www.openstreetmap.org/way/1319134100
+244.7,0.41,,138,138,Cleveland Public Power,-81.73145,41.45697,https://www.openstreetmap.org/way/1319134106
+246.1,0.73,Garfield Substation,138,138,Illuminating Company;Cleveland Public Power,-81.70107,41.44592,https://www.openstreetmap.org/way/88851040
+246.5,0.52,,138,138,Cleveland Public Power,-81.69141,41.45181,https://www.openstreetmap.org/way/1319134080
+246.5,2.66,Harding Substation,345,345;138,FirstEnergy,-81.65995,41.43167,https://www.openstreetmap.org/way/87748581
+246.6,1.07,LTV East Substation,138,138,,-81.67609,41.45369,https://www.openstreetmap.org/way/1317475556
+246.6,2.46,Grant Substation,138,138,FirstEnergy,-81.65551,41.44041,https://www.openstreetmap.org/way/87748577
+247.1,0.35,,138,138,,-81.68631,41.4654,https://www.openstreetmap.org/way/972940052
+247.1,0.39,Jennings Substation,138,138,Illuminating Comapny,-81.68548,41.46609,https://www.openstreetmap.org/way/87783488
+247.1,0.54,,138,138,,-81.68276,41.46536,https://www.openstreetmap.org/way/87783485
+247.3,0.43,Clark Substation,138,138,Illuminating Comapny,-81.68457,41.46856,https://www.openstreetmap.org/way/87783518
+247.6,0.71,Air Products Substation,138,138,,-81.6794,41.4736,https://www.openstreetmap.org/way/1319134083
+247.6,1.25,,138,138,,-81.66927,41.47489,https://www.openstreetmap.org/way/87783498
+247.7,1.12,West 41st Street Substation,138,138,Cleveland Public Power,-81.71426,41.47402,https://www.openstreetmap.org/way/1088042936
+248.0,0.88,,138,138,Illuminating Comapny,-81.68483,41.4911,https://www.openstreetmap.org/way/1319134087
+248.0,0.88,Hazel Substation,138,138,Illuminating Company;Cleveland Public Power,-81.68598,41.49159,https://www.openstreetmap.org/way/336612635
+248.0,0.99,Horizon Substation,138,138,Illuminating Comapny,-81.68815,41.49381,https://www.openstreetmap.org/way/1319134092
+248.0,2.06,Hamilton Substation,138,138,Illuminating Company;Cleveland Public Power,-81.6836,41.50886,https://www.openstreetmap.org/way/491914770

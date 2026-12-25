@@ -1,0 +1,48 @@
+FIRST PIECE {'miles': 94, 'musd': 2326, 'saving_a_box': 81, 'boxes_a_day_no_interest': 1574}
+STAGE 1, $ million, low / likely / high
+  People: design, software, test crew                 17.0 / 36.0 / 82.8   guess: 25/40/60 people, $170/200/230 thousand each a year, 4/4.5/6 years
+  First 2 cars, hand built                              3.0 / 6.0 / 12.0   guess: 7 to 15 times the $0.4 million price in sim/costs.py
+  Next 10 cars                                         6.0 / 12.0 / 21.0   guess: 2.4 to 3 times that price
+  Test siding, 2 miles, fenced                          6.8 / 8.2 / 11.2   spur price, work/line-engineer/costs.py
+  4 loading stands in 2 ports                            2.1 / 3.8 / 6.1   work/port-engineer/cost.py price, doubled for first ones (guess)
+  Half-mile power strip and one station                 2.0 / 4.7 / 13.5   half of one strip-mile and one 5 MW station, work/power-engineer/results/costs.csv
+  Rigs: lock, brakes, cold room, radio, spares           2.0 / 4.0 / 8.0   guess
+  Outside safety check, permits, law, insurance         2.5 / 5.0 / 10.0   guess
+  Track access, flaggers, small repairs                  0.5 / 2.0 / 5.0   guess: the railroad's price is unknown
+  Spare, 30%                                          12.6 / 24.5 / 50.9
+  ALL                                               54.4 / 106.2 / 220.5
+  1a first year       4.4 / 9.0 / 19.3
+  1b fenced siding    37.6 / 70.1 / 141.2
+  1c state line       12.5 / 27.0 / 60.0
+STAGE 2, $ million 95 / 156 / 262
+DATE first test                          2029.2 / 2030.0 / 2030.9
+DATE stage 1 ends                        2030.2 / 2031.5 / 2033.4
+DATE nobody aboard                       2032.9 / 2034.6 / 2036.6
+DATE I-71 starts                         2033.6 / 2034.8 / 2036.2
+DATE I-71 opens                          2036.6 / 2039.3 / 2044.0
+DATE loop starts                         2036.9 / 2039.6 / 2044.2
+DATE loop opens, 10,000 a day possible   2041.3 / 2046.2 / 2055.5
+PROOF 3000 joins, none over 1 mph: under 1.0 in 1,000. 120,000 car-miles, no breakdown: under 1 in 40,000
+CAR-MILES a day at 10,000: 1,499,610; dead cars a day at one failure per 20,000/100,000/500,000 miles: 75 / 15 / 3
+ONCE, $ million 13,866 / 19,358 / 34,197 | I-71 only 4,522 / 6,323 / 11,176
+LEVEL {'boxes_a_day': 1000, 'cars_owned': 420, 'loading_stands': 515, 'grid_connections_I71': 4, 'MW_per_strip_station': 2.5, 'built_once_musd': 19358, 'cars_musd': 168, 'stands_musd': 242, 'stations_and_grid_musd': 549, 'added_with_freight_musd': 959, 'added_low': 522, 'added_high': 2005, 'total_musd': 20317, 'total_low': 14387, 'total_high': 36202}
+LEVEL {'boxes_a_day': 3000, 'cars_owned': 1185, 'loading_stands': 1205, 'grid_connections_I71': 4, 'MW_per_strip_station': 5.0, 'built_once_musd': 19358, 'cars_musd': 474, 'stands_musd': 566, 'stations_and_grid_musd': 826, 'added_with_freight_musd': 1866, 'added_low': 988, 'added_high': 3871, 'total_musd': 21224, 'total_low': 14853, 'total_high': 38068}
+LEVEL {'boxes_a_day': 6000, 'cars_owned': 2333, 'loading_stands': 2240, 'grid_connections_I71': 7, 'MW_per_strip_station': 7.5, 'built_once_musd': 19358, 'cars_musd': 933, 'stands_musd': 1053, 'stations_and_grid_musd': 1307, 'added_with_freight_musd': 3293, 'added_low': 1780, 'added_high': 6652, 'total_musd': 22651, 'total_low': 15645, 'total_high': 40850}
+LEVEL {'boxes_a_day': 10000, 'cars_owned': 4333, 'loading_stands': 3620, 'grid_connections_I71': 10, 'MW_per_strip_station': 10.0, 'built_once_musd': 19358, 'cars_musd': 1733, 'stands_musd': 1701, 'stations_and_grid_musd': 1788, 'added_with_freight_musd': 5222, 'added_low': 2874, 'added_high': 10292, 'total_musd': 24580, 'total_low': 16740, 'total_high': 44489}
+LEVEL {'boxes_a_day': 15000, 'cars_owned': 7333, 'loading_stands': 5350, 'grid_connections_I71': 15, 'MW_per_strip_station': 15.0, 'built_once_musd': 19358, 'cars_musd': 2933, 'stands_musd': 2514, 'stations_and_grid_musd': 2682, 'added_with_freight_musd': 8129, 'added_low': 4499, 'added_high': 15961, 'total_musd': 27487, 'total_low': 18365, 'total_high': 50158}
+BREAK-EVEN boxes a day, no interest / 3.5%: {'I-71': [2101, 4478], 'whole line': [6432, 13710]}
+CONCRETE cu yd I-71 1,288,303, all 4,233,964; cement tons 1,193,978; deck sq ft 1,360,648; per trough mile 6,816
+STEEL tons I-71 {'rail': 117363, 'rebar': 84186, 'bridge steel': 30615}, 10,000 stage 805,622
+  SUPPLY Car frames: plate and tube            21,256 tons                       busiest year      3,679  yes, for coil
+  SUPPLY Rebar                                272,231 tons                       busiest year     29,669  yes
+  SUPPLY Rail                                 359,327 tons                       busiest year     41,361  no
+  SUPPLY Bridge steel                          93,732 tons                       busiest year     10,789  not checked
+  SUPPLY Concrete                           4,233,964 cubic yards                busiest year    502,294  likely, not proven
+  SUPPLY Wheels, 33 in                         17,332 wheels                     busiest year      3,000  likely, not proven
+  SUPPLY Axles                                  8,666 axles                      busiest year      1,500  not checked
+  SUPPLY Wheel motors, 127 hp                  19,065 motors, with 10% spares    busiest year      3,300  no: the motor on the drawing is Cascadia's
+  SUPPLY Batteries, 60 kWh titanate               260 MWh                        busiest year         45  no
+  SUPPLY Strip-station transformers             1,317 MW                         busiest year        219  yes
+  SUPPLY Buried cable, aluminum                10,120 tons of wire               busiest year      1,165  not checked
+JOBS on site I-71 2,841 / 4,178 / 5,515 | loop 3,788 / 5,571 / 7,353 | plant 412 / 660 / 1,154 | running 1407
+ROOM each side of the trough, ft: {84: 22.1, 60: 10.1, 57: 8.6, 54: 7.1} {'middle': 106.8, 'wide middle': 40.2, 'river bridge': 1.9, 'tight middle': 9.1, 'split roads': 2.5, 'farmland': 66.5}

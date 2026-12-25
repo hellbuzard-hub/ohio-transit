@@ -1,0 +1,16 @@
+partdown 3
+part "Motor gear, 22 teeth" {
+  material "Carburized 4320 steel" (density: 7850 kg/m3)
+  color "#c2c7ca"
+  bought
+  designation "22 teeth, 4 per inch of diameter, 3.6 in wide, on the motor shaft"
+
+  param teeth: count = 22 in 22..22 "Teeth"
+  let u = 1 inch
+  // Turned so that its teeth fall between those of the axle gear below it.
+  sketch teeth_plan on yz(-1.8 inch) { outline = gear(teeth, module: 1 inch / 4, backlash: 0.3 mm, turn: 180 deg - 180 deg / teeth + 90 deg * (1 + 88 / teeth)) }
+  rim = extrude(teeth_plan, 3.6 inch)
+  sketch shaft_plan on yz(-1.95 inch) { shaft = circle(d: 3 * u) }
+  shaft = extrude(shaft_plan, 6.4 inch)
+  frame center = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

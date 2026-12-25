@@ -1,0 +1,111 @@
+{
+  "_status": "final for wave 1, December 25, 2026. The first four change keys already in the sheet. The rest are new.",
+  "rail_to_ground_in": {
+    "value": 7,
+    "unit": "in, top of rail above the edge of the highway lane",
+    "why": "was 26 (stone track). Slab track in the middle of I-71. Stone track, 26 in, is used only on the 66.5 farmland miles, where new bridges are 23 ft 4 in clear",
+    "source": "my drawing, work/line-engineer/section_middle.svg"
+  },
+  "bridge_clear_ft": {
+    "value": 15.16,
+    "unit": "ft above the lanes",
+    "why": "was 16, a design rule and not a height. This is the lowest bridge on the base plan with a height on record: Williamsport-Chesterville Road, mile 151.92. One bridge, State Route 314 at mile 155.06, has no height on record. With the 46 in floor this leaves 14.9 in, or 11.9 in after bounce and track error. With a 64 in floor the car does not fit",
+    "source": "https://tims.dot.state.oh.us/ags/rest/services/Assets/Bridge_Inventory/MapServer/0/query?where=SFN%3D%275901561%27&outFields=*&returnGeometry=false&f=html"
+  },
+  "i71_mi": {
+    "value": 227.0,
+    "unit": "mi",
+    "why": "was 243. 160.5 miles on I-71 plus 66.5 on farmland round Columbus, from I-71 mile 26.5 to 231.4",
+    "source": "python3 work/line-engineer/corridor.py"
+  },
+  "new_line_mi": {
+    "value": 670,
+    "unit": "mi",
+    "why": "was 686. Only the I-71 part changes; I have not checked the other 443 miles",
+    "source": "686 - 243 + 227"
+  },
+  "line_cost_musd_per_mile": {
+    "value": 23.8,
+    "low": 19.0,
+    "high": 41.4,
+    "unit": "$ million a mile, two tracks, all in, 2026",
+    "why": "new. Built from quantities and bid prices, in place of the unsourced $10 to $25 million. Leaves out the power cable, strips and substations, cars and ports",
+    "source": "python3 work/line-engineer/costs.py"
+  },
+  "i71_line_cost_musd": {
+    "value": 5403,
+    "low": 4303,
+    "high": 9407,
+    "unit": "$ million",
+    "why": "new. The base plan: 227 miles, 4 flyovers and 4 port exits",
+    "source": "python3 work/line-engineer/costs.py"
+  },
+  "line_ends_i71_mile": {
+    "value": [
+      26.5,
+      231.4
+    ],
+    "unit": "I-71 mile markers",
+    "why": "new. For the traffic engineer: the hubs at mile 14.6 (Cincinnati) and 235.8 (Cleveland) are past the ends of the line",
+    "source": "python3 work/line-engineer/corridor.py"
+  },
+  "farmland_i71_mile": {
+    "value": [
+      94.8,
+      139.2
+    ],
+    "unit": "I-71 mile markers where the farmland route leaves and returns",
+    "why": "new. 66.5 miles of its own land, past Rickenbacker at its mile 11.5 and Intel at 46.3",
+    "source": "python3 work/line-engineer/corridor.py"
+  },
+  "track_spacing_ft": {
+    "value": 20.0,
+    "unit": "ft, middle of one track to middle of the other",
+    "why": "new. Leaves 8 ft from each track to a 4 ft crash wall round a bridge leg. The leg is taken as 3 ft thick, a guess",
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-4963.42"
+  },
+  "side_room_ft": {
+    "value": 8.0,
+    "unit": "ft, middle of a track to a wall or leg",
+    "why": "new. Ohio law asks 8. The state's own design manual normally wants 18 (section 701.3), so the state must allow it",
+    "source": "https://www.dot.state.oh.us/Divisions/Engineering/Roadway/DesignStandards/roadway/Location%20and%20Design%20Manual/Section_700.pdf?ID=181"
+  },
+  "trough_width_ft": {
+    "value": 39.8,
+    "unit": "ft, outside of wall to outside of wall",
+    "why": "new. 52 ft at a port exit, for about 2,000 ft",
+    "source": "my drawing, work/line-engineer/section_middle.svg"
+  },
+  "port_exit_middle_musd": {
+    "value": 25.5,
+    "low": 15.9,
+    "high": 41.6,
+    "unit": "$ million each, all in",
+    "why": "new. From the middle of I-71: a ramp and one bridge over one side of the highway",
+    "source": "python3 work/line-engineer/costs.py"
+  },
+  "port_exit_farmland_musd": {
+    "value": 6.8,
+    "low": 5.5,
+    "high": 11.6,
+    "unit": "$ million each, all in",
+    "why": "new. A side track and two crossovers",
+    "source": "python3 work/line-engineer/costs.py"
+  },
+  "spur_musd_per_mile": {
+    "value": 4.1,
+    "low": 3.4,
+    "high": 5.6,
+    "unit": "$ million a mile, one track, all in",
+    "why": "new. From a port exit to a plant, before road bridges",
+    "source": "python3 work/line-engineer/costs.py"
+  },
+  "road_bridge_musd": {
+    "value": 5.3,
+    "low": 4.0,
+    "high": 7.8,
+    "unit": "$ million each, all in",
+    "why": "new. A two-lane road lifted over the line or a spur",
+    "source": "python3 work/line-engineer/costs.py"
+  }
+}

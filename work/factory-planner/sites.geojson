@@ -1,0 +1,1641 @@
+{
+ "type": "FeatureCollection",
+ "about": "Points are [longitude, latitude]. layer = plant or new site; day_one = true for three plants. Left off on purpose: Intel (no chips before 2030, 9 to 12 miles off), Anduril Arsenal-1 (planes don't ride in boxes), Jeep Toledo (7.5 miles past the Toledo end), Marysville and East Liberty (34 to 40 miles off).",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.667,
+     41.4639
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 1,
+    "day_one": true,
+    "name": "Cleveland Works",
+    "owner": "Cleveland-Cliffs",
+    "hub": "Cleveland",
+    "makes": "steel coil",
+    "status": "open",
+    "first_freight": "coil to Columbus",
+    "nearest_line": "I-71 mile 247",
+    "miles_off": 1.4,
+    "source": "https://www.clevelandcliffs.com/operations/steelmaking/cleveland",
+    "position": "address",
+    "i71_mile": 247.0,
+    "miles_from_i71": 1.4,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.9461,
+     39.9043
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 2,
+    "day_one": true,
+    "name": "Columbus Works (coating line)",
+    "owner": "Cleveland-Cliffs",
+    "hub": "Columbus South",
+    "makes": "coated steel sheet",
+    "status": "open",
+    "first_freight": "coil in from Cleveland and Middletown",
+    "nearest_line": "I-70 mile 105",
+    "miles_off": 2.2,
+    "source": "https://www.clevelandcliffs.com/operations/steelmaking/columbus",
+    "position": "address",
+    "i71_mile": 104.0,
+    "miles_from_i71": 3.7,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.9932,
+     40.1022
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 3,
+    "day_one": true,
+    "name": "Columbus brewery",
+    "owner": "Anheuser-Busch",
+    "hub": "Columbus North",
+    "makes": "beer",
+    "status": "open, $5 million more announced May 2026",
+    "first_freight": "beer to Cleveland",
+    "nearest_line": "I-71 mile 118",
+    "miles_off": 0.5,
+    "source": "https://www.ohiomfg.com/our-communities/anheuser-busch-builds-skills-capacity-in-columbus/",
+    "position": "address",
+    "i71_mile": 118.4,
+    "miles_from_i71": 0.5,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.6341,
+     41.2841
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 4,
+    "day_one": false,
+    "name": "House of LaRose warehouse, Brecksville",
+    "owner": "Columbus & Delmar Distributing (sale agreed August 2024)",
+    "hub": "Cleveland",
+    "makes": "beer distribution",
+    "status": "not re-checked for 2026",
+    "first_freight": "beer in from Columbus",
+    "nearest_line": "Ohio Turnpike mile 172",
+    "miles_off": 0.6,
+    "source": "https://www.gray.com/project/house-of-larose",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.3922,
+     39.5007
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 5,
+    "day_one": false,
+    "name": "Middletown Works",
+    "owner": "Cleveland-Cliffs",
+    "hub": "Middletown",
+    "makes": "steel coil",
+    "status": "open, $1 billion upgrade announced August 2026",
+    "first_freight": "coil to Columbus",
+    "nearest_line": "I-75 mile 33",
+    "miles_off": 3.7,
+    "source": "https://www.clevelandcliffs.com/operations/steelmaking/middletown-works ; https://www.steelorbis.com/steel-news/latest-news/cleveland-cliffs-to-invest-1-billion-in-middletown-works-blast-furnace-upgrade-with-doe-backing-1472656.htm",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.0327,
+     40.7457
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 6,
+    "day_one": false,
+    "name": "Lima plant",
+    "owner": "Procter & Gamble",
+    "hub": "Lima",
+    "makes": "laundry soap and softener",
+    "status": "open, $501 million expansion done June 2026",
+    "first_freight": "soap to Dayton",
+    "nearest_line": "I-75 mile 126",
+    "miles_off": 2.2,
+    "source": "https://local12.com/news/local/procter-gamble-501-million-expansion-ohio-plant-add-120-jobs-lima-fabric-care-employment",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2616,
+     39.8989
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 7,
+    "day_one": false,
+    "name": "Union distribution center",
+    "owner": "Procter & Gamble",
+    "hub": "Dayton",
+    "makes": "warehouse for P&G goods",
+    "status": "not re-checked for 2026",
+    "first_freight": "soap in from Lima",
+    "nearest_line": "I-70 mile 33",
+    "miles_off": 3.8,
+    "source": "https://www.wvxu.org/post/pg-building-distribution-center-montgomery-county",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.9919,
+     39.9894
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 8,
+    "day_one": false,
+    "name": "Recycling & Resource Center",
+    "owner": "Rumpke",
+    "hub": "Columbus South",
+    "makes": "baled paper, metal, plastic",
+    "status": "open, 170,000 tons in 2024",
+    "first_freight": "paper to Wapakoneta, metal to Dayton",
+    "nearest_line": "I-71 mile 110",
+    "miles_off": 0.4,
+    "source": "https://www.rumpke.com/blog/rrrc-celebrates-one-year-milestone",
+    "position": "address",
+    "i71_mile": 110.4,
+    "miles_from_i71": 0.4,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.16978,
+     40.55739
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 9,
+    "day_one": false,
+    "name": "Wapakoneta paper mill",
+    "owner": "Pratt Industries",
+    "hub": "Sidney-Anna",
+    "makes": "recycled paper for boxes",
+    "status": "open since 2019",
+    "first_freight": "paper in; rolls out to box plants (ask)",
+    "nearest_line": "I-75 mile 111",
+    "miles_off": 0.0,
+    "source": "https://www.swaco.org/wp-content/uploads/2026/07/SWACO_Pratt-Industries-Profile-Updated-1.19.231.pdf",
+    "position": "placed at I-75 exit 111, a guess"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.8886,
+     41.1361
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 10,
+    "day_one": false,
+    "name": "Medina roofing plant",
+    "owner": "Owens Corning",
+    "hub": "Cleveland",
+    "makes": "roofing shingles",
+    "status": "open (2023 page; upgrade due online 2025)",
+    "first_freight": "ask: heavy shingles down I-71",
+    "nearest_line": "I-71 mile 216",
+    "miles_off": 4.3,
+    "source": "https://www.rooferscoffeeshop.com/post/owens-corning-announces-continued-investment-in-production-capability-with-medina-ohio-plant-capacity-expansion",
+    "position": "address",
+    "i71_mile": 216.3,
+    "miles_from_i71": 4.3,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.6086,
+     41.3136
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 11,
+    "day_one": false,
+    "name": "Milan roofing plant (Avery)",
+    "owner": "CertainTeed",
+    "hub": "Sandusky-Norwalk",
+    "makes": "roofing shingles",
+    "status": "open (2018 page)",
+    "first_freight": "ask: heavy shingles",
+    "nearest_line": "Ohio Turnpike mile 118",
+    "miles_off": 0.7,
+    "source": "https://www.rooferscoffeeshop.com/post/certainteed-corporation-expands-erie-county",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.6599,
+     41.0276
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 12,
+    "day_one": false,
+    "name": "Findlay tire plant",
+    "owner": "Goodyear (Cooper)",
+    "hub": "Findlay",
+    "makes": "car and light truck tires",
+    "status": "open, up to 23,000 tires a day",
+    "first_freight": "ask: tires",
+    "nearest_line": "I-75 mile 157",
+    "miles_off": 0.7,
+    "source": "https://www.moderntiredealer.com/suppliers/news/55377424/goodyear-whats-left-after-fayetteville",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.6498,
+     41.0952
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 13,
+    "day_one": false,
+    "name": "Findlay dishwasher plant",
+    "owner": "Whirlpool",
+    "hub": "Findlay",
+    "makes": "dishwashers",
+    "status": "open (undated page)",
+    "first_freight": "ask: dishwashers south to Cincinnati",
+    "nearest_line": "I-75 mile 162",
+    "miles_off": 0.5,
+    "source": "https://www.whirlpoolcorp.com/fair-trade",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.9815,
+     41.3087
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 14,
+    "day_one": false,
+    "name": "Clyde washer plant",
+    "owner": "Whirlpool",
+    "hub": "Sandusky-Norwalk",
+    "makes": "washing machines",
+    "status": "open, more than 4 million a year",
+    "first_freight": "ask: washers to Cleveland and Cincinnati",
+    "nearest_line": "Ohio Turnpike mile 100",
+    "miles_off": 4.3,
+    "source": "https://www.assemblymag.com/articles/100025-whirlpool-expands-us-manufacturing-as-ohio-plants-anchor-past-present-and-future-growth",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.5515,
+     41.5585
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 15,
+    "day_one": false,
+    "name": "Perrysburg factories",
+    "owner": "First Solar",
+    "hub": "Toledo",
+    "makes": "glass solar panels",
+    "status": "open: three factories in Ohio",
+    "first_freight": "ask: panels for Ohio solar farms",
+    "nearest_line": "Ohio Turnpike mile 66",
+    "miles_off": 0.3,
+    "source": "https://firstsolar.com/Technology/Manufacturing",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.1905,
+     40.3804
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 16,
+    "day_one": false,
+    "name": "Anna Engine Plant",
+    "owner": "Honda",
+    "hub": "Sidney-Anna",
+    "makes": "car engines",
+    "status": "open, 1,180,000 engines a year of room",
+    "first_freight": "ask: parts in from the south",
+    "nearest_line": "I-75 mile 99",
+    "miles_off": 1.6,
+    "source": "https://hondanews.com/releases/digital-factbook-north-america-manufacturing",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.5794,
+     39.6216
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 17,
+    "day_one": false,
+    "name": "L-H Battery plant",
+    "owner": "Honda and LG",
+    "hub": "Jeffersonville",
+    "makes": "grid-storage and hybrid cells",
+    "status": "open, making grid cells (July 2026 page)",
+    "first_freight": "ask: heavy cells to battery makers",
+    "nearest_line": "I-71 mile 67",
+    "miles_off": 0.7,
+    "source": "https://www.just-auto.com/news/l-h-battery-begins-ess-battery-production-at-its-ohio-plant/",
+    "position": "placed at its park, from the site listing",
+    "i71_mile": 66.7,
+    "miles_from_i71": 0.7,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.4464,
+     39.2467
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 18,
+    "day_one": false,
+    "name": "Evendale engine plant",
+    "owner": "GE Aerospace",
+    "hub": "Cincinnati",
+    "makes": "jet engine parts",
+    "status": "open (March 2025 page)",
+    "first_freight": "ask: parts and test gear",
+    "nearest_line": "I-75 mile 14",
+    "miles_off": 0.0,
+    "source": "https://www.wosu.org/2025-03-12/ge-aerospace-investing-113-million-cincinnati",
+    "position": "address",
+    "i71_mile": 15.2,
+    "miles_from_i71": 4.3,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.4249,
+     39.2691
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 19,
+    "day_one": false,
+    "name": "Sharonville Transmission",
+    "owner": "Ford",
+    "hub": "Cincinnati",
+    "makes": "transmissions for big pickups",
+    "status": "open (July 2024 page: $24 million more)",
+    "first_freight": "ask: parts in. Its transmissions mostly leave for Kentucky",
+    "nearest_line": "I-75 mile 15",
+    "miles_off": 0.8,
+    "source": "https://www.fromtheroad.ford.com/us/en/articles/2024/ford-expands-north-american-f-series-production.html ; https://www.worktruckonline.com/news/fords-sharonville-plant-to-build-new-2011-super-duty-transmission",
+    "position": "address",
+    "i71_mile": 16.0,
+    "miles_from_i71": 3.4,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2187,
+     39.6973
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 20,
+    "day_one": false,
+    "name": "Moraine glass plant",
+    "owner": "Fuyao Glass America",
+    "hub": "Dayton",
+    "makes": "car glass",
+    "status": "open (2016 page)",
+    "first_freight": "ask: glass to car plants",
+    "nearest_line": "I-75 mile 49",
+    "miles_off": 0.6,
+    "source": "https://prnewswire.com/news-releases/fuyao-glass-america-celebrates-grand-opening-of-worlds-largest-automotive-glass-facility-300341075.html",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.8192,
+     41.4185
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 21,
+    "day_one": false,
+    "name": "Cleveland Engine Plant",
+    "owner": "Ford",
+    "hub": "Cleveland",
+    "makes": "car and truck engines",
+    "status": "open (December 2023 page)",
+    "first_freight": "ask: castings in from Ohio",
+    "nearest_line": "I-71 mile 239",
+    "miles_off": 0.0,
+    "source": "https://www.assemblymag.com/articles/98186-laid-off-employees-at-fords-cleveland-engine-plant-return-to-work",
+    "position": "address",
+    "i71_mile": 238.7,
+    "miles_from_i71": 0.0,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.5237,
+     40.7848
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 22,
+    "day_one": false,
+    "name": "Mansfield Works",
+    "owner": "Cleveland-Cliffs",
+    "hub": "Mansfield",
+    "makes": "stainless steel coil",
+    "status": "open",
+    "first_freight": "coil to Coshocton once a shorter leg exists",
+    "nearest_line": "I-71 mile 172",
+    "miles_off": 4.7,
+    "source": "https://www.clevelandcliffs.com/operations/steelmaking/mansfield-works",
+    "position": "address",
+    "i71_mile": 172.3,
+    "miles_from_i71": 4.7,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.8851,
+     40.2072
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 23,
+    "day_one": false,
+    "name": "Coshocton Works",
+    "owner": "Cleveland-Cliffs",
+    "hub": "Coshocton",
+    "makes": "finished stainless steel",
+    "status": "open",
+    "first_freight": "coil in; finished steel out",
+    "nearest_line": "state-owned railroad",
+    "miles_off": 0.3,
+    "source": "https://www.clevelandcliffs.com/operations/steelmaking/coshocton-works",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.6147,
+     40.3145
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 24,
+    "day_one": false,
+    "name": "Mingo Junction mill",
+    "owner": "JSW Steel USA",
+    "hub": "Mingo Junction",
+    "makes": "steel slab, rolled on site",
+    "status": "open",
+    "first_freight": "ask: coil to Columbus, on the 2027 test line",
+    "nearest_line": "state-owned railroad",
+    "miles_off": 2.6,
+    "source": "https://www.aist.org/jsw-steel-usa-mingo-junction-rolls-first-fully-degassed-slab",
+    "position": "address"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.87,
+     41.17
+    ]
+   },
+   "properties": {
+    "layer": "plant",
+    "order": 25,
+    "day_one": false,
+    "name": "Warren battery cell plant",
+    "owner": "Ultium Cells",
+    "hub": "Lordstown",
+    "makes": "battery cells",
+    "status": "shut January 2026, restart planned August 2026; not confirmed since",
+    "first_freight": "ask: heavy cells",
+    "nearest_line": "Ohio Turnpike mile 215",
+    "miles_off": 1.7,
+    "source": "https://www.just-auto.com/newsletters/ultium-cells-to-restart-production-at-ohio-battery-plant",
+    "position": "placed at the Lordstown hub, a guess"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.5794,
+     39.6216
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 1,
+    "score": 79.7,
+    "name": "Mid-West Mega Commerce Center (M2C2)",
+    "county": "Fayette",
+    "acres": 1228.0,
+    "kind": "listed by the state",
+    "i71_mile": 66.7,
+    "miles_from_i71": 0.71,
+    "port": "own slide port on a spur of about 0.7 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     7.0,
+     17.9
+    ],
+    "power": "power company: AES Ohio; at the site: Yes; no high-voltage line within 5 miles on the federal map",
+    "water_sewer": "water: Yes; water provider: Rattlesnake Water District (Fayette County); water line size: 12 in; excess water capacity: 100,000 GPD; sewer: Yes; sewer provider: Rattlesnake Sewer District (Fayette County); sewer line size: 12 in; excess sewer capacity: 850,000 GPD",
+    "workers_45min": 827025,
+    "make": "Motor vehicle parts: battery modules and materials",
+    "make_why": "the battery plant is inside this park, says the listing",
+    "nearest_hub": "Jeffersonville",
+    "listing_changed": "2026-10-12",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/E956B150-64B8-49C4-BE38-7EF5D6451DCB",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/E956B150-64B8-49C4-BE38-7EF5D6451DCB",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/E956B150-64B8-49C4-BE38-7EF5D6451DCB",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/E956B150-64B8-49C4-BE38-7EF5D6451DCB",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/E956B150-64B8-49C4-BE38-7EF5D6451DCB",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/E956B150-64B8-49C4-BE38-7EF5D6451DCB",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": true,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.23191,
+     39.38992
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 2,
+    "score": 77.0,
+    "name": "Kingsview Drive - Lebanon, Ohio",
+    "county": "Warren",
+    "acres": 80.5,
+    "kind": "listed by the state",
+    "i71_mile": 27.9,
+    "miles_from_i71": 0.59,
+    "port": "own slide port on a spur of about 0.6 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     5.9,
+     14.9
+    ],
+    "power": "power company: City of Lebanon; at the site: Yes; nearest high-voltage line 138 kV, 0.96 miles away",
+    "water_sewer": "water: Yes; water provider: City of Lebanon; water line size: 12 in; sewer: Yes; sewer provider: City of Lebanon",
+    "workers_45min": 1380825,
+    "make": "Heating, cooling and refrigeration equipment",
+    "make_why": "80 acres with city power, water and sewer",
+    "nearest_hub": "Cincinnati",
+    "listing_changed": "2026-11-24",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/2066E03C-40E4-4E7F-A46F-852345FE065F",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/2066E03C-40E4-4E7F-A46F-852345FE065F",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/2066E03C-40E4-4E7F-A46F-852345FE065F",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/2066E03C-40E4-4E7F-A46F-852345FE065F",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/2066E03C-40E4-4E7F-A46F-852345FE065F",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/2066E03C-40E4-4E7F-A46F-852345FE065F",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": true,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.25127,
+     39.3718
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 3,
+    "score": 76.1,
+    "name": "Mason Farm",
+    "county": "Warren",
+    "acres": 61.0,
+    "kind": "listed by the state",
+    "i71_mile": 26.5,
+    "miles_from_i71": 0.13,
+    "port": "own slide port on a spur of about 0.1 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     1.3,
+     3.4
+    ],
+    "power": "power company: City of Lebanon; at the site: Yes; nearest high-voltage line 138 kV, 1.46 miles away",
+    "water_sewer": "water: Yes; water provider: City of Lebanon; sewer: Yes; sewer provider: City of Lebanon",
+    "workers_45min": 1422584,
+    "make": "Medicines",
+    "make_why": "largest labor pool on the route; a clean, light plant fits 61 acres",
+    "nearest_hub": "Cincinnati",
+    "listing_changed": "2026-12-23",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/531FE1DB-1F32-460D-95B7-6467401436DF",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/531FE1DB-1F32-460D-95B7-6467401436DF",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/531FE1DB-1F32-460D-95B7-6467401436DF",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/531FE1DB-1F32-460D-95B7-6467401436DF",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/531FE1DB-1F32-460D-95B7-6467401436DF",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/531FE1DB-1F32-460D-95B7-6467401436DF",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": true,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.9965,
+     41.00495
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 4,
+    "score": 73.4,
+    "name": "Commerce Park 71",
+    "county": "Medina",
+    "acres": 125.0,
+    "kind": "listed by the state",
+    "i71_mile": 203.9,
+    "miles_from_i71": 0.53,
+    "port": "own slide port on a spur of about 0.5 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     5.2,
+     13.3
+    ],
+    "power": "power company: Lorain-Medina Rural Electric; at the site: Yes; no high-voltage line within 5 miles on the federal map",
+    "water_sewer": "water: Yes; water line size: 12\" in; sewer: Yes; sewer line size: 12 in",
+    "workers_45min": 1312151,
+    "make": "Motor vehicle parts",
+    "make_why": "125 acres zoned for industry half a mile from the line",
+    "nearest_hub": "Mansfield",
+    "listing_changed": "2026-12-01",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/06702250-14E7-49C3-B10D-B792D75FA93E",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/06702250-14E7-49C3-B10D-B792D75FA93E",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/06702250-14E7-49C3-B10D-B792D75FA93E",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/06702250-14E7-49C3-B10D-B792D75FA93E",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/06702250-14E7-49C3-B10D-B792D75FA93E",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/06702250-14E7-49C3-B10D-B792D75FA93E",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": true,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.59992,
+     39.61978
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 5,
+    "score": 71.9,
+    "name": "Destination Outlets",
+    "county": "Fayette",
+    "acres": 1843.0,
+    "kind": "listed by the state",
+    "i71_mile": 65.7,
+    "miles_from_i71": 0.22,
+    "port": "own slide port on a spur of about 0.2 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     2.2,
+     5.5
+    ],
+    "power": "power company: Dayton Power & Light; at the site: not stated; no high-voltage line within 5 miles on the federal map",
+    "water_sewer": "guess: the listing does not say; ask the owner",
+    "workers_45min": 990441,
+    "make": "Motor vehicle parts: battery cases and electric drive parts",
+    "make_why": "across US-35 from the Honda and LG battery plant, says the listing",
+    "nearest_hub": "Jeffersonville",
+    "listing_changed": "2026-12-23",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/3495EAB5-9D91-4E20-BD09-FAB8F2430DFF",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/3495EAB5-9D91-4E20-BD09-FAB8F2430DFF",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/3495EAB5-9D91-4E20-BD09-FAB8F2430DFF",
+     "water_sewer": "guess: not in the listing",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/3495EAB5-9D91-4E20-BD09-FAB8F2430DFF",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/3495EAB5-9D91-4E20-BD09-FAB8F2430DFF",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": false,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.21402,
+     39.40075
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 6,
+    "score": 70.9,
+    "name": "Lebanon Commerce Center",
+    "county": "Warren",
+    "acres": 48.0,
+    "kind": "listed by the state",
+    "i71_mile": 29.3,
+    "miles_from_i71": 0.96,
+    "port": "own slide port on a spur of about 1.0 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     9.4,
+     24.0
+    ],
+    "power": "power company: not stated; at the site: Yes (line on the site); nearest high-voltage line 138 kV, 0.15 miles away",
+    "water_sewer": "water provider: City of Lebanon; water line size: 12 in; excess water capacity: 950,000 GPD; sewer provider: City of Lebanon; sewer line size: 8 in; excess sewer capacity: 869,000 GPD",
+    "workers_45min": 1302762,
+    "make": "Industrial machinery",
+    "make_why": "light-industry park with spare water and sewer on record",
+    "nearest_hub": "Cincinnati",
+    "listing_changed": "2026-11-12",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/F7DD4CED-2DBA-4BA0-B50F-A0AB4C4BCC14",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/F7DD4CED-2DBA-4BA0-B50F-A0AB4C4BCC14",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/F7DD4CED-2DBA-4BA0-B50F-A0AB4C4BCC14",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/F7DD4CED-2DBA-4BA0-B50F-A0AB4C4BCC14",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/F7DD4CED-2DBA-4BA0-B50F-A0AB4C4BCC14",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/F7DD4CED-2DBA-4BA0-B50F-A0AB4C4BCC14",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": true,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.26306,
+     40.8561
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 7,
+    "score": 68.2,
+    "name": "58.64 AC Development Site",
+    "county": "Ashland",
+    "acres": 58.6,
+    "kind": "listed by the state",
+    "i71_mile": 186.4,
+    "miles_from_i71": 0.18,
+    "port": "own slide port on a spur of about 0.2 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     1.8,
+     4.6
+    ],
+    "power": "power company: Ohio Edison; at the site: Yes; nearest high-voltage line 138 kV, 0.73 miles away",
+    "water_sewer": "water: Yes; sewer: Yes",
+    "workers_45min": 538149,
+    "make": "Heating, cooling and refrigeration equipment",
+    "make_why": "58 acres zoned for industry beside the exit",
+    "nearest_hub": "Mansfield",
+    "listing_changed": "2026-12-23",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/FEBEC654-244E-4B0B-B1EE-B678C621A0C9",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/FEBEC654-244E-4B0B-B1EE-B678C621A0C9",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/FEBEC654-244E-4B0B-B1EE-B678C621A0C9",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/FEBEC654-244E-4B0B-B1EE-B678C621A0C9",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/FEBEC654-244E-4B0B-B1EE-B678C621A0C9",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/FEBEC654-244E-4B0B-B1EE-B678C621A0C9",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": true,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.66347,
+     41.46827
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 8,
+    "score": 65.9,
+    "name": "Cuyahoga Valley Industrial Center",
+    "county": "Cuyahoga",
+    "acres": 40.7,
+    "kind": "listed by the state",
+    "i71_mile": 247.2,
+    "miles_from_i71": 1.56,
+    "port": "own slide port on a spur of about 1.6 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     15.4,
+     39.2
+    ],
+    "power": "power company: Cleveland Electric Illuminating; at the site: Yes; nearest high-voltage line 138 kV, 0.26 miles away",
+    "water_sewer": "water: Yes; water provider: City of Cleveland; water line size: 12 / 30 in; excess water capacity: 2500000 GPD; sewer: Yes; sewer provider: Northeast Ohio Sewer District; sewer line size: 12 in; excess sewer capacity: 1600000 GPD",
+    "workers_45min": 1389931,
+    "make": "Heavy steel parts for farm and construction machines",
+    "make_why": "heavy-industry zoning, rail and a river dock in Cleveland's steel valley",
+    "nearest_hub": "Cleveland",
+    "listing_changed": "2026-11-09",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/7B20B593-7604-4813-9A62-653FDE0B38B7",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/7B20B593-7604-4813-9A62-653FDE0B38B7",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/7B20B593-7604-4813-9A62-653FDE0B38B7",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/7B20B593-7604-4813-9A62-653FDE0B38B7",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/7B20B593-7604-4813-9A62-653FDE0B38B7",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/7B20B593-7604-4813-9A62-653FDE0B38B7",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": true,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.94736,
+     40.1194
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 9,
+    "score": 64.7,
+    "name": "Braun Farm",
+    "county": "Franklin",
+    "acres": 32.0,
+    "kind": "listed by the state",
+    "i71_mile": 120.0,
+    "miles_from_i71": 1.34,
+    "port": "own slide port on a spur of about 1.3 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     13.2,
+     33.6
+    ],
+    "power": "power company: Columbus Southern Power; at the site: Yes; nearest high-voltage line 138 kV, 0.43 miles away",
+    "water_sewer": "water: Yes; water provider: Westerville; water line size: 12 in; sewer: Yes; sewer provider: Columbus; sewer line size: 12 in",
+    "workers_45min": 1177819,
+    "make": "Medicines",
+    "make_why": "small clean site with two power feeds and city water",
+    "nearest_hub": "Columbus North",
+    "listing_changed": "2026-11-03",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/159DA01B-7B50-451B-909C-BA237EFF54F8",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/159DA01B-7B50-451B-909C-BA237EFF54F8",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/159DA01B-7B50-451B-909C-BA237EFF54F8",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/159DA01B-7B50-451B-909C-BA237EFF54F8",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/159DA01B-7B50-451B-909C-BA237EFF54F8",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/159DA01B-7B50-451B-909C-BA237EFF54F8",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": true,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.93739,
+     39.48503
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 10,
+    "score": 63.7,
+    "name": "SR 73 & SR 380",
+    "county": "Clinton",
+    "acres": 49.0,
+    "kind": "listed by the state",
+    "i71_mile": 45.3,
+    "miles_from_i71": 0.14,
+    "port": "own slide port on a spur of about 0.1 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     1.4,
+     3.5
+    ],
+    "power": "power company: AES Ohio; at the site: Yes; nearest high-voltage line 345 kV, 2.85 miles away",
+    "water_sewer": "water: No; sewer: No",
+    "workers_45min": 1268953,
+    "make": "General machinery: pumps, valves, bearings",
+    "make_why": "right at the exit, but water and sewer are not there yet",
+    "nearest_hub": "Jeffersonville",
+    "listing_changed": "2026-11-18",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/115C0677-2A30-4021-B6E9-27401634626E",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/115C0677-2A30-4021-B6E9-27401634626E",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/115C0677-2A30-4021-B6E9-27401634626E",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/115C0677-2A30-4021-B6E9-27401634626E",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/115C0677-2A30-4021-B6E9-27401634626E",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/115C0677-2A30-4021-B6E9-27401634626E",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": false,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.89274,
+     41.02398
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 11,
+    "score": 60.8,
+    "name": "5669 Greenwich Road",
+    "county": "Medina",
+    "acres": 105.0,
+    "kind": "listed by the state",
+    "i71_mile": 209.6,
+    "miles_from_i71": 0.34,
+    "port": "own slide port on a spur of about 0.3 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     3.4,
+     8.6
+    ],
+    "power": "power company: Ohio Edison; at the site: not stated; no high-voltage line within 5 miles on the federal map",
+    "water_sewer": "guess: the listing does not say; ask the owner",
+    "workers_45min": 1399881,
+    "make": "Motor vehicle parts",
+    "make_why": "105 acres a third of a mile from the line",
+    "nearest_hub": "Cleveland",
+    "listing_changed": "2026-12-23",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/2F617A60-660E-4ED7-94B2-F7C563920F8E",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/2F617A60-660E-4ED7-94B2-F7C563920F8E",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/2F617A60-660E-4ED7-94B2-F7C563920F8E",
+     "water_sewer": "guess: not in the listing",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/2F617A60-660E-4ED7-94B2-F7C563920F8E",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/2F617A60-660E-4ED7-94B2-F7C563920F8E",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": false,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.76971,
+     41.32286
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 12,
+    "score": 60.6,
+    "name": "North Royalton 118 acres",
+    "county": "Cuyahoga",
+    "acres": 118.0,
+    "kind": "listed by the state",
+    "i71_mile": 231.4,
+    "miles_from_i71": 2.28,
+    "port": "own slide port on a spur of about 2.3 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     22.5,
+     57.1
+    ],
+    "power": "power company: Cleveland Electric Illuminating; at the site: Yes; nearest high-voltage line 345 kV, 0.33 miles away",
+    "water_sewer": "water: Yes; water provider: Cleveland Water; water line size: 12 in; sewer: Yes; sewer line size: 15 in",
+    "workers_45min": 1307818,
+    "make": "Metalworking machines: machine tools, dies and molds",
+    "make_why": "118 acres zoned general industrial in Greater Cleveland",
+    "nearest_hub": "Cleveland",
+    "listing_changed": "2026-11-17",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/FE0A9B73-D85C-4EF2-A1D4-90DE40996B55",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/FE0A9B73-D85C-4EF2-A1D4-90DE40996B55",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/FE0A9B73-D85C-4EF2-A1D4-90DE40996B55",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/FE0A9B73-D85C-4EF2-A1D4-90DE40996B55",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/FE0A9B73-D85C-4EF2-A1D4-90DE40996B55",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/FE0A9B73-D85C-4EF2-A1D4-90DE40996B55",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": true,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.85274,
+     39.45831
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 13,
+    "score": 57.3,
+    "name": "North Nelson Avenue",
+    "county": "Clinton",
+    "acres": 501.0,
+    "kind": "listed by the state",
+    "i71_mile": 48.6,
+    "miles_from_i71": 3.65,
+    "port": "own slide port on a spur of about 3.6 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     36.0,
+     91.6
+    ],
+    "power": "power company: Dayton Power & Light; at the site: Yes; nearest high-voltage line 345 kV, 1.63 miles away",
+    "water_sewer": "water: Yes; water provider: City of Wilmington; sewer: Yes; sewer provider: City of Wilmington",
+    "workers_45min": 858101,
+    "make": "Farm and construction machinery",
+    "make_why": "501 acres is room for a large assembly plant",
+    "nearest_hub": "Jeffersonville",
+    "listing_changed": "2026-11-03",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/A254A8B9-FB80-474C-BB16-A8435E4BAF9D",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/A254A8B9-FB80-474C-BB16-A8435E4BAF9D",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/A254A8B9-FB80-474C-BB16-A8435E4BAF9D",
+     "water_sewer": "https://properties.zoomprospector.com/OHIO/property/site/A254A8B9-FB80-474C-BB16-A8435E4BAF9D",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/A254A8B9-FB80-474C-BB16-A8435E4BAF9D",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/A254A8B9-FB80-474C-BB16-A8435E4BAF9D",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": true,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.53262,
+     39.09721
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 14,
+    "score": 55.6,
+    "name": "Cincinnati Bulk Terminals Site",
+    "county": "Hamilton",
+    "acres": 12.5,
+    "kind": "listed by the state",
+    "i71_mile": 0.0,
+    "miles_from_i71": 0.64,
+    "port": "own slide port on a spur of about 0.6 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     6.3,
+     16.1
+    ],
+    "power": "power company: Duke Energy Ohio; at the site: not stated; nearest high-voltage line 138 kV, 0.15 miles away",
+    "water_sewer": "guess: the listing does not say; ask the owner",
+    "workers_45min": 1156487,
+    "make": "Parts for farm and construction machines, moved between river barge and the line",
+    "make_why": "river dock and heavy-industry land",
+    "nearest_hub": "Cincinnati",
+    "listing_changed": "2025-12-16",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/52098B3D-1089-43EE-8EAC-4CAE441A711F",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/52098B3D-1089-43EE-8EAC-4CAE441A711F",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/52098B3D-1089-43EE-8EAC-4CAE441A711F",
+     "water_sewer": "guess: not in the listing",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/52098B3D-1089-43EE-8EAC-4CAE441A711F",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/52098B3D-1089-43EE-8EAC-4CAE441A711F",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": false,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.30807,
+     39.76163
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 15,
+    "score": 47.1,
+    "name": "I-71 exit 84 at State Route 56, near Mount Sterling",
+    "county": "Madison",
+    "acres": 100.0,
+    "kind": "guess: nothing listed here in the state's database",
+    "i71_mile": 84.2,
+    "miles_from_i71": 0.36,
+    "port": "own slide port on a spur of about 0.4 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     3.5,
+     9.0
+    ],
+    "power": "power company: not found; at the site: guess: farm-level service only; nearest high-voltage line 345 kV, 3.77 miles away",
+    "water_sewer": "guess: none at the site; needs lines from the nearest town",
+    "workers_45min": 1165787,
+    "make": "General machinery: pumps, valves, bearings",
+    "make_why": "fills the 35-mile gap between Jeffersonville and Columbus",
+    "nearest_hub": "Jeffersonville",
+    "listing_changed": "",
+    "sources": {
+     "name": "guess: my own name for the place; exit number from https://www.openstreetmap.org/#map=15/39.76163/-83.30807",
+     "county": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "acres": "guess: no listing",
+     "water_sewer": "guess: no listing",
+     "lon_lat": "https://www.openstreetmap.org/#map=15/39.76163/-83.30807",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": false,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.8301,
+     40.36644
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 16,
+    "score": 47.1,
+    "name": "I-71 exit 140 at State Route 61, Marengo",
+    "county": "Morrow",
+    "acres": 100.0,
+    "kind": "guess: nothing listed here in the state's database",
+    "i71_mile": 139.8,
+    "miles_from_i71": 0.35,
+    "port": "own slide port on a spur of about 0.3 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     3.4,
+     8.7
+    ],
+    "power": "power company: not found; at the site: guess: farm-level service only; no high-voltage line within 5 miles on the federal map",
+    "water_sewer": "guess: none at the site; needs lines from the nearest town",
+    "workers_45min": 1158508,
+    "make": "General machinery: pumps, valves, bearings",
+    "make_why": "fills the gap north of Columbus",
+    "nearest_hub": "Columbus North",
+    "listing_changed": "",
+    "sources": {
+     "name": "guess: my own name for the place; exit number from https://www.openstreetmap.org/#map=15/40.36644/-82.8301",
+     "county": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "acres": "guess: no listing",
+     "water_sewer": "guess: no listing",
+     "lon_lat": "https://www.openstreetmap.org/#map=15/40.36644/-82.8301",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": false,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.71153,
+     40.49359
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 17,
+    "score": 44.1,
+    "name": "I-71 exit 151 at State Route 95, near Mount Gilead",
+    "county": "Morrow",
+    "acres": 100.0,
+    "kind": "guess: nothing listed here in the state's database",
+    "i71_mile": 151.2,
+    "miles_from_i71": 0.36,
+    "port": "own slide port on a spur of about 0.4 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     3.6,
+     9.0
+    ],
+    "power": "power company: not found; at the site: guess: farm-level service only; nearest high-voltage line 138 kV, 4.48 miles away",
+    "water_sewer": "guess: none at the site; needs lines from the nearest town",
+    "workers_45min": 956110,
+    "make": "Metalworking machines: machine tools, dies and molds",
+    "make_why": "fills the gap north of Columbus",
+    "nearest_hub": "Mansfield",
+    "listing_changed": "",
+    "sources": {
+     "name": "guess: my own name for the place; exit number from https://www.openstreetmap.org/#map=15/40.49359/-82.71153",
+     "county": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "acres": "guess: no listing",
+     "water_sewer": "guess: no listing",
+     "lon_lat": "https://www.openstreetmap.org/#map=15/40.49359/-82.71153",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": false,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.99975,
+     39.86752
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 18,
+    "score": 42.0,
+    "name": "RATHMELL ROAD DEVELOPMENT",
+    "county": "Franklin",
+    "acres": 174.2,
+    "kind": "listed by the state",
+    "i71_mile": 101.5,
+    "miles_from_i71": 2.64,
+    "port": "own slide port on a spur of about 2.6 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     26.1,
+     66.3
+    ],
+    "power": "power company: Columbus Southern Power; at the site: not stated; nearest high-voltage line 138 kV, 0.7 miles away",
+    "water_sewer": "guess: the listing does not say; ask the owner",
+    "workers_45min": 1150695,
+    "make": "Heating, cooling and refrigeration equipment",
+    "make_why": "174 acres on the south edge of Columbus",
+    "nearest_hub": "Columbus South",
+    "listing_changed": "2026-11-02",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/667ECDD2-C096-4629-96CE-165CD3B8C914",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/667ECDD2-C096-4629-96CE-165CD3B8C914",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/667ECDD2-C096-4629-96CE-165CD3B8C914",
+     "water_sewer": "guess: not in the listing",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/667ECDD2-C096-4629-96CE-165CD3B8C914",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/667ECDD2-C096-4629-96CE-165CD3B8C914",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": false,
+    "middle_of_i71": "full: the line needs another way in"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.86143,
+     40.27664
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 19,
+    "score": 41.0,
+    "name": "2607 Blayney Road",
+    "county": "Delaware",
+    "acres": 374.0,
+    "kind": "listed by the state",
+    "i71_mile": 131.6,
+    "miles_from_i71": 3.41,
+    "port": "own slide port on a spur of about 3.4 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     33.7,
+     85.6
+    ],
+    "power": "power company: Consolidated Electric; at the site: not stated; nearest high-voltage line 138 kV, 1.28 miles away",
+    "water_sewer": "guess: the listing does not say; ask the owner",
+    "workers_45min": 1124947,
+    "make": "Industrial machinery, the group that covers chip-making tools",
+    "make_why": "374 acres in fast-growing Delaware County",
+    "nearest_hub": "Columbus North",
+    "listing_changed": "2026-12-23",
+    "sources": {
+     "name": "https://properties.zoomprospector.com/OHIO/property/site/8884363C-2428-48A2-AFCF-C6D1552C8102",
+     "county": "https://properties.zoomprospector.com/OHIO/property/site/8884363C-2428-48A2-AFCF-C6D1552C8102",
+     "acres": "https://properties.zoomprospector.com/OHIO/property/site/8884363C-2428-48A2-AFCF-C6D1552C8102",
+     "water_sewer": "guess: not in the listing",
+     "lon_lat": "https://properties.zoomprospector.com/OHIO/property/site/8884363C-2428-48A2-AFCF-C6D1552C8102",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0 and https://properties.zoomprospector.com/OHIO/property/site/8884363C-2428-48A2-AFCF-C6D1552C8102",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": false,
+    "middle_of_i71": "open"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.46337,
+     40.7416
+    ]
+   },
+   "properties": {
+    "layer": "new site",
+    "rank": 20,
+    "score": 35.2,
+    "name": "I-71 exit 173 at State Route 39, Mansfield",
+    "county": "Richland",
+    "acres": 100.0,
+    "kind": "guess: nothing listed here in the state's database",
+    "i71_mile": 172.9,
+    "miles_from_i71": 0.35,
+    "port": "own slide port on a spur of about 0.4 miles from the line",
+    "spur_cost_usd_million_low_high": [
+     3.5,
+     8.9
+    ],
+    "power": "power company: not found; at the site: guess: farm-level service only; nearest high-voltage line 138 kV, 2.49 miles away",
+    "water_sewer": "guess: none at the site; needs lines from the nearest town",
+    "workers_45min": 332263,
+    "make": "General machinery: pumps, valves, bearings",
+    "make_why": "Mansfield is a hub in the traffic model",
+    "nearest_hub": "Mansfield",
+    "listing_changed": "",
+    "sources": {
+     "name": "guess: my own name for the place; exit number from https://www.openstreetmap.org/#map=15/40.7416/-82.46337",
+     "county": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "acres": "guess: no listing",
+     "water_sewer": "guess: no listing",
+     "lon_lat": "https://www.openstreetmap.org/#map=15/40.7416/-82.46337",
+     "i71_mile": "https://tims.dot.state.oh.us/ags/rest/services/Roadway_Information/State_Milepost/MapServer/0",
+     "port": "guess: straight-line distance times the plan's cost per mile (docs/plan.md)",
+     "power": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0",
+     "workers": "https://properties.zoomprospector.com/OHIO (labor report for a 45-minute drive, Applied Geographic Solutions 2026; fetch_facts.py)",
+     "people_30mi_census2020": "https://www2.census.gov/geo/docs/reference/cenpop2020/tract/ (my sum over tract centers; the 30 miles is a guess)",
+     "make": "guess: my pick; the import numbers behind it are in goods.csv",
+     "nearest_hub": "guess: hub spots read from map/geo.json"
+    },
+    "power_water_sewer_listed": false,
+    "middle_of_i71": "open"
+   }
+  }
+ ]
+}

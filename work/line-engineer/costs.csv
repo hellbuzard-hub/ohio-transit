@@ -1,0 +1,21 @@
+from_mile,to_mile,cross_section,base_plan,low_musd_per_mile,likely_musd_per_mile,high_musd_per_mile,why
+0.0,25.4,raised,no,225.3,310.2,470.2,"Cincinnati. The middle is full: 26 to 37 ft with a concrete wall to mile 22.6, about 40 ft to mile 25.4. Only a raised line fits."
+25.4,26.5,middle,no,22.7,29.2,51.1,"Open 60 ft middle, but the first port site with room is at mile 26.5, so the line starts there."
+26.5,28.3,middle,yes,22.7,29.2,51.1,"60 ft middle, three lanes each way. Starts beside the 61 acre Mason Farm site, listed by the state."
+28.3,34.2,wide middle,yes,18.4,22.2,40.6,"84 ft middle, two lanes each way."
+34.2,36.1,river bridge,yes,58.8,89.7,140.7,The two roads close up to twin bridges 239 ft above the Little Miami River with 15 ft between them. The line steps out to the north side on its own bridge.
+36.1,61.5,wide middle,yes,17.9,21.3,39.3,"84 ft middle, two lanes each way."
+61.5,71.1,middle,yes,20.5,25.4,45.3,"60 ft middle, three lanes each way."
+71.1,80.0,wide middle,yes,18.3,22.1,40.4,"84 ft middle, two lanes each way."
+80.0,91.1,middle,yes,19.8,24.2,43.3,"84 ft in the photos, but the state is adding a third lane each way now, so I plan on 60 ft."
+91.1,94.8,tight middle,yes,21.7,27.5,48.5,"56 ft middle, three lanes each way. Uses I-71's own crossing of Big Darby Creek, a protected river."
+94.8,100.5,tight middle,no,19.6,23.8,42.8,"Fits, but the line has already left for Rickenbacker and Intel."
+100.5,122.5,raised,no,225.3,310.2,470.2,Columbus. The middle is full: 12 to 40 ft. The base plan goes round the east side on farmland instead.
+122.5,139.2,middle,no,20.0,24.4,43.7,"Fits in 56 to 60 ft, but the four lowest open-country bridges are here and the farmland route is still off to the east."
+139.2,178.4,middle,yes,20.6,25.5,45.4,"57 to 61 ft middle, three lanes each way."
+178.4,180.9,split roads,yes,14.9,18.7,36.1,"The two roads run up to 431 ft apart round a wooded hill. The line gets its own ground between them, back at lane level before the bridge at mile 181.05."
+180.9,226.0,middle,yes,20.7,25.8,45.8,"57 to 62 ft middle, three lanes each way."
+226.0,231.4,tight middle,yes,20.2,24.8,44.3,"54 to 56 ft middle, three lanes each way. Ends beside a 118 acre site listed by the state, just short of the Turnpike."
+231.4,234.3,tight middle,no,24.7,32.7,56.7,48 to 56 ft and a deep river valley. Lanes would have to move out 1 to 4 ft.
+234.3,248.02,raised,no,225.3,310.2,470.2,Cleveland. The middle is full: 14 to 30 ft. Only a raised line fits.
+94.8,139.2,farmland,yes,14.0,17.8,28.9,"66.5 miles of new route on farmland, past Rickenbacker and Intel, in place of I-71 miles 94.8 to 139.2"

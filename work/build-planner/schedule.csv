@@ -1,0 +1,21 @@
+when,stage,what,done_when,likely_musd,low_date,high_date
+2027-01,1a,Name the lead agency and one person in charge. Lawyer starts on the ten questions,Your yes to contact the Rail Commission,0.18,,
+2027-02,1a,"Rail Commission asks the short line for talks. Check the federal BUILD grant date (February 28, unchecked)",Meeting held,0.27,,
+2027-03,1a,"Walk Conesville and two other sites. Measure track, slopes, fence line",Three sites scored,0.36,,
+2027-04,1a,"Freeze the car, lock and brake drawings for rigs",Drawings signed by an outside engineer,0.54,,
+2027-05,1a,"Order lock and brake rigs, two motors, one battery",Orders placed,1.17,,
+2027-06,1a,"Wheel and track brake grip test on wet, oily rail",Wheel brakes at or over 0.10 g; safety floor 0.045 g with one failure,0.81,,
+2027-07,1a,"Lock rig: 1,000 joins, warm","1,000 of 1,000 lock; none over 3 seconds",0.9,,
+2027-08,1a,"Lock rig in the cold room at 20 below, with ice","1,000 of 1,000 lock",0.9,,
+2027-09,1a,First meeting with the Federal Railroad Administration. Draft the test request,Written list of what it wants,0.72,,
+2027-10,1a,Site choice. Draft siding plan and land lease,Written terms from the short line,0.81,,
+2027-11,1a,"Two motors, gear, battery and computer pull a full load on a bench for 200 hours",No stop longer than 1 hour,1.17,,
+2027-12,1a,Gate A: go or stop. Outside review of every number,All of Gate A met,1.17,,
+2029-12,1b,Leave to test arrives. Siding and 12 cars built by now; first runs on the siding,Leave in hand,,2029-03,2030-11
+2030-06,1b,Siding tests end,Gate B,70.1,2029-06,2031-09
+2031-06,1c,Runs on the state line between regular trains,Gate C,27.0,2030-03,2033-05
+2034-07,2,"Real freight with nobody aboard, on borrowed track: start",Stage 2 rules in stops.csv,156.2,2032-11,2036-07
+2034-10,3,"I-71 and farmland, 227 miles: start",Leave to build and signed freight,,2033-07,2036-03
+2039-04,3,I-71 opens,Stage 4 rules in stops.csv met before the loop starts,6323.0,2036-08,2043-12
+2039-07,4,"Loop, 443 miles, and two city ends: start",Stage 4 rules in stops.csv,,2036-11,2044-03
+2046-02,4,"Whole line open: can carry 10,000 a day","10,000 a day run for one day",13035.1,2041-04,2055-06

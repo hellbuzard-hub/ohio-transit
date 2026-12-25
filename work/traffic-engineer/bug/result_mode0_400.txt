@@ -1,0 +1,12 @@
+833 route miles, 400 days at each level
+boxes_per_day  avg_trip_mi  avg_hours  locked_miles_pct  cars_per_string  air_drag_pct_of_solo  busiest_leg_one_way
+          300          138       3.05                20              2.4                    92  Columbus North to Columbus South, 61
+         1000          138       3.02                43              3.5                    80  Columbus North to Columbus South, 201
+         3000          138       2.97                65              6.1                    65  Columbus North to Columbus South, 603
+         6000          138       2.95                76              7.6                    56  Columbus North to Columbus South, 1206
+        10000          138       2.94                82              8.6                    50  Columbus North to Columbus South, 2010
+        15000          138       2.95                86              9.2                    47  Columbus North to Columbus South, 3020
+
+real	0m41.530s
+user	0m0.000s
+sys	0m0.030s
