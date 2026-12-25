@@ -1,0 +1,8671 @@
+{
+ "checks": {
+  "copy_equals_original": true,
+  "gap_flat_s": 26.5,
+  "gap_down_3pct_s": 70.8,
+  "swarm_controls_own": [
+   26.5,
+   70.8
+  ],
+  "trip_miles_off": {
+   "average": 2.7,
+   "most": 4.9
+  }
+ },
+ "hills": [
+  {
+   "track": "South end > Wilmington",
+   "at_45": {
+    "every_s": 55.083291344924874,
+    "gap_s": 48.466624678258164,
+    "mph": 44.9999999999997,
+    "at": 7.86,
+    "mile": 7.9,
+    "lost_min": -5.684341886080801e-13
+   },
+   "with_rule": {
+    "every_s": 55.083291344924874,
+    "gap_s": 48.466624678258164,
+    "mph": 44.9999999999997,
+    "at": 7.86,
+    "mile": 7.9,
+    "lost_min": -5.684341886080801e-13
+   }
+  },
+  {
+   "track": "Wilmington > South end",
+   "at_45": {
+    "every_s": 54.09142981539844,
+    "gap_s": 47.474763148741964,
+    "mph": 45.00000000006928,
+    "at": 17.498570888948393,
+    "mile": 5.0,
+    "lost_min": -2.6678511252005894e-11
+   },
+   "with_rule": {
+    "every_s": 54.09142981539844,
+    "gap_s": 47.474763148741964,
+    "mph": 45.00000000006928,
+    "at": 17.498570888948393,
+    "mile": 5.0,
+    "lost_min": -2.7315261164062576e-11
+   }
+  },
+  {
+   "track": "Wilmington > Jeffersonville",
+   "at_45": {
+    "every_s": 36.86646397721006,
+    "gap_s": 30.249797310543475,
+    "mph": 45.000000000000554,
+    "at": 15.261429111051608,
+    "mile": 37.8,
+    "lost_min": -1.356662930144618e-12
+   },
+   "with_rule": {
+    "every_s": 36.86646397721006,
+    "gap_s": 30.249797310543475,
+    "mph": 45.000000000000554,
+    "at": 15.261429111051608,
+    "mile": 37.8,
+    "lost_min": -1.356662930144618e-12
+   }
+  },
+  {
+   "track": "Jeffersonville > Wilmington",
+   "at_45": {
+    "every_s": 41.838018439757434,
+    "gap_s": 35.22135177308681,
+    "mph": 44.99999999997307,
+    "at": 9.261663167261787,
+    "mile": 31.2,
+    "lost_min": 5.4266517205784735e-12
+   },
+   "with_rule": {
+    "every_s": 41.838018439757434,
+    "gap_s": 35.22135177308681,
+    "mph": 44.99999999997307,
+    "at": 9.261663167261787,
+    "mile": 31.2,
+    "lost_min": 4.638511796883904e-12
+   }
+  },
+  {
+   "track": "Jeffersonville > Columbus South",
+   "at_45": {
+    "every_s": 50.760508934397876,
+    "gap_s": 44.14384226773028,
+    "mph": 44.999999999993676,
+    "at": 24.61833683273825,
+    "mile": 65.1,
+    "lost_min": 7.86712917033583e-12
+   },
+   "with_rule": {
+    "every_s": 50.760508934397876,
+    "gap_s": 44.14384226773028,
+    "mph": 44.999999999993676,
+    "at": 24.61833683273825,
+    "mile": 65.1,
+    "lost_min": 7.86712917033583e-12
+   }
+  },
+  {
+   "track": "Columbus South > Jeffersonville",
+   "at_45": {
+    "every_s": 51.13988358712595,
+    "gap_s": 44.52321692045936,
+    "mph": 45.000000000000554,
+    "at": 12.528186166914992,
+    "mile": 67.3,
+    "lost_min": 1.1944697083284457e-11
+   },
+   "with_rule": {
+    "every_s": 51.13988358712595,
+    "gap_s": 44.52321692045936,
+    "mph": 45.000000000000554,
+    "at": 12.528186166914992,
+    "mile": 67.3,
+    "lost_min": 1.1944667477337134e-11
+   }
+  },
+  {
+   "track": "Columbus South > Columbus North",
+   "at_45": {
+    "every_s": 51.75474046734416,
+    "gap_s": 45.13807380067455,
+    "mph": 44.999999999979934,
+    "at": 8.771813833085034,
+    "mile": 88.6,
+    "lost_min": 1.0550138540565967e-11
+   },
+   "with_rule": {
+    "every_s": 51.75474046734416,
+    "gap_s": 45.13807380067455,
+    "mph": 44.999999999979934,
+    "at": 8.771813833085034,
+    "mile": 88.6,
+    "lost_min": 1.0550138540565967e-11
+   }
+  },
+  {
+   "track": "Columbus North > Columbus South",
+   "at_45": {
+    "every_s": 51.75474046734416,
+    "gap_s": 45.138073800677574,
+    "mph": 45.000000000000554,
+    "at": 27.778479630608786,
+    "mile": 86.9,
+    "lost_min": 1.0550138540565966e-11
+   },
+   "with_rule": {
+    "every_s": 51.75474046734416,
+    "gap_s": 45.138073800677574,
+    "mph": 45.000000000000554,
+    "at": 27.778479630608786,
+    "mile": 86.9,
+    "lost_min": 1.0550227358407938e-11
+   }
+  },
+  {
+   "track": "Columbus North > Mansfield",
+   "at_45": {
+    "every_s": 62.13761667344443,
+    "gap_s": 55.52095000677784,
+    "mph": 45.000000000000554,
+    "at": 35.82152036939124,
+    "mile": 150.5,
+    "lost_min": 1.6340588141853612e-11
+   },
+   "with_rule": {
+    "every_s": 58.105841771275664,
+    "gap_s": 51.48917510460706,
+    "mph": 44.999999999986805,
+    "at": 48.82152036939124,
+    "mile": 163.5,
+    "lost_min": 0.4491168756537566
+   }
+  },
+  {
+   "track": "Mansfield > Columbus North",
+   "at_45": {
+    "every_s": 66.06292252485764,
+    "gap_s": 59.44625585818903,
+    "mph": 44.999999999986805,
+    "at": 6.9001815708868435,
+    "mile": 161.7,
+    "lost_min": 1.6340588141853612e-11
+   },
+   "with_rule": {
+    "every_s": 56.88470535169927,
+    "gap_s": 50.26803868502965,
+    "mph": 44.999999999979934,
+    "at": 20.360181570886837,
+    "mile": 148.2,
+    "lost_min": 0.6315670846247484
+   }
+  },
+  {
+   "track": "Mansfield > Ashland",
+   "at_45": {
+    "every_s": 71.83363467373056,
+    "gap_s": 65.21696800706397,
+    "mph": 45.000000000000554,
+    "at": 2.599818429113185,
+    "mile": 171.2,
+    "lost_min": 4.032093177859979e-12
+   },
+   "with_rule": {
+    "every_s": 58.787394789143946,
+    "gap_s": 52.17072812247534,
+    "mph": 44.999999999986805,
+    "at": 3.2398184291131713,
+    "mile": 171.8,
+    "lost_min": 0.5157835423080845
+   }
+  },
+  {
+   "track": "Ashland > Mansfield",
+   "at_45": {
+    "every_s": 75.91631127015717,
+    "gap_s": 69.29964460348755,
+    "mph": 44.999999999979934,
+    "at": 5.913216934752484,
+    "mile": 176.1,
+    "lost_min": 1.6598278307355942e-12
+   },
+   "with_rule": {
+    "every_s": 60.8514007011936,
+    "gap_s": 51.17300826994132,
+    "mph": 30.764406601094436,
+    "at": 5.8732169347524845,
+    "mile": 176.1,
+    "lost_min": 0.6491168756395004
+   }
+  },
+  {
+   "track": "Ashland > Lodi and Seville",
+   "at_45": {
+    "every_s": 59.81787310946129,
+    "gap_s": 53.201206442790664,
+    "mph": 44.99999999997307,
+    "at": 7.506783065247532,
+    "mile": 189.5,
+    "lost_min": 6.669627813001476e-12
+   },
+   "with_rule": {
+    "every_s": 59.81787310946129,
+    "gap_s": 53.201206442790664,
+    "mph": 44.99999999997307,
+    "at": 7.506783065247532,
+    "mile": 189.5,
+    "lost_min": 6.669664820435628e-12
+   }
+  },
+  {
+   "track": "Lodi and Seville > Ashland",
+   "at_45": {
+    "every_s": 59.544836701708846,
+    "gap_s": 52.92817003504175,
+    "mph": 44.999999999997115,
+    "at": 18.188457958842086,
+    "mile": 185.6,
+    "lost_min": -1.6522487082208196e-12
+   },
+   "with_rule": {
+    "every_s": 59.544836701708846,
+    "gap_s": 52.92817003504175,
+    "mph": 44.999999999997115,
+    "at": 18.188457958842086,
+    "mile": 185.6,
+    "lost_min": -1.6522487082208196e-12
+   }
+  },
+  {
+   "track": "Lodi and Seville > North end",
+   "at_45": {
+    "every_s": 72.39705626204886,
+    "gap_s": 65.78038959538834,
+    "mph": 45.000000000041794,
+    "at": 7.4915420411579134,
+    "mile": 211.3,
+    "lost_min": -2.6557245291769504e-11
+   },
+   "with_rule": {
+    "every_s": 58.3246162183932,
+    "gap_s": 51.70794955173268,
+    "mph": 45.000000000041794,
+    "at": 13.091542041157936,
+    "mile": 216.9,
+    "lost_min": 0.8491168756134659
+   }
+  },
+  {
+   "track": "North end > Lodi and Seville",
+   "at_45": {
+    "every_s": 52.469694559269556,
+    "gap_s": 45.85302789260297,
+    "mph": 45.000000000000554,
+    "at": 20.020000000000007,
+    "mile": 207.0,
+    "lost_min": -6.139089236967266e-13
+   },
+   "with_rule": {
+    "every_s": 52.469694559269556,
+    "gap_s": 45.85302789260297,
+    "mph": 45.000000000000554,
+    "at": 20.020000000000007,
+    "mile": 207.0,
+    "lost_min": -6.139089236967266e-13
+   }
+  }
+ ],
+ "rule": {
+  "mph": 30,
+  "north": [
+   [
+    150.3,
+    150.8
+   ],
+   [
+    171.0,
+    171.6
+   ],
+   [
+    210.6,
+    211.7
+   ]
+  ],
+  "south": [
+   [
+    176.5,
+    175.7
+   ],
+   [
+    162.0,
+    161.5
+   ],
+   [
+    150.3,
+    150.2
+   ]
+  ],
+  "miles_from": "the south end, by Mason",
+  "minutes_end_to_end": [
+   1.8,
+   1.3
+  ]
+ },
+ "track_shut": {
+  "10,000 a day": {
+   "the sheet": {
+    "average": 0.9732,
+    "worst": 0.9576,
+    "cars": 3900
+   },
+   "flat, the old way to count junctions": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.9732,
+    "worst": 0.9576,
+    "days": 8,
+    "cars": 3900
+   },
+   "flat, the settled junction rule": {
+    "same_track": {
+     "track": "Columbus South > Columbus North",
+     "average": 0.9696,
+     "worst": 0.9499,
+     "days": 8,
+     "cars": 3900
+    },
+    "worst_track": {
+     "track": "North end > Lodi and Seville",
+     "average": 0.9566,
+     "worst": 0.9446,
+     "days": 8,
+     "cars": 3900
+    },
+    "normal_day": 0.9956,
+    "hours_a_box": 3.548
+   },
+   "real hills, no fix": {
+    "same_track": {
+     "track": "Columbus South > Columbus North",
+     "average": 0.9131,
+     "worst": 0.8716,
+     "days": 8,
+     "cars": 3900
+    },
+    "worst_track": {
+     "track": "Mansfield > Ashland",
+     "average": 0.8873,
+     "worst": 0.8576,
+     "days": 8,
+     "cars": 3900
+    },
+    "normal_day": 0.9956,
+    "hours_a_box": 3.553
+   },
+   "real hills, both fixes": {
+    "same_track": {
+     "track": "Columbus South > Columbus North",
+     "average": 0.9661,
+     "worst": 0.9462,
+     "days": 8,
+     "cars": 3900
+    },
+    "worst_track": {
+     "track": "North end > Lodi and Seville",
+     "average": 0.9577,
+     "worst": 0.951,
+     "days": 8,
+     "cars": 3900
+    },
+    "normal_day": 0.9929,
+    "hours_a_box": 3.643
+   },
+   "fixes_cost_min_a_box": 5.4
+  },
+  "15,000 a day": {
+   "the sheet": {
+    "average": 0.96,
+    "worst": 0.9496,
+    "cars": 6600
+   },
+   "flat, the old way to count junctions": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.9601,
+    "worst": 0.9496,
+    "days": 8,
+    "cars": 6600
+   },
+   "flat, the settled junction rule": {
+    "same_track": {
+     "track": "Columbus South > Columbus North",
+     "average": 0.906,
+     "worst": 0.8771,
+     "days": 8,
+     "cars": 6600
+    },
+    "worst_track": {
+     "track": "Columbus North > Columbus South",
+     "average": 0.8453,
+     "worst": 0.7522,
+     "days": 8,
+     "cars": 6600
+    },
+    "normal_day": 0.9851,
+    "hours_a_box": 3.72
+   },
+   "real hills, no fix": {
+    "same_track": {
+     "track": "Columbus South > Columbus North",
+     "average": 0.832,
+     "worst": 0.8172,
+     "days": 8,
+     "cars": 6600
+    },
+    "worst_track": {
+     "track": "Columbus North > Columbus South",
+     "average": 0.8309,
+     "worst": 0.7635,
+     "days": 8,
+     "cars": 6600
+    },
+    "normal_day": 0.9481,
+    "hours_a_box": 3.79
+   },
+   "real hills, both fixes": {
+    "same_track": {
+     "track": "Columbus South > Columbus North",
+     "average": 0.9517,
+     "worst": 0.9428,
+     "days": 8,
+     "cars": 6600
+    },
+    "worst_track": {
+     "track": "North end > Lodi and Seville",
+     "average": 0.9445,
+     "worst": 0.9388,
+     "days": 8,
+     "cars": 6600
+    },
+    "normal_day": 0.9929,
+    "hours_a_box": 3.667
+   },
+   "fixes_cost_min_a_box": -7.4
+  },
+  "the full list on the first line alone": {
+   "boxes": 4621,
+   "boxes_that_never_touch_the_first_line": 58,
+   "flat, the settled junction rule": {
+    "same_track": {
+     "track": "Columbus South > Columbus North",
+     "average": 0.9617,
+     "worst": 0.9512,
+     "days": 8,
+     "cars": 2220
+    },
+    "worst_track": {
+     "track": "Jeffersonville > Columbus South",
+     "average": 0.95,
+     "worst": 0.9458,
+     "days": 8,
+     "cars": 2220
+    },
+    "normal_day": 1.0,
+    "hours_a_box": 2.843
+   },
+   "real hills, no fix": {
+    "same_track": {
+     "track": "Columbus South > Columbus North",
+     "average": 0.9432,
+     "worst": 0.9312,
+     "days": 8,
+     "cars": 2220
+    },
+    "worst_track": {
+     "track": "Columbus South > Columbus North",
+     "average": 0.9432,
+     "worst": 0.9312,
+     "days": 8,
+     "cars": 2220
+    },
+    "normal_day": 1.0,
+    "hours_a_box": 2.847
+   },
+   "real hills, both fixes": {
+    "same_track": {
+     "track": "Columbus South > Columbus North",
+     "average": 0.9567,
+     "worst": 0.9476,
+     "days": 8,
+     "cars": 2220
+    },
+    "worst_track": {
+     "track": "Jeffersonville > Columbus South",
+     "average": 0.9486,
+     "worst": 0.945,
+     "days": 8,
+     "cars": 2220
+    },
+    "normal_day": 1.0,
+    "hours_a_box": 2.952
+   },
+   "fixes_cost_min_a_box": 6.3
+  },
+  "slow_spots_alone_cost_min_a_box": 0.3
+ },
+ "full_list_cars": {
+  "working": 2220,
+  "owned": 2467,
+  "normal": 1.0,
+  "shut": {
+   "track": "Jeffersonville > Columbus South",
+   "average": 0.9486,
+   "worst": 0.945,
+   "days": 8,
+   "cars": 2220
+  },
+  "shut_with_far_more_cars": 0.9486
+ },
+ "first_line": {
+  "likely": {
+   "boxes": 1576,
+   "cars": 560,
+   "on_time": 0.9987,
+   "worst_day": 0.9942,
+   "days": 8,
+   "hours_a_box": 2.929,
+   "empty": 0.205,
+   "empty_own_cars": 0.205,
+   "string": 4.7,
+   "junction": {
+    "name": "North end",
+    "wait": 0.0,
+    "longest": 3.3
+   },
+   "rickenbacker": [
+    0.2,
+    1.6
+   ],
+   "busiest": {
+    "track": "Mansfield > Ashland",
+    "room": 0.443,
+    "hour": 10,
+    "cars": 516,
+    "hill_wait": 0.0,
+    "hill_longest": 0.8
+   },
+   "hill": {
+    "track": "Ashland > Mansfield",
+    "wait": 0.2,
+    "longest": 2.7
+   },
+   "stands": 633,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 1.0,
+    "steel mill and what feeds it": 1.0,
+    "chips, named shippers, other new projects": 0.995,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "South end": {
+     "out": 243,
+     "into": 269,
+     "stands": 94,
+     "slides_busiest_hour": 42,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 1.1
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 50,
+     "slides_busiest_hour": 21,
+     "hour": 10,
+     "wait": 0.1,
+     "longest": 1.0
+    },
+    "Jeffersonville": {
+     "out": 380,
+     "into": 149,
+     "stands": 102,
+     "slides_busiest_hour": 46,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.4
+    },
+    "Columbus South": {
+     "out": 239,
+     "into": 302,
+     "stands": 106,
+     "slides_busiest_hour": 45,
+     "hour": 9,
+     "wait": 0.2,
+     "longest": 1.6
+    },
+    "Columbus North": {
+     "out": 121,
+     "into": 193,
+     "stands": 66,
+     "slides_busiest_hour": 28,
+     "hour": 9,
+     "wait": 0.2,
+     "longest": 2.7
+    },
+    "Mansfield": {
+     "out": 66,
+     "into": 74,
+     "stands": 31,
+     "slides_busiest_hour": 12,
+     "hour": 10,
+     "wait": 0.0,
+     "longest": 1.2
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 6,
+     "slides_busiest_hour": 2,
+     "hour": 9,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Lodi and Seville": {
+     "out": 116,
+     "into": 103,
+     "stands": 47,
+     "slides_busiest_hour": 18,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "North end": {
+     "out": 240,
+     "into": 398,
+     "stands": 131,
+     "slides_busiest_hour": 51,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 3.3
+    }
+   },
+   "tracks": [
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.443,
+     "hour": 10,
+     "cars": 516,
+     "hill_wait": 0.0,
+     "hill_longest": 0.8
+    },
+    {
+     "track": "Ashland > Mansfield",
+     "room": 0.39,
+     "hour": 7,
+     "cars": 474,
+     "hill_wait": 0.2,
+     "hill_longest": 2.7
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.39,
+     "hour": 12,
+     "cars": 407,
+     "hill_wait": 0.0,
+     "hill_longest": 0.8
+    },
+    {
+     "track": "Mansfield > Columbus North",
+     "room": 0.368,
+     "hour": 7,
+     "cars": 496,
+     "hill_wait": 0.0,
+     "hill_longest": 0.9
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.366,
+     "hour": 9,
+     "cars": 539,
+     "hill_wait": 0.0,
+     "hill_longest": 1.0
+    }
+   ],
+   "cars_needed": {
+    "working": 560,
+    "owned": 622,
+    "normal": 0.9973,
+    "shut": {
+     "track": "Jeffersonville > Columbus South",
+     "average": 0.94,
+     "worst": 0.9341,
+     "days": 8,
+     "cars": 560
+    },
+    "shut_with_far_more_cars": 0.9423
+   },
+   "by_kind": {
+    "old pattern": 564,
+    "steel mill and what feeds it": 485,
+    "chips, named shippers, other new projects": 436,
+    "sea line": 0,
+    "off trains at Rickenbacker": 91
+   },
+   "fixes": false
+  },
+  "high": {
+   "boxes": 2403,
+   "cars": 1160,
+   "on_time": 1.0,
+   "worst_day": 1.0,
+   "days": 8,
+   "hours_a_box": 2.923,
+   "empty": 0.095,
+   "empty_own_cars": 0.095,
+   "string": 4.5,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 0.2,
+    "longest": 3.3
+   },
+   "rickenbacker": [
+    0.2,
+    3.3
+   ],
+   "busiest": {
+    "track": "Mansfield > Ashland",
+    "room": 0.493,
+    "hour": 10,
+    "cars": 829,
+    "hill_wait": 0.0,
+    "hill_longest": 1.3
+   },
+   "hill": {
+    "track": "Ashland > Mansfield",
+    "wait": 0.3,
+    "longest": 2.0
+   },
+   "stands": 955,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 1.0,
+    "steel mill and what feeds it": 1.0,
+    "chips, named shippers, other new projects": 1.0,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "South end": {
+     "out": 334,
+     "into": 342,
+     "stands": 129,
+     "slides_busiest_hour": 55,
+     "hour": 9,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "Wilmington": {
+     "out": 342,
+     "into": 177,
+     "stands": 101,
+     "slides_busiest_hour": 40,
+     "hour": 12,
+     "wait": 0.1,
+     "longest": 1.0
+    },
+    "Jeffersonville": {
+     "out": 448,
+     "into": 278,
+     "stands": 136,
+     "slides_busiest_hour": 64,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.3
+    },
+    "Columbus South": {
+     "out": 461,
+     "into": 516,
+     "stands": 189,
+     "slides_busiest_hour": 82,
+     "hour": 10,
+     "wait": 0.2,
+     "longest": 3.3
+    },
+    "Columbus North": {
+     "out": 121,
+     "into": 193,
+     "stands": 64,
+     "slides_busiest_hour": 30,
+     "hour": 10,
+     "wait": 0.1,
+     "longest": 2.7
+    },
+    "Mansfield": {
+     "out": 99,
+     "into": 100,
+     "stands": 41,
+     "slides_busiest_hour": 17,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.0
+    },
+    "Ashland": {
+     "out": 85,
+     "into": 0,
+     "stands": 23,
+     "slides_busiest_hour": 9,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Lodi and Seville": {
+     "out": 263,
+     "into": 171,
+     "stands": 91,
+     "slides_busiest_hour": 35,
+     "hour": 12,
+     "wait": 0.1,
+     "longest": 0.9
+    },
+    "North end": {
+     "out": 251,
+     "into": 626,
+     "stands": 181,
+     "slides_busiest_hour": 73,
+     "hour": 13,
+     "wait": 0.0,
+     "longest": 2.2
+    }
+   },
+   "tracks": [
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.493,
+     "hour": 10,
+     "cars": 829,
+     "hill_wait": 0.0,
+     "hill_longest": 1.3
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.444,
+     "hour": 12,
+     "cars": 625,
+     "hill_wait": 0.0,
+     "hill_longest": 0.7
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.405,
+     "hour": 11,
+     "cars": 856,
+     "hill_wait": 0.0,
+     "hill_longest": 1.0
+    },
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.395,
+     "hour": 10,
+     "cars": 800,
+     "hill_wait": 0.0,
+     "hill_longest": 0.4
+    },
+    {
+     "track": "Mansfield > Columbus North",
+     "room": 0.375,
+     "hour": 8,
+     "cars": 717,
+     "hill_wait": 0.0,
+     "hill_longest": 0.9
+    }
+   ],
+   "cars_needed": {
+    "working": 1160,
+    "owned": 1289,
+    "normal": 1.0,
+    "shut": {
+     "track": "Jeffersonville > Columbus South",
+     "average": 0.9396,
+     "worst": 0.9334,
+     "days": 8,
+     "cars": 1160
+    },
+    "shut_with_far_more_cars": 0.9396
+   },
+   "by_kind": {
+    "old pattern": 564,
+    "steel mill and what feeds it": 682,
+    "chips, named shippers, other new projects": 883,
+    "sea line": 0,
+    "off trains at Rickenbacker": 273
+   },
+   "fixes": false
+  },
+  "full list": {
+   "boxes": 4621,
+   "cars": 2220,
+   "on_time": 1.0,
+   "worst_day": 1.0,
+   "days": 8,
+   "hours_a_box": 2.952,
+   "empty": 0.015,
+   "empty_own_cars": 0.015,
+   "string": 7.2,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 0.3,
+    "longest": 3.7
+   },
+   "rickenbacker": [
+    0.3,
+    3.7
+   ],
+   "busiest": {
+    "track": "Mansfield > Ashland",
+    "room": 0.377,
+    "hour": 11,
+    "cars": 1229,
+    "hill_wait": 0.1,
+    "hill_longest": 2.1
+   },
+   "hill": {
+    "track": "Mansfield > Ashland",
+    "wait": 0.1,
+    "longest": 2.1
+   },
+   "stands": 1744,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 1.0,
+    "steel mill and what feeds it": 1.0,
+    "chips, named shippers, other new projects": 1.0,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "South end": {
+     "out": 718,
+     "into": 829,
+     "stands": 275,
+     "slides_busiest_hour": 120,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.7
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 50,
+     "slides_busiest_hour": 19,
+     "hour": 11,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "Jeffersonville": {
+     "out": 899,
+     "into": 747,
+     "stands": 311,
+     "slides_busiest_hour": 123,
+     "hour": 8,
+     "wait": 0.3,
+     "longest": 2.9
+    },
+    "Columbus South": {
+     "out": 1029,
+     "into": 1028,
+     "stands": 385,
+     "slides_busiest_hour": 171,
+     "hour": 9,
+     "wait": 0.3,
+     "longest": 3.7
+    },
+    "Columbus North": {
+     "out": 353,
+     "into": 504,
+     "stands": 169,
+     "slides_busiest_hour": 75,
+     "hour": 10,
+     "wait": 0.3,
+     "longest": 2.4
+    },
+    "Mansfield": {
+     "out": 180,
+     "into": 236,
+     "stands": 86,
+     "slides_busiest_hour": 35,
+     "hour": 10,
+     "wait": 0.2,
+     "longest": 2.1
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 5,
+     "slides_busiest_hour": 2,
+     "hour": 9,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Lodi and Seville": {
+     "out": 211,
+     "into": 103,
+     "stands": 62,
+     "slides_busiest_hour": 26,
+     "hour": 13,
+     "wait": 0.1,
+     "longest": 1.5
+    },
+    "North end": {
+     "out": 1060,
+     "into": 1087,
+     "stands": 401,
+     "slides_busiest_hour": 160,
+     "hour": 13,
+     "wait": 0.2,
+     "longest": 2.7
+    }
+   },
+   "tracks": [
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.377,
+     "hour": 11,
+     "cars": 1229,
+     "hill_wait": 0.1,
+     "hill_longest": 2.1
+    },
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.368,
+     "hour": 10,
+     "cars": 1215,
+     "hill_wait": 0.0,
+     "hill_longest": 1.0
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.355,
+     "hour": 12,
+     "cars": 1105,
+     "hill_wait": 0.0,
+     "hill_longest": 1.6
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.332,
+     "hour": 10,
+     "cars": 1341,
+     "hill_wait": 0.1,
+     "hill_longest": 1.0
+    },
+    {
+     "track": "Mansfield > Columbus North",
+     "room": 0.305,
+     "hour": 9,
+     "cars": 1393,
+     "hill_wait": 0.1,
+     "hill_longest": 1.2
+    }
+   ],
+   "cars_needed": {
+    "working": 2220,
+    "owned": 2467,
+    "normal": 1.0,
+    "shut": {
+     "track": "Jeffersonville > Columbus South",
+     "average": 0.9486,
+     "worst": 0.945,
+     "days": 8,
+     "cars": 2220
+    },
+    "shut_with_far_more_cars": 0.9486
+   },
+   "by_kind": {
+    "old pattern": 1858,
+    "steel mill and what feeds it": 1500,
+    "chips, named shippers, other new projects": 541,
+    "sea line": 0,
+    "off trains at Rickenbacker": 722
+   },
+   "fixes": true
+  },
+  "the likely boxes, old pattern": {
+   "boxes": 1576,
+   "cars": 560,
+   "on_time": 0.9997,
+   "worst_day": 0.9975,
+   "days": 8,
+   "hours_a_box": 2.99,
+   "empty": 0.054,
+   "empty_own_cars": 0.054,
+   "string": 4.6,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 0.2,
+    "longest": 1.3
+   },
+   "rickenbacker": [
+    0.2,
+    1.3
+   ],
+   "busiest": {
+    "track": "Mansfield > Ashland",
+    "room": 0.391,
+    "hour": 10,
+    "cars": 447,
+    "hill_wait": 0.0,
+    "hill_longest": 0.9
+   },
+   "hill": {
+    "track": "Mansfield > Ashland",
+    "wait": 0.0,
+    "longest": 0.9
+   },
+   "stands": 613,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 1.0
+   },
+   "stops": {
+    "South end": {
+     "out": 451,
+     "into": 486,
+     "stands": 173,
+     "slides_busiest_hour": 71,
+     "hour": 9,
+     "wait": 0.0,
+     "longest": 1.1
+    },
+    "Wilmington": {
+     "out": 0,
+     "into": 0,
+     "stands": 0,
+     "slides_busiest_hour": 0,
+     "hour": 0,
+     "wait": 0.0,
+     "longest": 0.0
+    },
+    "Jeffersonville": {
+     "out": 85,
+     "into": 38,
+     "stands": 28,
+     "slides_busiest_hour": 11,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 0.6
+    },
+    "Columbus South": {
+     "out": 267,
+     "into": 276,
+     "stands": 108,
+     "slides_busiest_hour": 45,
+     "hour": 11,
+     "wait": 0.2,
+     "longest": 1.3
+    },
+    "Columbus North": {
+     "out": 269,
+     "into": 292,
+     "stands": 112,
+     "slides_busiest_hour": 47,
+     "hour": 10,
+     "wait": 0.2,
+     "longest": 1.3
+    },
+    "Mansfield": {
+     "out": 95,
+     "into": 43,
+     "stands": 30,
+     "slides_busiest_hour": 12,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.0
+    },
+    "Ashland": {
+     "out": 0,
+     "into": 0,
+     "stands": 0,
+     "slides_busiest_hour": 0,
+     "hour": 0,
+     "wait": 0.0,
+     "longest": 0.0
+    },
+    "Lodi and Seville": {
+     "out": 0,
+     "into": 0,
+     "stands": 0,
+     "slides_busiest_hour": 0,
+     "hour": 0,
+     "wait": 0.0,
+     "longest": 0.0
+    },
+    "North end": {
+     "out": 409,
+     "into": 440,
+     "stands": 162,
+     "slides_busiest_hour": 66,
+     "hour": 11,
+     "wait": 0.0,
+     "longest": 1.1
+    }
+   },
+   "tracks": [
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.391,
+     "hour": 10,
+     "cars": 447,
+     "hill_wait": 0.0,
+     "hill_longest": 0.9
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.383,
+     "hour": 11,
+     "cars": 447,
+     "hill_wait": 0.0,
+     "hill_longest": 0.0
+    },
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.298,
+     "hour": 11,
+     "cars": 447,
+     "hill_wait": 0.0,
+     "hill_longest": 0.0
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.292,
+     "hour": 9,
+     "cars": 468,
+     "hill_wait": 0.0,
+     "hill_longest": 0.8
+    },
+    {
+     "track": "Wilmington > South end",
+     "room": 0.263,
+     "hour": 11,
+     "cars": 488,
+     "hill_wait": 0.0,
+     "hill_longest": 0.4
+    }
+   ]
+  },
+  "likely times 5": {
+   "boxes": 7881,
+   "cars": 3310,
+   "on_time": 0.9997,
+   "worst_day": 0.9986,
+   "days": 4,
+   "hours_a_box": 3.042,
+   "empty": 0.134,
+   "empty_own_cars": 0.134,
+   "string": 8.1,
+   "junction": {
+    "name": "Columbus North",
+    "wait": 0.6,
+    "longest": 15.1
+   },
+   "rickenbacker": [
+    0.4,
+    5.5
+   ],
+   "busiest": {
+    "track": "Mansfield > Columbus North",
+    "room": 0.684,
+    "hour": 8,
+    "cars": 2283,
+    "hill_wait": 0.2,
+    "hill_longest": 2.4
+   },
+   "hill": {
+    "track": "Columbus North > Columbus South",
+    "wait": 0.5,
+    "longest": 7.6
+   },
+   "stands": 2995,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 1.0,
+    "steel mill and what feeds it": 1.0,
+    "chips, named shippers, other new projects": 0.999,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "South end": {
+     "out": 1216,
+     "into": 1345,
+     "stands": 450,
+     "slides_busiest_hour": 206,
+     "hour": 9,
+     "wait": 0.4,
+     "longest": 7.7
+    },
+    "Wilmington": {
+     "out": 771,
+     "into": 442,
+     "stands": 227,
+     "slides_busiest_hour": 106,
+     "hour": 11,
+     "wait": 0.1,
+     "longest": 2.2
+    },
+    "Jeffersonville": {
+     "out": 1898,
+     "into": 747,
+     "stands": 487,
+     "slides_busiest_hour": 237,
+     "hour": 8,
+     "wait": 0.5,
+     "longest": 4.7
+    },
+    "Columbus South": {
+     "out": 1195,
+     "into": 1508,
+     "stands": 507,
+     "slides_busiest_hour": 232,
+     "hour": 10,
+     "wait": 0.4,
+     "longest": 5.5
+    },
+    "Columbus North": {
+     "out": 604,
+     "into": 965,
+     "stands": 321,
+     "slides_busiest_hour": 141,
+     "hour": 10,
+     "wait": 0.6,
+     "longest": 15.1
+    },
+    "Mansfield": {
+     "out": 329,
+     "into": 368,
+     "stands": 137,
+     "slides_busiest_hour": 58,
+     "hour": 11,
+     "wait": 0.2,
+     "longest": 2.6
+    },
+    "Ashland": {
+     "out": 86,
+     "into": 0,
+     "stands": 25,
+     "slides_busiest_hour": 12,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.9
+    },
+    "Lodi and Seville": {
+     "out": 580,
+     "into": 514,
+     "stands": 214,
+     "slides_busiest_hour": 94,
+     "hour": 11,
+     "wait": 0.1,
+     "longest": 2.7
+    },
+    "North end": {
+     "out": 1202,
+     "into": 1993,
+     "stands": 627,
+     "slides_busiest_hour": 266,
+     "hour": 13,
+     "wait": 0.4,
+     "longest": 11.0
+    }
+   },
+   "tracks": [
+    {
+     "track": "Mansfield > Columbus North",
+     "room": 0.684,
+     "hour": 8,
+     "cars": 2283,
+     "hill_wait": 0.2,
+     "hill_longest": 2.4
+    },
+    {
+     "track": "Columbus South > Jeffersonville",
+     "room": 0.671,
+     "hour": 10,
+     "cars": 2962,
+     "hill_wait": 0.4,
+     "hill_longest": 4.6
+    },
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.601,
+     "hour": 11,
+     "cars": 2516,
+     "hill_wait": 0.0,
+     "hill_longest": 1.7
+    },
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.576,
+     "hour": 11,
+     "cars": 2565,
+     "hill_wait": 0.2,
+     "hill_longest": 1.7
+    },
+    {
+     "track": "Ashland > Mansfield",
+     "room": 0.571,
+     "hour": 8,
+     "cars": 2187,
+     "hill_wait": 0.3,
+     "hill_longest": 1.4
+    }
+   ]
+  },
+  "likely times 8": {
+   "boxes": 12609,
+   "cars": 5296,
+   "on_time": 0.9999,
+   "worst_day": 0.9997,
+   "days": 4,
+   "hours_a_box": 3.077,
+   "empty": 0.121,
+   "empty_own_cars": 0.121,
+   "string": 8.6,
+   "junction": {
+    "name": "Columbus North",
+    "wait": 1.0,
+    "longest": 23.5
+   },
+   "rickenbacker": [
+    1.0,
+    9.3
+   ],
+   "busiest": {
+    "track": "Columbus South > Jeffersonville",
+    "room": 0.867,
+    "hour": 10,
+    "cars": 4729,
+    "hill_wait": 0.9,
+    "hill_longest": 8.0
+   },
+   "hill": {
+    "track": "Columbus North > Columbus South",
+    "wait": 1.1,
+    "longest": 15.7
+   },
+   "stands": 4757,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 1.0,
+    "steel mill and what feeds it": 1.0,
+    "chips, named shippers, other new projects": 1.0,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "South end": {
+     "out": 1946,
+     "into": 2152,
+     "stands": 716,
+     "slides_busiest_hour": 315,
+     "hour": 10,
+     "wait": 0.7,
+     "longest": 12.6
+    },
+    "Wilmington": {
+     "out": 1234,
+     "into": 708,
+     "stands": 381,
+     "slides_busiest_hour": 152,
+     "hour": 12,
+     "wait": 0.1,
+     "longest": 2.7
+    },
+    "Jeffersonville": {
+     "out": 3037,
+     "into": 1195,
+     "stands": 768,
+     "slides_busiest_hour": 374,
+     "hour": 9,
+     "wait": 1.1,
+     "longest": 7.7
+    },
+    "Columbus South": {
+     "out": 1911,
+     "into": 2412,
+     "stands": 801,
+     "slides_busiest_hour": 360,
+     "hour": 9,
+     "wait": 1.0,
+     "longest": 9.3
+    },
+    "Columbus North": {
+     "out": 966,
+     "into": 1544,
+     "stands": 529,
+     "slides_busiest_hour": 213,
+     "hour": 10,
+     "wait": 1.0,
+     "longest": 23.5
+    },
+    "Mansfield": {
+     "out": 527,
+     "into": 588,
+     "stands": 211,
+     "slides_busiest_hour": 93,
+     "hour": 10,
+     "wait": 0.2,
+     "longest": 2.6
+    },
+    "Ashland": {
+     "out": 137,
+     "into": 0,
+     "stands": 38,
+     "slides_busiest_hour": 18,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 1.8
+    },
+    "Lodi and Seville": {
+     "out": 929,
+     "into": 822,
+     "stands": 336,
+     "slides_busiest_hour": 145,
+     "hour": 11,
+     "wait": 0.1,
+     "longest": 2.9
+    },
+    "North end": {
+     "out": 1922,
+     "into": 3188,
+     "stands": 977,
+     "slides_busiest_hour": 410,
+     "hour": 12,
+     "wait": 0.6,
+     "longest": 17.0
+    }
+   },
+   "tracks": [
+    {
+     "track": "Columbus South > Jeffersonville",
+     "room": 0.867,
+     "hour": 10,
+     "cars": 4729,
+     "hill_wait": 0.9,
+     "hill_longest": 8.0
+    },
+    {
+     "track": "Lodi and Seville > Ashland",
+     "room": 0.854,
+     "hour": 8,
+     "cars": 3384,
+     "hill_wait": 0.8,
+     "hill_longest": 10.2
+    },
+    {
+     "track": "Jeffersonville > Columbus South",
+     "room": 0.839,
+     "hour": 9,
+     "cars": 5338,
+     "hill_wait": 0.9,
+     "hill_longest": 5.4
+    },
+    {
+     "track": "Columbus North > Columbus South",
+     "room": 0.827,
+     "hour": 6,
+     "cars": 3995,
+     "hill_wait": 1.1,
+     "hill_longest": 15.7
+    },
+    {
+     "track": "Ashland > Mansfield",
+     "room": 0.825,
+     "hour": 8,
+     "cars": 3475,
+     "hill_wait": 0.4,
+     "hill_longest": 1.9
+    }
+   ]
+  }
+ },
+ "lumps": {
+  "full list, every train box ready between 6 and 7 am": {
+   "boxes": 4621,
+   "cars": 2220,
+   "on_time": 0.9996,
+   "worst_day": 0.9969,
+   "days": 8,
+   "hours_a_box": 2.97,
+   "empty": 0.027,
+   "empty_own_cars": 0.027,
+   "string": 7.3,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 0.6,
+    "longest": 13.1
+   },
+   "rickenbacker": [
+    0.6,
+    13.1
+   ],
+   "busiest": {
+    "track": "Columbus North > Mansfield",
+    "room": 0.769,
+    "hour": 7,
+    "cars": 1349,
+    "hill_wait": 0.2,
+    "hill_longest": 3.5
+   },
+   "hill": {
+    "track": "Columbus South > Columbus North",
+    "wait": 0.4,
+    "longest": 5.0
+   },
+   "stands": 2514,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 1.0,
+    "steel mill and what feeds it": 0.999,
+    "chips, named shippers, other new projects": 0.999,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "South end": {
+     "out": 718,
+     "into": 829,
+     "stands": 383,
+     "slides_busiest_hour": 261,
+     "hour": 8,
+     "wait": 0.2,
+     "longest": 4.4
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 50,
+     "slides_busiest_hour": 20,
+     "hour": 13,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "Jeffersonville": {
+     "out": 899,
+     "into": 747,
+     "stands": 306,
+     "slides_busiest_hour": 122,
+     "hour": 12,
+     "wait": 0.3,
+     "longest": 3.0
+    },
+    "Columbus South": {
+     "out": 1029,
+     "into": 1028,
+     "stands": 760,
+     "slides_busiest_hour": 604,
+     "hour": 6,
+     "wait": 0.6,
+     "longest": 13.1
+    },
+    "Columbus North": {
+     "out": 353,
+     "into": 504,
+     "stands": 169,
+     "slides_busiest_hour": 74,
+     "hour": 10,
+     "wait": 0.3,
+     "longest": 3.8
+    },
+    "Mansfield": {
+     "out": 180,
+     "into": 236,
+     "stands": 180,
+     "slides_busiest_hour": 98,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 3.9
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 5,
+     "slides_busiest_hour": 2,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Lodi and Seville": {
+     "out": 211,
+     "into": 103,
+     "stands": 63,
+     "slides_busiest_hour": 23,
+     "hour": 10,
+     "wait": 0.1,
+     "longest": 1.9
+    },
+    "North end": {
+     "out": 1060,
+     "into": 1087,
+     "stands": 598,
+     "slides_busiest_hour": 310,
+     "hour": 10,
+     "wait": 0.2,
+     "longest": 5.0
+    }
+   },
+   "tracks": [
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.769,
+     "hour": 7,
+     "cars": 1349,
+     "hill_wait": 0.2,
+     "hill_longest": 3.5
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.637,
+     "hour": 9,
+     "cars": 1111,
+     "hill_wait": 0.1,
+     "hill_longest": 2.0
+    },
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.606,
+     "hour": 9,
+     "cars": 1218,
+     "hill_wait": 0.0,
+     "hill_longest": 1.0
+    },
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.526,
+     "hour": 8,
+     "cars": 1232,
+     "hill_wait": 0.1,
+     "hill_longest": 2.7
+    },
+    {
+     "track": "Columbus South > Columbus North",
+     "room": 0.504,
+     "hour": 6,
+     "cars": 1439,
+     "hill_wait": 0.4,
+     "hill_longest": 5.0
+    }
+   ]
+  },
+  "full list, train boxes let out evenly all day": {
+   "boxes": 4621,
+   "cars": 2220,
+   "on_time": 1.0,
+   "worst_day": 1.0,
+   "days": 8,
+   "hours_a_box": 2.946,
+   "empty": 0.014,
+   "empty_own_cars": 0.014,
+   "string": 7.1,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 0.2,
+    "longest": 3.5
+   },
+   "rickenbacker": [
+    0.2,
+    3.5
+   ],
+   "busiest": {
+    "track": "Ashland > Lodi and Seville",
+    "room": 0.347,
+    "hour": 12,
+    "cars": 1205,
+    "hill_wait": 0.0,
+    "hill_longest": 0.8
+   },
+   "hill": {
+    "track": "North end > Lodi and Seville",
+    "wait": 0.3,
+    "longest": 1.6
+   },
+   "stands": 1627,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 1.0,
+    "steel mill and what feeds it": 1.0,
+    "chips, named shippers, other new projects": 1.0,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "South end": {
+     "out": 718,
+     "into": 829,
+     "stands": 258,
+     "slides_busiest_hour": 110,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.7
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 49,
+     "slides_busiest_hour": 20,
+     "hour": 11,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "Jeffersonville": {
+     "out": 899,
+     "into": 747,
+     "stands": 315,
+     "slides_busiest_hour": 124,
+     "hour": 8,
+     "wait": 0.3,
+     "longest": 3.0
+    },
+    "Columbus South": {
+     "out": 1029,
+     "into": 1028,
+     "stands": 332,
+     "slides_busiest_hour": 145,
+     "hour": 9,
+     "wait": 0.2,
+     "longest": 3.5
+    },
+    "Columbus North": {
+     "out": 353,
+     "into": 504,
+     "stands": 173,
+     "slides_busiest_hour": 78,
+     "hour": 10,
+     "wait": 0.3,
+     "longest": 2.4
+    },
+    "Mansfield": {
+     "out": 180,
+     "into": 236,
+     "stands": 69,
+     "slides_busiest_hour": 28,
+     "hour": 8,
+     "wait": 0.2,
+     "longest": 1.6
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 5,
+     "slides_busiest_hour": 2,
+     "hour": 9,
+     "wait": 0.0,
+     "longest": 0.8
+    },
+    "Lodi and Seville": {
+     "out": 211,
+     "into": 103,
+     "stands": 62,
+     "slides_busiest_hour": 25,
+     "hour": 13,
+     "wait": 0.0,
+     "longest": 1.1
+    },
+    "North end": {
+     "out": 1060,
+     "into": 1087,
+     "stands": 364,
+     "slides_busiest_hour": 146,
+     "hour": 13,
+     "wait": 0.2,
+     "longest": 2.8
+    }
+   },
+   "tracks": [
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.347,
+     "hour": 12,
+     "cars": 1205,
+     "hill_wait": 0.0,
+     "hill_longest": 0.8
+    },
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.342,
+     "hour": 11,
+     "cars": 1219,
+     "hill_wait": 0.1,
+     "hill_longest": 0.9
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.327,
+     "hour": 12,
+     "cars": 1096,
+     "hill_wait": 0.0,
+     "hill_longest": 0.5
+    },
+    {
+     "track": "Mansfield > Columbus North",
+     "room": 0.312,
+     "hour": 9,
+     "cars": 1391,
+     "hill_wait": 0.1,
+     "hill_longest": 1.2
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.31,
+     "hour": 10,
+     "cars": 1337,
+     "hill_wait": 0.1,
+     "hill_longest": 1.2
+    }
+   ]
+  },
+  "full list, the mill ships evenly day and night": {
+   "boxes": 4621,
+   "cars": 2220,
+   "on_time": 1.0,
+   "worst_day": 1.0,
+   "days": 8,
+   "hours_a_box": 2.959,
+   "empty": 0.013,
+   "empty_own_cars": 0.013,
+   "string": 7.0,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 0.3,
+    "longest": 3.2
+   },
+   "rickenbacker": [
+    0.3,
+    3.2
+   ],
+   "busiest": {
+    "track": "Mansfield > Ashland",
+    "room": 0.332,
+    "hour": 11,
+    "cars": 1225,
+    "hill_wait": 0.1,
+    "hill_longest": 1.3
+   },
+   "hill": {
+    "track": "North end > Lodi and Seville",
+    "wait": 0.3,
+    "longest": 1.6
+   },
+   "stands": 1510,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 1.0,
+    "steel mill and what feeds it": 1.0,
+    "chips, named shippers, other new projects": 1.0,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "South end": {
+     "out": 718,
+     "into": 829,
+     "stands": 261,
+     "slides_busiest_hour": 108,
+     "hour": 10,
+     "wait": 0.1,
+     "longest": 1.7
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 50,
+     "slides_busiest_hour": 20,
+     "hour": 11,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "Jeffersonville": {
+     "out": 899,
+     "into": 747,
+     "stands": 198,
+     "slides_busiest_hour": 79,
+     "hour": 11,
+     "wait": 0.3,
+     "longest": 2.2
+    },
+    "Columbus South": {
+     "out": 1029,
+     "into": 1028,
+     "stands": 342,
+     "slides_busiest_hour": 144,
+     "hour": 9,
+     "wait": 0.3,
+     "longest": 3.2
+    },
+    "Columbus North": {
+     "out": 353,
+     "into": 504,
+     "stands": 160,
+     "slides_busiest_hour": 69,
+     "hour": 9,
+     "wait": 0.3,
+     "longest": 2.3
+    },
+    "Mansfield": {
+     "out": 180,
+     "into": 236,
+     "stands": 85,
+     "slides_busiest_hour": 34,
+     "hour": 9,
+     "wait": 0.2,
+     "longest": 2.0
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 5,
+     "slides_busiest_hour": 2,
+     "hour": 9,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Lodi and Seville": {
+     "out": 211,
+     "into": 103,
+     "stands": 50,
+     "slides_busiest_hour": 20,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.1
+    },
+    "North end": {
+     "out": 1060,
+     "into": 1087,
+     "stands": 359,
+     "slides_busiest_hour": 144,
+     "hour": 12,
+     "wait": 0.2,
+     "longest": 2.7
+    }
+   },
+   "tracks": [
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.332,
+     "hour": 11,
+     "cars": 1225,
+     "hill_wait": 0.1,
+     "hill_longest": 1.3
+    },
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.324,
+     "hour": 12,
+     "cars": 1212,
+     "hill_wait": 0.0,
+     "hill_longest": 0.9
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.319,
+     "hour": 12,
+     "cars": 1104,
+     "hill_wait": 0.0,
+     "hill_longest": 0.4
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.294,
+     "hour": 10,
+     "cars": 1342,
+     "hill_wait": 0.1,
+     "hill_longest": 0.8
+    },
+    {
+     "track": "Mansfield > Columbus North",
+     "room": 0.263,
+     "hour": 10,
+     "cars": 1397,
+     "hill_wait": 0.1,
+     "hill_longest": 1.2
+    }
+   ]
+  }
+ },
+ "whole_line": {
+  "10,000 on the old pattern": {
+   "as asked, flat": {
+    "boxes": 10000,
+    "cars": 3900,
+    "on_time": 0.9947,
+    "worst_day": 0.9917,
+    "days": 4,
+    "hours_a_box": 3.563,
+    "empty": 0.081,
+    "empty_own_cars": 0.081,
+    "string": 5.4,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 1.8,
+     "longest": 10.6
+    },
+    "rickenbacker": [
+     1.8,
+     10.6
+    ],
+    "busiest": {
+     "track": "Columbus South > Columbus North",
+     "room": 0.446,
+     "hour": 11,
+     "cars": 1896,
+     "hill_wait": 0.0,
+     "hill_longest": 0.0
+    },
+    "hill": {
+     "track": "Cleveland > Elyria-Lorain",
+     "wait": 0.0,
+     "longest": 0.0
+    },
+    "stands": 3601,
+    "sea_cars": 0,
+    "on_time_by_kind": {
+     "old pattern": 0.995
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1504,
+      "into": 1965,
+      "stands": 599,
+      "slides_busiest_hour": 251,
+      "hour": 13,
+      "wait": 0.5,
+      "longest": 4.9
+     },
+     "Elyria-Lorain": {
+      "out": 304,
+      "into": 171,
+      "stands": 88,
+      "slides_busiest_hour": 40,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.2
+     },
+     "Mansfield": {
+      "out": 269,
+      "into": 139,
+      "stands": 77,
+      "slides_busiest_hour": 35,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 2.1
+     },
+     "Columbus North": {
+      "out": 935,
+      "into": 1207,
+      "stands": 411,
+      "slides_busiest_hour": 168,
+      "hour": 11,
+      "wait": 0.5,
+      "longest": 5.5
+     },
+     "Columbus South": {
+      "out": 962,
+      "into": 1192,
+      "stands": 397,
+      "slides_busiest_hour": 156,
+      "hour": 12,
+      "wait": 1.8,
+      "longest": 10.6
+     },
+     "Jeffersonville": {
+      "out": 252,
+      "into": 132,
+      "stands": 75,
+      "slides_busiest_hour": 34,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Cincinnati": {
+      "out": 1688,
+      "into": 2084,
+      "stands": 625,
+      "slides_busiest_hour": 287,
+      "hour": 15,
+      "wait": 0.2,
+      "longest": 3.8
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 114,
+      "stands": 58,
+      "slides_busiest_hour": 25,
+      "hour": 10,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Dayton": {
+      "out": 901,
+      "into": 1028,
+      "stands": 336,
+      "slides_busiest_hour": 152,
+      "hour": 9,
+      "wait": 0.6,
+      "longest": 4.0
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 132,
+      "stands": 76,
+      "slides_busiest_hour": 31,
+      "hour": 15,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 136,
+      "stands": 71,
+      "slides_busiest_hour": 33,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Lima": {
+      "out": 181,
+      "into": 93,
+      "stands": 56,
+      "slides_busiest_hour": 24,
+      "hour": 15,
+      "wait": 0.1,
+      "longest": 0.9
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 79,
+      "stands": 45,
+      "slides_busiest_hour": 18,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Toledo": {
+      "out": 541,
+      "into": 682,
+      "stands": 220,
+      "slides_busiest_hour": 94,
+      "hour": 12,
+      "wait": 0.2,
+      "longest": 2.0
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 116,
+      "stands": 67,
+      "slides_busiest_hour": 30,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Lordstown": {
+      "out": 671,
+      "into": 344,
+      "stands": 177,
+      "slides_busiest_hour": 82,
+      "hour": 9,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 73,
+      "slides_busiest_hour": 34,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 38,
+      "stands": 21,
+      "slides_busiest_hour": 8,
+      "hour": 10,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 64,
+      "stands": 38,
+      "slides_busiest_hour": 17,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 145,
+      "stands": 91,
+      "slides_busiest_hour": 40,
+      "hour": 15,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "South end": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "Wilmington": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "Ashland": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "Lodi and Seville": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "North end": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     }
+    },
+    "tracks": [
+     {
+      "track": "Columbus South > Columbus North",
+      "room": 0.446,
+      "hour": 11,
+      "cars": 1896,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.422,
+      "hour": 14,
+      "cars": 1677,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Mansfield > Ashland",
+      "room": 0.417,
+      "hour": 13,
+      "cars": 1677,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "North end > Cleveland",
+      "room": 0.412,
+      "hour": 15,
+      "cars": 1677,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Ashland > Lodi and Seville",
+      "room": 0.412,
+      "hour": 14,
+      "cars": 1677,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     }
+    ]
+   },
+   "real hills, no fix": {
+    "boxes": 10000,
+    "cars": 3900,
+    "on_time": 0.9946,
+    "worst_day": 0.9921,
+    "days": 4,
+    "hours_a_box": 3.567,
+    "empty": 0.081,
+    "empty_own_cars": 0.081,
+    "string": 5.4,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 1.6,
+     "longest": 10.7
+    },
+    "rickenbacker": [
+     1.6,
+     10.7
+    ],
+    "busiest": {
+     "track": "Mansfield > Ashland",
+     "room": 0.997,
+     "hour": 13,
+     "cars": 1676,
+     "hill_wait": 1.0,
+     "hill_longest": 8.0
+    },
+    "hill": {
+     "track": "Mansfield > Ashland",
+     "wait": 1.0,
+     "longest": 8.0
+    },
+    "stands": 3596,
+    "sea_cars": 0,
+    "on_time_by_kind": {
+     "old pattern": 0.995
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1504,
+      "into": 1965,
+      "stands": 599,
+      "slides_busiest_hour": 248,
+      "hour": 13,
+      "wait": 0.4,
+      "longest": 4.9
+     },
+     "Elyria-Lorain": {
+      "out": 304,
+      "into": 171,
+      "stands": 88,
+      "slides_busiest_hour": 40,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.3
+     },
+     "Mansfield": {
+      "out": 269,
+      "into": 139,
+      "stands": 77,
+      "slides_busiest_hour": 35,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Columbus North": {
+      "out": 935,
+      "into": 1207,
+      "stands": 409,
+      "slides_busiest_hour": 168,
+      "hour": 11,
+      "wait": 0.4,
+      "longest": 5.5
+     },
+     "Columbus South": {
+      "out": 962,
+      "into": 1192,
+      "stands": 397,
+      "slides_busiest_hour": 156,
+      "hour": 14,
+      "wait": 1.6,
+      "longest": 10.7
+     },
+     "Jeffersonville": {
+      "out": 252,
+      "into": 132,
+      "stands": 75,
+      "slides_busiest_hour": 34,
+      "hour": 8,
+      "wait": 0.2,
+      "longest": 1.9
+     },
+     "Cincinnati": {
+      "out": 1688,
+      "into": 2084,
+      "stands": 624,
+      "slides_busiest_hour": 286,
+      "hour": 15,
+      "wait": 0.2,
+      "longest": 3.8
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 114,
+      "stands": 58,
+      "slides_busiest_hour": 25,
+      "hour": 10,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Dayton": {
+      "out": 901,
+      "into": 1028,
+      "stands": 335,
+      "slides_busiest_hour": 152,
+      "hour": 9,
+      "wait": 0.6,
+      "longest": 3.9
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 132,
+      "stands": 76,
+      "slides_busiest_hour": 31,
+      "hour": 15,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 136,
+      "stands": 71,
+      "slides_busiest_hour": 33,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Lima": {
+      "out": 181,
+      "into": 93,
+      "stands": 56,
+      "slides_busiest_hour": 24,
+      "hour": 15,
+      "wait": 0.1,
+      "longest": 0.9
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 79,
+      "stands": 45,
+      "slides_busiest_hour": 18,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Toledo": {
+      "out": 541,
+      "into": 682,
+      "stands": 219,
+      "slides_busiest_hour": 94,
+      "hour": 12,
+      "wait": 0.2,
+      "longest": 2.0
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 116,
+      "stands": 67,
+      "slides_busiest_hour": 30,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Lordstown": {
+      "out": 671,
+      "into": 344,
+      "stands": 177,
+      "slides_busiest_hour": 82,
+      "hour": 9,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 73,
+      "slides_busiest_hour": 34,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 38,
+      "stands": 21,
+      "slides_busiest_hour": 8,
+      "hour": 10,
+      "wait": 0.0,
+      "longest": 1.1
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 64,
+      "stands": 38,
+      "slides_busiest_hour": 17,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.2
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 145,
+      "stands": 91,
+      "slides_busiest_hour": 38,
+      "hour": 15,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "South end": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "Wilmington": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "Ashland": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "Lodi and Seville": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "North end": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     }
+    },
+    "tracks": [
+     {
+      "track": "Mansfield > Ashland",
+      "room": 0.997,
+      "hour": 13,
+      "cars": 1676,
+      "hill_wait": 1.0,
+      "hill_longest": 8.0
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.978,
+      "hour": 12,
+      "cars": 1676,
+      "hill_wait": 0.1,
+      "hill_longest": 1.4
+     },
+     {
+      "track": "Ashland > Lodi and Seville",
+      "room": 0.808,
+      "hour": 14,
+      "cars": 1676,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Columbus North > Mansfield",
+      "room": 0.792,
+      "hour": 10,
+      "cars": 1753,
+      "hill_wait": 0.3,
+      "hill_longest": 4.0
+     },
+     {
+      "track": "Columbus South > Columbus North",
+      "room": 0.742,
+      "hour": 11,
+      "cars": 1895,
+      "hill_wait": 0.2,
+      "hill_longest": 2.6
+     }
+    ]
+   },
+   "real hills, both fixes": {
+    "boxes": 10000,
+    "cars": 3900,
+    "on_time": 0.9916,
+    "worst_day": 0.989,
+    "days": 4,
+    "hours_a_box": 3.658,
+    "empty": 0.082,
+    "empty_own_cars": 0.082,
+    "string": 6.5,
+    "junction": {
+     "name": "Columbus North",
+     "wait": 0.5,
+     "longest": 7.5
+    },
+    "rickenbacker": [
+     0.8,
+     5.6
+    ],
+    "busiest": {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.588,
+     "hour": 14,
+     "cars": 1685,
+     "hill_wait": 0.0,
+     "hill_longest": 0.2
+    },
+    "hill": {
+     "track": "Columbus North > Columbus South",
+     "wait": 0.2,
+     "longest": 3.4
+    },
+    "stands": 3604,
+    "sea_cars": 0,
+    "on_time_by_kind": {
+     "old pattern": 0.992
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1504,
+      "into": 1965,
+      "stands": 595,
+      "slides_busiest_hour": 248,
+      "hour": 14,
+      "wait": 0.5,
+      "longest": 6.0
+     },
+     "Elyria-Lorain": {
+      "out": 304,
+      "into": 171,
+      "stands": 89,
+      "slides_busiest_hour": 39,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.5
+     },
+     "Mansfield": {
+      "out": 269,
+      "into": 139,
+      "stands": 77,
+      "slides_busiest_hour": 35,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.8
+     },
+     "Columbus North": {
+      "out": 935,
+      "into": 1207,
+      "stands": 408,
+      "slides_busiest_hour": 171,
+      "hour": 11,
+      "wait": 0.5,
+      "longest": 7.5
+     },
+     "Columbus South": {
+      "out": 962,
+      "into": 1192,
+      "stands": 397,
+      "slides_busiest_hour": 162,
+      "hour": 10,
+      "wait": 0.8,
+      "longest": 5.6
+     },
+     "Jeffersonville": {
+      "out": 252,
+      "into": 132,
+      "stands": 76,
+      "slides_busiest_hour": 34,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.3
+     },
+     "Cincinnati": {
+      "out": 1688,
+      "into": 2084,
+      "stands": 624,
+      "slides_busiest_hour": 284,
+      "hour": 15,
+      "wait": 0.3,
+      "longest": 6.0
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 114,
+      "stands": 58,
+      "slides_busiest_hour": 25,
+      "hour": 10,
+      "wait": 0.0,
+      "longest": 1.0
+     },
+     "Dayton": {
+      "out": 901,
+      "into": 1028,
+      "stands": 339,
+      "slides_busiest_hour": 146,
+      "hour": 9,
+      "wait": 0.6,
+      "longest": 4.1
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 132,
+      "stands": 75,
+      "slides_busiest_hour": 30,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 136,
+      "stands": 71,
+      "slides_busiest_hour": 32,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.5
+     },
+     "Lima": {
+      "out": 181,
+      "into": 93,
+      "stands": 57,
+      "slides_busiest_hour": 23,
+      "hour": 15,
+      "wait": 0.1,
+      "longest": 1.2
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 79,
+      "stands": 46,
+      "slides_busiest_hour": 18,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Toledo": {
+      "out": 541,
+      "into": 682,
+      "stands": 221,
+      "slides_busiest_hour": 93,
+      "hour": 13,
+      "wait": 0.2,
+      "longest": 2.5
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 116,
+      "stands": 67,
+      "slides_busiest_hour": 30,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 0.9
+     },
+     "Lordstown": {
+      "out": 671,
+      "into": 344,
+      "stands": 177,
+      "slides_busiest_hour": 81,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 2.1
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 73,
+      "slides_busiest_hour": 34,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 2.0
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 38,
+      "stands": 21,
+      "slides_busiest_hour": 8,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 0.9
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 64,
+      "stands": 39,
+      "slides_busiest_hour": 17,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.0
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 145,
+      "stands": 94,
+      "slides_busiest_hour": 36,
+      "hour": 15,
+      "wait": 0.0,
+      "longest": 1.0
+     },
+     "South end": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "Wilmington": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "Ashland": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "Lodi and Seville": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     },
+     "North end": {
+      "out": 0,
+      "into": 0,
+      "stands": 0,
+      "slides_busiest_hour": 0,
+      "hour": 0,
+      "wait": 0.0,
+      "longest": 0.0
+     }
+    },
+    "tracks": [
+     {
+      "track": "Ashland > Lodi and Seville",
+      "room": 0.588,
+      "hour": 14,
+      "cars": 1685,
+      "hill_wait": 0.0,
+      "hill_longest": 0.2
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.551,
+      "hour": 14,
+      "cars": 1685,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Mansfield > Ashland",
+      "room": 0.536,
+      "hour": 12,
+      "cars": 1685,
+      "hill_wait": 0.1,
+      "hill_longest": 1.7
+     },
+     {
+      "track": "Columbus North > Mansfield",
+      "room": 0.532,
+      "hour": 11,
+      "cars": 1761,
+      "hill_wait": 0.2,
+      "hill_longest": 1.7
+     },
+     {
+      "track": "Columbus South > Columbus North",
+      "room": 0.526,
+      "hour": 10,
+      "cars": 1901,
+      "hill_wait": 0.1,
+      "hill_longest": 1.7
+     }
+    ]
+   }
+  },
+  "and the big flows": {
+   "as asked, flat": {
+    "boxes": 11505,
+    "cars": 4800,
+    "on_time": 0.9975,
+    "worst_day": 0.9946,
+    "days": 4,
+    "hours_a_box": 3.609,
+    "empty": 0.068,
+    "empty_own_cars": 0.068,
+    "string": 5.4,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 4.8,
+     "longest": 28.0
+    },
+    "rickenbacker": [
+     4.8,
+     28.0
+    ],
+    "busiest": {
+     "track": "Columbus South > Columbus North",
+     "room": 0.568,
+     "hour": 10,
+     "cars": 2363,
+     "hill_wait": 0.0,
+     "hill_longest": 0.0
+    },
+    "hill": {
+     "track": "Cleveland > Elyria-Lorain",
+     "wait": 0.0,
+     "longest": 0.0
+    },
+    "stands": 4123,
+    "sea_cars": 0,
+    "on_time_by_kind": {
+     "old pattern": 0.997,
+     "steel mill and what feeds it": 1.0,
+     "chips, named shippers, other new projects": 1.0,
+     "off trains at Rickenbacker": 1.0
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1553,
+      "into": 2044,
+      "stands": 619,
+      "slides_busiest_hour": 264,
+      "hour": 13,
+      "wait": 0.5,
+      "longest": 4.3
+     },
+     "Elyria-Lorain": {
+      "out": 543,
+      "into": 171,
+      "stands": 135,
+      "slides_busiest_hour": 61,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Mansfield": {
+      "out": 301,
+      "into": 198,
+      "stands": 99,
+      "slides_busiest_hour": 47,
+      "hour": 8,
+      "wait": 0.2,
+      "longest": 2.0
+     },
+     "Columbus North": {
+      "out": 963,
+      "into": 1338,
+      "stands": 431,
+      "slides_busiest_hour": 170,
+      "hour": 10,
+      "wait": 0.7,
+      "longest": 6.2
+     },
+     "Columbus South": {
+      "out": 1105,
+      "into": 1368,
+      "stands": 430,
+      "slides_busiest_hour": 185,
+      "hour": 11,
+      "wait": 4.8,
+      "longest": 28.0
+     },
+     "Jeffersonville": {
+      "out": 812,
+      "into": 532,
+      "stands": 245,
+      "slides_busiest_hour": 104,
+      "hour": 14,
+      "wait": 0.2,
+      "longest": 2.4
+     },
+     "Cincinnati": {
+      "out": 1721,
+      "into": 2136,
+      "stands": 638,
+      "slides_busiest_hour": 279,
+      "hour": 15,
+      "wait": 0.2,
+      "longest": 4.4
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 114,
+      "stands": 55,
+      "slides_busiest_hour": 23,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Dayton": {
+      "out": 919,
+      "into": 1069,
+      "stands": 338,
+      "slides_busiest_hour": 162,
+      "hour": 9,
+      "wait": 0.6,
+      "longest": 3.9
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 132,
+      "stands": 75,
+      "slides_busiest_hour": 33,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.8
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 177,
+      "stands": 82,
+      "slides_busiest_hour": 34,
+      "hour": 10,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Lima": {
+      "out": 181,
+      "into": 93,
+      "stands": 56,
+      "slides_busiest_hour": 25,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.2
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 102,
+      "stands": 54,
+      "slides_busiest_hour": 22,
+      "hour": 14,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Toledo": {
+      "out": 570,
+      "into": 753,
+      "stands": 238,
+      "slides_busiest_hour": 95,
+      "hour": 13,
+      "wait": 0.2,
+      "longest": 1.6
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 135,
+      "stands": 65,
+      "slides_busiest_hour": 34,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.3
+     },
+     "Lordstown": {
+      "out": 691,
+      "into": 362,
+      "stands": 178,
+      "slides_busiest_hour": 87,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 73,
+      "slides_busiest_hour": 30,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.0
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 38,
+      "stands": 21,
+      "slides_busiest_hour": 9,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 64,
+      "stands": 38,
+      "slides_busiest_hour": 14,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 154,
+      "stands": 87,
+      "slides_busiest_hour": 32,
+      "hour": 13,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "South end": {
+      "out": 48,
+      "into": 42,
+      "stands": 25,
+      "slides_busiest_hour": 10,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.0
+     },
+     "Wilmington": {
+      "out": 154,
+      "into": 88,
+      "stands": 48,
+      "slides_busiest_hour": 20,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.2
+     },
+     "Ashland": {
+      "out": 17,
+      "into": 0,
+      "stands": 6,
+      "slides_busiest_hour": 2,
+      "hour": 7,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Lodi and Seville": {
+      "out": 116,
+      "into": 103,
+      "stands": 43,
+      "slides_busiest_hour": 17,
+      "hour": 14,
+      "wait": 0.0,
+      "longest": 1.4
+     },
+     "North end": {
+      "out": 18,
+      "into": 155,
+      "stands": 44,
+      "slides_busiest_hour": 20,
+      "hour": 12,
+      "wait": 0.0,
+      "longest": 1.7
+     }
+    },
+    "tracks": [
+     {
+      "track": "Columbus South > Columbus North",
+      "room": 0.568,
+      "hour": 10,
+      "cars": 2363,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Ashland > Lodi and Seville",
+      "room": 0.516,
+      "hour": 12,
+      "cars": 2046,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Mansfield > Ashland",
+      "room": 0.509,
+      "hour": 11,
+      "cars": 2051,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.492,
+      "hour": 12,
+      "cars": 1942,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Columbus North > Mansfield",
+      "room": 0.491,
+      "hour": 10,
+      "cars": 2112,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     }
+    ]
+   },
+   "real hills, no fix": {
+    "boxes": 11505,
+    "cars": 4800,
+    "on_time": 0.9425,
+    "worst_day": 0.9358,
+    "days": 4,
+    "hours_a_box": 3.711,
+    "empty": 0.068,
+    "empty_own_cars": 0.068,
+    "string": 5.4,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 4.5,
+     "longest": 23.2
+    },
+    "rickenbacker": [
+     4.5,
+     23.2
+    ],
+    "busiest": {
+     "track": "Mansfield > Ashland",
+     "room": 1.178,
+     "hour": 12,
+     "cars": 2052,
+     "hill_wait": 32.2,
+     "hill_longest": 95.3
+    },
+    "hill": {
+     "track": "Mansfield > Ashland",
+     "wait": 32.2,
+     "longest": 95.3
+    },
+    "stands": 4081,
+    "sea_cars": 0,
+    "on_time_by_kind": {
+     "old pattern": 0.948,
+     "steel mill and what feeds it": 0.914,
+     "chips, named shippers, other new projects": 0.907,
+     "off trains at Rickenbacker": 0.86
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1553,
+      "into": 2044,
+      "stands": 588,
+      "slides_busiest_hour": 245,
+      "hour": 10,
+      "wait": 0.4,
+      "longest": 4.3
+     },
+     "Elyria-Lorain": {
+      "out": 543,
+      "into": 171,
+      "stands": 135,
+      "slides_busiest_hour": 61,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.3
+     },
+     "Mansfield": {
+      "out": 301,
+      "into": 198,
+      "stands": 97,
+      "slides_busiest_hour": 47,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Columbus North": {
+      "out": 963,
+      "into": 1338,
+      "stands": 429,
+      "slides_busiest_hour": 174,
+      "hour": 13,
+      "wait": 0.4,
+      "longest": 4.5
+     },
+     "Columbus South": {
+      "out": 1105,
+      "into": 1368,
+      "stands": 428,
+      "slides_busiest_hour": 184,
+      "hour": 11,
+      "wait": 4.5,
+      "longest": 23.2
+     },
+     "Jeffersonville": {
+      "out": 812,
+      "into": 532,
+      "stands": 245,
+      "slides_busiest_hour": 106,
+      "hour": 14,
+      "wait": 0.2,
+      "longest": 2.7
+     },
+     "Cincinnati": {
+      "out": 1721,
+      "into": 2136,
+      "stands": 638,
+      "slides_busiest_hour": 281,
+      "hour": 15,
+      "wait": 0.2,
+      "longest": 4.4
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 114,
+      "stands": 55,
+      "slides_busiest_hour": 23,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Dayton": {
+      "out": 919,
+      "into": 1069,
+      "stands": 338,
+      "slides_busiest_hour": 162,
+      "hour": 9,
+      "wait": 0.6,
+      "longest": 3.5
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 132,
+      "stands": 75,
+      "slides_busiest_hour": 33,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.8
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 177,
+      "stands": 83,
+      "slides_busiest_hour": 34,
+      "hour": 10,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Lima": {
+      "out": 181,
+      "into": 93,
+      "stands": 56,
+      "slides_busiest_hour": 25,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.2
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 102,
+      "stands": 54,
+      "slides_busiest_hour": 22,
+      "hour": 14,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Toledo": {
+      "out": 570,
+      "into": 753,
+      "stands": 238,
+      "slides_busiest_hour": 94,
+      "hour": 13,
+      "wait": 0.2,
+      "longest": 1.6
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 135,
+      "stands": 65,
+      "slides_busiest_hour": 34,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.3
+     },
+     "Lordstown": {
+      "out": 691,
+      "into": 362,
+      "stands": 177,
+      "slides_busiest_hour": 87,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 73,
+      "slides_busiest_hour": 30,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 38,
+      "stands": 21,
+      "slides_busiest_hour": 9,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 64,
+      "stands": 38,
+      "slides_busiest_hour": 14,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 154,
+      "stands": 87,
+      "slides_busiest_hour": 32,
+      "hour": 17,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "South end": {
+      "out": 48,
+      "into": 42,
+      "stands": 25,
+      "slides_busiest_hour": 10,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.3
+     },
+     "Wilmington": {
+      "out": 154,
+      "into": 88,
+      "stands": 48,
+      "slides_busiest_hour": 20,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.0
+     },
+     "Ashland": {
+      "out": 17,
+      "into": 0,
+      "stands": 6,
+      "slides_busiest_hour": 2,
+      "hour": 7,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Lodi and Seville": {
+      "out": 116,
+      "into": 103,
+      "stands": 41,
+      "slides_busiest_hour": 16,
+      "hour": 14,
+      "wait": 0.0,
+      "longest": 1.0
+     },
+     "North end": {
+      "out": 18,
+      "into": 155,
+      "stands": 41,
+      "slides_busiest_hour": 16,
+      "hour": 12,
+      "wait": 0.0,
+      "longest": 1.8
+     }
+    },
+    "tracks": [
+     {
+      "track": "Mansfield > Ashland",
+      "room": 1.178,
+      "hour": 12,
+      "cars": 2052,
+      "hill_wait": 32.2,
+      "hill_longest": 95.3
+     },
+     {
+      "track": "Columbus North > Mansfield",
+      "room": 0.985,
+      "hour": 11,
+      "cars": 2113,
+      "hill_wait": 0.8,
+      "hill_longest": 8.0
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.97,
+      "hour": 12,
+      "cars": 1942,
+      "hill_wait": 0.2,
+      "hill_longest": 1.1
+     },
+     {
+      "track": "Columbus South > Columbus North",
+      "room": 0.932,
+      "hour": 10,
+      "cars": 2362,
+      "hill_wait": 0.4,
+      "hill_longest": 5.5
+     },
+     {
+      "track": "Ashland > Mansfield",
+      "room": 0.919,
+      "hour": 10,
+      "cars": 2217,
+      "hill_wait": 0.6,
+      "hill_longest": 6.4
+     }
+    ]
+   },
+   "real hills, both fixes": {
+    "boxes": 11505,
+    "cars": 4800,
+    "on_time": 0.9963,
+    "worst_day": 0.9898,
+    "days": 4,
+    "hours_a_box": 3.672,
+    "empty": 0.068,
+    "empty_own_cars": 0.068,
+    "string": 6.5,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 1.1,
+     "longest": 7.1
+    },
+    "rickenbacker": [
+     1.1,
+     7.1
+    ],
+    "busiest": {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.706,
+     "hour": 12,
+     "cars": 2052,
+     "hill_wait": 0.0,
+     "hill_longest": 2.0
+    },
+    "hill": {
+     "track": "Columbus North > Mansfield",
+     "wait": 0.3,
+     "longest": 3.0
+    },
+    "stands": 4174,
+    "sea_cars": 0,
+    "on_time_by_kind": {
+     "old pattern": 0.996,
+     "steel mill and what feeds it": 1.0,
+     "chips, named shippers, other new projects": 1.0,
+     "off trains at Rickenbacker": 1.0
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1553,
+      "into": 2044,
+      "stands": 630,
+      "slides_busiest_hour": 266,
+      "hour": 13,
+      "wait": 0.5,
+      "longest": 6.0
+     },
+     "Elyria-Lorain": {
+      "out": 543,
+      "into": 171,
+      "stands": 135,
+      "slides_busiest_hour": 62,
+      "hour": 8,
+      "wait": 0.2,
+      "longest": 1.9
+     },
+     "Mansfield": {
+      "out": 301,
+      "into": 198,
+      "stands": 99,
+      "slides_busiest_hour": 47,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Columbus North": {
+      "out": 963,
+      "into": 1338,
+      "stands": 438,
+      "slides_busiest_hour": 174,
+      "hour": 13,
+      "wait": 0.6,
+      "longest": 6.1
+     },
+     "Columbus South": {
+      "out": 1105,
+      "into": 1368,
+      "stands": 439,
+      "slides_busiest_hour": 186,
+      "hour": 11,
+      "wait": 1.1,
+      "longest": 7.1
+     },
+     "Jeffersonville": {
+      "out": 812,
+      "into": 532,
+      "stands": 247,
+      "slides_busiest_hour": 103,
+      "hour": 14,
+      "wait": 0.3,
+      "longest": 3.0
+     },
+     "Cincinnati": {
+      "out": 1721,
+      "into": 2136,
+      "stands": 653,
+      "slides_busiest_hour": 286,
+      "hour": 15,
+      "wait": 0.3,
+      "longest": 6.7
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 114,
+      "stands": 56,
+      "slides_busiest_hour": 23,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.7
+     },
+     "Dayton": {
+      "out": 919,
+      "into": 1069,
+      "stands": 340,
+      "slides_busiest_hour": 156,
+      "hour": 9,
+      "wait": 0.6,
+      "longest": 4.3
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 132,
+      "stands": 74,
+      "slides_busiest_hour": 34,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.8
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 177,
+      "stands": 83,
+      "slides_busiest_hour": 34,
+      "hour": 10,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Lima": {
+      "out": 181,
+      "into": 93,
+      "stands": 56,
+      "slides_busiest_hour": 25,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 102,
+      "stands": 53,
+      "slides_busiest_hour": 22,
+      "hour": 14,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Toledo": {
+      "out": 570,
+      "into": 753,
+      "stands": 234,
+      "slides_busiest_hour": 94,
+      "hour": 13,
+      "wait": 0.2,
+      "longest": 2.7
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 135,
+      "stands": 66,
+      "slides_busiest_hour": 34,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.0
+     },
+     "Lordstown": {
+      "out": 691,
+      "into": 362,
+      "stands": 178,
+      "slides_busiest_hour": 87,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 2.1
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 74,
+      "slides_busiest_hour": 31,
+      "hour": 13,
+      "wait": 0.1,
+      "longest": 1.5
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 38,
+      "stands": 22,
+      "slides_busiest_hour": 9,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.2
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 64,
+      "stands": 37,
+      "slides_busiest_hour": 14,
+      "hour": 13,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 154,
+      "stands": 88,
+      "slides_busiest_hour": 34,
+      "hour": 13,
+      "wait": 0.0,
+      "longest": 1.6
+     },
+     "South end": {
+      "out": 48,
+      "into": 42,
+      "stands": 26,
+      "slides_busiest_hour": 10,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.5
+     },
+     "Wilmington": {
+      "out": 154,
+      "into": 88,
+      "stands": 49,
+      "slides_busiest_hour": 20,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.8
+     },
+     "Ashland": {
+      "out": 17,
+      "into": 0,
+      "stands": 6,
+      "slides_busiest_hour": 2,
+      "hour": 7,
+      "wait": 0.0,
+      "longest": 1.0
+     },
+     "Lodi and Seville": {
+      "out": 116,
+      "into": 103,
+      "stands": 45,
+      "slides_busiest_hour": 17,
+      "hour": 14,
+      "wait": 0.0,
+      "longest": 1.0
+     },
+     "North end": {
+      "out": 18,
+      "into": 155,
+      "stands": 46,
+      "slides_busiest_hour": 19,
+      "hour": 13,
+      "wait": 0.0,
+      "longest": 2.5
+     }
+    },
+    "tracks": [
+     {
+      "track": "Ashland > Lodi and Seville",
+      "room": 0.706,
+      "hour": 12,
+      "cars": 2052,
+      "hill_wait": 0.0,
+      "hill_longest": 2.0
+     },
+     {
+      "track": "Mansfield > Ashland",
+      "room": 0.674,
+      "hour": 11,
+      "cars": 2057,
+      "hill_wait": 0.2,
+      "hill_longest": 2.9
+     },
+     {
+      "track": "Columbus North > Mansfield",
+      "room": 0.673,
+      "hour": 10,
+      "cars": 2119,
+      "hill_wait": 0.3,
+      "hill_longest": 3.0
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.673,
+      "hour": 12,
+      "cars": 1948,
+      "hill_wait": 0.0,
+      "hill_longest": 0.5
+     },
+     {
+      "track": "Columbus South > Columbus North",
+      "room": 0.624,
+      "hour": 10,
+      "cars": 2361,
+      "hill_wait": 0.2,
+      "hill_longest": 1.9
+     }
+    ]
+   }
+  },
+  "and the big flows, high": {
+   "as asked, flat": {
+    "boxes": 12463,
+    "cars": 5200,
+    "on_time": 0.9983,
+    "worst_day": 0.9974,
+    "days": 4,
+    "hours_a_box": 3.635,
+    "empty": 0.069,
+    "empty_own_cars": 0.069,
+    "string": 5.5,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 8.4,
+     "longest": 31.5
+    },
+    "rickenbacker": [
+     8.4,
+     31.5
+    ],
+    "busiest": {
+     "track": "Columbus South > Columbus North",
+     "room": 0.555,
+     "hour": 10,
+     "cars": 2684,
+     "hill_wait": 0.0,
+     "hill_longest": 0.0
+    },
+    "hill": {
+     "track": "Cleveland > Elyria-Lorain",
+     "wait": 0.0,
+     "longest": 0.0
+    },
+    "stands": 4439,
+    "sea_cars": 0,
+    "on_time_by_kind": {
+     "old pattern": 0.998,
+     "steel mill and what feeds it": 0.998,
+     "chips, named shippers, other new projects": 0.998,
+     "off trains at Rickenbacker": 1.0
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1553,
+      "into": 2044,
+      "stands": 598,
+      "slides_busiest_hour": 252,
+      "hour": 15,
+      "wait": 0.5,
+      "longest": 4.9
+     },
+     "Elyria-Lorain": {
+      "out": 634,
+      "into": 171,
+      "stands": 157,
+      "slides_busiest_hour": 70,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Mansfield": {
+      "out": 334,
+      "into": 224,
+      "stands": 111,
+      "slides_busiest_hour": 46,
+      "hour": 8,
+      "wait": 0.2,
+      "longest": 1.9
+     },
+     "Columbus North": {
+      "out": 963,
+      "into": 1378,
+      "stands": 444,
+      "slides_busiest_hour": 178,
+      "hour": 13,
+      "wait": 0.7,
+      "longest": 4.8
+     },
+     "Columbus South": {
+      "out": 1326,
+      "into": 1582,
+      "stands": 503,
+      "slides_busiest_hour": 212,
+      "hour": 8,
+      "wait": 8.4,
+      "longest": 31.5
+     },
+     "Jeffersonville": {
+      "out": 880,
+      "into": 752,
+      "stands": 286,
+      "slides_busiest_hour": 124,
+      "hour": 13,
+      "wait": 0.3,
+      "longest": 2.9
+     },
+     "Cincinnati": {
+      "out": 1721,
+      "into": 2136,
+      "stands": 618,
+      "slides_busiest_hour": 269,
+      "hour": 15,
+      "wait": 0.2,
+      "longest": 4.7
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 114,
+      "stands": 61,
+      "slides_busiest_hour": 27,
+      "hour": 9,
+      "wait": 0.0,
+      "longest": 1.3
+     },
+     "Dayton": {
+      "out": 919,
+      "into": 1069,
+      "stands": 334,
+      "slides_busiest_hour": 150,
+      "hour": 9,
+      "wait": 0.6,
+      "longest": 3.8
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 132,
+      "stands": 72,
+      "slides_busiest_hour": 36,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 2.2
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 177,
+      "stands": 82,
+      "slides_busiest_hour": 35,
+      "hour": 10,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Lima": {
+      "out": 181,
+      "into": 93,
+      "stands": 56,
+      "slides_busiest_hour": 24,
+      "hour": 10,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 102,
+      "stands": 48,
+      "slides_busiest_hour": 19,
+      "hour": 12,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Toledo": {
+      "out": 570,
+      "into": 753,
+      "stands": 245,
+      "slides_busiest_hour": 103,
+      "hour": 13,
+      "wait": 0.2,
+      "longest": 2.8
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 135,
+      "stands": 68,
+      "slides_busiest_hour": 30,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.5
+     },
+     "Lordstown": {
+      "out": 731,
+      "into": 362,
+      "stands": 191,
+      "slides_busiest_hour": 88,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.1
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 72,
+      "slides_busiest_hour": 30,
+      "hour": 15,
+      "wait": 0.1,
+      "longest": 0.9
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 38,
+      "stands": 23,
+      "slides_busiest_hour": 10,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 64,
+      "stands": 39,
+      "slides_busiest_hour": 14,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 154,
+      "stands": 78,
+      "slides_busiest_hour": 32,
+      "hour": 14,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "South end": {
+      "out": 139,
+      "into": 115,
+      "stands": 52,
+      "slides_busiest_hour": 26,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Wilmington": {
+      "out": 342,
+      "into": 177,
+      "stands": 104,
+      "slides_busiest_hour": 40,
+      "hour": 14,
+      "wait": 0.0,
+      "longest": 1.1
+     },
+     "Ashland": {
+      "out": 85,
+      "into": 0,
+      "stands": 22,
+      "slides_busiest_hour": 9,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.4
+     },
+     "Lodi and Seville": {
+      "out": 263,
+      "into": 171,
+      "stands": 84,
+      "slides_busiest_hour": 34,
+      "hour": 13,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "North end": {
+      "out": 28,
+      "into": 382,
+      "stands": 91,
+      "slides_busiest_hour": 38,
+      "hour": 12,
+      "wait": 0.1,
+      "longest": 4.6
+     }
+    },
+    "tracks": [
+     {
+      "track": "Columbus South > Columbus North",
+      "room": 0.555,
+      "hour": 10,
+      "cars": 2684,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Ashland > Lodi and Seville",
+      "room": 0.546,
+      "hour": 12,
+      "cars": 2370,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Mansfield > Ashland",
+      "room": 0.539,
+      "hour": 11,
+      "cars": 2396,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Columbus North > Mansfield",
+      "room": 0.518,
+      "hour": 10,
+      "cars": 2475,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.502,
+      "hour": 12,
+      "cars": 2188,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     }
+    ]
+   },
+   "real hills, no fix": {
+    "boxes": 12463,
+    "cars": 5200,
+    "on_time": 0.8903,
+    "worst_day": 0.8845,
+    "days": 4,
+    "hours_a_box": 3.834,
+    "empty": 0.07,
+    "empty_own_cars": 0.07,
+    "string": 5.5,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 8.5,
+     "longest": 33.2
+    },
+    "rickenbacker": [
+     8.5,
+     33.2
+    ],
+    "busiest": {
+     "track": "Mansfield > Ashland",
+     "room": 1.238,
+     "hour": 17,
+     "cars": 2406,
+     "hill_wait": 58.6,
+     "hill_longest": 150.4
+    },
+    "hill": {
+     "track": "Mansfield > Ashland",
+     "wait": 58.6,
+     "longest": 150.4
+    },
+    "stands": 4386,
+    "sea_cars": 0,
+    "on_time_by_kind": {
+     "old pattern": 0.903,
+     "steel mill and what feeds it": 0.857,
+     "chips, named shippers, other new projects": 0.862,
+     "off trains at Rickenbacker": 0.678
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1553,
+      "into": 2044,
+      "stands": 561,
+      "slides_busiest_hour": 235,
+      "hour": 10,
+      "wait": 0.4,
+      "longest": 4.9
+     },
+     "Elyria-Lorain": {
+      "out": 634,
+      "into": 171,
+      "stands": 157,
+      "slides_busiest_hour": 70,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Mansfield": {
+      "out": 334,
+      "into": 224,
+      "stands": 111,
+      "slides_busiest_hour": 46,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Columbus North": {
+      "out": 963,
+      "into": 1378,
+      "stands": 440,
+      "slides_busiest_hour": 182,
+      "hour": 13,
+      "wait": 0.4,
+      "longest": 4.4
+     },
+     "Columbus South": {
+      "out": 1326,
+      "into": 1582,
+      "stands": 503,
+      "slides_busiest_hour": 212,
+      "hour": 8,
+      "wait": 8.5,
+      "longest": 33.2
+     },
+     "Jeffersonville": {
+      "out": 880,
+      "into": 752,
+      "stands": 287,
+      "slides_busiest_hour": 124,
+      "hour": 13,
+      "wait": 0.3,
+      "longest": 2.5
+     },
+     "Cincinnati": {
+      "out": 1721,
+      "into": 2136,
+      "stands": 619,
+      "slides_busiest_hour": 269,
+      "hour": 14,
+      "wait": 0.2,
+      "longest": 5.0
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 114,
+      "stands": 62,
+      "slides_busiest_hour": 27,
+      "hour": 9,
+      "wait": 0.0,
+      "longest": 1.3
+     },
+     "Dayton": {
+      "out": 919,
+      "into": 1069,
+      "stands": 334,
+      "slides_busiest_hour": 150,
+      "hour": 9,
+      "wait": 0.6,
+      "longest": 4.2
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 132,
+      "stands": 72,
+      "slides_busiest_hour": 36,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 2.3
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 177,
+      "stands": 83,
+      "slides_busiest_hour": 35,
+      "hour": 11,
+      "wait": 0.1,
+      "longest": 2.1
+     },
+     "Lima": {
+      "out": 181,
+      "into": 93,
+      "stands": 56,
+      "slides_busiest_hour": 24,
+      "hour": 10,
+      "wait": 0.1,
+      "longest": 1.1
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 102,
+      "stands": 48,
+      "slides_busiest_hour": 19,
+      "hour": 12,
+      "wait": 0.1,
+      "longest": 2.1
+     },
+     "Toledo": {
+      "out": 570,
+      "into": 753,
+      "stands": 246,
+      "slides_busiest_hour": 103,
+      "hour": 13,
+      "wait": 0.2,
+      "longest": 2.7
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 135,
+      "stands": 68,
+      "slides_busiest_hour": 30,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Lordstown": {
+      "out": 731,
+      "into": 362,
+      "stands": 191,
+      "slides_busiest_hour": 88,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.1
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 72,
+      "slides_busiest_hour": 30,
+      "hour": 15,
+      "wait": 0.1,
+      "longest": 0.8
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 38,
+      "stands": 23,
+      "slides_busiest_hour": 10,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 64,
+      "stands": 39,
+      "slides_busiest_hour": 14,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 154,
+      "stands": 78,
+      "slides_busiest_hour": 32,
+      "hour": 14,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "South end": {
+      "out": 139,
+      "into": 115,
+      "stands": 52,
+      "slides_busiest_hour": 26,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Wilmington": {
+      "out": 342,
+      "into": 177,
+      "stands": 103,
+      "slides_busiest_hour": 40,
+      "hour": 14,
+      "wait": 0.0,
+      "longest": 1.1
+     },
+     "Ashland": {
+      "out": 85,
+      "into": 0,
+      "stands": 22,
+      "slides_busiest_hour": 9,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.0
+     },
+     "Lodi and Seville": {
+      "out": 263,
+      "into": 171,
+      "stands": 83,
+      "slides_busiest_hour": 33,
+      "hour": 9,
+      "wait": 0.0,
+      "longest": 1.1
+     },
+     "North end": {
+      "out": 28,
+      "into": 382,
+      "stands": 76,
+      "slides_busiest_hour": 30,
+      "hour": 12,
+      "wait": 0.1,
+      "longest": 4.3
+     }
+    },
+    "tracks": [
+     {
+      "track": "Mansfield > Ashland",
+      "room": 1.238,
+      "hour": 17,
+      "cars": 2406,
+      "hill_wait": 58.6,
+      "hill_longest": 150.4
+     },
+     {
+      "track": "Columbus North > Mansfield",
+      "room": 1.034,
+      "hour": 10,
+      "cars": 2481,
+      "hill_wait": 2.2,
+      "hill_longest": 13.8
+     },
+     {
+      "track": "Ashland > Mansfield",
+      "room": 0.979,
+      "hour": 11,
+      "cars": 2555,
+      "hill_wait": 1.0,
+      "hill_longest": 8.5
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.955,
+      "hour": 15,
+      "cars": 2189,
+      "hill_wait": 0.2,
+      "hill_longest": 1.9
+     },
+     {
+      "track": "Columbus South > Columbus North",
+      "room": 0.921,
+      "hour": 10,
+      "cars": 2685,
+      "hill_wait": 0.5,
+      "hill_longest": 5.0
+     }
+    ]
+   },
+   "real hills, both fixes": {
+    "boxes": 12463,
+    "cars": 5200,
+    "on_time": 0.9979,
+    "worst_day": 0.9957,
+    "days": 4,
+    "hours_a_box": 3.657,
+    "empty": 0.069,
+    "empty_own_cars": 0.069,
+    "string": 6.5,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 1.3,
+     "longest": 7.5
+    },
+    "rickenbacker": [
+     1.3,
+     7.5
+    ],
+    "busiest": {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.778,
+     "hour": 12,
+     "cars": 2374,
+     "hill_wait": 0.1,
+     "hill_longest": 1.4
+    },
+    "hill": {
+     "track": "Columbus North > Mansfield",
+     "wait": 0.4,
+     "longest": 3.8
+    },
+    "stands": 4515,
+    "sea_cars": 0,
+    "on_time_by_kind": {
+     "old pattern": 0.998,
+     "steel mill and what feeds it": 1.0,
+     "chips, named shippers, other new projects": 0.998,
+     "off trains at Rickenbacker": 1.0
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1553,
+      "into": 2044,
+      "stands": 602,
+      "slides_busiest_hour": 252,
+      "hour": 14,
+      "wait": 0.5,
+      "longest": 5.9
+     },
+     "Elyria-Lorain": {
+      "out": 634,
+      "into": 171,
+      "stands": 156,
+      "slides_busiest_hour": 71,
+      "hour": 8,
+      "wait": 0.2,
+      "longest": 2.6
+     },
+     "Mansfield": {
+      "out": 334,
+      "into": 224,
+      "stands": 113,
+      "slides_busiest_hour": 46,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Columbus North": {
+      "out": 963,
+      "into": 1378,
+      "stands": 451,
+      "slides_busiest_hour": 178,
+      "hour": 13,
+      "wait": 0.6,
+      "longest": 7.0
+     },
+     "Columbus South": {
+      "out": 1326,
+      "into": 1582,
+      "stands": 524,
+      "slides_busiest_hour": 216,
+      "hour": 9,
+      "wait": 1.3,
+      "longest": 7.5
+     },
+     "Jeffersonville": {
+      "out": 880,
+      "into": 752,
+      "stands": 296,
+      "slides_busiest_hour": 129,
+      "hour": 12,
+      "wait": 0.3,
+      "longest": 3.0
+     },
+     "Cincinnati": {
+      "out": 1721,
+      "into": 2136,
+      "stands": 634,
+      "slides_busiest_hour": 276,
+      "hour": 15,
+      "wait": 0.3,
+      "longest": 6.5
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 114,
+      "stands": 62,
+      "slides_busiest_hour": 26,
+      "hour": 9,
+      "wait": 0.0,
+      "longest": 1.5
+     },
+     "Dayton": {
+      "out": 919,
+      "into": 1069,
+      "stands": 340,
+      "slides_busiest_hour": 144,
+      "hour": 11,
+      "wait": 0.6,
+      "longest": 5.0
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 132,
+      "stands": 71,
+      "slides_busiest_hour": 35,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 2.5
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 177,
+      "stands": 83,
+      "slides_busiest_hour": 35,
+      "hour": 11,
+      "wait": 0.1,
+      "longest": 1.3
+     },
+     "Lima": {
+      "out": 181,
+      "into": 93,
+      "stands": 57,
+      "slides_busiest_hour": 23,
+      "hour": 10,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 102,
+      "stands": 48,
+      "slides_busiest_hour": 20,
+      "hour": 13,
+      "wait": 0.1,
+      "longest": 1.8
+     },
+     "Toledo": {
+      "out": 570,
+      "into": 753,
+      "stands": 246,
+      "slides_busiest_hour": 101,
+      "hour": 12,
+      "wait": 0.2,
+      "longest": 3.2
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 135,
+      "stands": 67,
+      "slides_busiest_hour": 30,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.0
+     },
+     "Lordstown": {
+      "out": 731,
+      "into": 362,
+      "stands": 190,
+      "slides_busiest_hour": 88,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 2.1
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 74,
+      "slides_busiest_hour": 30,
+      "hour": 12,
+      "wait": 0.1,
+      "longest": 1.5
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 38,
+      "stands": 23,
+      "slides_busiest_hour": 10,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 0.9
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 64,
+      "stands": 39,
+      "slides_busiest_hour": 14,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.3
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 154,
+      "stands": 80,
+      "slides_busiest_hour": 30,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.1
+     },
+     "South end": {
+      "out": 139,
+      "into": 115,
+      "stands": 51,
+      "slides_busiest_hour": 24,
+      "hour": 9,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Wilmington": {
+      "out": 342,
+      "into": 177,
+      "stands": 105,
+      "slides_busiest_hour": 41,
+      "hour": 13,
+      "wait": 0.0,
+      "longest": 1.1
+     },
+     "Ashland": {
+      "out": 85,
+      "into": 0,
+      "stands": 22,
+      "slides_busiest_hour": 9,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.0
+     },
+     "Lodi and Seville": {
+      "out": 263,
+      "into": 171,
+      "stands": 85,
+      "slides_busiest_hour": 36,
+      "hour": 12,
+      "wait": 0.0,
+      "longest": 1.3
+     },
+     "North end": {
+      "out": 28,
+      "into": 382,
+      "stands": 96,
+      "slides_busiest_hour": 39,
+      "hour": 13,
+      "wait": 0.1,
+      "longest": 5.2
+     }
+    },
+    "tracks": [
+     {
+      "track": "Ashland > Lodi and Seville",
+      "room": 0.778,
+      "hour": 12,
+      "cars": 2374,
+      "hill_wait": 0.1,
+      "hill_longest": 1.4
+     },
+     {
+      "track": "Mansfield > Ashland",
+      "room": 0.767,
+      "hour": 12,
+      "cars": 2401,
+      "hill_wait": 0.2,
+      "hill_longest": 2.3
+     },
+     {
+      "track": "Columbus North > Mansfield",
+      "room": 0.753,
+      "hour": 10,
+      "cars": 2480,
+      "hill_wait": 0.4,
+      "hill_longest": 3.8
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.711,
+      "hour": 12,
+      "cars": 2193,
+      "hill_wait": 0.0,
+      "hill_longest": 0.8
+     },
+     {
+      "track": "Columbus South > Columbus North",
+      "room": 0.671,
+      "hour": 10,
+      "cars": 2684,
+      "hill_wait": 0.2,
+      "hill_longest": 1.8
+     }
+    ]
+   }
+  },
+  "and 5,000 off the sea line": {
+   "as asked, flat": {
+    "boxes": 16505,
+    "cars": 4800,
+    "on_time": 0.5643,
+    "worst_day": 0.5563,
+    "days": 4,
+    "hours_a_box": 4.41,
+    "empty": 0.261,
+    "empty_own_cars": 0.06,
+    "string": 6.1,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 112.1,
+     "longest": 263.1
+    },
+    "rickenbacker": [
+     112.1,
+     263.1
+    ],
+    "busiest": {
+     "track": "Columbus South > Sea line",
+     "room": 0.658,
+     "hour": 4,
+     "cars": 4992,
+     "hill_wait": 0.0,
+     "hill_longest": 0.0
+    },
+    "hill": {
+     "track": "Cleveland > Elyria-Lorain",
+     "wait": 0.0,
+     "longest": 0.0
+    },
+    "stands": 4771,
+    "sea_cars": 2495,
+    "on_time_by_kind": {
+     "old pattern": 0.644,
+     "steel mill and what feeds it": 0.365,
+     "chips, named shippers, other new projects": 0.466,
+     "sea line": 0.443,
+     "off trains at Rickenbacker": 0.995
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1553,
+      "into": 2898,
+      "stands": 761,
+      "slides_busiest_hour": 308,
+      "hour": 12,
+      "wait": 0.7,
+      "longest": 5.7
+     },
+     "Elyria-Lorain": {
+      "out": 543,
+      "into": 246,
+      "stands": 146,
+      "slides_busiest_hour": 62,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Mansfield": {
+      "out": 301,
+      "into": 253,
+      "stands": 94,
+      "slides_busiest_hour": 42,
+      "hour": 10,
+      "wait": 0.2,
+      "longest": 2.6
+     },
+     "Columbus North": {
+      "out": 963,
+      "into": 1338,
+      "stands": 409,
+      "slides_busiest_hour": 168,
+      "hour": 11,
+      "wait": 0.6,
+      "longest": 5.1
+     },
+     "Columbus South": {
+      "out": 1105,
+      "into": 2868,
+      "stands": 613,
+      "slides_busiest_hour": 278,
+      "hour": 8,
+      "wait": 112.1,
+      "longest": 263.1
+     },
+     "Jeffersonville": {
+      "out": 812,
+      "into": 532,
+      "stands": 221,
+      "slides_busiest_hour": 97,
+      "hour": 8,
+      "wait": 0.3,
+      "longest": 3.2
+     },
+     "Cincinnati": {
+      "out": 1721,
+      "into": 3351,
+      "stands": 825,
+      "slides_busiest_hour": 360,
+      "hour": 11,
+      "wait": 0.3,
+      "longest": 5.2
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 189,
+      "stands": 71,
+      "slides_busiest_hour": 28,
+      "hour": 12,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Dayton": {
+      "out": 919,
+      "into": 1635,
+      "stands": 413,
+      "slides_busiest_hour": 192,
+      "hour": 8,
+      "wait": 0.8,
+      "longest": 5.4
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 223,
+      "stands": 82,
+      "slides_busiest_hour": 41,
+      "hour": 9,
+      "wait": 0.2,
+      "longest": 2.3
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 239,
+      "stands": 90,
+      "slides_busiest_hour": 42,
+      "hour": 9,
+      "wait": 0.2,
+      "longest": 2.3
+     },
+     "Lima": {
+      "out": 181,
+      "into": 127,
+      "stands": 59,
+      "slides_busiest_hour": 28,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.1
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 127,
+      "stands": 54,
+      "slides_busiest_hour": 20,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.8
+     },
+     "Toledo": {
+      "out": 570,
+      "into": 948,
+      "stands": 278,
+      "slides_busiest_hour": 116,
+      "hour": 13,
+      "wait": 0.2,
+      "longest": 2.2
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 165,
+      "stands": 69,
+      "slides_busiest_hour": 31,
+      "hour": 11,
+      "wait": 0.1,
+      "longest": 1.7
+     },
+     "Lordstown": {
+      "out": 691,
+      "into": 460,
+      "stands": 190,
+      "slides_busiest_hour": 88,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 69,
+      "slides_busiest_hour": 31,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.5
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 62,
+      "stands": 26,
+      "slides_busiest_hour": 12,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.3
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 96,
+      "stands": 46,
+      "slides_busiest_hour": 17,
+      "hour": 11,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 223,
+      "stands": 100,
+      "slides_busiest_hour": 34,
+      "hour": 17,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "South end": {
+      "out": 48,
+      "into": 42,
+      "stands": 23,
+      "slides_busiest_hour": 9,
+      "hour": 10,
+      "wait": 0.0,
+      "longest": 1.4
+     },
+     "Wilmington": {
+      "out": 154,
+      "into": 88,
+      "stands": 44,
+      "slides_busiest_hour": 17,
+      "hour": 15,
+      "wait": 0.0,
+      "longest": 1.4
+     },
+     "Ashland": {
+      "out": 17,
+      "into": 0,
+      "stands": 6,
+      "slides_busiest_hour": 2,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Lodi and Seville": {
+      "out": 116,
+      "into": 103,
+      "stands": 47,
+      "slides_busiest_hour": 18,
+      "hour": 12,
+      "wait": 0.1,
+      "longest": 1.1
+     },
+     "North end": {
+      "out": 18,
+      "into": 155,
+      "stands": 35,
+      "slides_busiest_hour": 13,
+      "hour": 11,
+      "wait": 0.0,
+      "longest": 3.9
+     }
+    },
+    "tracks": [
+     {
+      "track": "Columbus South > Sea line",
+      "room": 0.658,
+      "hour": 4,
+      "cars": 4992,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Mansfield > Ashland",
+      "room": 0.594,
+      "hour": 10,
+      "cars": 3121,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Ashland > Lodi and Seville",
+      "room": 0.578,
+      "hour": 10,
+      "cars": 3117,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.552,
+      "hour": 11,
+      "cars": 3011,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     },
+     {
+      "track": "North end > Cleveland",
+      "room": 0.546,
+      "hour": 11,
+      "cars": 2940,
+      "hill_wait": 0.0,
+      "hill_longest": 0.0
+     }
+    ]
+   },
+   "real hills, no fix": {
+    "boxes": 16505,
+    "cars": 4800,
+    "on_time": 0.5102,
+    "worst_day": 0.4967,
+    "days": 4,
+    "hours_a_box": 4.559,
+    "empty": 0.263,
+    "empty_own_cars": 0.061,
+    "string": 6.1,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 106.9,
+     "longest": 241.1
+    },
+    "rickenbacker": [
+     106.9,
+     241.1
+    ],
+    "busiest": {
+     "track": "Mansfield > Ashland",
+     "room": 1.279,
+     "hour": 13,
+     "cars": 3131,
+     "hill_wait": 53.6,
+     "hill_longest": 110.5
+    },
+    "hill": {
+     "track": "Mansfield > Ashland",
+     "wait": 53.6,
+     "longest": 110.5
+    },
+    "stands": 4683,
+    "sea_cars": 2457,
+    "on_time_by_kind": {
+     "old pattern": 0.583,
+     "steel mill and what feeds it": 0.321,
+     "chips, named shippers, other new projects": 0.402,
+     "sea line": 0.408,
+     "off trains at Rickenbacker": 0.606
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1553,
+      "into": 2898,
+      "stands": 677,
+      "slides_busiest_hour": 282,
+      "hour": 10,
+      "wait": 0.5,
+      "longest": 5.0
+     },
+     "Elyria-Lorain": {
+      "out": 543,
+      "into": 246,
+      "stands": 147,
+      "slides_busiest_hour": 61,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Mansfield": {
+      "out": 301,
+      "into": 253,
+      "stands": 94,
+      "slides_busiest_hour": 40,
+      "hour": 8,
+      "wait": 0.1,
+      "longest": 2.1
+     },
+     "Columbus North": {
+      "out": 963,
+      "into": 1338,
+      "stands": 407,
+      "slides_busiest_hour": 168,
+      "hour": 13,
+      "wait": 0.3,
+      "longest": 5.0
+     },
+     "Columbus South": {
+      "out": 1105,
+      "into": 2868,
+      "stands": 617,
+      "slides_busiest_hour": 282,
+      "hour": 8,
+      "wait": 106.9,
+      "longest": 241.1
+     },
+     "Jeffersonville": {
+      "out": 812,
+      "into": 532,
+      "stands": 221,
+      "slides_busiest_hour": 96,
+      "hour": 8,
+      "wait": 0.2,
+      "longest": 2.5
+     },
+     "Cincinnati": {
+      "out": 1721,
+      "into": 3351,
+      "stands": 823,
+      "slides_busiest_hour": 355,
+      "hour": 11,
+      "wait": 0.3,
+      "longest": 5.0
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 189,
+      "stands": 71,
+      "slides_busiest_hour": 27,
+      "hour": 12,
+      "wait": 0.0,
+      "longest": 1.3
+     },
+     "Dayton": {
+      "out": 919,
+      "into": 1635,
+      "stands": 413,
+      "slides_busiest_hour": 192,
+      "hour": 10,
+      "wait": 0.8,
+      "longest": 5.5
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 223,
+      "stands": 82,
+      "slides_busiest_hour": 41,
+      "hour": 9,
+      "wait": 0.2,
+      "longest": 2.8
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 239,
+      "stands": 90,
+      "slides_busiest_hour": 42,
+      "hour": 9,
+      "wait": 0.2,
+      "longest": 2.1
+     },
+     "Lima": {
+      "out": 181,
+      "into": 127,
+      "stands": 58,
+      "slides_busiest_hour": 28,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 127,
+      "stands": 55,
+      "slides_busiest_hour": 20,
+      "hour": 15,
+      "wait": 0.1,
+      "longest": 1.8
+     },
+     "Toledo": {
+      "out": 570,
+      "into": 948,
+      "stands": 276,
+      "slides_busiest_hour": 112,
+      "hour": 13,
+      "wait": 0.2,
+      "longest": 2.5
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 165,
+      "stands": 68,
+      "slides_busiest_hour": 31,
+      "hour": 15,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Lordstown": {
+      "out": 691,
+      "into": 460,
+      "stands": 193,
+      "slides_busiest_hour": 88,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.1
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 70,
+      "slides_busiest_hour": 31,
+      "hour": 13,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 62,
+      "stands": 26,
+      "slides_busiest_hour": 12,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.0
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 96,
+      "stands": 46,
+      "slides_busiest_hour": 16,
+      "hour": 11,
+      "wait": 0.1,
+      "longest": 1.4
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 223,
+      "stands": 100,
+      "slides_busiest_hour": 32,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.6
+     },
+     "South end": {
+      "out": 48,
+      "into": 42,
+      "stands": 23,
+      "slides_busiest_hour": 9,
+      "hour": 10,
+      "wait": 0.0,
+      "longest": 1.4
+     },
+     "Wilmington": {
+      "out": 154,
+      "into": 88,
+      "stands": 44,
+      "slides_busiest_hour": 16,
+      "hour": 16,
+      "wait": 0.0,
+      "longest": 1.3
+     },
+     "Ashland": {
+      "out": 17,
+      "into": 0,
+      "stands": 6,
+      "slides_busiest_hour": 2,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "Lodi and Seville": {
+      "out": 116,
+      "into": 103,
+      "stands": 44,
+      "slides_busiest_hour": 18,
+      "hour": 13,
+      "wait": 0.0,
+      "longest": 0.9
+     },
+     "North end": {
+      "out": 18,
+      "into": 155,
+      "stands": 32,
+      "slides_busiest_hour": 11,
+      "hour": 21,
+      "wait": 0.0,
+      "longest": 4.4
+     }
+    },
+    "tracks": [
+     {
+      "track": "Mansfield > Ashland",
+      "room": 1.279,
+      "hour": 13,
+      "cars": 3131,
+      "hill_wait": 53.6,
+      "hill_longest": 110.5
+     },
+     {
+      "track": "Columbus North > Mansfield",
+      "room": 1.068,
+      "hour": 9,
+      "cars": 3243,
+      "hill_wait": 2.6,
+      "hill_longest": 18.9
+     },
+     {
+      "track": "Ashland > Mansfield",
+      "room": 0.987,
+      "hour": 12,
+      "cars": 3271,
+      "hill_wait": 1.3,
+      "hill_longest": 13.7
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.981,
+      "hour": 17,
+      "cars": 3018,
+      "hill_wait": 0.3,
+      "hill_longest": 1.9
+     },
+     {
+      "track": "Mansfield > Columbus North",
+      "room": 0.897,
+      "hour": 12,
+      "cars": 3410,
+      "hill_wait": 0.2,
+      "hill_longest": 1.5
+     }
+    ]
+   },
+   "real hills, both fixes": {
+    "boxes": 16505,
+    "cars": 4800,
+    "on_time": 0.9926,
+    "worst_day": 0.9878,
+    "days": 4,
+    "hours_a_box": 3.43,
+    "empty": 0.257,
+    "empty_own_cars": 0.056,
+    "string": 7.2,
+    "junction": {
+     "name": "Columbus South",
+     "wait": 11.9,
+     "longest": 41.6
+    },
+    "rickenbacker": [
+     11.9,
+     41.6
+    ],
+    "busiest": {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.912,
+     "hour": 11,
+     "cars": 3114,
+     "hill_wait": 0.1,
+     "hill_longest": 1.4
+    },
+    "hill": {
+     "track": "Columbus North > Mansfield",
+     "wait": 0.4,
+     "longest": 4.8
+    },
+    "stands": 5064,
+    "sea_cars": 1847,
+    "on_time_by_kind": {
+     "old pattern": 0.989,
+     "steel mill and what feeds it": 0.998,
+     "chips, named shippers, other new projects": 0.998,
+     "sea line": 0.999,
+     "off trains at Rickenbacker": 1.0
+    },
+    "stops": {
+     "Cleveland": {
+      "out": 1553,
+      "into": 2898,
+      "stands": 803,
+      "slides_busiest_hour": 332,
+      "hour": 13,
+      "wait": 0.7,
+      "longest": 6.1
+     },
+     "Elyria-Lorain": {
+      "out": 543,
+      "into": 246,
+      "stands": 146,
+      "slides_busiest_hour": 59,
+      "hour": 8,
+      "wait": 0.2,
+      "longest": 2.1
+     },
+     "Mansfield": {
+      "out": 301,
+      "into": 253,
+      "stands": 99,
+      "slides_busiest_hour": 42,
+      "hour": 10,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Columbus North": {
+      "out": 963,
+      "into": 1338,
+      "stands": 446,
+      "slides_busiest_hour": 184,
+      "hour": 11,
+      "wait": 0.5,
+      "longest": 6.2
+     },
+     "Columbus South": {
+      "out": 1105,
+      "into": 2868,
+      "stands": 682,
+      "slides_busiest_hour": 303,
+      "hour": 9,
+      "wait": 11.9,
+      "longest": 41.6
+     },
+     "Jeffersonville": {
+      "out": 812,
+      "into": 532,
+      "stands": 227,
+      "slides_busiest_hour": 110,
+      "hour": 14,
+      "wait": 0.2,
+      "longest": 3.1
+     },
+     "Cincinnati": {
+      "out": 1721,
+      "into": 3351,
+      "stands": 893,
+      "slides_busiest_hour": 377,
+      "hour": 11,
+      "wait": 0.5,
+      "longest": 7.5
+     },
+     "Middletown": {
+      "out": 195,
+      "into": 189,
+      "stands": 74,
+      "slides_busiest_hour": 28,
+      "hour": 14,
+      "wait": 0.0,
+      "longest": 1.0
+     },
+     "Dayton": {
+      "out": 919,
+      "into": 1635,
+      "stands": 444,
+      "slides_busiest_hour": 204,
+      "hour": 10,
+      "wait": 0.9,
+      "longest": 5.3
+     },
+     "Springfield": {
+      "out": 250,
+      "into": 223,
+      "stands": 84,
+      "slides_busiest_hour": 43,
+      "hour": 9,
+      "wait": 0.2,
+      "longest": 2.4
+     },
+     "Sidney-Anna": {
+      "out": 256,
+      "into": 239,
+      "stands": 96,
+      "slides_busiest_hour": 41,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.5
+     },
+     "Lima": {
+      "out": 181,
+      "into": 127,
+      "stands": 60,
+      "slides_busiest_hour": 26,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.6
+     },
+     "Findlay": {
+      "out": 151,
+      "into": 127,
+      "stands": 58,
+      "slides_busiest_hour": 22,
+      "hour": 13,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Toledo": {
+      "out": 570,
+      "into": 948,
+      "stands": 282,
+      "slides_busiest_hour": 117,
+      "hour": 14,
+      "wait": 0.2,
+      "longest": 3.7
+     },
+     "Sandusky-Norwalk": {
+      "out": 228,
+      "into": 165,
+      "stands": 70,
+      "slides_busiest_hour": 31,
+      "hour": 15,
+      "wait": 0.1,
+      "longest": 1.3
+     },
+     "Lordstown": {
+      "out": 691,
+      "into": 460,
+      "stands": 191,
+      "slides_busiest_hour": 89,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 2.0
+     },
+     "Newark": {
+      "out": 254,
+      "into": 137,
+      "stands": 71,
+      "slides_busiest_hour": 32,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.5
+     },
+     "Coshocton": {
+      "out": 73,
+      "into": 62,
+      "stands": 29,
+      "slides_busiest_hour": 12,
+      "hour": 9,
+      "wait": 0.1,
+      "longest": 1.9
+     },
+     "Dennison": {
+      "out": 117,
+      "into": 96,
+      "stands": 45,
+      "slides_busiest_hour": 18,
+      "hour": 11,
+      "wait": 0.1,
+      "longest": 1.1
+     },
+     "Mingo Junction": {
+      "out": 270,
+      "into": 223,
+      "stands": 98,
+      "slides_busiest_hour": 34,
+      "hour": 16,
+      "wait": 0.0,
+      "longest": 1.6
+     },
+     "South end": {
+      "out": 48,
+      "into": 42,
+      "stands": 23,
+      "slides_busiest_hour": 9,
+      "hour": 10,
+      "wait": 0.0,
+      "longest": 0.8
+     },
+     "Wilmington": {
+      "out": 154,
+      "into": 88,
+      "stands": 45,
+      "slides_busiest_hour": 18,
+      "hour": 15,
+      "wait": 0.0,
+      "longest": 1.1
+     },
+     "Ashland": {
+      "out": 17,
+      "into": 0,
+      "stands": 6,
+      "slides_busiest_hour": 2,
+      "hour": 8,
+      "wait": 0.0,
+      "longest": 1.7
+     },
+     "Lodi and Seville": {
+      "out": 116,
+      "into": 103,
+      "stands": 53,
+      "slides_busiest_hour": 20,
+      "hour": 12,
+      "wait": 0.0,
+      "longest": 1.3
+     },
+     "North end": {
+      "out": 18,
+      "into": 155,
+      "stands": 39,
+      "slides_busiest_hour": 14,
+      "hour": 13,
+      "wait": 0.0,
+      "longest": 5.7
+     }
+    },
+    "tracks": [
+     {
+      "track": "Ashland > Lodi and Seville",
+      "room": 0.912,
+      "hour": 11,
+      "cars": 3114,
+      "hill_wait": 0.1,
+      "hill_longest": 1.4
+     },
+     {
+      "track": "Mansfield > Ashland",
+      "room": 0.88,
+      "hour": 12,
+      "cars": 3118,
+      "hill_wait": 0.3,
+      "hill_longest": 2.8
+     },
+     {
+      "track": "Columbus North > Mansfield",
+      "room": 0.843,
+      "hour": 10,
+      "cars": 3235,
+      "hill_wait": 0.4,
+      "hill_longest": 4.8
+     },
+     {
+      "track": "Lodi and Seville > North end",
+      "room": 0.832,
+      "hour": 11,
+      "cars": 3011,
+      "hill_wait": 0.0,
+      "hill_longest": 0.7
+     },
+     {
+      "track": "Columbus South > Columbus North",
+      "room": 0.76,
+      "hour": 10,
+      "cars": 3471,
+      "hill_wait": 0.3,
+      "hill_longest": 3.0
+     }
+    ]
+   }
+  }
+ },
+ "changes": {
+  "big flows: only 30 mph at the six spots": {
+   "boxes": 11505,
+   "cars": 4800,
+   "on_time": 0.9968,
+   "worst_day": 0.9922,
+   "days": 4,
+   "hours_a_box": 3.626,
+   "empty": 0.068,
+   "empty_own_cars": 0.068,
+   "string": 5.4,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 4.7,
+    "longest": 24.1
+   },
+   "rickenbacker": [
+    4.7,
+    24.1
+   ],
+   "busiest": {
+    "track": "Ashland > Lodi and Seville",
+    "room": 0.982,
+    "hour": 12,
+    "cars": 2046,
+    "hill_wait": 0.2,
+    "hill_longest": 2.6
+   },
+   "hill": {
+    "track": "Columbus South > Columbus North",
+    "wait": 0.5,
+    "longest": 5.7
+   },
+   "stands": 4115,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 0.996,
+    "steel mill and what feeds it": 1.0,
+    "chips, named shippers, other new projects": 1.0,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "Cleveland": {
+     "out": 1553,
+     "into": 2044,
+     "stands": 618,
+     "slides_busiest_hour": 262,
+     "hour": 13,
+     "wait": 0.4,
+     "longest": 4.3
+    },
+    "Elyria-Lorain": {
+     "out": 543,
+     "into": 171,
+     "stands": 135,
+     "slides_busiest_hour": 61,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.2
+    },
+    "Mansfield": {
+     "out": 301,
+     "into": 198,
+     "stands": 98,
+     "slides_busiest_hour": 47,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Columbus North": {
+     "out": 963,
+     "into": 1338,
+     "stands": 429,
+     "slides_busiest_hour": 173,
+     "hour": 13,
+     "wait": 0.5,
+     "longest": 4.6
+    },
+    "Columbus South": {
+     "out": 1105,
+     "into": 1368,
+     "stands": 427,
+     "slides_busiest_hour": 182,
+     "hour": 11,
+     "wait": 4.7,
+     "longest": 24.1
+    },
+    "Jeffersonville": {
+     "out": 812,
+     "into": 532,
+     "stands": 244,
+     "slides_busiest_hour": 107,
+     "hour": 14,
+     "wait": 0.2,
+     "longest": 2.5
+    },
+    "Cincinnati": {
+     "out": 1721,
+     "into": 2136,
+     "stands": 635,
+     "slides_busiest_hour": 284,
+     "hour": 15,
+     "wait": 0.2,
+     "longest": 4.4
+    },
+    "Middletown": {
+     "out": 195,
+     "into": 114,
+     "stands": 55,
+     "slides_busiest_hour": 23,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Dayton": {
+     "out": 919,
+     "into": 1069,
+     "stands": 339,
+     "slides_busiest_hour": 162,
+     "hour": 9,
+     "wait": 0.6,
+     "longest": 3.7
+    },
+    "Springfield": {
+     "out": 250,
+     "into": 132,
+     "stands": 75,
+     "slides_busiest_hour": 33,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.9
+    },
+    "Sidney-Anna": {
+     "out": 256,
+     "into": 177,
+     "stands": 82,
+     "slides_busiest_hour": 34,
+     "hour": 10,
+     "wait": 0.1,
+     "longest": 2.1
+    },
+    "Lima": {
+     "out": 181,
+     "into": 93,
+     "stands": 56,
+     "slides_busiest_hour": 25,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.3
+    },
+    "Findlay": {
+     "out": 151,
+     "into": 102,
+     "stands": 54,
+     "slides_busiest_hour": 22,
+     "hour": 14,
+     "wait": 0.1,
+     "longest": 1.4
+    },
+    "Toledo": {
+     "out": 570,
+     "into": 753,
+     "stands": 239,
+     "slides_busiest_hour": 96,
+     "hour": 13,
+     "wait": 0.2,
+     "longest": 1.6
+    },
+    "Sandusky-Norwalk": {
+     "out": 228,
+     "into": 135,
+     "stands": 65,
+     "slides_busiest_hour": 34,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.3
+    },
+    "Lordstown": {
+     "out": 691,
+     "into": 362,
+     "stands": 178,
+     "slides_busiest_hour": 87,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "Newark": {
+     "out": 254,
+     "into": 137,
+     "stands": 73,
+     "slides_busiest_hour": 30,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.0
+    },
+    "Coshocton": {
+     "out": 73,
+     "into": 38,
+     "stands": 21,
+     "slides_busiest_hour": 9,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Dennison": {
+     "out": 117,
+     "into": 64,
+     "stands": 38,
+     "slides_busiest_hour": 14,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.4
+    },
+    "Mingo Junction": {
+     "out": 270,
+     "into": 154,
+     "stands": 87,
+     "slides_busiest_hour": 31,
+     "hour": 17,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "South end": {
+     "out": 48,
+     "into": 42,
+     "stands": 25,
+     "slides_busiest_hour": 10,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 49,
+     "slides_busiest_hour": 20,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 6,
+     "slides_busiest_hour": 2,
+     "hour": 7,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Lodi and Seville": {
+     "out": 116,
+     "into": 103,
+     "stands": 43,
+     "slides_busiest_hour": 18,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 1.2
+    },
+    "North end": {
+     "out": 18,
+     "into": 155,
+     "stands": 44,
+     "slides_busiest_hour": 19,
+     "hour": 12,
+     "wait": 0.0,
+     "longest": 2.0
+    }
+   },
+   "tracks": [
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.982,
+     "hour": 12,
+     "cars": 2046,
+     "hill_wait": 0.2,
+     "hill_longest": 2.6
+    },
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.956,
+     "hour": 11,
+     "cars": 2051,
+     "hill_wait": 0.6,
+     "hill_longest": 4.3
+    },
+    {
+     "track": "Columbus South > Columbus North",
+     "room": 0.923,
+     "hour": 10,
+     "cars": 2362,
+     "hill_wait": 0.5,
+     "hill_longest": 5.7
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.911,
+     "hour": 10,
+     "cars": 2113,
+     "hill_wait": 0.5,
+     "hill_longest": 5.4
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.895,
+     "hour": 13,
+     "cars": 1942,
+     "hill_wait": 0.0,
+     "hill_longest": 0.7
+    }
+   ]
+  },
+  "big flows: only groups every 20 minutes, sorted by exit": {
+   "boxes": 11505,
+   "cars": 4800,
+   "on_time": 0.9961,
+   "worst_day": 0.9896,
+   "days": 4,
+   "hours_a_box": 3.665,
+   "empty": 0.068,
+   "empty_own_cars": 0.068,
+   "string": 6.5,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 1.1,
+    "longest": 6.6
+   },
+   "rickenbacker": [
+    1.1,
+    6.6
+   ],
+   "busiest": {
+    "track": "Lodi and Seville > North end",
+    "room": 0.854,
+    "hour": 12,
+    "cars": 1946,
+    "hill_wait": 0.1,
+    "hill_longest": 1.0
+   },
+   "hill": {
+    "track": "Mansfield > Ashland",
+    "wait": 0.7,
+    "longest": 5.0
+   },
+   "stands": 4175,
+   "sea_cars": 0,
+   "on_time_by_kind": {
+    "old pattern": 0.995,
+    "steel mill and what feeds it": 1.0,
+    "chips, named shippers, other new projects": 1.0,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "Cleveland": {
+     "out": 1553,
+     "into": 2044,
+     "stands": 631,
+     "slides_busiest_hour": 270,
+     "hour": 13,
+     "wait": 0.5,
+     "longest": 6.0
+    },
+    "Elyria-Lorain": {
+     "out": 543,
+     "into": 171,
+     "stands": 135,
+     "slides_busiest_hour": 62,
+     "hour": 8,
+     "wait": 0.2,
+     "longest": 1.9
+    },
+    "Mansfield": {
+     "out": 301,
+     "into": 198,
+     "stands": 99,
+     "slides_busiest_hour": 47,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.7
+    },
+    "Columbus North": {
+     "out": 963,
+     "into": 1338,
+     "stands": 438,
+     "slides_busiest_hour": 174,
+     "hour": 11,
+     "wait": 0.5,
+     "longest": 6.0
+    },
+    "Columbus South": {
+     "out": 1105,
+     "into": 1368,
+     "stands": 440,
+     "slides_busiest_hour": 186,
+     "hour": 11,
+     "wait": 1.1,
+     "longest": 6.6
+    },
+    "Jeffersonville": {
+     "out": 812,
+     "into": 532,
+     "stands": 248,
+     "slides_busiest_hour": 103,
+     "hour": 14,
+     "wait": 0.3,
+     "longest": 3.0
+    },
+    "Cincinnati": {
+     "out": 1721,
+     "into": 2136,
+     "stands": 651,
+     "slides_busiest_hour": 287,
+     "hour": 15,
+     "wait": 0.3,
+     "longest": 6.5
+    },
+    "Middletown": {
+     "out": 195,
+     "into": 114,
+     "stands": 56,
+     "slides_busiest_hour": 23,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.7
+    },
+    "Dayton": {
+     "out": 919,
+     "into": 1069,
+     "stands": 341,
+     "slides_busiest_hour": 157,
+     "hour": 9,
+     "wait": 0.6,
+     "longest": 4.3
+    },
+    "Springfield": {
+     "out": 250,
+     "into": 132,
+     "stands": 74,
+     "slides_busiest_hour": 34,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Sidney-Anna": {
+     "out": 256,
+     "into": 177,
+     "stands": 83,
+     "slides_busiest_hour": 34,
+     "hour": 10,
+     "wait": 0.1,
+     "longest": 1.6
+    },
+    "Lima": {
+     "out": 181,
+     "into": 93,
+     "stands": 56,
+     "slides_busiest_hour": 25,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.4
+    },
+    "Findlay": {
+     "out": 151,
+     "into": 102,
+     "stands": 53,
+     "slides_busiest_hour": 22,
+     "hour": 14,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Toledo": {
+     "out": 570,
+     "into": 753,
+     "stands": 234,
+     "slides_busiest_hour": 94,
+     "hour": 13,
+     "wait": 0.2,
+     "longest": 2.7
+    },
+    "Sandusky-Norwalk": {
+     "out": 228,
+     "into": 135,
+     "stands": 66,
+     "slides_busiest_hour": 34,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.0
+    },
+    "Lordstown": {
+     "out": 691,
+     "into": 362,
+     "stands": 177,
+     "slides_busiest_hour": 87,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 2.1
+    },
+    "Newark": {
+     "out": 254,
+     "into": 137,
+     "stands": 74,
+     "slides_busiest_hour": 31,
+     "hour": 13,
+     "wait": 0.1,
+     "longest": 1.6
+    },
+    "Coshocton": {
+     "out": 73,
+     "into": 38,
+     "stands": 22,
+     "slides_busiest_hour": 9,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 1.3
+    },
+    "Dennison": {
+     "out": 117,
+     "into": 64,
+     "stands": 37,
+     "slides_busiest_hour": 14,
+     "hour": 13,
+     "wait": 0.1,
+     "longest": 1.1
+    },
+    "Mingo Junction": {
+     "out": 270,
+     "into": 154,
+     "stands": 89,
+     "slides_busiest_hour": 34,
+     "hour": 13,
+     "wait": 0.0,
+     "longest": 1.6
+    },
+    "South end": {
+     "out": 48,
+     "into": 42,
+     "stands": 26,
+     "slides_busiest_hour": 10,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.5
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 48,
+     "slides_busiest_hour": 20,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.8
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 6,
+     "slides_busiest_hour": 2,
+     "hour": 7,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Lodi and Seville": {
+     "out": 116,
+     "into": 103,
+     "stands": 45,
+     "slides_busiest_hour": 17,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "North end": {
+     "out": 18,
+     "into": 155,
+     "stands": 46,
+     "slides_busiest_hour": 20,
+     "hour": 13,
+     "wait": 0.0,
+     "longest": 2.1
+    }
+   },
+   "tracks": [
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.854,
+     "hour": 12,
+     "cars": 1946,
+     "hill_wait": 0.1,
+     "hill_longest": 1.0
+    },
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.83,
+     "hour": 11,
+     "cars": 2055,
+     "hill_wait": 0.7,
+     "hill_longest": 5.0
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.719,
+     "hour": 10,
+     "cars": 2116,
+     "hill_wait": 0.4,
+     "hill_longest": 3.9
+    },
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.699,
+     "hour": 12,
+     "cars": 2051,
+     "hill_wait": 0.0,
+     "hill_longest": 0.8
+    },
+    {
+     "track": "Ashland > Mansfield",
+     "room": 0.684,
+     "hour": 10,
+     "cars": 2216,
+     "hill_wait": 0.3,
+     "hill_longest": 2.5
+    }
+   ]
+  },
+  "sea line: groups every 30 minutes, sorted, and 30 mph": {
+   "boxes": 16505,
+   "cars": 4800,
+   "on_time": 0.9907,
+   "worst_day": 0.9876,
+   "days": 4,
+   "hours_a_box": 3.485,
+   "empty": 0.258,
+   "empty_own_cars": 0.057,
+   "string": 7.7,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 7.5,
+    "longest": 26.6
+   },
+   "rickenbacker": [
+    7.5,
+    26.6
+   ],
+   "busiest": {
+    "track": "Ashland > Lodi and Seville",
+    "room": 0.796,
+    "hour": 11,
+    "cars": 3118,
+    "hill_wait": 0.0,
+    "hill_longest": 0.7
+   },
+   "hill": {
+    "track": "Columbus North > Mansfield",
+    "wait": 0.4,
+    "longest": 6.7
+   },
+   "stands": 5116,
+   "sea_cars": 1930,
+   "on_time_by_kind": {
+    "old pattern": 0.986,
+    "steel mill and what feeds it": 0.987,
+    "chips, named shippers, other new projects": 0.999,
+    "sea line": 0.999,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "Cleveland": {
+     "out": 1553,
+     "into": 2898,
+     "stands": 806,
+     "slides_busiest_hour": 331,
+     "hour": 13,
+     "wait": 1.2,
+     "longest": 8.8
+    },
+    "Elyria-Lorain": {
+     "out": 543,
+     "into": 246,
+     "stands": 146,
+     "slides_busiest_hour": 60,
+     "hour": 8,
+     "wait": 0.2,
+     "longest": 3.1
+    },
+    "Mansfield": {
+     "out": 301,
+     "into": 253,
+     "stands": 101,
+     "slides_busiest_hour": 42,
+     "hour": 10,
+     "wait": 0.1,
+     "longest": 2.4
+    },
+    "Columbus North": {
+     "out": 963,
+     "into": 1338,
+     "stands": 449,
+     "slides_busiest_hour": 181,
+     "hour": 12,
+     "wait": 0.6,
+     "longest": 7.5
+    },
+    "Columbus South": {
+     "out": 1105,
+     "into": 2868,
+     "stands": 693,
+     "slides_busiest_hour": 303,
+     "hour": 8,
+     "wait": 7.5,
+     "longest": 26.6
+    },
+    "Jeffersonville": {
+     "out": 812,
+     "into": 532,
+     "stands": 228,
+     "slides_busiest_hour": 106,
+     "hour": 14,
+     "wait": 0.3,
+     "longest": 3.7
+    },
+    "Cincinnati": {
+     "out": 1721,
+     "into": 3351,
+     "stands": 899,
+     "slides_busiest_hour": 366,
+     "hour": 12,
+     "wait": 0.8,
+     "longest": 10.5
+    },
+    "Middletown": {
+     "out": 195,
+     "into": 189,
+     "stands": 75,
+     "slides_busiest_hour": 29,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Dayton": {
+     "out": 919,
+     "into": 1635,
+     "stands": 450,
+     "slides_busiest_hour": 201,
+     "hour": 10,
+     "wait": 0.8,
+     "longest": 5.8
+    },
+    "Springfield": {
+     "out": 250,
+     "into": 223,
+     "stands": 86,
+     "slides_busiest_hour": 42,
+     "hour": 9,
+     "wait": 0.2,
+     "longest": 2.3
+    },
+    "Sidney-Anna": {
+     "out": 256,
+     "into": 239,
+     "stands": 96,
+     "slides_busiest_hour": 38,
+     "hour": 9,
+     "wait": 0.2,
+     "longest": 2.5
+    },
+    "Lima": {
+     "out": 181,
+     "into": 127,
+     "stands": 61,
+     "slides_busiest_hour": 26,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.6
+    },
+    "Findlay": {
+     "out": 151,
+     "into": 127,
+     "stands": 59,
+     "slides_busiest_hour": 23,
+     "hour": 13,
+     "wait": 0.2,
+     "longest": 1.9
+    },
+    "Toledo": {
+     "out": 570,
+     "into": 948,
+     "stands": 288,
+     "slides_busiest_hour": 120,
+     "hour": 14,
+     "wait": 0.3,
+     "longest": 4.3
+    },
+    "Sandusky-Norwalk": {
+     "out": 228,
+     "into": 165,
+     "stands": 70,
+     "slides_busiest_hour": 31,
+     "hour": 13,
+     "wait": 0.1,
+     "longest": 1.2
+    },
+    "Lordstown": {
+     "out": 691,
+     "into": 460,
+     "stands": 194,
+     "slides_busiest_hour": 88,
+     "hour": 9,
+     "wait": 0.2,
+     "longest": 2.7
+    },
+    "Newark": {
+     "out": 254,
+     "into": 137,
+     "stands": 71,
+     "slides_busiest_hour": 32,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Coshocton": {
+     "out": 73,
+     "into": 62,
+     "stands": 29,
+     "slides_busiest_hour": 13,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.2
+    },
+    "Dennison": {
+     "out": 117,
+     "into": 96,
+     "stands": 46,
+     "slides_busiest_hour": 18,
+     "hour": 11,
+     "wait": 0.2,
+     "longest": 1.7
+    },
+    "Mingo Junction": {
+     "out": 270,
+     "into": 223,
+     "stands": 100,
+     "slides_busiest_hour": 37,
+     "hour": 15,
+     "wait": 0.0,
+     "longest": 1.6
+    },
+    "South end": {
+     "out": 48,
+     "into": 42,
+     "stands": 22,
+     "slides_busiest_hour": 9,
+     "hour": 10,
+     "wait": 0.0,
+     "longest": 1.2
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 47,
+     "slides_busiest_hour": 18,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 1.3
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 6,
+     "slides_busiest_hour": 2,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 1.3
+    },
+    "Lodi and Seville": {
+     "out": 116,
+     "into": 103,
+     "stands": 54,
+     "slides_busiest_hour": 20,
+     "hour": 12,
+     "wait": 0.0,
+     "longest": 1.3
+    },
+    "North end": {
+     "out": 18,
+     "into": 155,
+     "stands": 40,
+     "slides_busiest_hour": 15,
+     "hour": 14,
+     "wait": 0.1,
+     "longest": 5.9
+    }
+   },
+   "tracks": [
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.796,
+     "hour": 11,
+     "cars": 3118,
+     "hill_wait": 0.0,
+     "hill_longest": 0.7
+    },
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.768,
+     "hour": 11,
+     "cars": 3122,
+     "hill_wait": 0.2,
+     "hill_longest": 2.9
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.765,
+     "hour": 11,
+     "cars": 3238,
+     "hill_wait": 0.4,
+     "hill_longest": 6.7
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.757,
+     "hour": 13,
+     "cars": 3014,
+     "hill_wait": 0.0,
+     "hill_longest": 1.0
+    },
+    {
+     "track": "Columbus South > Columbus North",
+     "room": 0.691,
+     "hour": 11,
+     "cars": 3472,
+     "hill_wait": 0.5,
+     "hill_longest": 4.3
+    }
+   ]
+  },
+  "sea line: 30 mph and a flyover, groups every 10 minutes": {
+   "boxes": 16505,
+   "cars": 4800,
+   "on_time": 0.7227,
+   "worst_day": 0.6963,
+   "days": 4,
+   "hours_a_box": 3.683,
+   "empty": 0.258,
+   "empty_own_cars": 0.057,
+   "string": 6.1,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 35.9,
+    "longest": 97.2
+   },
+   "rickenbacker": [
+    35.9,
+    97.2
+   ],
+   "busiest": {
+    "track": "Mansfield > Ashland",
+    "room": 1.113,
+    "hour": 15,
+    "cars": 3118,
+    "hill_wait": 12.4,
+    "hill_longest": 46.2
+   },
+   "hill": {
+    "track": "Mansfield > Ashland",
+    "wait": 12.4,
+    "longest": 46.2
+   },
+   "stands": 4895,
+   "sea_cars": 2003,
+   "on_time_by_kind": {
+    "old pattern": 0.765,
+    "steel mill and what feeds it": 0.596,
+    "chips, named shippers, other new projects": 0.642,
+    "sea line": 0.67,
+    "off trains at Rickenbacker": 0.717
+   },
+   "stops": {
+    "Cleveland": {
+     "out": 1553,
+     "into": 2898,
+     "stands": 722,
+     "slides_busiest_hour": 291,
+     "hour": 15,
+     "wait": 0.6,
+     "longest": 4.8
+    },
+    "Elyria-Lorain": {
+     "out": 543,
+     "into": 246,
+     "stands": 145,
+     "slides_busiest_hour": 60,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.4
+    },
+    "Mansfield": {
+     "out": 301,
+     "into": 253,
+     "stands": 97,
+     "slides_busiest_hour": 42,
+     "hour": 10,
+     "wait": 0.1,
+     "longest": 1.9
+    },
+    "Columbus North": {
+     "out": 963,
+     "into": 1338,
+     "stands": 436,
+     "slides_busiest_hour": 180,
+     "hour": 11,
+     "wait": 0.5,
+     "longest": 5.2
+    },
+    "Columbus South": {
+     "out": 1105,
+     "into": 2868,
+     "stands": 669,
+     "slides_busiest_hour": 295,
+     "hour": 8,
+     "wait": 35.9,
+     "longest": 97.2
+    },
+    "Jeffersonville": {
+     "out": 812,
+     "into": 532,
+     "stands": 221,
+     "slides_busiest_hour": 103,
+     "hour": 14,
+     "wait": 0.3,
+     "longest": 2.6
+    },
+    "Cincinnati": {
+     "out": 1721,
+     "into": 3351,
+     "stands": 875,
+     "slides_busiest_hour": 381,
+     "hour": 11,
+     "wait": 0.3,
+     "longest": 5.4
+    },
+    "Middletown": {
+     "out": 195,
+     "into": 189,
+     "stands": 74,
+     "slides_busiest_hour": 28,
+     "hour": 12,
+     "wait": 0.0,
+     "longest": 0.5
+    },
+    "Dayton": {
+     "out": 919,
+     "into": 1635,
+     "stands": 435,
+     "slides_busiest_hour": 198,
+     "hour": 9,
+     "wait": 0.9,
+     "longest": 6.1
+    },
+    "Springfield": {
+     "out": 250,
+     "into": 223,
+     "stands": 83,
+     "slides_busiest_hour": 43,
+     "hour": 9,
+     "wait": 0.2,
+     "longest": 2.8
+    },
+    "Sidney-Anna": {
+     "out": 256,
+     "into": 239,
+     "stands": 93,
+     "slides_busiest_hour": 41,
+     "hour": 9,
+     "wait": 0.2,
+     "longest": 2.1
+    },
+    "Lima": {
+     "out": 181,
+     "into": 127,
+     "stands": 60,
+     "slides_busiest_hour": 27,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Findlay": {
+     "out": 151,
+     "into": 127,
+     "stands": 58,
+     "slides_busiest_hour": 20,
+     "hour": 13,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Toledo": {
+     "out": 570,
+     "into": 948,
+     "stands": 280,
+     "slides_busiest_hour": 116,
+     "hour": 13,
+     "wait": 0.2,
+     "longest": 2.2
+    },
+    "Sandusky-Norwalk": {
+     "out": 228,
+     "into": 165,
+     "stands": 69,
+     "slides_busiest_hour": 30,
+     "hour": 11,
+     "wait": 0.1,
+     "longest": 1.7
+    },
+    "Lordstown": {
+     "out": 691,
+     "into": 460,
+     "stands": 185,
+     "slides_busiest_hour": 88,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "Newark": {
+     "out": 254,
+     "into": 137,
+     "stands": 70,
+     "slides_busiest_hour": 32,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.0
+    },
+    "Coshocton": {
+     "out": 73,
+     "into": 62,
+     "stands": 28,
+     "slides_busiest_hour": 13,
+     "hour": 9,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Dennison": {
+     "out": 117,
+     "into": 96,
+     "stands": 45,
+     "slides_busiest_hour": 18,
+     "hour": 11,
+     "wait": 0.1,
+     "longest": 1.9
+    },
+    "Mingo Junction": {
+     "out": 270,
+     "into": 223,
+     "stands": 96,
+     "slides_busiest_hour": 33,
+     "hour": 15,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "South end": {
+     "out": 48,
+     "into": 42,
+     "stands": 23,
+     "slides_busiest_hour": 9,
+     "hour": 10,
+     "wait": 0.0,
+     "longest": 1.4
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 44,
+     "slides_busiest_hour": 18,
+     "hour": 15,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 6,
+     "slides_busiest_hour": 2,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Lodi and Seville": {
+     "out": 116,
+     "into": 103,
+     "stands": 46,
+     "slides_busiest_hour": 17,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "North end": {
+     "out": 18,
+     "into": 155,
+     "stands": 35,
+     "slides_busiest_hour": 14,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 5.2
+    }
+   },
+   "tracks": [
+    {
+     "track": "Mansfield > Ashland",
+     "room": 1.113,
+     "hour": 15,
+     "cars": 3118,
+     "hill_wait": 12.4,
+     "hill_longest": 46.2
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 1.086,
+     "hour": 9,
+     "cars": 3233,
+     "hill_wait": 3.9,
+     "hill_longest": 24.0
+    },
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 1.034,
+     "hour": 12,
+     "cars": 3114,
+     "hill_wait": 6.2,
+     "hill_longest": 20.8
+    },
+    {
+     "track": "Columbus South > Columbus North",
+     "room": 1.028,
+     "hour": 10,
+     "cars": 3472,
+     "hill_wait": 2.0,
+     "hill_longest": 18.0
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.94,
+     "hour": 17,
+     "cars": 3009,
+     "hill_wait": 0.0,
+     "hill_longest": 1.1
+    }
+   ]
+  },
+  "sea line: both fixes and a flyover": {
+   "boxes": 16505,
+   "cars": 4800,
+   "on_time": 0.9954,
+   "worst_day": 0.993,
+   "days": 4,
+   "hours_a_box": 3.317,
+   "empty": 0.257,
+   "empty_own_cars": 0.056,
+   "string": 7.2,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 2.7,
+    "longest": 10.9
+   },
+   "rickenbacker": [
+    2.7,
+    10.9
+   ],
+   "busiest": {
+    "track": "Mansfield > Ashland",
+    "room": 0.918,
+    "hour": 12,
+    "cars": 3118,
+    "hill_wait": 0.4,
+    "hill_longest": 3.5
+   },
+   "hill": {
+    "track": "Columbus North > Mansfield",
+    "wait": 0.6,
+    "longest": 4.8
+   },
+   "stands": 5146,
+   "sea_cars": 1757,
+   "on_time_by_kind": {
+    "old pattern": 0.993,
+    "steel mill and what feeds it": 1.0,
+    "chips, named shippers, other new projects": 1.0,
+    "sea line": 1.0,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "Cleveland": {
+     "out": 1553,
+     "into": 2898,
+     "stands": 808,
+     "slides_busiest_hour": 334,
+     "hour": 13,
+     "wait": 0.7,
+     "longest": 6.0
+    },
+    "Elyria-Lorain": {
+     "out": 543,
+     "into": 246,
+     "stands": 146,
+     "slides_busiest_hour": 59,
+     "hour": 8,
+     "wait": 0.2,
+     "longest": 2.3
+    },
+    "Mansfield": {
+     "out": 301,
+     "into": 253,
+     "stands": 100,
+     "slides_busiest_hour": 42,
+     "hour": 13,
+     "wait": 0.1,
+     "longest": 1.5
+    },
+    "Columbus North": {
+     "out": 963,
+     "into": 1338,
+     "stands": 461,
+     "slides_busiest_hour": 190,
+     "hour": 11,
+     "wait": 0.5,
+     "longest": 6.5
+    },
+    "Columbus South": {
+     "out": 1105,
+     "into": 2868,
+     "stands": 709,
+     "slides_busiest_hour": 304,
+     "hour": 9,
+     "wait": 2.7,
+     "longest": 10.9
+    },
+    "Jeffersonville": {
+     "out": 812,
+     "into": 532,
+     "stands": 234,
+     "slides_busiest_hour": 100,
+     "hour": 12,
+     "wait": 0.2,
+     "longest": 3.1
+    },
+    "Cincinnati": {
+     "out": 1721,
+     "into": 3351,
+     "stands": 907,
+     "slides_busiest_hour": 382,
+     "hour": 11,
+     "wait": 0.5,
+     "longest": 7.5
+    },
+    "Middletown": {
+     "out": 195,
+     "into": 189,
+     "stands": 75,
+     "slides_busiest_hour": 30,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Dayton": {
+     "out": 919,
+     "into": 1635,
+     "stands": 447,
+     "slides_busiest_hour": 200,
+     "hour": 10,
+     "wait": 0.9,
+     "longest": 5.6
+    },
+    "Springfield": {
+     "out": 250,
+     "into": 223,
+     "stands": 86,
+     "slides_busiest_hour": 43,
+     "hour": 9,
+     "wait": 0.2,
+     "longest": 2.3
+    },
+    "Sidney-Anna": {
+     "out": 256,
+     "into": 239,
+     "stands": 97,
+     "slides_busiest_hour": 41,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.7
+    },
+    "Lima": {
+     "out": 181,
+     "into": 127,
+     "stands": 59,
+     "slides_busiest_hour": 26,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.6
+    },
+    "Findlay": {
+     "out": 151,
+     "into": 127,
+     "stands": 58,
+     "slides_busiest_hour": 22,
+     "hour": 13,
+     "wait": 0.1,
+     "longest": 2.2
+    },
+    "Toledo": {
+     "out": 570,
+     "into": 948,
+     "stands": 284,
+     "slides_busiest_hour": 118,
+     "hour": 13,
+     "wait": 0.2,
+     "longest": 3.7
+    },
+    "Sandusky-Norwalk": {
+     "out": 228,
+     "into": 165,
+     "stands": 70,
+     "slides_busiest_hour": 31,
+     "hour": 15,
+     "wait": 0.1,
+     "longest": 1.3
+    },
+    "Lordstown": {
+     "out": 691,
+     "into": 460,
+     "stands": 191,
+     "slides_busiest_hour": 89,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 2.0
+    },
+    "Newark": {
+     "out": 254,
+     "into": 137,
+     "stands": 72,
+     "slides_busiest_hour": 32,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.7
+    },
+    "Coshocton": {
+     "out": 73,
+     "into": 62,
+     "stands": 29,
+     "slides_busiest_hour": 12,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.4
+    },
+    "Dennison": {
+     "out": 117,
+     "into": 96,
+     "stands": 46,
+     "slides_busiest_hour": 18,
+     "hour": 11,
+     "wait": 0.1,
+     "longest": 1.1
+    },
+    "Mingo Junction": {
+     "out": 270,
+     "into": 223,
+     "stands": 99,
+     "slides_busiest_hour": 39,
+     "hour": 15,
+     "wait": 0.0,
+     "longest": 1.6
+    },
+    "South end": {
+     "out": 48,
+     "into": 42,
+     "stands": 23,
+     "slides_busiest_hour": 9,
+     "hour": 10,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 46,
+     "slides_busiest_hour": 18,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 1.1
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 6,
+     "slides_busiest_hour": 2,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 1.7
+    },
+    "Lodi and Seville": {
+     "out": 116,
+     "into": 103,
+     "stands": 53,
+     "slides_busiest_hour": 20,
+     "hour": 12,
+     "wait": 0.0,
+     "longest": 1.3
+    },
+    "North end": {
+     "out": 18,
+     "into": 155,
+     "stands": 40,
+     "slides_busiest_hour": 14,
+     "hour": 13,
+     "wait": 0.0,
+     "longest": 5.7
+    }
+   },
+   "tracks": [
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.918,
+     "hour": 12,
+     "cars": 3118,
+     "hill_wait": 0.4,
+     "hill_longest": 3.5
+    },
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.912,
+     "hour": 11,
+     "cars": 3114,
+     "hill_wait": 0.1,
+     "hill_longest": 1.5
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.869,
+     "hour": 10,
+     "cars": 3235,
+     "hill_wait": 0.6,
+     "hill_longest": 4.8
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.853,
+     "hour": 13,
+     "cars": 3011,
+     "hill_wait": 0.0,
+     "hill_longest": 0.8
+    },
+    {
+     "track": "Columbus South > Columbus North",
+     "room": 0.775,
+     "hour": 10,
+     "cars": 3472,
+     "hill_wait": 0.3,
+     "hill_longest": 4.0
+    }
+   ]
+  },
+  "sea line: both fixes, sea boxes spread over 24 hours": {
+   "boxes": 16505,
+   "cars": 4800,
+   "on_time": 0.9921,
+   "worst_day": 0.9899,
+   "days": 4,
+   "hours_a_box": 3.354,
+   "empty": 0.26,
+   "empty_own_cars": 0.058,
+   "string": 7.1,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 6.5,
+    "longest": 27.4
+   },
+   "rickenbacker": [
+    6.5,
+    27.4
+   ],
+   "busiest": {
+    "track": "Ashland > Lodi and Seville",
+    "room": 0.828,
+    "hour": 12,
+    "cars": 3108,
+    "hill_wait": 0.1,
+    "hill_longest": 1.8
+   },
+   "hill": {
+    "track": "South end > Wilmington",
+    "wait": 0.6,
+    "longest": 3.7
+   },
+   "stands": 4636,
+   "sea_cars": 1126,
+   "on_time_by_kind": {
+    "old pattern": 0.988,
+    "steel mill and what feeds it": 0.993,
+    "chips, named shippers, other new projects": 0.999,
+    "sea line": 1.0,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "Cleveland": {
+     "out": 1553,
+     "into": 2898,
+     "stands": 701,
+     "slides_busiest_hour": 292,
+     "hour": 13,
+     "wait": 0.6,
+     "longest": 7.6
+    },
+    "Elyria-Lorain": {
+     "out": 543,
+     "into": 246,
+     "stands": 146,
+     "slides_busiest_hour": 62,
+     "hour": 8,
+     "wait": 0.2,
+     "longest": 3.0
+    },
+    "Mansfield": {
+     "out": 301,
+     "into": 253,
+     "stands": 99,
+     "slides_busiest_hour": 41,
+     "hour": 11,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Columbus North": {
+     "out": 963,
+     "into": 1338,
+     "stands": 441,
+     "slides_busiest_hour": 183,
+     "hour": 11,
+     "wait": 0.5,
+     "longest": 6.0
+    },
+    "Columbus South": {
+     "out": 1105,
+     "into": 2868,
+     "stands": 605,
+     "slides_busiest_hour": 242,
+     "hour": 15,
+     "wait": 6.5,
+     "longest": 27.4
+    },
+    "Jeffersonville": {
+     "out": 812,
+     "into": 532,
+     "stands": 219,
+     "slides_busiest_hour": 97,
+     "hour": 8,
+     "wait": 0.3,
+     "longest": 3.7
+    },
+    "Cincinnati": {
+     "out": 1721,
+     "into": 3351,
+     "stands": 756,
+     "slides_busiest_hour": 322,
+     "hour": 15,
+     "wait": 0.5,
+     "longest": 8.7
+    },
+    "Middletown": {
+     "out": 195,
+     "into": 189,
+     "stands": 68,
+     "slides_busiest_hour": 27,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Dayton": {
+     "out": 919,
+     "into": 1635,
+     "stands": 385,
+     "slides_busiest_hour": 172,
+     "hour": 10,
+     "wait": 0.8,
+     "longest": 5.8
+    },
+    "Springfield": {
+     "out": 250,
+     "into": 223,
+     "stands": 87,
+     "slides_busiest_hour": 38,
+     "hour": 8,
+     "wait": 0.2,
+     "longest": 2.3
+    },
+    "Sidney-Anna": {
+     "out": 256,
+     "into": 239,
+     "stands": 84,
+     "slides_busiest_hour": 35,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Lima": {
+     "out": 181,
+     "into": 127,
+     "stands": 60,
+     "slides_busiest_hour": 25,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.5
+    },
+    "Findlay": {
+     "out": 151,
+     "into": 127,
+     "stands": 52,
+     "slides_busiest_hour": 20,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.6
+    },
+    "Toledo": {
+     "out": 570,
+     "into": 948,
+     "stands": 264,
+     "slides_busiest_hour": 106,
+     "hour": 14,
+     "wait": 0.2,
+     "longest": 3.1
+    },
+    "Sandusky-Norwalk": {
+     "out": 228,
+     "into": 165,
+     "stands": 71,
+     "slides_busiest_hour": 30,
+     "hour": 7,
+     "wait": 0.1,
+     "longest": 1.0
+    },
+    "Lordstown": {
+     "out": 691,
+     "into": 460,
+     "stands": 196,
+     "slides_busiest_hour": 96,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 2.1
+    },
+    "Newark": {
+     "out": 254,
+     "into": 137,
+     "stands": 72,
+     "slides_busiest_hour": 32,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Coshocton": {
+     "out": 73,
+     "into": 62,
+     "stands": 29,
+     "slides_busiest_hour": 14,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.1
+    },
+    "Dennison": {
+     "out": 117,
+     "into": 96,
+     "stands": 39,
+     "slides_busiest_hour": 16,
+     "hour": 11,
+     "wait": 0.1,
+     "longest": 1.3
+    },
+    "Mingo Junction": {
+     "out": 270,
+     "into": 223,
+     "stands": 101,
+     "slides_busiest_hour": 41,
+     "hour": 16,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "South end": {
+     "out": 48,
+     "into": 42,
+     "stands": 20,
+     "slides_busiest_hour": 8,
+     "hour": 16,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 49,
+     "slides_busiest_hour": 18,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 1.3
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 5,
+     "slides_busiest_hour": 2,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Lodi and Seville": {
+     "out": 116,
+     "into": 103,
+     "stands": 47,
+     "slides_busiest_hour": 18,
+     "hour": 11,
+     "wait": 0.0,
+     "longest": 1.6
+    },
+    "North end": {
+     "out": 18,
+     "into": 155,
+     "stands": 40,
+     "slides_busiest_hour": 16,
+     "hour": 12,
+     "wait": 0.0,
+     "longest": 3.8
+    }
+   },
+   "tracks": [
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.828,
+     "hour": 12,
+     "cars": 3108,
+     "hill_wait": 0.1,
+     "hill_longest": 1.8
+    },
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.818,
+     "hour": 12,
+     "cars": 3113,
+     "hill_wait": 0.2,
+     "hill_longest": 3.2
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.779,
+     "hour": 13,
+     "cars": 3007,
+     "hill_wait": 0.0,
+     "hill_longest": 2.3
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.777,
+     "hour": 10,
+     "cars": 3232,
+     "hill_wait": 0.3,
+     "hill_longest": 3.1
+    },
+    {
+     "track": "Columbus South > Columbus North",
+     "room": 0.698,
+     "hour": 10,
+     "cars": 3463,
+     "hill_wait": 0.2,
+     "hill_longest": 2.4
+    }
+   ]
+  },
+  "sea line: both fixes, sea boxes come in at night": {
+   "boxes": 16505,
+   "cars": 4800,
+   "on_time": 0.9942,
+   "worst_day": 0.9923,
+   "days": 4,
+   "hours_a_box": 3.318,
+   "empty": 0.257,
+   "empty_own_cars": 0.057,
+   "string": 7.1,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 3.9,
+    "longest": 22.6
+   },
+   "rickenbacker": [
+    3.9,
+    22.6
+   ],
+   "busiest": {
+    "track": "Ashland > Lodi and Seville",
+    "room": 0.766,
+    "hour": 12,
+    "cars": 3111,
+    "hill_wait": 0.1,
+    "hill_longest": 1.1
+   },
+   "hill": {
+    "track": "South end > Wilmington",
+    "wait": 0.7,
+    "longest": 3.7
+   },
+   "stands": 4413,
+   "sea_cars": 1744,
+   "on_time_by_kind": {
+    "old pattern": 0.991,
+    "steel mill and what feeds it": 0.999,
+    "chips, named shippers, other new projects": 0.999,
+    "sea line": 1.0,
+    "off trains at Rickenbacker": 1.0
+   },
+   "stops": {
+    "Cleveland": {
+     "out": 1553,
+     "into": 2898,
+     "stands": 657,
+     "slides_busiest_hour": 278,
+     "hour": 8,
+     "wait": 0.6,
+     "longest": 7.6
+    },
+    "Elyria-Lorain": {
+     "out": 543,
+     "into": 246,
+     "stands": 149,
+     "slides_busiest_hour": 68,
+     "hour": 8,
+     "wait": 0.2,
+     "longest": 2.6
+    },
+    "Mansfield": {
+     "out": 301,
+     "into": 253,
+     "stands": 95,
+     "slides_busiest_hour": 42,
+     "hour": 11,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Columbus North": {
+     "out": 963,
+     "into": 1338,
+     "stands": 445,
+     "slides_busiest_hour": 184,
+     "hour": 11,
+     "wait": 0.5,
+     "longest": 6.2
+    },
+    "Columbus South": {
+     "out": 1105,
+     "into": 2868,
+     "stands": 539,
+     "slides_busiest_hour": 234,
+     "hour": 20,
+     "wait": 3.9,
+     "longest": 22.6
+    },
+    "Jeffersonville": {
+     "out": 812,
+     "into": 532,
+     "stands": 229,
+     "slides_busiest_hour": 102,
+     "hour": 14,
+     "wait": 0.2,
+     "longest": 3.1
+    },
+    "Cincinnati": {
+     "out": 1721,
+     "into": 3351,
+     "stands": 686,
+     "slides_busiest_hour": 299,
+     "hour": 8,
+     "wait": 0.5,
+     "longest": 8.6
+    },
+    "Middletown": {
+     "out": 195,
+     "into": 189,
+     "stands": 65,
+     "slides_busiest_hour": 26,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Dayton": {
+     "out": 919,
+     "into": 1635,
+     "stands": 343,
+     "slides_busiest_hour": 166,
+     "hour": 10,
+     "wait": 0.8,
+     "longest": 5.1
+    },
+    "Springfield": {
+     "out": 250,
+     "into": 223,
+     "stands": 78,
+     "slides_busiest_hour": 37,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 2.2
+    },
+    "Sidney-Anna": {
+     "out": 256,
+     "into": 239,
+     "stands": 83,
+     "slides_busiest_hour": 35,
+     "hour": 13,
+     "wait": 0.1,
+     "longest": 2.3
+    },
+    "Lima": {
+     "out": 181,
+     "into": 127,
+     "stands": 60,
+     "slides_busiest_hour": 26,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 2.1
+    },
+    "Findlay": {
+     "out": 151,
+     "into": 127,
+     "stands": 53,
+     "slides_busiest_hour": 20,
+     "hour": 13,
+     "wait": 0.1,
+     "longest": 1.3
+    },
+    "Toledo": {
+     "out": 570,
+     "into": 948,
+     "stands": 257,
+     "slides_busiest_hour": 101,
+     "hour": 14,
+     "wait": 0.2,
+     "longest": 3.1
+    },
+    "Sandusky-Norwalk": {
+     "out": 228,
+     "into": 165,
+     "stands": 71,
+     "slides_busiest_hour": 29,
+     "hour": 7,
+     "wait": 0.1,
+     "longest": 1.0
+    },
+    "Lordstown": {
+     "out": 691,
+     "into": 460,
+     "stands": 201,
+     "slides_busiest_hour": 98,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 2.1
+    },
+    "Newark": {
+     "out": 254,
+     "into": 137,
+     "stands": 73,
+     "slides_busiest_hour": 30,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.7
+    },
+    "Coshocton": {
+     "out": 73,
+     "into": 62,
+     "stands": 29,
+     "slides_busiest_hour": 13,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.4
+    },
+    "Dennison": {
+     "out": 117,
+     "into": 96,
+     "stands": 40,
+     "slides_busiest_hour": 17,
+     "hour": 15,
+     "wait": 0.1,
+     "longest": 1.3
+    },
+    "Mingo Junction": {
+     "out": 270,
+     "into": 223,
+     "stands": 97,
+     "slides_busiest_hour": 40,
+     "hour": 16,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "South end": {
+     "out": 48,
+     "into": 42,
+     "stands": 19,
+     "slides_busiest_hour": 8,
+     "hour": 10,
+     "wait": 0.0,
+     "longest": 0.8
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 48,
+     "slides_busiest_hour": 18,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 6,
+     "slides_busiest_hour": 3,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Lodi and Seville": {
+     "out": 116,
+     "into": 103,
+     "stands": 50,
+     "slides_busiest_hour": 18,
+     "hour": 12,
+     "wait": 0.0,
+     "longest": 1.7
+    },
+    "North end": {
+     "out": 18,
+     "into": 155,
+     "stands": 40,
+     "slides_busiest_hour": 15,
+     "hour": 13,
+     "wait": 0.0,
+     "longest": 5.1
+    }
+   },
+   "tracks": [
+    {
+     "track": "Ashland > Lodi and Seville",
+     "room": 0.766,
+     "hour": 12,
+     "cars": 3111,
+     "hill_wait": 0.1,
+     "hill_longest": 1.1
+    },
+    {
+     "track": "Mansfield > Ashland",
+     "room": 0.749,
+     "hour": 11,
+     "cars": 3116,
+     "hill_wait": 0.2,
+     "hill_longest": 2.4
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 0.748,
+     "hour": 10,
+     "cars": 3232,
+     "hill_wait": 0.3,
+     "hill_longest": 3.3
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.723,
+     "hour": 12,
+     "cars": 3005,
+     "hill_wait": 0.0,
+     "hill_longest": 0.8
+    },
+    {
+     "track": "Columbus South > Columbus North",
+     "room": 0.659,
+     "hour": 11,
+     "cars": 3473,
+     "hill_wait": 0.3,
+     "hill_longest": 2.5
+    }
+   ]
+  },
+  "only 1,000 a day off the sea line, no fix": {
+   "boxes": 12505,
+   "cars": 4800,
+   "on_time": 0.8723,
+   "worst_day": 0.8573,
+   "days": 4,
+   "hours_a_box": 3.866,
+   "empty": 0.116,
+   "empty_own_cars": 0.067,
+   "string": 5.4,
+   "junction": {
+    "name": "Columbus South",
+    "wait": 20.4,
+    "longest": 60.1
+   },
+   "rickenbacker": [
+    20.4,
+    60.1
+   ],
+   "busiest": {
+    "track": "Mansfield > Ashland",
+    "room": 1.235,
+    "hour": 11,
+    "cars": 2269,
+    "hill_wait": 58.3,
+    "hill_longest": 152.1
+   },
+   "hill": {
+    "track": "Mansfield > Ashland",
+    "wait": 58.3,
+    "longest": 152.1
+   },
+   "stands": 4163,
+   "sea_cars": 386,
+   "on_time_by_kind": {
+    "old pattern": 0.881,
+    "steel mill and what feeds it": 0.827,
+    "chips, named shippers, other new projects": 0.786,
+    "sea line": 0.891,
+    "off trains at Rickenbacker": 0.661
+   },
+   "stops": {
+    "Cleveland": {
+     "out": 1553,
+     "into": 2214,
+     "stands": 581,
+     "slides_busiest_hour": 245,
+     "hour": 10,
+     "wait": 0.4,
+     "longest": 4.3
+    },
+    "Elyria-Lorain": {
+     "out": 543,
+     "into": 186,
+     "stands": 136,
+     "slides_busiest_hour": 65,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.4
+    },
+    "Mansfield": {
+     "out": 301,
+     "into": 209,
+     "stands": 96,
+     "slides_busiest_hour": 42,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 2.0
+    },
+    "Columbus North": {
+     "out": 963,
+     "into": 1338,
+     "stands": 432,
+     "slides_busiest_hour": 173,
+     "hour": 13,
+     "wait": 0.4,
+     "longest": 4.4
+    },
+    "Columbus South": {
+     "out": 1105,
+     "into": 1668,
+     "stands": 457,
+     "slides_busiest_hour": 207,
+     "hour": 8,
+     "wait": 20.4,
+     "longest": 60.1
+    },
+    "Jeffersonville": {
+     "out": 812,
+     "into": 532,
+     "stands": 227,
+     "slides_busiest_hour": 99,
+     "hour": 8,
+     "wait": 0.2,
+     "longest": 2.6
+    },
+    "Cincinnati": {
+     "out": 1721,
+     "into": 2379,
+     "stands": 664,
+     "slides_busiest_hour": 278,
+     "hour": 14,
+     "wait": 0.2,
+     "longest": 5.8
+    },
+    "Middletown": {
+     "out": 195,
+     "into": 129,
+     "stands": 66,
+     "slides_busiest_hour": 27,
+     "hour": 14,
+     "wait": 0.0,
+     "longest": 0.9
+    },
+    "Dayton": {
+     "out": 919,
+     "into": 1182,
+     "stands": 351,
+     "slides_busiest_hour": 160,
+     "hour": 9,
+     "wait": 0.7,
+     "longest": 4.0
+    },
+    "Springfield": {
+     "out": 250,
+     "into": 150,
+     "stands": 74,
+     "slides_busiest_hour": 36,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Sidney-Anna": {
+     "out": 256,
+     "into": 190,
+     "stands": 83,
+     "slides_busiest_hour": 35,
+     "hour": 10,
+     "wait": 0.1,
+     "longest": 2.0
+    },
+    "Lima": {
+     "out": 181,
+     "into": 100,
+     "stands": 58,
+     "slides_busiest_hour": 23,
+     "hour": 12,
+     "wait": 0.1,
+     "longest": 1.4
+    },
+    "Findlay": {
+     "out": 151,
+     "into": 107,
+     "stands": 51,
+     "slides_busiest_hour": 23,
+     "hour": 11,
+     "wait": 0.1,
+     "longest": 2.0
+    },
+    "Toledo": {
+     "out": 570,
+     "into": 792,
+     "stands": 256,
+     "slides_busiest_hour": 108,
+     "hour": 13,
+     "wait": 0.2,
+     "longest": 2.7
+    },
+    "Sandusky-Norwalk": {
+     "out": 228,
+     "into": 141,
+     "stands": 71,
+     "slides_busiest_hour": 29,
+     "hour": 8,
+     "wait": 0.1,
+     "longest": 1.8
+    },
+    "Lordstown": {
+     "out": 691,
+     "into": 382,
+     "stands": 185,
+     "slides_busiest_hour": 84,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "Newark": {
+     "out": 254,
+     "into": 137,
+     "stands": 74,
+     "slides_busiest_hour": 28,
+     "hour": 15,
+     "wait": 0.1,
+     "longest": 1.2
+    },
+    "Coshocton": {
+     "out": 73,
+     "into": 43,
+     "stands": 26,
+     "slides_busiest_hour": 10,
+     "hour": 8,
+     "wait": 0.0,
+     "longest": 0.8
+    },
+    "Dennison": {
+     "out": 117,
+     "into": 70,
+     "stands": 37,
+     "slides_busiest_hour": 17,
+     "hour": 9,
+     "wait": 0.1,
+     "longest": 1.4
+    },
+    "Mingo Junction": {
+     "out": 270,
+     "into": 168,
+     "stands": 81,
+     "slides_busiest_hour": 36,
+     "hour": 10,
+     "wait": 0.0,
+     "longest": 0.6
+    },
+    "South end": {
+     "out": 48,
+     "into": 42,
+     "stands": 24,
+     "slides_busiest_hour": 9,
+     "hour": 9,
+     "wait": 0.0,
+     "longest": 1.3
+    },
+    "Wilmington": {
+     "out": 154,
+     "into": 88,
+     "stands": 49,
+     "slides_busiest_hour": 20,
+     "hour": 13,
+     "wait": 0.0,
+     "longest": 1.1
+    },
+    "Ashland": {
+     "out": 17,
+     "into": 0,
+     "stands": 6,
+     "slides_busiest_hour": 2,
+     "hour": 11,
+     "wait": 0.0,
+     "longest": 1.0
+    },
+    "Lodi and Seville": {
+     "out": 116,
+     "into": 103,
+     "stands": 43,
+     "slides_busiest_hour": 19,
+     "hour": 10,
+     "wait": 0.0,
+     "longest": 1.2
+    },
+    "North end": {
+     "out": 18,
+     "into": 155,
+     "stands": 35,
+     "slides_busiest_hour": 12,
+     "hour": 11,
+     "wait": 0.0,
+     "longest": 1.7
+    }
+   },
+   "tracks": [
+    {
+     "track": "Mansfield > Ashland",
+     "room": 1.235,
+     "hour": 11,
+     "cars": 2269,
+     "hill_wait": 58.3,
+     "hill_longest": 152.1
+    },
+    {
+     "track": "Columbus North > Mansfield",
+     "room": 1.042,
+     "hour": 10,
+     "cars": 2334,
+     "hill_wait": 3.3,
+     "hill_longest": 25.3
+    },
+    {
+     "track": "Lodi and Seville > North end",
+     "room": 0.983,
+     "hour": 15,
+     "cars": 2154,
+     "hill_wait": 0.2,
+     "hill_longest": 1.8
+    },
+    {
+     "track": "Columbus South > Columbus North",
+     "room": 0.924,
+     "hour": 9,
+     "cars": 2581,
+     "hill_wait": 0.5,
+     "hill_longest": 5.1
+    },
+    {
+     "track": "Ashland > Mansfield",
+     "room": 0.881,
+     "hour": 10,
+     "cars": 2405,
+     "hill_wait": 0.6,
+     "hill_longest": 4.4
+    }
+   ]
+  }
+ },
+ "cars": {
+  "10,000 on the old pattern": {
+   "working": 4200,
+   "owned": 4667,
+   "normal": 0.9926,
+   "shut": {
+    "track": "North end > Lodi and Seville",
+    "average": 0.9591,
+    "worst": 0.9511,
+    "days": 8,
+    "cars": 4200
+   },
+   "shut_with_far_more_cars": 0.9627
+  },
+  "and the big flows": {
+   "working": 5180,
+   "owned": 5756,
+   "normal": 0.9972,
+   "shut": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.9522,
+    "worst": 0.9476,
+    "days": 8,
+    "cars": 5180
+   },
+   "shut_with_far_more_cars": 0.9541
+  },
+  "and the big flows, high": {
+   "working": 5600,
+   "owned": 6222,
+   "normal": 0.9987,
+   "shut": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.9389,
+    "worst": 0.9336,
+    "days": 8,
+    "cars": 5600
+   },
+   "shut_with_far_more_cars": 0.9413
+  },
+  "and 5,000 off the sea line": {
+   "working": 5860,
+   "owned": 6511,
+   "normal": 0.9946,
+   "shut": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.8948,
+    "worst": 0.8848,
+    "days": 8,
+    "cars": 5860
+   },
+   "shut_with_far_more_cars": 0.894
+  },
+  "the sea line and a flyover": {
+   "working": 5180,
+   "owned": 5756,
+   "normal": 0.9958,
+   "shut": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.8984,
+    "worst": 0.8882,
+    "days": 8,
+    "cars": 5180
+   },
+   "shut_with_far_more_cars": 0.8966
+  },
+  "the sea line, boxes in at night": {
+   "working": 5520,
+   "owned": 6133,
+   "normal": 0.9957,
+   "shut": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.9496,
+    "worst": 0.9384,
+    "days": 8,
+    "cars": 5520
+   },
+   "shut_with_far_more_cars": 0.9507
+  }
+ },
+ "stands": {
+  "first, likely": {
+   "South end": 94,
+   "Wilmington": 50,
+   "Jeffersonville": 102,
+   "Columbus South": 106,
+   "Columbus North": 66,
+   "Mansfield": 31,
+   "Ashland": 6,
+   "Lodi and Seville": 47,
+   "North end": 131,
+   "all": 633
+  },
+  "first, high": {
+   "South end": 129,
+   "Wilmington": 101,
+   "Jeffersonville": 136,
+   "Columbus South": 189,
+   "Columbus North": 64,
+   "Mansfield": 41,
+   "Ashland": 23,
+   "Lodi and Seville": 91,
+   "North end": 181,
+   "all": 955
+  },
+  "first, full list": {
+   "South end": 275,
+   "Wilmington": 50,
+   "Jeffersonville": 311,
+   "Columbus South": 385,
+   "Columbus North": 169,
+   "Mansfield": 86,
+   "Ashland": 5,
+   "Lodi and Seville": 62,
+   "North end": 401,
+   "all": 1744
+  },
+  "10,000 as asked": {
+   "Cleveland": 599,
+   "Elyria-Lorain": 88,
+   "Mansfield": 77,
+   "Columbus North": 411,
+   "Columbus South": 397,
+   "Jeffersonville": 75,
+   "Cincinnati": 625,
+   "Middletown": 58,
+   "Dayton": 336,
+   "Springfield": 76,
+   "Sidney-Anna": 71,
+   "Lima": 56,
+   "Findlay": 45,
+   "Toledo": 220,
+   "Sandusky-Norwalk": 67,
+   "Lordstown": 177,
+   "Newark": 73,
+   "Coshocton": 21,
+   "Dennison": 38,
+   "Mingo Junction": 91,
+   "South end": 0,
+   "Wilmington": 0,
+   "Ashland": 0,
+   "Lodi and Seville": 0,
+   "North end": 0,
+   "all": 3601
+  },
+  "+ big flows": {
+   "Cleveland": 630,
+   "Elyria-Lorain": 135,
+   "Mansfield": 99,
+   "Columbus North": 438,
+   "Columbus South": 439,
+   "Jeffersonville": 247,
+   "Cincinnati": 653,
+   "Middletown": 56,
+   "Dayton": 340,
+   "Springfield": 74,
+   "Sidney-Anna": 83,
+   "Lima": 56,
+   "Findlay": 53,
+   "Toledo": 234,
+   "Sandusky-Norwalk": 66,
+   "Lordstown": 178,
+   "Newark": 74,
+   "Coshocton": 22,
+   "Dennison": 37,
+   "Mingo Junction": 88,
+   "South end": 26,
+   "Wilmington": 49,
+   "Ashland": 6,
+   "Lodi and Seville": 45,
+   "North end": 46,
+   "all": 4174
+  },
+  "+ high": {
+   "Cleveland": 602,
+   "Elyria-Lorain": 156,
+   "Mansfield": 113,
+   "Columbus North": 451,
+   "Columbus South": 524,
+   "Jeffersonville": 296,
+   "Cincinnati": 634,
+   "Middletown": 62,
+   "Dayton": 340,
+   "Springfield": 71,
+   "Sidney-Anna": 83,
+   "Lima": 57,
+   "Findlay": 48,
+   "Toledo": 246,
+   "Sandusky-Norwalk": 67,
+   "Lordstown": 190,
+   "Newark": 74,
+   "Coshocton": 23,
+   "Dennison": 39,
+   "Mingo Junction": 80,
+   "South end": 51,
+   "Wilmington": 105,
+   "Ashland": 22,
+   "Lodi and Seville": 85,
+   "North end": 96,
+   "all": 4515
+  },
+  "+ sea line": {
+   "Cleveland": 803,
+   "Elyria-Lorain": 146,
+   "Mansfield": 99,
+   "Columbus North": 446,
+   "Columbus South": 682,
+   "Jeffersonville": 227,
+   "Cincinnati": 893,
+   "Middletown": 74,
+   "Dayton": 444,
+   "Springfield": 84,
+   "Sidney-Anna": 96,
+   "Lima": 60,
+   "Findlay": 58,
+   "Toledo": 282,
+   "Sandusky-Norwalk": 70,
+   "Lordstown": 191,
+   "Newark": 71,
+   "Coshocton": 29,
+   "Dennison": 45,
+   "Mingo Junction": 98,
+   "South end": 23,
+   "Wilmington": 45,
+   "Ashland": 6,
+   "Lodi and Seville": 53,
+   "North end": 39,
+   "all": 5064
+  },
+  "sea, at night": {
+   "Cleveland": 657,
+   "Elyria-Lorain": 149,
+   "Mansfield": 95,
+   "Columbus North": 445,
+   "Columbus South": 539,
+   "Jeffersonville": 229,
+   "Cincinnati": 686,
+   "Middletown": 65,
+   "Dayton": 343,
+   "Springfield": 78,
+   "Sidney-Anna": 83,
+   "Lima": 60,
+   "Findlay": 53,
+   "Toledo": 257,
+   "Sandusky-Norwalk": 71,
+   "Lordstown": 201,
+   "Newark": 73,
+   "Coshocton": 29,
+   "Dennison": 40,
+   "Mingo Junction": 97,
+   "South end": 19,
+   "Wilmington": 48,
+   "Ashland": 6,
+   "Lodi and Seville": 50,
+   "North end": 40,
+   "all": 4413
+  }
+ },
+ "for_the_sheet": {
+  "switch_gap_s": {
+   "value": 26.5,
+   "low": 26.5,
+   "high": 71,
+   "why": "right on flat ground only. On the first line each track has its own gap (hills, in this file): the first line's tightest places need 30 to 53 s, with 30 mph at six downhill spots",
+   "source": "work/traffic-new/traffic_new.py"
+  },
+  "group_minutes": {
+   "value": 20,
+   "why": "groups leave every 20 minutes, sorted by where they turn off, not every 10",
+   "source": "work/traffic-new/traffic_new.py"
+  },
+  "hill_speed_mph": {
+   "value": 30,
+   "why": "at the six spots in `rule`, slowing down before each",
+   "source": "work/traffic-new/traffic_new.py"
+  },
+  "on_time_one_track_shut_2_h": {
+   "value": {
+    "average": 0.9661,
+    "worst": 0.9462,
+    "cars": 3900,
+    "days": 8
+   },
+   "at_15000": {
+    "average": 0.9517,
+    "worst": 0.9428,
+    "cars": 6600,
+    "days": 8
+   },
+   "full_list_first_line": {
+    "average": 0.9567,
+    "worst": 0.9476,
+    "cars": 2220,
+    "days": 8
+   },
+   "why": "real hills, both free fixes, Rickenbacker to New Albany shut 8 to 10 am; the sheet's 97.3% and 96.0% were run on flat ground",
+   "source": "work/traffic-new/traffic_new.py"
+  },
+  "cars_owned": {
+   "value": 4667,
+   "why": "at 10,000 a day on real hills with both fixes, so that the worst day with a track shut is back at 95%",
+   "source": "work/traffic-new/traffic_new.py"
+  },
+  "junction_wait_min": {
+   "value": 0.8,
+   "high": 5.6,
+   "why": "Rickenbacker with both fixes. Without them 1.6 on average and 10.7 at the longest: groups on one track cannot pass each other, which the railroad report's sum allowed",
+   "source": "work/traffic-new/traffic_new.py"
+  }
+ },
+ "guesses": [
+  "the rush hour: 2.5 times the average",
+  "2 hours at a stand, stands 85% used",
+  "10% of cars in the shop",
+  "30% of sea boxes stop at Rickenbacker, 70% ride on by the old pattern",
+  "a sea car drops its box and goes straight back empty",
+  "which paths cross at a junction: map directions, the port in the widest gap, all on one level",
+  "the sea line joins from the Zanesville side",
+  "trips from the loop join the first line where their shortest way meets it (the full list only)",
+  "most of the box counts themselves: see the source files"
+ ],
+ "left_out": [
+  "breakdowns, snow and wind",
+  "hills on the loop: no heights yet, run as flat",
+  "climbs are run at 45 mph; the sheet has a full car at 33 mph up a 3% hill (spec/check.py)",
+  "a queue so long it blocks the next junction",
+  "running round a shut track, or past it on the other one",
+  "the cars the sea line needs outside Ohio"
+ ],
+ "seconds": 243,
+ "simulated_days": 2241
+}

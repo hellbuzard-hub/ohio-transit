@@ -32,9 +32,10 @@ print("   53 ft boxes a day between cities", out["amazon_boxes"], "(guess, work/
 
 print("ALL OF IT ON THE LINE, BOXES A DAY")
 mega = json.load(open(os.path.join(HERE, "..", "factory-planner", "numbers.json"), encoding="utf-8")).get("mega", {})
-rows = [("steel mill, out and in", 391 + 85), ("chips and wafers", 72), ("washers out", out["washer_boxes"]["53 ft"]), ("Whirlpool parts in", out["washer_in"]), ("motors", out["motor_boxes"]), ("other consumer goods", 120), ("Amazon", 400)]
+Y = 350 / DAYS                                  # the factory planner counted the mill (391 out, 85 in) and the chips (72) over 350 days; ours is a 300-day year (blind check)
+rows = [("steel mill, out and in", round(391 * Y) + round(85 * Y)), ("chips and wafers", round(72 * Y)), ("washers out", out["washer_boxes"]["53 ft"]), ("Whirlpool parts in", out["washer_in"]), ("motors", out["motor_boxes"]), ("other consumer goods", 120), ("Amazon", 400)]
 for k, v in rows: print(f"   {k:<26s} {v:5d}")
-tot = sum(v for _, v in rows); out["all_boxes"] = tot; print(f"   {'together':<26s} {tot:5d}   = {tot / 10000:.0%} of 10,000. The build plan wants 2,200 signed before digging I-71; 1,240 of today's freight could ride (guess)")
+tot = sum(v for _, v in rows); out["all_boxes"] = tot; print(f"   {'together':<26s} {tot:5d}   = {tot / 10000:.0%} of 10,000. 1,240 of today's freight could ride too (guess), and 92 are named")
 
 print("WATER: COLUMBUS REUSE PLANT AND PIPES")
 Q = {"mill": (15, 39, 1050), "chips": (22, 35, 1130)}   # million gallons a day, miles, height of the far end in ft (Columbus Southerly about 690; heights are guesses from maps)
@@ -51,8 +52,12 @@ out["water_musd"] = [round((cost + plant) * f, -1) for f in (.6, 1, 2)]; out["wa
 print("POWER TRUNK FROM PERRY")
 ALL, MILL, M1, M2 = 3351, 1137, 45 + (227 - 114.6), 114.6 - 40.5     # MW with one reactor down; MW at the mill at its peak; miles to New Albany (45 off the line, guess) and on to the mill
 lines = lambda mw, each: math.ceil(mw / each) + 1                    # enough lines, and one to spare
-for name, each, usd in (("overhead 345 kV", 1841, (5.9,)), ("buried direct current", 1250, (17.7,)), ("superconducting, buried", 5000, (12.2, 31.2))):
+for name, each, usd in (("overhead 345 kV", 1841, (5.9,)), ("buried direct current", 1250, (17.7,)), ("superconducting, built price", 5000, (31.2,))):
     a, b = lines(ALL, each), lines(MILL, each); c = [(M1 * a + M2 * b) * u / 1000 for u in usd]
     out[name] = [round(x, 1) for x in c]; print(f"   {name:<26s} {a} lines, then {b}: $" + " to $".join(f"{x:.1f}B" for x in c))
-print(f"   {M1 + M2:.0f} miles. Prices a mile: work/lead/power_route/results/costs.txt. Superconducting: paper price to the one built price. Cooling {2 * (M1 + M2) * 1609 * 1.75 * 15 / 1e6:.0f} MW, {2 * (M1 + M2) * 1609 * 1.75 * 15 / 1e6 / ALL:.1%} of what it carries")
+PAIR = 13 * 12.2 / 8                                                 # the paper's price for TWO 5,000 MW cables in one trench, $13 million a mile in 2010 dollars (one is $8 million), brought to 2026 the way costs.py did
+out["superconducting, on paper"] = [round((M1 + M2) * PAIR / 1000, 1)]; out["trunk_mi"] = round(M1 + M2)
+print(f"   superconducting on paper  2 cables: ${(M1 + M2) * PAIR / 1000:.1f}B or more: a 2010 cable maker's price for a 1,000 mile line, and the stations at each end cost the same on a short one")
+print("   The only built price is a 50 MW cable 1 km long, so the $14.4B is a warning, not an estimate. Nobody has built one this size: it beats buried cable on paper only (audit 2, row 3)")
+print(f"   {M1 + M2:.0f} miles. Prices a mile: work/lead/power_route/results/costs.txt. Cooling {2 * (M1 + M2) * 1609 * 1.75 * 15 / 1e6:.0f} MW, {2 * (M1 + M2) * 1609 * 1.75 * 15 / 1e6 / ALL:.1%} of what it carries")
 json.dump(out, open(os.path.join(HERE, "mega2.json"), "w"), indent=1)

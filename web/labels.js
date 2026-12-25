@@ -3,7 +3,7 @@
 window.makeLabels = function (host) {
   const NS = 'http://www.w3.org/2000/svg', svg = document.createElementNS(NS, 'svg'), wrap = document.createElement('div');
   svg.setAttribute('class', 'leads'); svg.setAttribute('aria-hidden', 'true'); wrap.className = 'names'; host.append(svg, wrap);
-  let list = [], stamp = 0, last = '';
+  let list = [], stamp = 0, last = '', keep = [];
   const near = (a, r) => [Math.max(r[0], Math.min(r[0] + r[2], a[0])), Math.max(r[1], Math.min(r[1] + r[3], a[1]))];
   const cross = (a, b, c, d) => { const s = (p, q, r) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]); return s(a, b, c) * s(a, b, d) < 0 && s(c, d, a) * s(c, d, b) < 0; };
   function hull(ps) { // the outline of the model on the screen
@@ -12,15 +12,18 @@ window.makeLabels = function (host) {
   }
   const depth = (h, x, y) => { let m = 1e9; for (let i = 0; i < h.length; i++) { const a = h[i], b = h[(i + 1) % h.length], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; m = Math.min(m, ((b[0] - a[0]) * (y - a[1]) - (b[1] - a[1]) * (x - a[0])) / l); } return m; }; // over 0: inside, in pixels
   const api = {
+    close: false, // true when the camera is near one part: names then sit by their parts, not round the model
     set(items) {
       wrap.textContent = ''; svg.textContent = ''; stamp = 0; last = '';
       list = items.map(q => {
-        const e = document.createElement(q.tap ? 'button' : 'span'); e.className = 'tag'; e.textContent = q.text; if (q.tap) e.addEventListener('click', () => { list.forEach(o => o.e.classList.toggle('on', o.e === e)); q.tap(); });
+        const e = document.createElement(q.tap ? 'button' : 'span'); e.className = q.pin ? 'tag pin' : 'tag'; e.textContent = q.text; if (q.tap) e.addEventListener('click', () => { list.forEach(o => o.e.classList.toggle('on', o.e === e)); q.tap(); });
         const line = document.createElementNS(NS, 'path'), dot = document.createElementNS(NS, 'circle'); dot.setAttribute('r', 3.2); svg.append(line, dot); wrap.append(e);
         return { ...q, e, line, dot, w: 0 };
       });
     },
     clear() { api.set([]); },
+    avoid(els) { const o = host.getBoundingClientRect(); keep = els.map(e => { const r = e.getBoundingClientRect(); return [r.left - o.left, r.top - o.top, r.width, r.height]; }); last = ''; }, // buttons on the stage
+    mark(t) { list.forEach(o => o.e.classList.toggle('on', o.text === t)); },
     get count() { return list.length; },
     // cam: the camera. corners: points round the model, so names keep off it. Returns true while names still glide
     update(cam, corners, quick) {
@@ -33,8 +36,8 @@ window.makeLabels = function (host) {
         const cy = h.reduce((s, p) => s + p[1], 0) / h.length;
         const price = (q, x, y, stop) => { // how good a spot is: near its part, off the model, off other names and lines
           const r = [x, y, q.w, q.h], n = near(q.a, r); let c = Math.hypot(n[0] - q.a[0], n[1] - q.a[1]) * .8;
-          if (c < 14) c += 60; if (q.to) c += .3 * Math.min(100, Math.hypot(x - q.to[0], y - q.to[1])); if (c >= stop) return c;
-          const over = 10 + Math.max(depth(h, x, y), depth(h, x + q.w, y), depth(h, x, y + q.h), depth(h, x + q.w, y + q.h), depth(h, x + q.w / 2, y + q.h / 2)); if (over > 0) c += 60 + over * 6; if (c >= stop) return c;
+          if (keep.some(k => x < k[0] + k[2] + 6 && k[0] < x + q.w + 6 && y < k[1] + k[3] + 6 && k[1] < y + q.h + 6)) return 1e9; if (c < 14) c += 60; if (q.to) c += .3 * Math.min(100, Math.hypot(x - q.to[0], y - q.to[1])); if (c >= stop) return c;
+          const over = api.close ? 0 : 10 + Math.max(depth(h, x, y), depth(h, x + q.w, y), depth(h, x, y + q.h), depth(h, x + q.w, y + q.h), depth(h, x + q.w / 2, y + q.h / 2)); if (over > 0) c += 60 + over * 6; if (c >= stop) return c;
           for (const o of list) if (o !== q) {
             if (o.a[0] > x - 5 && o.a[0] < x + q.w + 5 && o.a[1] > y - 5 && o.a[1] < y + q.h + 5) c += 70;
             const d = o.at2; if (!d) continue; const e = d.r; if (x < e[0] + e[2] + 6 && e[0] < x + q.w + 6 && y < e[1] + e[3] + 5 && e[1] < y + q.h + 5) return 1e9;
@@ -43,7 +46,7 @@ window.makeLabels = function (host) {
           }
           return c;
         };
-        const order = list.slice().sort((a, b) => Math.abs(b.a[1] - cy) - Math.abs(a.a[1] - cy)); if (quick) for (const q of list) q.at2 = null;
+        for (const q of list) q.out = q.a[0] < 0 || q.a[0] > W || q.a[1] < 0 || q.a[1] > H; const order = list.filter(q => !q.pin && !q.out).sort((a, b) => Math.abs(b.a[1] - cy) - Math.abs(a.a[1] - cy)); if (quick) for (const q of list) q.at2 = null; for (const q of list) if (q.out) q.at2 = null; else if (q.pin) { const r = [Math.max(4, Math.min(W - q.w - 4, q.a[0] - q.w / 2)), Math.max(4, q.a[1] - q.h - 9), q.w, q.h]; q.at2 = { r, n: near(q.a, r) }; } // a pinned name stands right over its place
         for (let pass = 0; pass < 3; pass++) for (const q of order) {
           let best = 1e9, at = null;
           if (q.at2 && pass) { best = price(q, q.at2.r[0], q.at2.r[1], 1e9); at = q.at2; }

@@ -28,7 +28,7 @@
   850
  ],
  "sites": "five centers of about 3 million sq ft on 120 acres, five factory sites of about 1 million sq ft (guess)",
- "all_boxes": 1671,
+ "all_boxes": 1762,
  "water_musd": [
   530.0,
   880.0,
@@ -41,8 +41,11 @@
  "buried direct current": [
   13.8
  ],
- "superconducting, buried": [
-  5.6,
+ "superconducting, built price": [
   14.4
- ]
+ ],
+ "superconducting, on paper": [
+  4.6
+ ],
+ "trunk_mi": 232
 }

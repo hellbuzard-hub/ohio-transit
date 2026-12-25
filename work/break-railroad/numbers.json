@@ -1,1 +1,9 @@
-{"about": "break-railroad, rough draft. No numbers proposed yet."}
+{
+ "_status": "December 25, 2026. Proposals for the lead. Scripts are in work/break-railroad/.",
+ "junction_rule": {"value": "lock the path, not the junction", "unit": "rule", "why": "one string at a time needs 202% of the day at Columbus South; path by path waits 1.0 min on average, 5 at most", "source": "junction.py"},
+ "miles_per_failure": {"value": 300000, "low": 156000, "high": 590000, "unit": "car-miles between failures that stop a string", "why": "NEW target. Below about 156,000 the worst day falls to 86% within an hour. Low is the whole LIRR fleet, high its M-9 cars", "source": "data/mdbf_lirr.csv, breakdowns.py; the 300,000 is a guess"},
+ "rescue_track_each_musd": {"value": 8.0, "low": 6.1, "high": 14.4, "unit": "$ million", "why": "NEW. Half-mile middle track, four 45 mph switches", "source": "prices.py, from work/line-engineer/costs.py"},
+ "rescue_tracks_i71_musd": {"value": 113, "low": 86, "high": 202, "unit": "$ million", "why": "NEW. One every 10 miles in the middle of I-71", "source": "prices.py"},
+ "dead_car_by_hand_min": {"value": 122, "low": 44, "high": 208, "unit": "minutes until the track is clear", "why": "was 52, which counted on a side track every 5 miles. Low is with them", "source": "upkeep.py; steps are swarm-control's guesses"},
+ "jobs_running": {"value": 1600, "low": 1407, "high": 1850, "unit": "jobs at 10,000 a day", "why": "adds about 190 rescue jobs, and up to 243 if each car needs a daily look-over", "source": "guess, upkeep.py"}
+}

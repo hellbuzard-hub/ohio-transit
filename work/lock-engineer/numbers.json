@@ -1,23 +1,23 @@
 {
- "about": "Lock engineer, wave 1, final. Pocket and mounting plate are unchanged from the first cut. Axes as in car/model: x across, y along, z up from the rail, origin mid-car, inches.",
+ "about": "Lock engineer, wave 1, with the repair of December 25. Pocket and mounting plate are unchanged; the eight bolts are now 7/8 in. Axes as in car/model: x across, y along, z up from the rail, origin mid-car, inches.",
  "lock_s": {
   "value": 2.7,
   "low": 1.3,
   "high": 3.6,
   "unit": "s, first touch to locked, blocked and tug-tested",
-  "why": "goes in results.lock_s; leave targets.lock_s at 3. Slowest of the 21 cases that lock at 1 mph, with a frozen hook. Clean hooks take 1.3 to 1.9. High is 0.25 mph on the tightest curve, a miss. One case of 22, a 300 ft S curve with no straight, never locks",
+  "why": "goes in results.lock_s; leave targets.lock_s at 3. Slowest of the 21 cases that lock at 1 mph is 2.74 s, with a frozen hook. Clean hooks take 1.3 to 1.9. High is 0.25 mph on the tightest curve, a miss. One case of 22, a 300 ft S curve with no straight, never locks",
   "source": "work/lock-engineer/join.py"
  },
  "lock_strength_lb": {
   "value": 50000,
   "unit": "lb of pull in use",
-  "why": "no change. Nothing stays bent below 114,700 lb. A thin place in the neck rod breaks on purpose at 149,625 to 165,375 lb",
+  "why": "no change. Nothing stays bent below 112,400 lb, with the neck tilted 8.5 degrees. A thin place in the neck rod breaks on purpose at 149,625 to 165,375 lb",
   "source": "work/lock-engineer/strength.py"
  },
  "bumper_stroke_in": {
   "value": 3,
   "unit": "in, one lock's spring, each way",
-  "why": "was 4. The two side bumpers go; the lock's own ring spring does their job. The sheet's bump sum is for two loose cars. Five full cars joining five at 1 mph peak at 23,329 lb",
+  "why": "was 4. The two side bumpers go; the lock's own ring spring does their job. The sheet's bump sum is for two loose cars. Five full cars joining five at 1 mph peak at 24,131 lb",
   "source": "work/lock-engineer/loads.py"
  },
  "join_mph": {
@@ -32,18 +32,18 @@
   "value": {
    "no_box": 35.5,
    "empty_box": 34.5,
-   "full_box": 32.2
+   "full_box": 31.9
   },
   "unit": "in above rail, middle of the lock, new wheels; 1 in less on worn ones",
-  "why": "takes the car engineer's numbers. The guide lips now reach 5.65 in up or down, for his 4.3 in worst step plus dips and humps",
-  "source": "work/car-engineer/numbers.json, work/lock-engineer/sums.py"
+  "why": "full box was 32.2, measured at the plate and not at the face. The guide lip now reaches 8.1 in up or down, for a need of 6.6 in, and 7.8 with a full box loaded 60/40",
+  "source": "work/car-engineer/long53/report.md, work/lock-engineer/sums.py, work/lock-engineer/height.py"
  },
  "lock_lb_per_end": {
-  "value": 515,
-  "low": 460,
-  "high": 580,
+  "value": 533,
+  "low": 475,
+  "high": 600,
   "unit": "lb per end, two per car",
-  "why": "was 450 in my first cut. Counted from the shapes; the range is a guess",
+  "why": "was 515, so 18 lb more an end and 36 lb more a car. Counted from the shapes; the range is a guess",
   "source": "work/lock-engineer/lock.py"
  },
  "lock_pivot_y_in": {
@@ -73,7 +73,7 @@
  },
  "lock_frame_force_lb": {
   "value": 50000,
-  "unit": "lb, pull or push at the plate, up to 7.7 degrees off straight",
+  "unit": "lb, pull or push at the plate, up to 10.9 degrees off straight (6.8 sideways with 8.5 up or down)",
   "why": "asks for two changes: the frame should not break below 170,000 lb of pull (was 150,000; the neck can hold to 165,400) and should not stay bent under 120,000 lb of push (was 100,000; the crumple sleeve folds at 100,000 to 120,000)",
   "source": "work/lock-engineer/strength.py"
  },
@@ -92,7 +92,7 @@
   "source": "work/lock-engineer/sums.py, heat loss is a guess"
  },
  "rescue_adapter_lb": {
-  "value": 288,
+  "value": 293,
   "low": 230,
   "high": 350,
   "unit": "lb, one at each hub, fitted to a locomotive with a hoist",
@@ -111,7 +111,31 @@
    "s_curve_300_ft_no_straight": 46488
   },
   "unit": "lb of push on a 30,841 lb car before a wheel could climb the rail",
-  "why": "new. An emergency stop with the same brake force on every car pushes 53,399, too much for that S curve. Brakes matched to the load push 14,766",
+  "why": "new. An emergency stop with the same brake force on every car pushes 65,275 lb with today's sheet, too much for either curve. Brakes matched to the load push 18,723",
+  "source": "work/lock-engineer/loads.py"
+ },
+ "lock_tilt_deg": {
+  "value": 8.5,
+  "unit": "degrees the neck can tilt up or down, with 12 degrees of side swing",
+  "why": "new. Was about 3 in the 3D part, not the 5 I claimed: the eye hit the fork. The new bearing turns 17; the first touch of other parts is at 10",
+  "source": "work/lock-engineer/clash.py; bearing: https://docs.rs-online.com/dc49/A700000016246613.pdf"
+ },
+ "lock_height_reach_in": {
+  "value": 8.1,
+  "unit": "in, height difference between two locks as they meet",
+  "why": "new. Was 5.65. Takes 724 lb of push at 7.8 in by hand sum, under creep_push_lb; the support spring rate is a guess",
+  "source": "work/lock-engineer/height.py"
+ },
+ "lock_push_limit_tilted_lb": {
+  "value": 37000,
+  "unit": "lb through a bare car's lock while its neck is tilted 8.5 degrees at speed",
+  "why": "new. 50,000 lb leans 7,390 lb and leaves a standing bare car 45% of its end axle load, so no wheel lifts. In a dip at 45 mph that is too little. Planned loads peak at 27,399 with the towing cap; an emergency stop with unmatched brakes, 65,275, is over it",
+  "source": "work/lock-engineer/sums.py, lean()"
+ },
+ "tow_motor_share": {
+  "value": 0.5,
+  "unit": "of the motors' peak pull, so about 6,000 lb a car, while any car in the string is dead",
+  "why": "new, for swarm control. The sheet's new motors pull 12,022 lb a car. Flat out, towing three dead full cars up 3%, they put 72,861 lb through the lock, over the 50,000 it works at (24,914 with the old motors). Held to half: 27,399",
   "source": "work/lock-engineer/loads.py"
  }
 }

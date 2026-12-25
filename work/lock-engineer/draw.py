@@ -147,16 +147,16 @@ def views():
     cx, s = 225, 13.0
     f = lambda x, z: (cx - x * s, 1552 - (z - K.Z_EMPTY) * s)
     sh.text(24, 1360, "From the front", 27, bold=True)
-    for p in sorted((p for p in parts if p["group"] not in ("side-levers", "mount")), key=lambda p: M.bounds(p)[1][1]):
+    for p in sorted((p for p in parts if p["group"] not in ("side-levers", "mount", "soft-pad")), key=lambda p: M.bounds(p)[1][1]):
         if p["name"] != "Flip lid":
             sh.shape(flat_view(p, 0, 2), f, p["color"])
     x = f(-16.0, 0)[0]
-    sh.dim(x, f(0, K.Z_EMPTY - K.LIP_OUT)[1], x, f(0, K.Z_EMPTY + K.LIP_OUT)[1], "", 0)
-    for i, (t, bold) in enumerate((("The slopes take in a lock", False), (f"{math.floor((K.LIP_OUT - K.PEG_HALF) * 10) / 10} in high or low", True), ("and the horn one 6 in to the side.", False), ("Two cars can differ by up to", False), (f"{K.HEIGHT_GAP} in in height.", False))):
+    sh.dim(x, f(0, K.Z_EMPTY - K.LIP_OUT)[1], x, f(0, K.Z_EMPTY)[1], "", 0)
+    for i, (t, bold) in enumerate((("The slope takes in a lock", False), (f"{K.LIP_OUT - K.PEG_HALF:.1f} in high or low", True), ("and the horn one 6 in to the side.", False), ("Two cars can differ by up to", False), (f"{K.HEIGHT_NEED_6040} in in height.", False))):
         sh.text(x + 14, 1500 + 29 * i, t, 22, LINE if bold else INK, bold=bold)
     y = 1690
     sh.dim(f(K.HALF_W, 0)[0], y, f(-K.HALF_W, 0)[0], y, ft(2 * K.HALF_W) + " face", 0, 31)
-    for i, t in enumerate((f"Weighs {K.total_lb():.0f} lb (460 to 580, guess). Works at 50,000 lb of pull.", "Nothing stays bent under 100,000 lb. A thin place in the neck rod breaks", "on purpose at 150,000 to 165,000 lb. The frame has to hold 170,000.")):
+    for i, t in enumerate((f"Weighs {K.total_lb():.0f} lb (475 to 600, guess). Works at 50,000 lb of pull.", "Nothing stays bent under 100,000 lb. A thin place in the neck rod breaks", "on purpose at 150,000 to 165,000 lb. The frame has to hold 170,000.")):
         sh.text(24, 1770 + 30 * i, t, 21.5, INK)
     sh.save("lock.svg")
 
@@ -176,7 +176,7 @@ def steps():
     now = {r["case"]: r for r in csv.DictReader(open(os.path.join(HERE, "join.csv")))}
     now = next(r for n, r in now.items() if n.startswith("SLOW CASE"))
     pick = [(t_touch, "First touch", "The green horn catches the other lock,", "5.6 in off to one side."),
-            (t_touch + 0.45, "Half in", "Horns and lips steer both locks into line.", "Each swings on its own pivot."),
+            (t_touch + 0.45, "Half in", "Horns and lip steer both locks into line.", "Each swings on its own pivot."),
             (t_touch + float(now["hooked_s"]), "Hooked", "Each gold link slides past the other's hook", "tip and a side spring drops it in."),
             (t_touch + float(now["sure_s"]), "Locked and sure", "The servos turned blocks behind both", "hooks, and the cars tugged to prove it.")]
     s = 10.4

@@ -1,11 +1,11 @@
-"""One simulated day at 10,000 boxes for the moving map. Runs the traffic engineer's model and packs every trip small enough for a phone.
+"""One simulated day at 10,000 boxes for the moving map, on the real hills and with both hill rules: groups every 20 minutes sorted by exit, and 30 mph at six downhill spots. Runs work/lead/day/day.c, the lead's copy of the traffic helper's new program, and packs every trip small enough for a phone.
 Run: python3 web/build_trips.py        A few seconds. Writes web/data/trips.js"""
 import base64, collections, json, os, struct, subprocess
-HERE = os.path.dirname(os.path.abspath(__file__)); TE = os.path.join(HERE, "..", "work", "traffic-engineer"); LOAD = json.load(open(os.path.join(HERE, "..", "work", "lead", "ten", "load.json")))
+HERE = os.path.dirname(os.path.abspath(__file__)); TE = os.path.join(HERE, "..", "work", "lead", "day"); LOAD = json.load(open(os.path.join(HERE, "..", "work", "lead", "ten", "load.json")))
 BOXES = 10000; raw = os.path.join(HERE, "data", "trips_raw.txt")
-r = json.loads(subprocess.run(["node", "traffic.js", f"boxes={BOXES}", "days=1", f"fleet={LOAD[str(BOXES)]['working']}", "slot=10", "GAP=26.5", "chaseto=0.000001", "seed=3", "trips=trips_lead.txt"], capture_output=True, text=True, cwd=TE).stdout)
+r = json.loads(subprocess.run(["node", "day.js", "net=day.net", "days=1", f"fleet={LOAD[str(BOXES)]['working']}", "slot=20", "byexit=1", "seed=3", "trips=trips_lead.txt"], capture_output=True, text=True, cwd=TE).stdout)
 os.replace(os.path.join(TE, "trips_lead.txt"), raw)
-HUB = [h[0] for h in r["hubs"]]; ST = ["loading", "alone", "catching", "locked", "splitting", "unloading"]
+HUB = [h["name"] for h in r["hubs"]]; ST = ["loading", "alone", "catching", "locked", "splitting", "unloading"]
 SENDS = {"Cleveland": "steel", "Middletown": "steel", "Mingo Junction": "steel", "Sidney-Anna": "engines", "Findlay": "tires", "Toledo": "car parts", "Lordstown": "batteries", "Jeffersonville": "batteries", "Dayton": "aircraft parts", "Lima": "fuel products"}   # examples, from the notes in map/geo.json
 K, T, load, end = collections.defaultdict(list), {}, {}, {}
 for l in open(raw):
@@ -37,5 +37,5 @@ for i in sorted(K):
     f, g = T[i][0], T[i][1]; boxes.append([what.index(SENDS.get(HUB[f], "goods")) if full else 0, f, g, len(z)])
     for t, leg, s, st, n in z: words += [t | (st & 3) << 14, s | leg << 10 | (st >> 2) << 15, n]
 out = {"minutes": 1440, "a_day": BOXES, "hubs": HUB, "what": what, "states": ST, "boxes": boxes, "keys": base64.b64encode(struct.pack(f"<{len(words)}H", *words)).decode()}
-path = os.path.join(HERE, "data", "trips.js"); open(path, "w", encoding="utf-8", newline="\n").write("// made by web/build_trips.py from work/traffic-engineer/traffic.c. Freight names are examples, not orders\nwindow.TRIPS=" + json.dumps(out, separators=(",", ":")) + ";\n")
+path = os.path.join(HERE, "data", "trips.js"); open(path, "w", encoding="utf-8", newline="\n").write("// made by web/build_trips.py from work/lead/day/day.c. Freight names are examples, not orders\nwindow.TRIPS=" + json.dumps(out, separators=(",", ":")) + ";\n")
 print(f"{len(boxes):,} trips ({sum(b[0] > 0 for b in boxes):,} with a full box), {len(sid):,} strings, {len(words) // 3:,} moves, {os.path.getsize(path) / 1e6:.2f} MB")

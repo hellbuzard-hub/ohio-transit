@@ -16,8 +16,11 @@ Y_FACE = 262.0      # the face where two cars meet
 Y_PLATE = 200.0     # the car's mounting plate, 12 x 12 in
 Y_PIVOT = 227.0     # the neck swings here. It was 205; a 35 in arm lines two noses up where a 57 in arm jams (see KNEE below)
 Z_EMPTY = 34.5      # center of the lock above the rail: empty box, new wheels
-Z_FULL = 32.2       # same under a full box; 35.5 with no box; 1 in less on worn wheels (work/car-engineer/numbers.json, lock_height_by_load_in)
-HEIGHT_GAP = 4.3    # the most two cars' locks can differ in height: one with no box on new wheels, one full on worn wheels
+Z_FULL = 31.9       # same under a full box, at the face (was 32.2, measured at the wrong place); 35.5 with no box; 1 in less on worn wheels (work/car-engineer/long53/report.md)
+HEIGHT_GAP = 4.6    # the most two cars' locks differ in height standing on flat track: one with no box on new wheels, one full on worn wheels
+HEIGHT_NEED, HEIGHT_NEED_6040 = 6.6, 7.8     # in, the same with dips, humps and the 53 ft car; and with a full box loaded 60/40 (work/car-engineer/long53/report.md)
+TILT = 8.5          # degrees the neck must tilt up or down (same report: full box loaded 60/40, 2 in dip)
+SWING = 12.0        # degrees the neck can swing to each side before its rubber stops (sim2d.py)
 BARE_LB, FULL_LB = 30841.0, 105200.0     # lightest car (work/car-engineer/weigh.py) and the heaviest: the 38,000 lb goal weight with a full 67,200 lb box
 F = 5.5             # main pin to face
 Y_PIN = Y_FACE - F
@@ -52,7 +55,8 @@ HALF_W = 7.1
 BACK = -6.35
 PEG_LEN, CUP_R = 6.75, 3.45
 CLEAR = 0.12        # room round the peg inside the cup
-LIP_IN, LIP_OUT, LIP_FWD = 3.35, 8.2, 4.85     # guide lips above and below the cup: slope from 3.35 in to 8.2 in off center over 4.85 in
+LIP_IN, LIP_OUT, LIP_FWD = 3.35, 10.65, 7.3    # ONE guide lip, below the cup: a 45 degree slope from 3.35 in to 10.65 in below center.
+LIP_X = (-9.6, -0.4)                           # in, side to side. The higher car's lip always lifts the lower car's peg, so a second lip on top did nothing but hit the other car's servo
 PEG_HALF = 2.55     # half the peg's height
 HORN_TALL = 6.0     # guide horn, top to bottom
 START_GAP = 14.5     # in between faces when a simulated join starts: two horn tips, each 7.2 in out, can't touch yet at any offset
@@ -69,9 +73,18 @@ SLEEVE_LB, SLEEVE_IN = 110000.0, 5.5    # crumple sleeve round the neck rod: fol
 SLEEVE_TOL = 0.09    # guess: batch testing holds it to about this
 ROD_D = 1.85         # neck rod, in
 PULL_D = 2.0         # pull rod through the ring spring, in
-PIVOT_D = 2.25       # pivot pin, in
+MM = 1 / 25.4
+PIVOT_D = 60 * MM    # pivot pin, in: the bore of the bearing below
+BEAR = dict(name="SKF GEH 60 ES-2LS", od=105 * MM, inner_w=63 * MM, outer_w=40 * MM, tilt=17.0, static_lb=1560 * 224.809, lb=2.02 * 2.20462, src="https://docs.rs-online.com/dc49/A700000016246613.pdf")   # sizes as given in the repair order
+EYE_R = 2.9          # eye round that bearing, outside radius, in; as thick as the bearing's outer ring
+FORK_R = 2.6         # round back end of the fork: slides through the housing cap
+LUG_IN, LUG_T, LUG_W = 1.40, 0.95, 5.0      # fork lugs: inside face above center, thickness, width
+FORK_FACE, LUG_FWD = 3.15, 2.3              # the slot's floor is this far behind the pivot, the lugs reach this far ahead of it
+CAP_T, CAP_FRONT = 1.10, 220.75             # housing cap; its front face, in from mid-car. The spring pack now starts at the car's plate, inside the flange
+BOLT_D, BOLT_A = 0.875, 0.462               # eight mounting bolts, in, and the steel in their thread, sq in (usual table value: guess). Were 3/4 in
 TUBE_OD, TUBE_ID = 6.8, 6.25      # spring housing, in
-FLANGE_T = 1.0       # housing flange, 12 x 12 in with the corners cut
+HOOK_SLOT = 1.25     # the peg's outer wall is cut away this far above and below center where the other car's hook sweeps
+FLANGE_T = 1.25      # housing flange, 12 x 12 in with the corners cut. Was 1.0: too thin once the neck leans 8.5 degrees
 NECK_LB = 157500.0  # planned break of the center rod, pull
 NECK_TOL = 0.05     # guess: held by testing each batch of steel and turning the neck to suit
 
@@ -140,6 +153,21 @@ def peg():
                     (c - 2.75, F + 2.5), (c - 3.25, F)]).buffer(-0.25).buffer(0.25).union(box(c - 3.2, F - 0.6, c + 3.3, F + 0.3))
 
 
+def peg_wall(cut=False):
+    """The wall down the peg's outer side. cut=True: what is left of it at the height of the other car's hook, which sweeps through as it opens."""
+    w = peg().intersection(box(R + 1.55, F - 0.6, 20, 20))
+    if not cut:
+        return w
+    sweep = unary_union([mated(affinity.rotate(PLATE_OUT, d, origin=(0, 0)), g) for d in range(-2, 53, 3) for g in (0.0, 0.3, 0.6)]).buffer(0.12)
+    left = w.difference(sweep)
+    return max(left.geoms, key=lambda q: q.area) if left.geom_type == "MultiPolygon" else left
+
+
+def rib():
+    """One of two ribs under the guide lip: (y from the face, z from center)."""
+    return Polygon([(-4.0, -3.2), (0.0, -3.4), (0.0, -4.15), (6.9, -10.85), (5.5, -10.5), (0.0, -6.3), (-4.0, -4.0)])
+
+
 HORN_TIP = (-13.7, F + 7.2)
 
 
@@ -185,15 +213,19 @@ def parts():
     face = box(-HALF_W, -3.4, HALF_W, 3.4).difference(Point(-R, 0).buffer(CUP_R)).difference(box(R - 1.9, -1.9, R + 0.95, 1.9)).area
     roof = peg().area
     lip = Polygon([(0, LIP_IN), (LIP_FWD, LIP_OUT), (LIP_FWD, LIP_OUT + 0.6), (0, LIP_IN + 0.85)]).area
+    cut = peg_wall().area - peg_wall(cut=True).area
+    rod = v(math.pi, 15.5) + v(math.pi / 4 * (2.9 ** 2 - 2.0 ** 2), 1.2)                                  # with the head the fork's tail pulls on
+    fork = v(math.pi / 4 * (4.0 ** 2 - 3.0 ** 2), 6.0) + v(math.pi / 4 * ((2 * FORK_R) ** 2 - 3.0 ** 2), 0.75) + v(math.pi / 4 * ((2 * FORK_R) ** 2 - 3.9 ** 2), 2.5) + v(math.pi * FORK_R ** 2, 1.0)
+    lugs = 2 * v(LUG_W * (FORK_FACE + LUG_FWD) - math.pi / 4 * PIVOT_D ** 2, LUG_T)
     neck = math.pi / 4 * (6.8 ** 2 - 6.25 ** 2)
     out = [
         ("Top and bottom webs", "nose", v(top_web, WEB_T) * 2),
         ("Side and back walls", "nose", v(BODY.length * WALL * 0.80, 2 * WEB_IN)),
         ("Face plate", "nose", v(face, 0.75)),
         ("Pin bosses", "nose", v(math.pi * ((BOSS_R - 0.04) ** 2 - PIN_R ** 2), 2 * (WEB_IN - PLATE_T / 2))),
-        ("Peg", "nose", v(roof, 0.65) * 2 + v(0.6 * PEG_LEN, 3.8)),
+        ("Peg, slot for the other hook cut out", "nose", v(roof, 0.65) * 2 + v(0.6 * PEG_LEN, 3.8) - v(cut, 2 * HOOK_SLOT)),
         ("Guide horn", "nose", v(horn().area, HORN_TALL) * 0.50),
-        ("Top and bottom guide lips", "nose", v(lip, 6.2) * 2 * 0.7),
+        ("Guide lip and its two ribs", "nose", v(lip, LIP_X[1] - LIP_X[0]) * 0.8 + 2 * v(rib().area, 0.5)),
         ("Back flange and neck", "nose", v(math.pi / 4 * 8.0 ** 2, 0.8)),
         ("Hook plate", "lock", v(PLATE.area, PLATE_T)),
         ("Link", "lock", 2 * v((LINK + 2.4) * LEG_W, LEG_T) + v(math.pi * BAR_R ** 2, PLATE_T + 0.2)),
@@ -204,16 +236,16 @@ def parts():
         ("Gearbox, brake and dogs", "servo", 24.0),
         ("Neck rod with planned break", "arm", v(math.pi / 4 * ROD_D ** 2, 20.0)),
         ("Crumple sleeve and collar", "arm", None),
-        ("Eye and ball bearing", "arm", v(math.pi / 4 * (4.6 ** 2 - 2.25 ** 2), 2.4) + 3.0),
+        ("Eye and ball bearing", "arm", v(math.pi / 4 * ((2 * EYE_R) ** 2 - BEAR["od"] ** 2), BEAR["outer_w"]) + 2.0 + BEAR["lb"]),      # 2 lb: taper into the neck rod (guess)
         ("Spring pack rings", "mount", None),
-        ("Spring housing tube", "mount", v(neck, 21.0)),
+        ("Spring housing tube", "mount", v(neck, CAP_FRONT - CAP_T - Y_PLATE - FLANGE_T)),
         ("Housing flange, corners cut", "mount", v(0.8 * 12 * 12 - math.pi / 4 * 6.25 ** 2, FLANGE_T)),
-        ("Housing front cap and guide", "mount", v(math.pi / 4 * (8.0 ** 2 - 4.0 ** 2), 1.25)),
-        ("Two pressure rings", "mount", v(math.pi / 4 * (6.2 ** 2 - 2.0 ** 2), 0.75) * 2),
-        ("Fork, plunger and pull rod", "mount", v(math.pi / 4 * 2.0 ** 2, 22.0) + v(math.pi / 4 * (4.0 ** 2 - 3.0 ** 2), 6.0) + v(4.5 * 5.0, 0.9) * 2),
-        ("Pivot pin", "mount", v(math.pi / 4 * 2.25 ** 2, 7.0)),
-        ("Centering springs, neck support, sling", "mount", 18.0),
-        ("Eight mounting bolts", "mount", 8 * 0.62),
+        ("Housing front cap and guide", "mount", v(math.pi / 4 * (8.0 ** 2 - (2 * FORK_R + 0.1) ** 2), CAP_T)),
+        ("Two pressure rings", "mount", v(math.pi / 4 * (6.2 ** 2 - 4.1 ** 2), 0.75) + v(math.pi / 4 * (6.2 ** 2 - 2.1 ** 2), 0.75)),
+        ("Fork, plunger and pull rod", "mount", rod + fork + lugs),
+        ("Pivot pin, spacers, roll pads", "mount", v(math.pi / 4 * PIVOT_D ** 2, 5.4) + 0.6),
+        ("Centering springs, neck support, sling", "mount", 22.0),
+        ("Eight mounting bolts", "mount", 8 * 0.62 * (BOLT_D / 0.75) ** 2),
         ("Power and data head with lid", "power", 26.0),
         ("Cables, side handles, sensors, heater, flap", "power", 22.0),
     ]

@@ -1,0 +1,1199 @@
+{
+ "panhandle": {
+  "miles": 163.7,
+  "line_musd": [
+   2295,
+   2889,
+   4665
+  ],
+  "i70_to_the_same_place_musd": [
+   3184,
+   4061,
+   7171
+  ],
+  "i70_miles": 141.9
+ },
+ "whole_pool_full_length": [
+  552,
+  1332,
+  2766
+ ],
+ "price_by_riders": {
+  "1000": 5108,
+  "1332": 3948,
+  "2500": 2315,
+  "5000": 1384,
+  "6000": 1229,
+  "10000": 918
+ },
+ "model_line_miles_charged_times": 1.68,
+ "sensitivity": {
+  "as planned": 3859,
+  "cars work no harder than in Ohio": 4199,
+  "truck at October 2026 market rate, $3.58 a mile": 3216,
+  "against a driverless truck, $0.25 a mile fee": 6944,
+  "no tunnels or mountains cost (line at farmland price)": 3717,
+  "raised city end left out, truck the last 15 miles": 3972
+ },
+ "driverless_truck": 1123,
+ "stretches": [
+  {
+   "name": "Rickenbacker to I-70, by I-270",
+   "follows": "farmland, then the middle of I-270",
+   "miles": 11.5,
+   "steepest_mile_pct": 0.8,
+   "tunnel_miles": 0.0,
+   "line_musd": [
+    206,
+    261,
+    447
+   ],
+   "power_musd": [
+    21,
+    68,
+    151
+   ],
+   "high_ft": 795
+  },
+  {
+   "name": "I-70 across Ohio",
+   "follows": "the middle of I-70",
+   "miles": 110.2,
+   "steepest_mile_pct": 3.0,
+   "tunnel_miles": 0.0,
+   "line_musd": [
+    2351,
+    2946,
+    5233
+   ],
+   "power_musd": [
+    204,
+    655,
+    1451
+   ],
+   "high_ft": 1285
+  },
+  {
+   "name": "Down to the Ohio River and up past Wheeling",
+   "follows": "beside I-470",
+   "miles": 20.2,
+   "steepest_mile_pct": 3.0,
+   "tunnel_miles": 0.0,
+   "line_musd": [
+    627,
+    854,
+    1491
+   ],
+   "power_musd": [
+    38,
+    120,
+    266
+   ],
+   "high_ft": 1300
+  },
+  {
+   "name": "I-70 through western Pennsylvania",
+   "follows": "beside I-70",
+   "miles": 58.0,
+   "steepest_mile_pct": 3.0,
+   "tunnel_miles": 0.0,
+   "line_musd": [
+    992,
+    1305,
+    2082
+   ],
+   "power_musd": [
+    108,
+    345,
+    763
+   ],
+   "high_ft": 1280
+  },
+  {
+   "name": "Over the mountains",
+   "follows": "beside the Pennsylvania Turnpike",
+   "miles": 152.0,
+   "steepest_mile_pct": 3.0,
+   "tunnel_miles": 2.75,
+   "line_musd": [
+    2735,
+    3586,
+    6089
+   ],
+   "power_musd": [
+    282,
+    903,
+    2000
+   ],
+   "high_ft": 2590
+  },
+  {
+   "name": "Past Harrisburg",
+   "follows": "I-76 and the middle of I-81",
+   "miles": 39.5,
+   "steepest_mile_pct": 2.1,
+   "tunnel_miles": 0.0,
+   "line_musd": [
+    877,
+    1113,
+    1931
+   ],
+   "power_musd": [
+    73,
+    235,
+    520
+   ],
+   "high_ft": 520
+  },
+  {
+   "name": "I-78 across eastern Pennsylvania",
+   "follows": "beside and in the middle of I-78",
+   "miles": 76.0,
+   "steepest_mile_pct": 3.0,
+   "tunnel_miles": 0.0,
+   "line_musd": [
+    1271,
+    1608,
+    2735
+   ],
+   "power_musd": [
+    141,
+    452,
+    1000
+   ],
+   "high_ft": 815
+  },
+  {
+   "name": "I-78 across New Jersey",
+   "follows": "the middle of I-78",
+   "miles": 48.2,
+   "steepest_mile_pct": 3.0,
+   "tunnel_miles": 0.0,
+   "line_musd": [
+    1158,
+    1493,
+    2604
+   ],
+   "power_musd": [
+    89,
+    287,
+    635
+   ],
+   "high_ft": 685
+  },
+  {
+   "name": "Into the port",
+   "follows": "raised over the city to Port Newark and Elizabeth",
+   "miles": 14.8,
+   "steepest_mile_pct": 3.0,
+   "tunnel_miles": 0.0,
+   "line_musd": [
+    3323,
+    4575,
+    6935
+   ],
+   "power_musd": [
+    27,
+    88,
+    194
+   ],
+   "high_ft": 330
+  }
+ ],
+ "stop_early": [
+  {
+   "name": "Columbus to New Stanton, south of Pittsburgh",
+   "miles": 196.0,
+   "total_musd": [
+    4751,
+    6793,
+    12280
+   ],
+   "box_running": [
+    137,
+    218,
+    488
+   ],
+   "truck": [
+    510,
+    650,
+    890
+   ],
+   "need_truck": [
+    1172,
+    3460,
+    146355
+   ],
+   "need_truck_leg": [
+    1540,
+    8573,
+    null
+   ]
+  },
+  {
+   "name": "Columbus to Harrisburg",
+   "miles": 372.0,
+   "total_musd": [
+    8481,
+    12248,
+    22081
+   ],
+   "box_running": [
+    208,
+    341,
+    755
+   ],
+   "truck": [
+    967,
+    1180,
+    1581
+   ],
+   "need_truck": [
+    1153,
+    3236,
+    27034
+   ],
+   "need_truck_leg": [
+    1327,
+    4673,
+    null
+   ]
+  },
+  {
+   "name": "Columbus to the Lehigh Valley",
+   "miles": 440.0,
+   "total_musd": [
+    9844,
+    14191,
+    25622
+   ],
+   "box_running": [
+    235,
+    389,
+    857
+   ],
+   "truck": [
+    1144,
+    1385,
+    1849
+   ],
+   "need_truck": [
+    1142,
+    3166,
+    23317
+   ],
+   "need_truck_leg": [
+    1285,
+    4272,
+    null
+   ]
+  }
+ ],
+ "sooner": {
+  "yard_spare_a_day": 248,
+  "train": [
+   500,
+   742,
+   1000
+  ],
+  "truck_all_the_way": [
+   1537,
+   1840,
+   2442
+  ],
+  "train_then_truck": [
+   680,
+   1000,
+   1350
+  ],
+  "our_60_miles": {
+   "6000": {
+    "a": 76,
+    "ap": 118,
+    "b": 215
+   },
+   "10000": {
+    "a": 90,
+    "ap": 131,
+    "b": 313
+   }
+  },
+  "train_then_our_car": {
+   "6000": 957,
+   "10000": 1055
+  },
+  "model_as_is_530_miles": {
+   "6000": 1496,
+   "10000": 1135
+  }
+ },
+ "routes": {
+  "nj_i70_i76_i78": {
+   "label": "Newark and Elizabeth, by I-70, the Turnpike, I-81 and I-78",
+   "road_miles": 530.7303472719319,
+   "miles": 530.5,
+   "line_musd": [
+    13540,
+    17740,
+    29547
+   ],
+   "top_ft": 2590,
+   "top_ground_ft": 2638,
+   "steepest_1mi_pct": 3.03,
+   "miles_over_2pct": 141.25,
+   "climb_ft": 15950,
+   "tunnel_miles": 2.75,
+   "viaduct_miles": 0.25,
+   "river_miles": 3.75,
+   "raised_miles": 14.75,
+   "tunnels": [
+    [
+     248.0,
+     0.75,
+     308
+    ],
+    [
+     312.25,
+     0.75,
+     505
+    ],
+    [
+     323.5,
+     0.75,
+     355
+    ],
+    [
+     324.75,
+     0.5,
+     251
+    ]
+   ],
+   "car": {
+    "climb_strip_miles": 0.0,
+    "grade_needing_strip": null,
+    "hours_east": 12.032,
+    "hours_west": 12.018,
+    "kwh_mile_full": 1.997,
+    "kwh_mile_empty": 1.455,
+    "lowest_battery": 0.361
+   },
+   "money": {
+    "line_musd": [
+     14076,
+     18343,
+     30581
+    ],
+    "power_musd": [
+     984,
+     3153,
+     6981
+    ],
+    "total_musd": [
+     15060,
+     21496,
+     37562
+    ],
+    "total_per_mile": [
+     28.4,
+     40.5,
+     70.8
+    ],
+    "fixed_musd_year": [
+     827,
+     1397,
+     2860
+    ],
+    "box_running": [
+     271,
+     453,
+     995
+    ],
+    "car_miles_year": 190685,
+    "truck": [
+     1380,
+     1659,
+     2205
+    ],
+    "train": [
+     500,
+     742,
+     1000
+    ],
+    "need_truck": [
+     1426,
+     3860,
+     24765
+    ],
+    "need_truck_leg": [
+     1573,
+     4911,
+     272437
+    ],
+    "need_train": [
+     3785,
+     16089,
+     null
+    ]
+   },
+   "curves_under_1350_2144_ft_miles": [
+    4.1,
+    20.7
+   ],
+   "road_steepest_3mi_pct": 3.4
+  },
+  "nj_i70_i76_i95": {
+   "label": "Newark and Elizabeth, by the Turnpike and I-95",
+   "road_miles": 544.0463319215779,
+   "miles": 544.0,
+   "line_musd": [
+    13978,
+    18388,
+    30196
+   ],
+   "top_ft": 2590,
+   "top_ground_ft": 2592,
+   "steepest_1mi_pct": 3.03,
+   "miles_over_2pct": 110.5,
+   "climb_ft": 14505,
+   "tunnel_miles": 2.25,
+   "viaduct_miles": 0.25,
+   "river_miles": 3.75,
+   "raised_miles": 18.5,
+   "tunnels": [
+    [
+     248.0,
+     0.75,
+     245
+    ],
+    [
+     312.25,
+     0.75,
+     411
+    ],
+    [
+     323.5,
+     0.75,
+     275
+    ]
+   ],
+   "car": {
+    "climb_strip_miles": 0.0,
+    "grade_needing_strip": null,
+    "hours_east": 12.272,
+    "hours_west": 12.272,
+    "kwh_mile_full": 1.975,
+    "kwh_mile_empty": 1.45,
+    "lowest_battery": 0.408
+   },
+   "money": {
+    "line_musd": [
+     14524,
+     19002,
+     31249
+    ],
+    "power_musd": [
+     1009,
+     3233,
+     7158
+    ],
+    "total_musd": [
+     15533,
+     22235,
+     38407
+    ],
+    "total_per_mile": [
+     28.6,
+     40.9,
+     70.6
+    ],
+    "fixed_musd_year": [
+     853,
+     1443,
+     2926
+    ],
+    "box_running": [
+     276,
+     461,
+     1012
+    ],
+    "car_miles_year": 192564,
+    "truck": [
+     1415,
+     1699,
+     2257
+    ],
+    "train": [
+     500,
+     742,
+     1000
+    ],
+    "need_truck": [
+     1435,
+     3886,
+     24245
+    ],
+    "need_truck_leg": [
+     1578,
+     4908,
+     186669
+    ],
+    "need_train": [
+     3926,
+     17092,
+     null
+    ]
+   },
+   "curves_under_1350_2144_ft_miles": [
+    3.0,
+    21.1
+   ],
+   "road_steepest_3mi_pct": 3.3
+  },
+  "nj_i80": {
+   "label": "Newark and Elizabeth, by I-80",
+   "road_miles": 576.8762303149606,
+   "miles": 576.8,
+   "line_musd": [
+    15105,
+    19366,
+    32930
+   ],
+   "top_ft": 2210,
+   "top_ground_ft": 2210,
+   "steepest_1mi_pct": 3.03,
+   "miles_over_2pct": 155.25,
+   "climb_ft": 18055,
+   "tunnel_miles": 0.0,
+   "viaduct_miles": 0.0,
+   "river_miles": 3.0,
+   "raised_miles": 15.25,
+   "tunnels": [],
+   "car": {
+    "climb_strip_miles": 0.0,
+    "grade_needing_strip": null,
+    "hours_east": 13.097,
+    "hours_west": 13.056,
+    "kwh_mile_full": 1.998,
+    "kwh_mile_empty": 1.451,
+    "lowest_battery": 0.25
+   },
+   "money": {
+    "line_musd": [
+     15678,
+     20006,
+     34029
+    ],
+    "power_musd": [
+     1070,
+     3428,
+     7590
+    ],
+    "total_musd": [
+     16747,
+     23434,
+     41619
+    ],
+    "total_per_mile": [
+     29.0,
+     40.6,
+     72.2
+    ],
+    "fixed_musd_year": [
+     919,
+     1522,
+     3162
+    ],
+    "box_running": [
+     290,
+     485,
+     1066
+    ],
+    "car_miles_year": 194558,
+    "truck": [
+     1500,
+     1798,
+     2386
+    ],
+    "train": [
+     500,
+     742,
+     1000
+    ],
+    "need_truck": [
+     1461,
+     3867,
+     24267
+    ],
+    "need_truck_leg": [
+     1598,
+     4813,
+     125030
+    ],
+    "need_train": [
+     4313,
+     19780,
+     null
+    ]
+   },
+   "curves_under_1350_2144_ft_miles": [
+    3.9,
+    15.1
+   ],
+   "road_steepest_3mi_pct": 3.5
+  },
+  "philadelphia": {
+   "label": "Philadelphia, by I-70 and the Turnpike",
+   "road_miles": 476.18911805058457,
+   "miles": 476.0,
+   "line_musd": [
+    13083,
+    17311,
+    28215
+   ],
+   "top_ft": 2595,
+   "top_ground_ft": 2614,
+   "steepest_1mi_pct": 3.03,
+   "miles_over_2pct": 111.5,
+   "climb_ft": 13740,
+   "tunnel_miles": 2.75,
+   "viaduct_miles": 0.25,
+   "river_miles": 3.0,
+   "raised_miles": 20.5,
+   "tunnels": [
+    [
+     248.0,
+     0.75,
+     289
+    ],
+    [
+     312.25,
+     0.75,
+     479
+    ],
+    [
+     323.5,
+     0.75,
+     349
+    ],
+    [
+     324.75,
+     0.5,
+     222
+    ]
+   ],
+   "car": {
+    "climb_strip_miles": 0.0,
+    "grade_needing_strip": null,
+    "hours_east": 10.764,
+    "hours_west": 10.762,
+    "kwh_mile_full": 2.002,
+    "kwh_mile_empty": 1.463,
+    "lowest_battery": 0.378
+   },
+   "money": {
+    "line_musd": [
+     13575,
+     17870,
+     29173
+    ],
+    "power_musd": [
+     883,
+     2829,
+     6263
+    ],
+    "total_musd": [
+     14458,
+     20699,
+     35436
+    ],
+    "total_per_mile": [
+     30.4,
+     43.5,
+     74.4
+    ],
+    "fixed_musd_year": [
+     790,
+     1335,
+     2682
+    ],
+    "box_running": [
+     249,
+     414,
+     912
+    ],
+    "car_miles_year": 185721,
+    "truck": [
+     1238,
+     1494,
+     1991
+    ],
+    "train": [
+     500,
+     742,
+     1000
+    ],
+    "need_truck": [
+     1513,
+     4121,
+     27386
+    ],
+    "need_truck_leg": [
+     1687,
+     5414,
+     null
+    ],
+    "need_train": [
+     3509,
+     13579,
+     null
+    ]
+   },
+   "curves_under_1350_2144_ft_miles": [
+    2.7,
+    22.8
+   ],
+   "road_steepest_3mi_pct": 3.4
+  },
+  "baltimore_i70": {
+   "label": "Baltimore, by I-70 and the Turnpike",
+   "road_miles": 418.6963135289907,
+   "miles": 418.5,
+   "line_musd": [
+    11506,
+    15044,
+    25097
+   ],
+   "top_ft": 2585,
+   "top_ground_ft": 2605,
+   "steepest_1mi_pct": 3.03,
+   "miles_over_2pct": 122.5,
+   "climb_ft": 13345,
+   "tunnel_miles": 0.75,
+   "viaduct_miles": 0.25,
+   "river_miles": 2.25,
+   "raised_miles": 15.0,
+   "tunnels": [
+    [
+     248.0,
+     0.75,
+     240
+    ]
+   ],
+   "car": {
+    "climb_strip_miles": 0.0,
+    "grade_needing_strip": null,
+    "hours_east": 9.508,
+    "hours_west": 9.5,
+    "kwh_mile_full": 2.047,
+    "kwh_mile_empty": 1.485,
+    "lowest_battery": 0.207
+   },
+   "money": {
+    "line_musd": [
+     11952,
+     15557,
+     25974
+    ],
+    "power_musd": [
+     776,
+     2487,
+     5507
+    ],
+    "total_musd": [
+     12728,
+     18044,
+     31481
+    ],
+    "total_per_mile": [
+     30.4,
+     43.1,
+     75.2
+    ],
+    "fixed_musd_year": [
+     696,
+     1165,
+     2379
+    ],
+    "box_running": [
+     228,
+     376,
+     828
+    ],
+    "car_miles_year": 178509,
+    "truck": [
+     1089,
+     1321,
+     1765
+    ],
+    "train": [
+     500,
+     742,
+     1000
+    ],
+    "need_truck": [
+     1508,
+     4108,
+     30427
+    ],
+    "need_truck_leg": [
+     1708,
+     5650,
+     null
+    ],
+    "need_train": [
+     3002,
+     10604,
+     null
+    ]
+   },
+   "curves_under_1350_2144_ft_miles": [
+    3.7,
+    19.7
+   ],
+   "road_steepest_3mi_pct": 3.9
+  },
+  "baltimore_i68": {
+   "label": "Baltimore, by I-79 and I-68",
+   "road_miles": 426.1346237970253,
+   "miles": 426.0,
+   "line_musd": [
+    15439,
+    20391,
+    35800
+   ],
+   "top_ft": 2795,
+   "top_ground_ft": 2849,
+   "steepest_1mi_pct": 3.03,
+   "miles_over_2pct": 173.25,
+   "climb_ft": 17110,
+   "tunnel_miles": 8.75,
+   "viaduct_miles": 1.5,
+   "river_miles": 0.75,
+   "raised_miles": 15.0,
+   "tunnels": [
+    [
+     219.75,
+     4.25,
+     377
+    ],
+    [
+     270.25,
+     1.0,
+     190
+    ],
+    [
+     274.75,
+     0.5,
+     153
+    ],
+    [
+     291.25,
+     1.75,
+     306
+    ],
+    [
+     313.5,
+     1.25,
+     264
+    ]
+   ],
+   "car": {
+    "climb_strip_miles": 153.75,
+    "grade_needing_strip": 0.025,
+    "hours_east": 9.759,
+    "hours_west": 9.756,
+    "kwh_mile_full": 2.324,
+    "kwh_mile_empty": 1.516,
+    "lowest_battery": 0.631
+   },
+   "money": {
+    "line_musd": [
+     15891,
+     20910,
+     36688
+    ],
+    "power_musd": [
+     1166,
+     3737,
+     8276
+    ],
+    "total_musd": [
+     17058,
+     24648,
+     44963
+    ],
+    "total_per_mile": [
+     40.0,
+     57.9,
+     105.5
+    ],
+    "fixed_musd_year": [
+     919,
+     1570,
+     3347
+    ],
+    "box_running": [
+     240,
+     394,
+     859
+    ],
+    "car_miles_year": 178361,
+    "truck": [
+     1108,
+     1344,
+     1794
+    ],
+    "train": [
+     500,
+     742,
+     1000
+    ],
+    "need_truck": [
+     1971,
+     5511,
+     44839
+    ],
+    "need_truck_leg": [
+     2230,
+     7566,
+     null
+    ],
+    "need_train": [
+     4032,
+     15033,
+     null
+    ]
+   },
+   "curves_under_1350_2144_ft_miles": [
+    3.2,
+    18.9
+   ],
+   "road_steepest_3mi_pct": 5.5
+  },
+  "norfolk_i64": {
+   "label": "Norfolk, by US-35 and I-64",
+   "road_miles": 560.8729395331266,
+   "miles": 560.8,
+   "line_musd": [
+    17133,
+    22522,
+    38793
+   ],
+   "top_ft": 2785,
+   "top_ground_ft": 2783,
+   "steepest_1mi_pct": 3.03,
+   "miles_over_2pct": 139.25,
+   "climb_ft": 16105,
+   "tunnel_miles": 8.25,
+   "viaduct_miles": 1.75,
+   "river_miles": 0.0,
+   "raised_miles": 17.0,
+   "tunnels": [
+    [
+     222.75,
+     5.25,
+     620
+    ],
+    [
+     238.75,
+     1.75,
+     317
+    ],
+    [
+     316.0,
+     1.25,
+     220
+    ]
+   ],
+   "car": {
+    "climb_strip_miles": 0.0,
+    "grade_needing_strip": null,
+    "hours_east": 12.703,
+    "hours_west": 12.685,
+    "kwh_mile_full": 1.974,
+    "kwh_mile_empty": 1.457,
+    "lowest_battery": 0.247
+   },
+   "money": {
+    "line_musd": [
+     17693,
+     23149,
+     39869
+    ],
+    "power_musd": [
+     1040,
+     3333,
+     7379
+    ],
+    "total_musd": [
+     18733,
+     26482,
+     47249
+    ],
+    "total_per_mile": [
+     33.4,
+     47.2,
+     84.3
+    ],
+    "fixed_musd_year": [
+     1017,
+     1695,
+     3525
+    ],
+    "box_running": [
+     282,
+     473,
+     1039
+    ],
+    "car_miles_year": 193500,
+    "truck": [
+     1458,
+     1749,
+     2323
+    ],
+    "train": [
+     500,
+     742,
+     1000
+    ],
+    "need_truck": [
+     1661,
+     4426,
+     28005
+    ],
+    "need_truck_leg": [
+     1821,
+     5547,
+     168902
+    ],
+    "need_train": [
+     4724,
+     20980,
+     null
+    ]
+   },
+   "curves_under_1350_2144_ft_miles": [
+    10.7,
+    36.6
+   ],
+   "road_steepest_3mi_pct": 6.6
+  }
+ },
+ "riders": {
+  "rows": [
+   {
+    "what": "trucks: Ohio and New Jersey",
+    "trip": "end to end",
+    "pool": [
+     86,
+     209,
+     448
+    ],
+    "ours": [
+     9,
+     52,
+     202
+    ]
+   },
+   {
+    "what": "trucks: Ohio and the New York City area",
+    "trip": "end to end",
+    "pool": [
+     86,
+     210,
+     449
+    ],
+    "ours": [
+     9,
+     52,
+     202
+    ]
+   },
+   {
+    "what": "trucks: Ohio and eastern Pennsylvania",
+    "trip": "about 330 miles",
+    "pool": [
+     256,
+     626,
+     1341
+    ],
+    "ours": [
+     26,
+     156,
+     604
+    ]
+   },
+   {
+    "what": "trucks: Indiana and New Jersey",
+    "trip": "end to end",
+    "pool": [
+     28,
+     76,
+     171
+    ],
+    "ours": [
+     3,
+     19,
+     77
+    ]
+   },
+   {
+    "what": "trucks: Indiana and the New York City area",
+    "trip": "end to end",
+    "pool": [
+     25,
+     68,
+     154
+    ],
+    "ours": [
+     3,
+     17,
+     69
+    ]
+   },
+   {
+    "what": "trucks: Indiana, Kentucky and eastern Pennsylvania",
+    "trip": "about 330 miles",
+    "pool": [
+     58,
+     158,
+     357
+    ],
+    "ours": [
+     6,
+     40,
+     160
+    ]
+   },
+   {
+    "what": "sea boxes, New York and New Jersey to Columbus and back",
+    "trip": "end to end",
+    "pool": [
+     132,
+     283,
+     491
+    ],
+    "ours": [
+     13,
+     85,
+     294
+    ]
+   }
+  ],
+  "total": [
+   67,
+   422,
+   1608
+  ],
+  "full_length": [
+   55,
+   347,
+   1318
+  ],
+  "price_to_pay_back": [
+   2364,
+   13868,
+   174348
+  ]
+ }
+}

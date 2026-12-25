@@ -10,13 +10,19 @@
 
 | | Likely | Low to high |
 | --- | --- | --- |
-| The whole line, 10,000 containers a day | $24.8 billion | $16.9 billion to $45.0 billion |
+| The whole line, 10,000 containers a day | $28.0 billion | $20.4 billion to $40.3 billion |
 | One container by truck today | $523 | $441 to $627 |
-| On our line, if the public pays for the line | $265 | $227 to $307 |
-| On our line, if the containers pay for everything | $718 | $572 to $940 |
-| Containers a day for I-71 to pay itself back | 4,410 | 3,215 to 7,467 |
+| On our line, if the public pays for the line | $276 | $237 to $319 |
+| On our line, if the containers pay for everything | $741 | $591 to $971 |
+| Containers a day for I-71 to pay itself back | 5,420 | 3,460 to 9,000 |
 
-The design in short: a 31,445 lb car with a motor at each of its four wheels and two batteries, no engine. 45 mph on its own fenced track, mostly down the middle of I-71. Two miles of power strip every few miles fill the batteries on the move. Boxes slide off sideways at the factory wall, no crane.
+The design in short: a 31,484 lb car with a motor at each of its four wheels and two batteries, no engine. 45 mph on its own fenced track, mostly down the middle of I-71. Two miles of power strip every few miles fill the batteries on the move. Boxes slide off sideways at the factory wall, no crane.
+
+## New: more freight, a line to the sea, Ohio's ports
+
+- **Getting to 5,000 a day.** Nine more kinds of projects on real sites, a full-size steel mill and a second train yard at Rickenbacker bring the count to about 3,650 containers a day (guess). That earns about half of what the first line must earn. Ohio breaks even on it if Washington gives about 63% of the building money. Nobody who owns or lists that land has been asked. `work/mega-5000/`, `work/lead/settle6/`
+- **A line to the sea.** Columbus to Port Newark, 530 miles, about $23.5 billion. Too few containers go that way to pay for it yet. `work/sea-line/`
+- **Ohio's ports.** Rickenbacker first, Cleveland second, Toledo when a container ship promises to come. `work/ohio-ports/`
 
 ## Try it
 

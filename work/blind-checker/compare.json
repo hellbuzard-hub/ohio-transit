@@ -1,0 +1,317 @@
+{
+ "rows": {
+  "1": {
+   "what": "loaded weight",
+   "mine": 98684,
+   "theirs": 98684,
+   "gap_pct": 0.0
+  },
+  "2a": {
+   "what": "up 3%, full, both packs",
+   "mine": 45,
+   "theirs": 45,
+   "gap_pct": 0.0
+  },
+  "2b": {
+   "what": "up 3%, full, one pack",
+   "mine": 32.68068643832704,
+   "theirs": 33.362800437542695,
+   "gap_pct": -2.0445346022214816
+  },
+  "3a": {
+   "what": "stop from 45, flat, 0.3 s",
+   "mine": 696.744116367253,
+   "theirs": 696.5119266055046,
+   "gap_pct": 0.033336078375567624
+  },
+  "3b": {
+   "what": "stop from 45, down 3%, 1.5 s",
+   "mine": 1107.0818967817902,
+   "theirs": 1065.7313237221495,
+   "gap_pct": 3.880018550568698
+  },
+  "3c": {
+   "what": "speed that stops in 750 ft down 3%, 1.5 s",
+   "mine": 36.49813315045426,
+   "theirs": 37,
+   "gap_pct": -1.3563968906641688
+  },
+  "4": {
+   "what": "balance point, loaded",
+   "mine": 77.76405090997527,
+   "theirs": 77.76405090997527,
+   "gap_pct": 0.0
+  },
+  "5": {
+   "what": "side wind that tips it, empty box, parked",
+   "mine": 97.20822845813265,
+   "theirs": 87.24358130449322,
+   "gap_pct": 11.421639282391816
+  },
+  "6a": {
+   "what": "box top above rail",
+   "mine": 13.333333333333334,
+   "theirs": 13.333333333333334,
+   "gap_pct": 0.0
+  },
+  "6b": {
+   "what": "box top above ground, slab track",
+   "mine": 13.916666666666666,
+   "theirs": 13.916666666666668,
+   "gap_pct": -1.1102230246251565e-14
+  },
+  "6c": {
+   "what": "room under the lowest bridge",
+   "mine": 14.920000000000016,
+   "theirs": 14.919999999999987,
+   "gap_pct": 1.9984014443252818e-13
+  },
+  "7a": {
+   "what": "pull to start on 4%",
+   "mine": 4144.728,
+   "theirs": 4647.901442458184,
+   "gap_pct": -10.82581996816321
+  },
+  "7b": {
+   "what": "pull, four motors",
+   "mine": 11661.163636363635,
+   "theirs": 12021.818181818182,
+   "gap_pct": -3.0000000000000138
+  },
+  "7c": {
+   "what": "pull, three motors",
+   "mine": 8745.872727272726,
+   "theirs": 9016.363636363636,
+   "gap_pct": -3.0000000000000027
+  },
+  "8": {
+   "what": "pull through the lock, 7 haul 3 dead up 3%",
+   "mine": 10066.428004094374,
+   "theirs": 9473.664,
+   "gap_pct": 6.256966724747404
+  },
+  "9a": {
+   "what": "push at 1 mph",
+   "mine": 6597.881795514666,
+   "theirs": 6598.200567684186,
+   "gap_pct": -0.004831198540422577
+  },
+  "9b": {
+   "what": "push at 0.6 mph",
+   "mine": 3958.7290773087993,
+   "theirs": 12063,
+   "gap_pct": -67.18288089771367
+  },
+  "10a": {
+   "what": "longest string",
+   "mine": 436.70000000000005,
+   "theirs": 436.70000000000005,
+   "gap_pct": 0.0
+  },
+  "10b": {
+   "what": "boxes a day one way, one track",
+   "mine": 15514.24866159013,
+   "theirs": 15514.24866159013,
+   "gap_pct": 0.0
+  },
+  "11a": {
+   "what": "kWh a car-mile, alone",
+   "mine": 1.6407179500943994,
+   "theirs": 1.7303127651183536,
+   "gap_pct": -5.177954924110262
+  },
+  "11b": {
+   "what": "kWh a car-mile, in a string",
+   "mine": 1.229607348429014,
+   "theirs": 1.348229431119634,
+   "gap_pct": -8.79836027552896
+  },
+  "12a": {
+   "what": "average power, whole line",
+   "mine": 74.8924120417192,
+   "theirs": 82.11739642837169,
+   "gap_pct": -8.79836027552896
+  },
+  "12b": {
+   "what": "average power, I-71",
+   "mine": 39.69297838211118,
+   "theirs": 43.522220107037,
+   "gap_pct": -8.79836027552896
+  },
+  "12c": {
+   "what": "amps for I-71 through one place",
+   "mine": 26461.985588074116,
+   "theirs": 29014.813404691333,
+   "gap_pct": -8.798360275528971
+  },
+  "13a": {
+   "what": "miles of strip, mild day",
+   "mine": 37.68768374944386,
+   "theirs": 48.10474522324617,
+   "gap_pct": -21.654956128461855
+  },
+  "13b": {
+   "what": "miles of strip, coldest day",
+   "mine": 47.109604686804836,
+   "theirs": 57.1,
+   "gap_pct": -17.496314033616756
+  },
+  "14": {
+   "what": "charge left at the fourth strip",
+   "mine": 0.1868696024184874,
+   "theirs": 0.104,
+   "gap_pct": 79.68231001777637
+  },
+  "15": {
+   "what": "cooling, two pipes, 243 mi",
+   "mine": 20.531206079999997,
+   "theirs": 19.17935712,
+   "gap_pct": 7.048458149779724
+  },
+  "16a": {
+   "what": "cars Ohio must own",
+   "mine": 3286.313657407408,
+   "theirs": 4333,
+   "gap_pct": -24.156158379704408
+  },
+  "16b": {
+   "what": "one trip, door to door",
+   "mine": 3.422222222222222,
+   "theirs": 3.522,
+   "gap_pct": -2.8329863082844353
+  },
+  "17": {
+   "what": "stands, statewide",
+   "mine": 4166.666666666667,
+   "theirs": 3620,
+   "gap_pct": 15.10128913443831
+  },
+  "18a": {
+   "what": "track clear after stuck brakes, average",
+   "mine": 52.0,
+   "theirs": 52,
+   "gap_pct": 0.0
+  },
+  "18b": {
+   "what": "track clear after stuck brakes, worst",
+   "mine": 67.0,
+   "theirs": 67.0,
+   "gap_pct": 0.0
+  },
+  "19": {
+   "what": "truck trip, cost to the trucker",
+   "mine": 514.1044776119403,
+   "theirs": 523,
+   "gap_pct": -1.7008647013498468
+  },
+  "20": {
+   "what": "our cost, public pays line and power",
+   "mine": 226.58753649313383,
+   "theirs": 276,
+   "gap_pct": -17.90306648799499
+  },
+  "21": {
+   "what": "our cost, boxes pay for everything",
+   "mine": 651.0210515430078,
+   "theirs": 741,
+   "gap_pct": -12.142908023885578
+  },
+  "22a": {
+   "what": "cheaper than the truck, swap yards",
+   "mine": 39.62753681219344,
+   "theirs": 31,
+   "gap_pct": 27.830763910301414
+  },
+  "22b": {
+   "what": "cheaper than the truck, ordinary legs",
+   "mine": 24.309638713775694,
+   "theirs": 16,
+   "gap_pct": 51.935241961098086
+  },
+  "23a": {
+   "what": "boxes a day that pay I-71 back in 40 years",
+   "mine": 6083.635409448825,
+   "theirs": 6251.111916598803,
+   "gap_pct": -2.6791474762317358
+  },
+  "23b": {
+   "what": "boxes a day that cover I-71's upkeep",
+   "mine": 784.7971160844507,
+   "theirs": 585.0,
+   "gap_pct": 34.15335317682919
+  },
+  "24a": {
+   "what": "the whole bill",
+   "mine": 25062.379159273536,
+   "theirs": 25400,
+   "gap_pct": -1.3292159083719057
+  },
+  "24b": {
+   "what": "the public part",
+   "mine": 21848.674008810573,
+   "theirs": 22000,
+   "gap_pct": -0.6878454144974011
+  },
+  "24c": {
+   "what": "Ohio's half, each Ohioan",
+   "mine": 59.71173424060561,
+   "theirs": 60.0,
+   "gap_pct": -0.4804429323239878
+  },
+  "25a": {
+   "what": "public money a box",
+   "mine": 424.4335150498741,
+   "theirs": 427,
+   "gap_pct": -0.6010503396079447
+  },
+  "25b": {
+   "what": "share the shipper's saving covers",
+   "mine": 47.99972996827714,
+   "theirs": 37.92280293787568,
+   "gap_pct": 26.572210516478066
+  },
+  "26": {
+   "what": "spare with one reactor down",
+   "mine": 810.1658820613484,
+   "theirs": 812.3908481492276,
+   "gap_pct": -0.27387877312357034
+  },
+  "27a": {
+   "what": "Columbus water to spare",
+   "mine": 3,
+   "theirs": 3,
+   "gap_pct": 0.0
+  },
+  "27b": {
+   "what": "pipe for the total at 5 ft/s",
+   "mine": 45.81729254372065,
+   "theirs": 45.81729019120446,
+   "gap_pct": 5.134559866171173e-06
+  },
+  "28a": {
+   "what": "mill boxes a day",
+   "mine": 342.4657534246575,
+   "theirs": 391.3894324853229,
+   "gap_pct": -12.50000000000001
+  },
+  "28b": {
+   "what": "washer boxes a day",
+   "mine": 555.5555555555555,
+   "theirs": 556,
+   "gap_pct": -0.07993605115907965
+  }
+ },
+ "questions_ok": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  10,
+  18,
+  19,
+  24,
+  26,
+  27
+ ]
+}

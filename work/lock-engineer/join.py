@@ -59,6 +59,21 @@ CASES = [
 
 
 def run(cases, dt=2.0e-4, pull_to=50000.0, t_max=8.0, film=None):
+    """All cases side by side. Where parts sank too deep into each other the time step was too long to trust, so those cases are run once more with half of it."""
+    r = run_once(cases, dt, pull_to, t_max, film)
+    again = np.flatnonzero(r["sunk"] >= S.SUNK_MAX) if dt > 1.5e-4 else np.array([], int)
+    r["redone"] = np.isin(np.arange(len(cases)), again)
+    if len(again):
+        f = run_once([cases[i] for i in again], dt / 2, pull_to, t_max, int(np.flatnonzero(again == film)[0]) if film in again else None)
+        for k, v in f.items():
+            if isinstance(v, np.ndarray) and len(v) == len(again):
+                r[k][again] = v
+        if film in again:
+            r["frames"] = f["frames"]
+    return r
+
+
+def run_once(cases, dt, pull_to, t_max, film):
     keys = set(S.Pair.DEFAULT)
     P = S.Pair([{k: v for k, v in c.items() if k in keys} for c in cases], dt=dt)
     n = P.n
@@ -185,6 +200,7 @@ def main():
     for q in rows:
         if q[9] is None or not q[12] or q[9] > 3.0:
             print(f"MISS: {q[0]}, {q[3]} mph: {'does not lock' if q[9] is None else f'{q[9]:.2f} s' if q[12] else 'jams, parts sink too deep to trust the run' if deep[q[0]] else 'said locked, then let go'}")
+    print(f"RUN TWICE: {int(r['redone'].sum())} of {len(rows)} cases sank too deep and were run again with half the time step: {', '.join(c['name'] for c, d in zip(cases, r['redone']) if d) or 'none'}")
     print(f"FALSE YES: {sum(q[9] is not None and not q[12] and not deep[q[0]] for q in rows)} of {len(rows)} cases were called locked and then let go")
     if not check:
         with open(os.path.join(HERE, "join.csv"), "w", newline="") as f:

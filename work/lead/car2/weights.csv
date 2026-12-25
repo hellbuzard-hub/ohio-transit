@@ -34,6 +34,6 @@ Engine and power,Battery fire wall and vent ducts,1,85,85,20.7,guess,
 "Pickup, sensors, plows, locks, covers","Pickup shoe arms, one each side",2,120,240,10.8,other,work/power-engineer/numbers.json
 "Pickup, sensors, plows, locks, covers","Sensor pods: radar, laser scanner, cameras, lamps",4,105,420,36.5,guess,car/model/sensor_end.part.txt
 "Pickup, sensors, plows, locks, covers",Snow plows,2,222,444,13.1,count,
-"Pickup, sensors, plows, locks, covers",End locks,2,515,1030,34.5,other,"work/lock-engineer/numbers.json (not drawn, its pocket is left empty)"
+"Pickup, sensors, plows, locks, covers",End locks,2,533,1066,34.5,other,"work/lock-engineer/numbers.json (not drawn, its pocket is left empty)"
 "Pickup, sensors, plows, locks, covers","Side covers, lamps, steps",1,162,162,19.2,guess,car/weigh.py
-Allowance,"Allowance: wiring, pipes, welds, bolts, paint and coolant, 8%",1,2329,2329,23.9,guess,
+Allowance,"Allowance: wiring, pipes, welds, bolts, paint and coolant, 8%",1,2332,2332,23.9,guess,

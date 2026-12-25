@@ -1,0 +1,734 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"kind": "stretch",
+"name": "Rickenbacker to I-70, by I-270",
+"miles": 11.5,
+"follows": "farmland, then the middle of I-270",
+"steepest_mile_pct": 0.8,
+"line_low_musd": 206,
+"line_likely_musd": 261,
+"line_high_musd": 447,
+"power_likely_musd": 68
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-82.955,
+39.8151
+],
+[
+-82.9333,
+39.8242
+],
+[
+-82.934,
+39.8699
+],
+[
+-82.8425,
+39.9333
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stretch",
+"name": "I-70 across Ohio",
+"miles": 110.2,
+"follows": "the middle of I-70",
+"steepest_mile_pct": 3.0,
+"line_low_musd": 2351,
+"line_likely_musd": 2946,
+"line_high_musd": 5233,
+"power_likely_musd": 655
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-82.8425,
+39.9333
+],
+[
+-82.7412,
+39.9516
+],
+[
+-81.9922,
+39.9435
+],
+[
+-81.8445,
+39.976
+],
+[
+-81.6839,
+39.985
+],
+[
+-81.6493,
+40.0075
+],
+[
+-81.4998,
+40.0031
+],
+[
+-81.4575,
+40.0306
+],
+[
+-81.308,
+40.0589
+],
+[
+-80.8482,
+40.0689
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stretch",
+"name": "Down to the Ohio River and up past Wheeling",
+"miles": 20.2,
+"follows": "beside I-470",
+"steepest_mile_pct": 3.0,
+"line_low_musd": 627,
+"line_likely_musd": 854,
+"line_high_musd": 1491,
+"power_likely_musd": 120
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-80.8482,
+40.0689
+],
+[
+-80.7625,
+40.0456
+],
+[
+-80.6107,
+40.0424
+],
+[
+-80.5133,
+40.097
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stretch",
+"name": "I-70 through western Pennsylvania",
+"miles": 58.0,
+"follows": "beside I-70",
+"steepest_mile_pct": 3.0,
+"line_low_musd": 992,
+"line_likely_musd": 1305,
+"line_high_musd": 2082,
+"power_likely_musd": 345
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-80.5133,
+40.097
+],
+[
+-80.4781,
+40.1193
+],
+[
+-80.3246,
+40.1316
+],
+[
+-80.2454,
+40.1885
+],
+[
+-80.1974,
+40.1628
+],
+[
+-80.0544,
+40.1613
+],
+[
+-79.9005,
+40.1072
+],
+[
+-79.8574,
+40.1384
+],
+[
+-79.717,
+40.1744
+],
+[
+-79.6755,
+40.2104
+],
+[
+-79.6052,
+40.2228
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stretch",
+"name": "Over the mountains",
+"miles": 152.0,
+"follows": "beside the Pennsylvania Turnpike",
+"steepest_mile_pct": 3.0,
+"line_low_musd": 2735,
+"line_likely_musd": 3586,
+"line_high_musd": 6089,
+"power_likely_musd": 903
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-79.6052,
+40.2228
+],
+[
+-79.4675,
+40.1526
+],
+[
+-79.4329,
+40.1545
+],
+[
+-79.3791,
+40.1083
+],
+[
+-79.2911,
+40.1289
+],
+[
+-79.2057,
+40.1035
+],
+[
+-79.0445,
+39.9995
+],
+[
+-78.8181,
+39.9547
+],
+[
+-78.7825,
+39.9865
+],
+[
+-78.7529,
+39.977
+],
+[
+-78.6785,
+40.0093
+],
+[
+-78.6038,
+40.0089
+],
+[
+-78.5368,
+40.0506
+],
+[
+-78.4317,
+40.0034
+],
+[
+-78.2362,
+39.9849
+],
+[
+-78.0926,
+40.0598
+],
+[
+-77.9935,
+40.0374
+],
+[
+-77.8606,
+40.0914
+],
+[
+-77.8285,
+40.0873
+],
+[
+-77.7055,
+40.1577
+],
+[
+-77.6408,
+40.1432
+],
+[
+-77.5984,
+40.1651
+],
+[
+-77.1586,
+40.227
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stretch",
+"name": "Past Harrisburg",
+"miles": 39.5,
+"follows": "I-76 and the middle of I-81",
+"steepest_mile_pct": 2.1,
+"line_low_musd": 877,
+"line_likely_musd": 1113,
+"line_high_musd": 1931,
+"power_likely_musd": 235
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.1586,
+40.227
+],
+[
+-76.9858,
+40.2771
+],
+[
+-76.974,
+40.2996
+],
+[
+-76.9266,
+40.316
+],
+[
+-76.8383,
+40.3068
+],
+[
+-76.5885,
+40.4133
+],
+[
+-76.52,
+40.4256
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stretch",
+"name": "I-78 across eastern Pennsylvania",
+"miles": 76.0,
+"follows": "beside and in the middle of I-78",
+"steepest_mile_pct": 3.0,
+"line_low_musd": 1271,
+"line_likely_musd": 1608,
+"line_high_musd": 2735,
+"power_likely_musd": 452
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-76.52,
+40.4256
+],
+[
+-75.9024,
+40.578
+],
+[
+-75.5905,
+40.589
+],
+[
+-75.4284,
+40.5551
+],
+[
+-75.3806,
+40.5871
+],
+[
+-75.3009,
+40.6058
+],
+[
+-75.2316,
+40.6667
+],
+[
+-75.1959,
+40.6761
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stretch",
+"name": "I-78 across New Jersey",
+"miles": 48.2,
+"follows": "the middle of I-78",
+"steepest_mile_pct": 3.0,
+"line_low_musd": 1158,
+"line_likely_musd": 1493,
+"line_high_musd": 2604,
+"power_likely_musd": 287
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-75.1959,
+40.6761
+],
+[
+-75.1602,
+40.6503
+],
+[
+-75.1114,
+40.6721
+],
+[
+-74.9178,
+40.6312
+],
+[
+-74.7803,
+40.6518
+],
+[
+-74.4552,
+40.6514
+],
+[
+-74.358,
+40.6999
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stretch",
+"name": "Into the port",
+"miles": 14.8,
+"follows": "raised over the city to Port Newark and Elizabeth",
+"steepest_mile_pct": 3.0,
+"line_low_musd": 3323,
+"line_likely_musd": 4575,
+"line_high_musd": 6935,
+"power_likely_musd": 88
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-74.358,
+40.6999
+],
+[
+-74.2121,
+40.7163
+],
+[
+-74.1511,
+40.704
+],
+[
+-74.1564,
+40.6734
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "tunnel",
+"name": "Allegheny Mountain, new bore beside the Turnpike's own",
+"miles": 0.75,
+"deepest_ft": 308
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-78.8513,
+39.9585
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "tunnel",
+"name": "Tuscarora Mountain, new bore beside the Turnpike's own",
+"miles": 0.75,
+"deepest_ft": 505
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-77.8422,
+40.0885
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "tunnel",
+"name": "Kittatinny Mountain, new bore beside the Turnpike's own",
+"miles": 0.75,
+"deepest_ft": 355
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-77.6661,
+40.1514
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "tunnel",
+"name": "Blue Mountain, new bore beside the Turnpike's own",
+"miles": 0.5,
+"deepest_ft": 251
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-77.6496,
+40.1443
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "river bridge",
+"name": "Ohio River at Wheeling"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.7348,
+40.0491
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "river bridge",
+"name": "Monongahela River at Speers"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-79.8819,
+40.1227
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "river bridge",
+"name": "Youghiogheny River"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-79.7605,
+40.1613
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "river bridge",
+"name": "Susquehanna River at Harrisburg"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-76.9128,
+40.3149
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "river bridge",
+"name": "Delaware River at Phillipsburg"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-75.1959,
+40.6761
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stop",
+"name": "Rickenbacker (joins the Ohio line)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.955,
+39.815
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stop",
+"name": "Zanesville"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-82.013,
+39.957
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stop",
+"name": "Wheeling"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.72,
+40.05
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stop",
+"name": "New Stanton, south of Pittsburgh"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-79.61,
+40.215
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stop",
+"name": "Carlisle"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-77.2,
+40.2
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stop",
+"name": "Harrisburg"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-76.83,
+40.33
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stop",
+"name": "Lehigh Valley warehouses"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-75.55,
+40.56
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "stop",
+"name": "Port Newark and Elizabeth"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.155,
+40.68
+]
+}
+}
+]
+}

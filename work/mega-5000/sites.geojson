@@ -1,0 +1,1393 @@
+{
+ "type": "FeatureCollection",
+ "about": "Ideas on paper, not shippers. Boxes are for a 300-day year. A box shows once as out and once as in, so don't add the two. Power, water, jobs and cost sit on each project's main site only. Years follow the line's own dates in spec/numbers.json.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.137,
+     41.4497
+    ]
+   },
+   "properties": {
+    "name": "Republic Steel's idle mill, Lorain",
+    "project": "Lake iron plant",
+    "main_site_of": "Lake iron plant",
+    "acres": 435,
+    "who_lists_it": "idle; its owner was in talks with steelmakers in November 2025; acres: https://www.recyclingtoday.com/news/republic-steels-idled-lorain-ohio-mills-could-see-international-investment (search text)",
+    "listing": "https://www.news5cleveland.com/news/local-news/city-of-lorain-touts-promising-talks-for-major-steel-plant-investment",
+    "miles_off_the_line": 8,
+    "spur_miles": 8,
+    "spur_cost_musd_before_bridges": {
+     "low": 27.2,
+     "likely": 32.8,
+     "high": 44.8
+    },
+    "stop": "loop, Elyria-Lorain",
+    "boxes_out": {
+     "low": 95.6,
+     "likely": 239.1,
+     "high": 330.0
+    },
+    "boxes_in": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "line_miles": [
+     {
+      "other_end": "Jeffersonville steel mill (already planned)",
+      "way": "out",
+      "what": "iron briquettes in open-top boxes with a cover",
+      "first_line": 186,
+      "loop_and_spur": 32
+     }
+    ],
+    "power_mw": {
+     "low": 17,
+     "likely": 24,
+     "high": 40
+    },
+    "water_mgd": {
+     "low": 1,
+     "likely": 2,
+     "high": 4
+    },
+    "jobs": {
+     "low": 160,
+     "likely": 200,
+     "high": 350
+    },
+    "cost_musd": {
+     "low": 1000,
+     "likely": 1300,
+     "high": 2200
+    },
+    "listing_says_power": null,
+    "listing_says_water": null,
+    "workers_within_45_min": null,
+    "first_boxes_year": {
+     "low": 2039,
+     "likely": 2046,
+     "high": 2055
+    },
+    "share_of_us_market": {
+     "Lake iron plant": "one buyer: 72% of the iron the mill eats"
+    },
+    "most_likely_to_stop_it": {
+     "Lake iron plant": "A railroad. If the mill gets a main-line track, a 100-car train every day and a half may do this job for less. It also needs the steel mill, 24 miles of the loop, an ore dock and gas at Lorain, and an owner who today wants a steelmaker there"
+    },
+    "sources": {
+     "Lake iron plant": "workers and $1 billion: Toledo, https://www.yahoo.com/news/gov-dewine-officials-praise-cleveland-040100102.html (opened); 72 kWh a metric ton is the best on record (Midrex, search text); water and the rest guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.9965,
+     41.00495
+    ]
+   },
+   "properties": {
+    "name": "Commerce Park 71, Lodi",
+    "project": "Steel users' park",
+    "main_site_of": "Steel users' park",
+    "acres": 165,
+    "who_lists_it": "JLL, for sale or lease, October 9, 2026",
+    "listing": "https://www.jll.com/en-us/newsroom/jll-to-lead-leasing-at-165-acre-commerce-park-71-in-ohio",
+    "miles_off_the_line": 0.5,
+    "spur_miles": 0.6,
+    "spur_cost_musd_before_bridges": {
+     "low": 2.1,
+     "likely": 2.5,
+     "high": 3.5
+    },
+    "stop": "first line, 200 miles from the south end",
+    "boxes_out": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "boxes_in": {
+     "low": 28.5,
+     "likely": 102.7,
+     "high": 171.2
+    },
+    "line_miles": [
+     {
+      "other_end": "Jeffersonville steel mill (already planned)",
+      "way": "in",
+      "what": "steel coil for tube, racks and frames",
+      "first_line": 159,
+      "loop_and_spur": 0
+     }
+    ],
+    "power_mw": {
+     "low": 10,
+     "likely": 30,
+     "high": 60
+    },
+    "water_mgd": {
+     "low": 0.1,
+     "likely": 0.3,
+     "high": 0.6
+    },
+    "jobs": {
+     "low": 150,
+     "likely": 600,
+     "high": 1200
+    },
+    "cost_musd": {
+     "low": 250,
+     "likely": 700,
+     "high": 1300
+    },
+    "listing_says_power": "power company: Lorain-Medina Rural Electric; at the site: Yes; no high-voltage line within 5 miles on the federal map",
+    "listing_says_water": "water: Yes; water line size: 12\" in; sewer: Yes; sewer line size: 12 in",
+    "workers_within_45_min": 1312151,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Steel users' park": "0.9% of the steel the US uses"
+    },
+    "most_likely_to_stop_it": {
+     "Steel users' park": "The steel mill must come first, and tube makers must choose to come"
+    },
+    "sources": {
+     "Steel users' park": "tube mill: Nucor, search text; the rest guess. The park lists 20 MW today and room for 200 more"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.89274,
+     41.02398
+    ]
+   },
+   "properties": {
+    "name": "5669 Greenwich Road, Seville",
+    "project": "Car plant and its parts makers",
+    "main_site_of": null,
+    "acres": 105,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/2F617A60-660E-4ED7-94B2-F7C563920F8E",
+    "miles_off_the_line": 0.4,
+    "spur_miles": 0.4,
+    "spur_cost_musd_before_bridges": {
+     "low": 1.4,
+     "likely": 1.7,
+     "high": 2.4
+    },
+    "stop": "first line, 205 miles from the south end",
+    "boxes_out": {
+     "low": 36.9,
+     "likely": 88.5,
+     "high": 177.0
+    },
+    "boxes_in": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "line_miles": [
+     {
+      "other_end": "North Nelson Avenue, Wilmington",
+      "way": "out",
+      "what": "car parts, 53 ft boxes",
+      "first_line": 183,
+      "loop_and_spur": 4
+     }
+    ],
+    "power_mw": null,
+    "water_mgd": null,
+    "jobs": null,
+    "cost_musd": null,
+    "listing_says_power": "power company: Ohio Edison; at the site: not stated; no high-voltage line within 5 miles on the federal map",
+    "listing_says_water": "guess: the listing does not say; ask the owner",
+    "workers_within_45_min": 1399881,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Car plant and its parts makers": "1.9% of US car and light truck sales"
+    },
+    "most_likely_to_stop_it": {
+     "Car plant and its parts makers": "A car maker willing to come. Wilmington's neighbors are in court over data centers (https://www.wyso.org/news/2026-07-24/federal-judge-wilmington-has-to-redo-key-steps-to-consider-amazon-data-center-proposal, opened). 501 acres is tight: Mazda and Toyota took 2,400 (search text)"
+    },
+    "sources": {
+     "Car plant and its parts makers": "300,000 cars, $2.311 billion, up to 4,000 jobs: https://pressroom.toyota.com/10-things-to-know-about-mazda-toyota-manufacturing/ (opened); parts makers, power, water guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.85274,
+     39.45831
+    ]
+   },
+   "properties": {
+    "name": "North Nelson Avenue, Wilmington",
+    "project": "Car plant and its parts makers",
+    "main_site_of": "Car plant and its parts makers",
+    "acres": 501,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/A254A8B9-FB80-474C-BB16-A8435E4BAF9D",
+    "miles_off_the_line": 3.7,
+    "spur_miles": 4.4,
+    "spur_cost_musd_before_bridges": {
+     "low": 14.9,
+     "likely": 18.0,
+     "high": 24.6
+    },
+    "stop": "first line, 22 miles from the south end",
+    "boxes_out": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "boxes_in": {
+     "low": 36.9,
+     "likely": 88.5,
+     "high": 177.0
+    },
+    "line_miles": [
+     {
+      "other_end": "5669 Greenwich Road, Seville",
+      "way": "in",
+      "what": "car parts, 53 ft boxes",
+      "first_line": 183,
+      "loop_and_spur": 4
+     }
+    ],
+    "power_mw": {
+     "low": 40,
+     "likely": 70,
+     "high": 120
+    },
+    "water_mgd": {
+     "low": 0.5,
+     "likely": 1,
+     "high": 2
+    },
+    "jobs": {
+     "low": 3500,
+     "likely": 6000,
+     "high": 9000
+    },
+    "cost_musd": {
+     "low": 2000,
+     "likely": 2900,
+     "high": 4500
+    },
+    "listing_says_power": "power company: Dayton Power & Light; at the site: Yes; nearest high-voltage line 345 kV, 1.63 miles away",
+    "listing_says_water": "water: Yes; water provider: City of Wilmington; sewer: Yes; sewer provider: City of Wilmington",
+    "workers_within_45_min": 858101,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Car plant and its parts makers": "1.9% of US car and light truck sales"
+    },
+    "most_likely_to_stop_it": {
+     "Car plant and its parts makers": "A car maker willing to come. Wilmington's neighbors are in court over data centers (https://www.wyso.org/news/2026-07-24/federal-judge-wilmington-has-to-redo-key-steps-to-consider-amazon-data-center-proposal, opened). 501 acres is tight: Mazda and Toyota took 2,400 (search text)"
+    },
+    "sources": {
+     "Car plant and its parts makers": "300,000 cars, $2.311 billion, up to 4,000 jobs: https://pressroom.toyota.com/10-things-to-know-about-mazda-toyota-manufacturing/ (opened); parts makers, power, water guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.81907,
+     39.42897
+    ]
+   },
+   "properties": {
+    "name": "Tolliver Fields, Wilmington",
+    "project": "Food and drinks campus",
+    "main_site_of": "Food and drinks campus",
+    "acres": 281,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/65140D9E-2B01-446A-BA11-1EEA1C57EC54",
+    "miles_off_the_line": 6.3,
+    "spur_miles": 7.5,
+    "spur_cost_musd_before_bridges": {
+     "low": 25.5,
+     "likely": 30.8,
+     "high": 42.0
+    },
+    "stop": "first line, 23 miles from the south end",
+    "boxes_out": {
+     "low": 64.4,
+     "likely": 154.1,
+     "high": 341.7
+    },
+    "boxes_in": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "line_miles": [
+     {
+      "other_end": "North Royalton 118 acres",
+      "way": "out",
+      "what": "bottled water and soft drinks",
+      "first_line": 204,
+      "loop_and_spur": 10
+     },
+     {
+      "other_end": "North Royalton 118 acres",
+      "way": "out",
+      "what": "packaged food and household goods",
+      "first_line": 204,
+      "loop_and_spur": 10
+     },
+     {
+      "other_end": "Rickenbacker South Industrial Rail Park",
+      "way": "out",
+      "what": "bottled water and soft drinks",
+      "first_line": 54,
+      "loop_and_spur": 8
+     },
+     {
+      "other_end": "Rickenbacker South Industrial Rail Park",
+      "way": "out",
+      "what": "packaged food and household goods",
+      "first_line": 54,
+      "loop_and_spur": 8
+     }
+    ],
+    "power_mw": {
+     "low": 15,
+     "likely": 38,
+     "high": 70
+    },
+    "water_mgd": {
+     "low": 1,
+     "likely": 2.5,
+     "high": 5
+    },
+    "jobs": {
+     "low": 900,
+     "likely": 2100,
+     "high": 3500
+    },
+    "cost_musd": {
+     "low": 500,
+     "likely": 1160,
+     "high": 2000
+    },
+    "listing_says_power": null,
+    "listing_says_water": null,
+    "workers_within_45_min": null,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Food and drinks campus": "0.5% of US bottled water and soft drinks, 0.15% of food and household goods"
+    },
+    "most_likely_to_stop_it": {
+     "Food and drinks campus": "Water is bottled close to the buyer. Niagara opened a $141 million plant across the river in Kentucky this fall (https://www.foodprocessing.com/business-of-food-beverage/capital-spending/news/55414067/niagara-bottling-opens-141-million-facility-in-northern-kentucky, search text)"
+    },
+    "sources": {
+     "Food and drinks campus": "drinks plant $160 million and 70 jobs: https://www.governor.ny.gov/news/governor-hochul-announces-niagara-bottling-selects-new-york-state-new-160-million (search text); food guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.76971,
+     41.32286
+    ]
+   },
+   "properties": {
+    "name": "North Royalton 118 acres",
+    "project": "Import warehouses at both ends; Food and drinks campus; Four makers of bulky goods; Recycled paper mill",
+    "main_site_of": "Import warehouses at both ends",
+    "acres": 118,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/FE0A9B73-D85C-4EF2-A1D4-90DE40996B55",
+    "miles_off_the_line": 2.3,
+    "spur_miles": 2.7,
+    "spur_cost_musd_before_bridges": {
+     "low": 9.2,
+     "likely": 11.1,
+     "high": 15.1
+    },
+    "stop": "first line, 227 miles from the south end",
+    "boxes_out": {
+     "low": 7.1,
+     "likely": 17.8,
+     "high": 28.5
+    },
+    "boxes_in": {
+     "low": 63.7,
+     "likely": 154.8,
+     "high": 382.0
+    },
+    "line_miles": [
+     {
+      "other_end": "Rickenbacker South Industrial Rail Park",
+      "way": "in",
+      "what": "imported goods off the train, still in their sea boxes",
+      "first_line": 150,
+      "loop_and_spur": 3
+     },
+     {
+      "other_end": "Tolliver Fields, Wilmington",
+      "way": "in",
+      "what": "bottled water and soft drinks",
+      "first_line": 204,
+      "loop_and_spur": 10
+     },
+     {
+      "other_end": "Tolliver Fields, Wilmington",
+      "way": "in",
+      "what": "packaged food and household goods",
+      "first_line": 204,
+      "loop_and_spur": 10
+     },
+     {
+      "other_end": "Ontario Commerce Park, Mansfield",
+      "way": "out",
+      "what": "old cardboard in bales",
+      "first_line": 63,
+      "loop_and_spur": 11
+     },
+     {
+      "other_end": "Ontario Commerce Park, Mansfield",
+      "way": "in",
+      "what": "rolls of board to box plants",
+      "first_line": 63,
+      "loop_and_spur": 11
+     },
+     {
+      "other_end": "Kingsview Drive, Lebanon",
+      "way": "in",
+      "what": "the same goods, for Cleveland and Akron",
+      "first_line": 226,
+      "loop_and_spur": 3
+     }
+    ],
+    "power_mw": {
+     "low": 4,
+     "likely": 8,
+     "high": 15
+    },
+    "water_mgd": {
+     "low": 0.1,
+     "likely": 0.1,
+     "high": 0.2
+    },
+    "jobs": {
+     "low": 400,
+     "likely": 1000,
+     "high": 1500
+    },
+    "cost_musd": {
+     "low": 150,
+     "likely": 250,
+     "high": 450
+    },
+    "listing_says_power": "power company: Cleveland Electric Illuminating; at the site: Yes; nearest high-voltage line 345 kV, 0.33 miles away",
+    "listing_says_water": "water: Yes; water provider: Cleveland Water; water line size: 12 in; sewer: Yes; sewer line size: 15 in",
+    "workers_within_45_min": 1307818,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Import warehouses at both ends": "0.2% of US box imports",
+     "Food and drinks campus": "0.5% of US bottled water and soft drinks, 0.15% of food and household goods",
+     "Four makers of bulky goods": "1 to 3% each (guess)",
+     "Recycled paper mill": "0.9% of US old cardboard"
+    },
+    "most_likely_to_stop_it": {
+     "Import warehouses at both ends": "Cleveland and Cincinnati have train yards of their own (https://dam.assets.ohio.gov/image/upload/rail.ohio.gov/publications/intermodal/Ohio-Intermodal-Rail-Terminals.pdf, search text), and Rickenbacker has room for only so much more",
+     "Food and drinks campus": "Water is bottled close to the buyer. Niagara opened a $141 million plant across the river in Kentucky this fall (https://www.foodprocessing.com/business-of-food-beverage/capital-spending/news/55414067/niagara-bottling-opens-141-million-facility-in-northern-kentucky, search text)",
+     "Four makers of bulky goods": "Most of what they make leaves Ohio by road, so the line is no reason to come",
+     "Recycled paper mill": "Pratt's mill at Wapakoneta already takes about 425,000 tons a year (https://www.voith.com/corp-en/news-room/press-releases-111793.html, search text)"
+    },
+    "sources": {
+     "Import warehouses at both ends": "guess",
+     "Food and drinks campus": "drinks plant $160 million and 70 jobs: https://www.governor.ny.gov/news/governor-hochul-announces-niagara-bottling-selects-new-york-state-new-160-million (search text); food guess",
+     "Four makers of bulky goods": "guess",
+     "Recycled paper mill": "$500 million: Pratt, https://www.waste360.com/paper/a-new-paper-mill-in-ohio (search text); the rest guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.8592,
+     41.03043
+    ]
+   },
+   "properties": {
+    "name": "350 Center Street, Seville",
+    "project": "Scrap yards at the ports",
+    "main_site_of": "Scrap yards at the ports",
+    "acres": 96,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/56B869A7-9D46-4C56-8007-E67138324F1C",
+    "miles_off_the_line": 1.1,
+    "spur_miles": 1.3,
+    "spur_cost_musd_before_bridges": {
+     "low": 4.5,
+     "likely": 5.4,
+     "high": 7.4
+    },
+    "stop": "first line, 207 miles from the south end",
+    "boxes_out": {
+     "low": 0.0,
+     "likely": 27.6,
+     "high": 85.7
+    },
+    "boxes_in": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "line_miles": [
+     {
+      "other_end": "Jeffersonville steel mill (already planned)",
+      "way": "out",
+      "what": "steel scrap in open-top boxes",
+      "first_line": 166,
+      "loop_and_spur": 1
+     }
+    ],
+    "power_mw": {
+     "low": 8,
+     "likely": 15,
+     "high": 25
+    },
+    "water_mgd": {
+     "low": 0.1,
+     "likely": 0.1,
+     "high": 0.2
+    },
+    "jobs": {
+     "low": 80,
+     "likely": 150,
+     "high": 250
+    },
+    "cost_musd": {
+     "low": 90,
+     "likely": 150,
+     "high": 250
+    },
+    "listing_says_power": null,
+    "listing_says_water": null,
+    "workers_within_45_min": null,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Scrap yards at the ports": "2.2% of US scrap, with the 99 boxes already counted"
+    },
+    "most_likely_to_stop_it": {
+     "Scrap yards at the ports": "Ohio's own steel mills, which used 7.8 million tons of scrap in 2014 (search text) and will bid for it"
+    },
+    "sources": {
+     "Scrap yards at the ports": "guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2814,
+     39.39953
+    ]
+   },
+   "properties": {
+    "name": "Mason Research Park North",
+    "project": "Four makers of bulky goods; Import warehouses at both ends; Recycled paper mill",
+    "main_site_of": null,
+    "acres": 150,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/8E86916B-B595-4041-A1BE-1B9E212F2DB5",
+    "miles_off_the_line": 2.6,
+    "spur_miles": 3.1,
+    "spur_cost_musd_before_bridges": {
+     "low": 10.5,
+     "likely": 12.7,
+     "high": 17.3
+    },
+    "stop": "first line, 0 miles from the south end",
+    "boxes_out": {
+     "low": 5.9,
+     "likely": 14.7,
+     "high": 23.5
+    },
+    "boxes_in": {
+     "low": 17.0,
+     "likely": 42.2,
+     "high": 115.1
+    },
+    "line_miles": [
+     {
+      "other_end": "Rickenbacker South Industrial Rail Park",
+      "way": "in",
+      "what": "imported goods off the train, still in their sea boxes",
+      "first_line": 77,
+      "loop_and_spur": 3
+     },
+     {
+      "other_end": "Ontario Commerce Park, Mansfield",
+      "way": "out",
+      "what": "old cardboard in bales",
+      "first_line": 164,
+      "loop_and_spur": 12
+     },
+     {
+      "other_end": "Ontario Commerce Park, Mansfield",
+      "way": "in",
+      "what": "rolls of board to box plants",
+      "first_line": 164,
+      "loop_and_spur": 12
+     },
+     {
+      "other_end": "220 Tappan Drive North, Mansfield",
+      "way": "in",
+      "what": "the same goods, for Cincinnati and Dayton",
+      "first_line": 164,
+      "loop_and_spur": 11
+     }
+    ],
+    "power_mw": null,
+    "water_mgd": null,
+    "jobs": null,
+    "cost_musd": null,
+    "listing_says_power": null,
+    "listing_says_water": null,
+    "workers_within_45_min": null,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Four makers of bulky goods": "1 to 3% each (guess)",
+     "Import warehouses at both ends": "0.2% of US box imports",
+     "Recycled paper mill": "0.9% of US old cardboard"
+    },
+    "most_likely_to_stop_it": {
+     "Four makers of bulky goods": "Most of what they make leaves Ohio by road, so the line is no reason to come",
+     "Import warehouses at both ends": "Cleveland and Cincinnati have train yards of their own (https://dam.assets.ohio.gov/image/upload/rail.ohio.gov/publications/intermodal/Ohio-Intermodal-Rail-Terminals.pdf, search text), and Rickenbacker has room for only so much more",
+     "Recycled paper mill": "Pratt's mill at Wapakoneta already takes about 425,000 tons a year (https://www.voith.com/corp-en/news-room/press-releases-111793.html, search text)"
+    },
+    "sources": {
+     "Four makers of bulky goods": "guess",
+     "Import warehouses at both ends": "guess",
+     "Recycled paper mill": "$500 million: Pratt, https://www.waste360.com/paper/a-new-paper-mill-in-ohio (search text); the rest guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.61718,
+     40.75479
+    ]
+   },
+   "properties": {
+    "name": "220 Tappan Drive North, Mansfield",
+    "project": "Four makers of bulky goods",
+    "main_site_of": "Four makers of bulky goods",
+    "acres": 110,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/A671A277-ECA8-43E1-9521-250B0CF475DC",
+    "miles_off_the_line": 6.8,
+    "spur_miles": 8.2,
+    "spur_cost_musd_before_bridges": {
+     "low": 27.8,
+     "likely": 33.5,
+     "high": 45.8
+    },
+    "stop": "first line, 164 miles from the south end",
+    "boxes_out": {
+     "low": 6.1,
+     "likely": 19.4,
+     "high": 44.8
+    },
+    "boxes_in": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "line_miles": [
+     {
+      "other_end": "Rickenbacker South Industrial Rail Park",
+      "way": "out",
+      "what": "heating units, furniture, roofing: far sales go on by train, the rest to Columbus",
+      "first_line": 87,
+      "loop_and_spur": 8
+     },
+     {
+      "other_end": "Mason Research Park North",
+      "way": "out",
+      "what": "the same goods, for Cincinnati and Dayton",
+      "first_line": 164,
+      "loop_and_spur": 11
+     }
+    ],
+    "power_mw": {
+     "low": 15,
+     "likely": 40,
+     "high": 80
+    },
+    "water_mgd": {
+     "low": 0.2,
+     "likely": 0.5,
+     "high": 1
+    },
+    "jobs": {
+     "low": 1500,
+     "likely": 3600,
+     "high": 6000
+    },
+    "cost_musd": {
+     "low": 500,
+     "likely": 1000,
+     "high": 1800
+    },
+    "listing_says_power": null,
+    "listing_says_water": null,
+    "workers_within_45_min": null,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Four makers of bulky goods": "1 to 3% each (guess)"
+    },
+    "most_likely_to_stop_it": {
+     "Four makers of bulky goods": "Most of what they make leaves Ohio by road, so the line is no reason to come"
+    },
+    "sources": {
+     "Four makers of bulky goods": "guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.25127,
+     39.3718
+    ]
+   },
+   "properties": {
+    "name": "Mason Farm, Lebanon",
+    "project": "Farm goods in the boxes going back; Scrap yards at the ports",
+    "main_site_of": null,
+    "acres": 61,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/531FE1DB-1F32-460D-95B7-6467401436DF",
+    "miles_off_the_line": 0.1,
+    "spur_miles": 0.1,
+    "spur_cost_musd_before_bridges": {
+     "low": 0.4,
+     "likely": 0.5,
+     "high": 0.7
+    },
+    "stop": "first line, 0 miles from the south end",
+    "boxes_out": {
+     "low": 1.4,
+     "likely": 28.6,
+     "high": 108.4
+    },
+    "boxes_in": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "line_miles": [
+     {
+      "other_end": "Jeffersonville steel mill (already planned)",
+      "way": "out",
+      "what": "steel scrap in open-top boxes",
+      "first_line": 41,
+      "loop_and_spur": 0
+     },
+     {
+      "other_end": "Rickenbacker South Industrial Rail Park",
+      "way": "out",
+      "what": "soybeans and other exports",
+      "first_line": 77,
+      "loop_and_spur": 0
+     }
+    ],
+    "power_mw": null,
+    "water_mgd": null,
+    "jobs": null,
+    "cost_musd": null,
+    "listing_says_power": "power company: City of Lebanon; at the site: Yes; nearest high-voltage line 138 kV, 1.46 miles away",
+    "listing_says_water": "water: Yes; water provider: City of Lebanon; sewer: Yes; sewer provider: City of Lebanon",
+    "workers_within_45_min": 1422584,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Farm goods in the boxes going back": "3% of Ohio's soybeans",
+     "Scrap yards at the ports": "2.2% of US scrap, with the 99 boxes already counted"
+    },
+    "most_likely_to_stop_it": {
+     "Farm goods in the boxes going back": "Barges and grain trains are cheaper where they run (guess), and trade fights",
+     "Scrap yards at the ports": "Ohio's own steel mills, which used 7.8 million tons of scrap in 2014 (search text) and will bid for it"
+    },
+    "sources": {
+     "Farm goods in the boxes going back": "guess",
+     "Scrap yards at the ports": "guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.23191,
+     39.38992
+    ]
+   },
+   "properties": {
+    "name": "Kingsview Drive, Lebanon",
+    "project": "Four makers of bulky goods",
+    "main_site_of": null,
+    "acres": 80.5,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/2066E03C-40E4-4E7F-A46F-852345FE065F",
+    "miles_off_the_line": 0.6,
+    "spur_miles": 0.7,
+    "spur_cost_musd_before_bridges": {
+     "low": 2.3,
+     "likely": 2.8,
+     "high": 3.8
+    },
+    "stop": "first line, 1 miles from the south end",
+    "boxes_out": {
+     "low": 2.3,
+     "likely": 4.6,
+     "high": 6.9
+    },
+    "boxes_in": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "line_miles": [
+     {
+      "other_end": "North Royalton 118 acres",
+      "way": "out",
+      "what": "the same goods, for Cleveland and Akron",
+      "first_line": 226,
+      "loop_and_spur": 3
+     },
+     {
+      "other_end": "Rickenbacker South Industrial Rail Park",
+      "way": "out",
+      "what": "the same goods, for Columbus",
+      "first_line": 76,
+      "loop_and_spur": 0
+     }
+    ],
+    "power_mw": null,
+    "water_mgd": null,
+    "jobs": null,
+    "cost_musd": null,
+    "listing_says_power": "power company: City of Lebanon; at the site: Yes; nearest high-voltage line 138 kV, 0.96 miles away",
+    "listing_says_water": "water: Yes; water provider: City of Lebanon; water line size: 12 in; sewer: Yes; sewer provider: City of Lebanon",
+    "workers_within_45_min": 1380825,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Four makers of bulky goods": "1 to 3% each (guess)"
+    },
+    "most_likely_to_stop_it": {
+     "Four makers of bulky goods": "Most of what they make leaves Ohio by road, so the line is no reason to come"
+    },
+    "sources": {
+     "Four makers of bulky goods": "guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.96685,
+     39.78397
+    ]
+   },
+   "properties": {
+    "name": "Rickenbacker South Industrial Rail Park",
+    "project": "Farm goods in the boxes going back; Food and drinks campus; Four makers of bulky goods; Import warehouses at both ends; Recycled paper mill; Scrap yards at the ports",
+    "main_site_of": null,
+    "acres": 671,
+    "who_lists_it": "state site list; Newmark",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/B528B82F-FE2B-41A9-807F-DE6F7049E863",
+    "miles_off_the_line": 0.9,
+    "spur_miles": 1.1,
+    "spur_cost_musd_before_bridges": {
+     "low": 3.7,
+     "likely": 4.4,
+     "high": 6.0
+    },
+    "stop": "first line, 77 miles from the south end",
+    "boxes_out": {
+     "low": 41.3,
+     "likely": 118.5,
+     "high": 340.2
+    },
+    "boxes_in": {
+     "low": 37.0,
+     "likely": 112.0,
+     "high": 326.1
+    },
+    "line_miles": [
+     {
+      "other_end": "Jeffersonville steel mill (already planned)",
+      "way": "out",
+      "what": "steel scrap in open-top boxes",
+      "first_line": 37,
+      "loop_and_spur": 0
+     },
+     {
+      "other_end": "North Royalton 118 acres",
+      "way": "out",
+      "what": "imported goods off the train, still in their sea boxes",
+      "first_line": 150,
+      "loop_and_spur": 3
+     },
+     {
+      "other_end": "Mason Research Park North",
+      "way": "out",
+      "what": "imported goods off the train, still in their sea boxes",
+      "first_line": 77,
+      "loop_and_spur": 3
+     },
+     {
+      "other_end": "58.64 acre site, Ashland",
+      "way": "in",
+      "what": "soybeans, lumber and other exports",
+      "first_line": 105,
+      "loop_and_spur": 0
+     },
+     {
+      "other_end": "Mason Farm, Lebanon",
+      "way": "in",
+      "what": "soybeans and other exports",
+      "first_line": 77,
+      "loop_and_spur": 0
+     },
+     {
+      "other_end": "Tolliver Fields, Wilmington",
+      "way": "in",
+      "what": "bottled water and soft drinks",
+      "first_line": 54,
+      "loop_and_spur": 8
+     },
+     {
+      "other_end": "Tolliver Fields, Wilmington",
+      "way": "in",
+      "what": "packaged food and household goods",
+      "first_line": 54,
+      "loop_and_spur": 8
+     },
+     {
+      "other_end": "Ontario Commerce Park, Mansfield",
+      "way": "out",
+      "what": "old cardboard in bales",
+      "first_line": 87,
+      "loop_and_spur": 9
+     },
+     {
+      "other_end": "220 Tappan Drive North, Mansfield",
+      "way": "in",
+      "what": "heating units, furniture, roofing: far sales go on by train, the rest to Columbus",
+      "first_line": 87,
+      "loop_and_spur": 8
+     },
+     {
+      "other_end": "Kingsview Drive, Lebanon",
+      "way": "in",
+      "what": "the same goods, for Columbus",
+      "first_line": 76,
+      "loop_and_spur": 0
+     }
+    ],
+    "power_mw": null,
+    "water_mgd": null,
+    "jobs": null,
+    "cost_musd": null,
+    "listing_says_power": null,
+    "listing_says_water": null,
+    "workers_within_45_min": null,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Farm goods in the boxes going back": "3% of Ohio's soybeans",
+     "Food and drinks campus": "0.5% of US bottled water and soft drinks, 0.15% of food and household goods",
+     "Four makers of bulky goods": "1 to 3% each (guess)",
+     "Import warehouses at both ends": "0.2% of US box imports",
+     "Recycled paper mill": "0.9% of US old cardboard",
+     "Scrap yards at the ports": "2.2% of US scrap, with the 99 boxes already counted"
+    },
+    "most_likely_to_stop_it": {
+     "Farm goods in the boxes going back": "Barges and grain trains are cheaper where they run (guess), and trade fights",
+     "Food and drinks campus": "Water is bottled close to the buyer. Niagara opened a $141 million plant across the river in Kentucky this fall (https://www.foodprocessing.com/business-of-food-beverage/capital-spending/news/55414067/niagara-bottling-opens-141-million-facility-in-northern-kentucky, search text)",
+     "Four makers of bulky goods": "Most of what they make leaves Ohio by road, so the line is no reason to come",
+     "Import warehouses at both ends": "Cleveland and Cincinnati have train yards of their own (https://dam.assets.ohio.gov/image/upload/rail.ohio.gov/publications/intermodal/Ohio-Intermodal-Rail-Terminals.pdf, search text), and Rickenbacker has room for only so much more",
+     "Recycled paper mill": "Pratt's mill at Wapakoneta already takes about 425,000 tons a year (https://www.voith.com/corp-en/news-room/press-releases-111793.html, search text)",
+     "Scrap yards at the ports": "Ohio's own steel mills, which used 7.8 million tons of scrap in 2014 (search text) and will bid for it"
+    },
+    "sources": {
+     "Farm goods in the boxes going back": "guess",
+     "Food and drinks campus": "drinks plant $160 million and 70 jobs: https://www.governor.ny.gov/news/governor-hochul-announces-niagara-bottling-selects-new-york-state-new-160-million (search text); food guess",
+     "Four makers of bulky goods": "guess",
+     "Import warehouses at both ends": "guess",
+     "Recycled paper mill": "$500 million: Pratt, https://www.waste360.com/paper/a-new-paper-mill-in-ohio (search text); the rest guess",
+     "Scrap yards at the ports": "guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.60493,
+     40.77158
+    ]
+   },
+   "properties": {
+    "name": "Ontario Commerce Park, Mansfield",
+    "project": "Recycled paper mill",
+    "main_site_of": "Recycled paper mill",
+    "acres": 175,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/F57DB60E-E68B-4C0B-86DA-9C97DA7AA915",
+    "miles_off_the_line": 7.2,
+    "spur_miles": 8.6,
+    "spur_cost_musd_before_bridges": {
+     "low": 29.4,
+     "likely": 35.4,
+     "high": 48.4
+    },
+    "stop": "first line, 164 miles from the south end",
+    "boxes_out": {
+     "low": 4.9,
+     "likely": 12.3,
+     "high": 19.7
+    },
+    "boxes_in": {
+     "low": 17.8,
+     "likely": 44.5,
+     "high": 71.2
+    },
+    "line_miles": [
+     {
+      "other_end": "North Royalton 118 acres",
+      "way": "in",
+      "what": "old cardboard in bales",
+      "first_line": 63,
+      "loop_and_spur": 11
+     },
+     {
+      "other_end": "Rickenbacker South Industrial Rail Park",
+      "way": "in",
+      "what": "old cardboard in bales",
+      "first_line": 87,
+      "loop_and_spur": 9
+     },
+     {
+      "other_end": "Mason Research Park North",
+      "way": "in",
+      "what": "old cardboard in bales",
+      "first_line": 164,
+      "loop_and_spur": 12
+     },
+     {
+      "other_end": "North Royalton 118 acres",
+      "way": "out",
+      "what": "rolls of board to box plants",
+      "first_line": 63,
+      "loop_and_spur": 11
+     },
+     {
+      "other_end": "Mason Research Park North",
+      "way": "out",
+      "what": "rolls of board to box plants",
+      "first_line": 164,
+      "loop_and_spur": 12
+     }
+    ],
+    "power_mw": {
+     "low": 14,
+     "likely": 25,
+     "high": 40
+    },
+    "water_mgd": {
+     "low": 0.8,
+     "likely": 1.5,
+     "high": 3
+    },
+    "jobs": {
+     "low": 120,
+     "likely": 220,
+     "high": 350
+    },
+    "cost_musd": {
+     "low": 300,
+     "likely": 500,
+     "high": 800
+    },
+    "listing_says_power": null,
+    "listing_says_water": null,
+    "workers_within_45_min": null,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Recycled paper mill": "0.9% of US old cardboard"
+    },
+    "most_likely_to_stop_it": {
+     "Recycled paper mill": "Pratt's mill at Wapakoneta already takes about 425,000 tons a year (https://www.voith.com/corp-en/news-room/press-releases-111793.html, search text)"
+    },
+    "sources": {
+     "Recycled paper mill": "$500 million: Pratt, https://www.waste360.com/paper/a-new-paper-mill-in-ohio (search text); the rest guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.26306,
+     40.8561
+    ]
+   },
+   "properties": {
+    "name": "58.64 acre site, Ashland",
+    "project": "Farm goods in the boxes going back",
+    "main_site_of": "Farm goods in the boxes going back",
+    "acres": 58.6,
+    "who_lists_it": "state site list",
+    "listing": "https://properties.zoomprospector.com/OHIO/property/site/FEBEC654-244E-4B0B-B1EE-B678C621A0C9",
+    "miles_off_the_line": 0.2,
+    "spur_miles": 0.2,
+    "spur_cost_musd_before_bridges": {
+     "low": 0.7,
+     "likely": 0.8,
+     "high": 1.2
+    },
+    "stop": "first line, 182 miles from the south end",
+    "boxes_out": {
+     "low": 2.3,
+     "likely": 17.1,
+     "high": 85.4
+    },
+    "boxes_in": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "line_miles": [
+     {
+      "other_end": "Rickenbacker South Industrial Rail Park",
+      "way": "out",
+      "what": "soybeans, lumber and other exports",
+      "first_line": 105,
+      "loop_and_spur": 0
+     }
+    ],
+    "power_mw": {
+     "low": 0.5,
+     "likely": 1,
+     "high": 2
+    },
+    "water_mgd": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "jobs": {
+     "low": 20,
+     "likely": 40,
+     "high": 80
+    },
+    "cost_musd": {
+     "low": 15,
+     "likely": 30,
+     "high": 60
+    },
+    "listing_says_power": "power company: Ohio Edison; at the site: Yes; nearest high-voltage line 138 kV, 0.73 miles away",
+    "listing_says_water": "water: Yes; sewer: Yes",
+    "workers_within_45_min": 538149,
+    "first_boxes_year": {
+     "low": 2034,
+     "likely": 2039,
+     "high": 2044
+    },
+    "share_of_us_market": {
+     "Farm goods in the boxes going back": "3% of Ohio's soybeans"
+    },
+    "most_likely_to_stop_it": {
+     "Farm goods in the boxes going back": "Barges and grain trains are cheaper where they run (guess), and trade fights"
+    },
+    "sources": {
+     "Farm goods in the boxes going back": "guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.884,
+     41.146
+    ]
+   },
+   "properties": {
+    "name": "SoftBank's plant, Lordstown",
+    "project": "Data center gear",
+    "main_site_of": "Data center gear",
+    "acres": null,
+    "who_lists_it": "in use",
+    "listing": "https://www.yahoo.com/news/articles/foxconn-reveals-plans-lordstown-plant-123431236.html",
+    "miles_off_the_line": 0,
+    "spur_miles": 0,
+    "spur_cost_musd_before_bridges": {
+     "low": 0.0,
+     "likely": 0.0,
+     "high": 0.0
+    },
+    "stop": "loop, Lordstown",
+    "boxes_out": {
+     "low": 5,
+     "likely": 20,
+     "high": 60
+    },
+    "boxes_in": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "line_miles": [
+     {
+      "other_end": "Intel and data centers, New Albany",
+      "way": "out",
+      "what": "server racks, power and cooling units",
+      "first_line": 112,
+      "loop_and_spur": 55
+     }
+    ],
+    "power_mw": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "water_mgd": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "jobs": {
+     "low": 500,
+     "likely": 1000,
+     "high": 2000
+    },
+    "cost_musd": {
+     "low": 0,
+     "likely": 0,
+     "high": 0
+    },
+    "listing_says_power": null,
+    "listing_says_water": null,
+    "workers_within_45_min": null,
+    "first_boxes_year": {
+     "low": 2039,
+     "likely": 2046,
+     "high": 2055
+    },
+    "share_of_us_market": {
+     "Data center gear": "not known"
+    },
+    "most_likely_to_stop_it": {
+     "Data center gear": "The gear may go out of state (guess)"
+    },
+    "sources": {
+     "Data center gear": "plant standing today; boxes and workers guess"
+    },
+    "status": "idea on paper; nobody has agreed"
+   }
+  }
+ ]
+}

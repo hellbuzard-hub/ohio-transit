@@ -72,7 +72,7 @@ for _n, _grp, _w in K.parts():
     _g[_grp] = _g.get(_grp, 0) + _w
 NOSE_LB = _g["nose"] + _g["lock"] + _g["servo"] + _g["power"] * 0.8
 NECK_LB = _g["arm"]
-STEM_LB = 49.0                                                        # fork, plunger, pull rod and pivot pin slide with the neck
+STEM_LB = 60.0                                                        # fork, plunger, pull rod and pivot pin slide with the neck
 M_AX = (NOSE_LB + NECK_LB + STEM_LB) / G                              # what slides when the ring spring squeezes
 I_YAW = (NOSE_LB * ((K.ARM - K.F) ** 2 + 36.0) + NECK_LB * 12.0 ** 2) / G     # about the pivot
 _q = np.arange(-7, 7, 0.05)

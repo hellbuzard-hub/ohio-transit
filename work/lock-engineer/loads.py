@@ -24,6 +24,7 @@ H.K_LOCK = K.PACK_K / 2                            # lb per in, both springs of 
 H.SLACK = 0.0                                      # the face pads keep the links tight
 H.T_RUN = 9.0                                      # s, long enough for every peak (they come in the first 4 s after the change)
 H.DT = 0.004
+TOW_SHARE = 0.5                                    # while towing or climbing with dead cars the motors are held to half their peak pull, about 6,000 lb a car. The new motors flat out would put 72,861 lb through the lock
 FAULT, USE = "a fault", "normal running"
 LABEL = {"1 ": USE, "2a": "emergency stop, today's brakes", "2b": "emergency stop, brakes matched to load", "3a": FAULT, "3b": FAULT, "3c": FAULT, "3d": FAULT, "4a": FAULT, "4b": FAULT,
          "4c": FAULT, "5a": "towing", "5b": FAULT, "6a": FAULT, "6b": FAULT, "7 ": "joining", "8 ": "joining too fast"}
@@ -36,11 +37,21 @@ def main():
         H.WEIGHT.update(F=K.BARE_LB + 67200, E=K.BARE_LB + 8800, N=K.BARE_LB)
         H.FULL = H.WEIGHT["F"]
     mixes = ["F" * 10, "E" * 10, "FFFFFEEEEE", "EEEEEFFFFF", "NNNNNFFFFF", "FFFFFNNNNN", H.one_in(0, "E", "F"), H.one_in(9, "E", "F")]
-    runs = H.build("12345678", mixes, ((H.GRIP_DRY, "dry"),))
-    for q in runs:
-        q.travel = 2 * K.TRAVEL                    # both springs flat: then the joint goes ten times stiffer
-    pull, push, hit = H.run_all(runs)
-    table = H.peaks(runs, pull, push, hit)
+    peak = H.MOTOR_N
+
+    def go(which, share=1.0):
+        H.MOTOR_N = peak * share
+        rs = H.build(which, mixes, ((H.GRIP_DRY, "dry"),))
+        for q in rs:
+            q.travel = 2 * K.TRAVEL                # both springs flat: then the joint goes ten times stiffer
+        out = {k: v for k, v in H.peaks(rs, *H.run_all(rs)).items() if v["pull"][1] or v["push"][1]}
+        H.MOTOR_N = peak
+        return rs, out
+    runs, table = go("1234678")
+    more, tow = go("5", TOW_SHARE)
+    runs = runs + more
+    table.update({k.replace("motors flat out", f"motors held to {TOW_SHARE:.0%} of peak"): v for k, v in tow.items()})
+    flat = max(max(v["pull"][0], v["push"][0]) for v in go("5")[1].values())
     print(f"Ten cars, {H.WEIGHT['F']:,.0f} lb each with a full box. Joint spring {H.K_LOCK:,.0f} lb per in. {len(runs)} runs.\n")
     print(f"{'what happens':92s}{'hardest pull':>14s}{'hardest push':>14s}   kind")
     out = []
@@ -53,6 +64,7 @@ def main():
     top = max(max(r[1], r[2]) for r in normal)
     topf = max(fault, key=lambda r: max(r[1], r[2]))
     print(f"\nLOADS: planned running, towing and joining peak at {top:,.0f} lb. The worst fault peaks at {max(topf[1], topf[2]):,.0f} lb ({topf[0]}).")
+    print(f"TOWING CAP: motors held to {TOW_SHARE:.0%} of their {peak / H.LBF:,.0f} lb a car while cars in the string are dead. Flat out they would put {flat:,.0f} lb through the lock, over the 50,000 it works at.")
     print(f"The lock is sized for 50,000 lb in use, bends for good above 100,000 lb: {'PASS' if top <= 50000 and max(topf[1], topf[2]) <= 100000 else 'MISS'}")
 
     # ---- hits: how fast can two cars meet before something folds?

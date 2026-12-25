@@ -1,14 +1,14 @@
 """The lock as a 3D part on the car's +y end, drawn from the shapes in lock.py. The other end is the same part turned half round.
 
 Run: python3 work/lock-engineer/model3d.py      writes model3d.json and checks it fits the space the car engineer left
-Plane "xy" means the points are (x across, y along) and from/to are heights above the rail. Plane "yz": points (y, z), from/to across.
+Plane "xy" means the points are (x across, y along) and from/to are heights above the rail. Plane "yz": points (y, z), from/to across. Plane "xz": points (x, z), from/to along.
 """
 import json
 import math
 import os
 import sys
 
-from shapely.geometry import box
+from shapely.geometry import Point, box
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -33,6 +33,12 @@ def side(name, group, color, pts, x0, x1):
     parts.append(dict(name=name, group=group, color=color, shape="extrude", plane="yz", points=[[round(y, 2), round(Z0 + z, 2)] for y, z in pts], holes=[], **{"from": x0, "to": x1}))
 
 
+def tube(name, group, color, r, hole, y0, y1):
+    """A round tube lying along the car, centered on the lock."""
+    ring = lambda q: [[round(x, 2), round(Z0 + z, 2)] for x, z in list(Point(0, 0).buffer(q, 12).exterior.coords)[:-1]]
+    parts.append(dict(name=name, group=group, color=color, shape="extrude", plane="xz", points=ring(r), holes=[ring(hole)], **{"from": round(y0, 2), "to": round(y1, 2)}))
+
+
 def bx(name, group, color, at, size):
     """at: x, y in car axes, z from the middle of the lock."""
     parts.append(dict(name=name, group=group, color=color, shape="box", at=[round(at[0], 2), round(at[1], 2), round(Z0 + at[2], 2)], size=[round(s, 2) for s in size], turn=[0, 0, 0]))
@@ -45,15 +51,19 @@ def cy(name, group, color, at, r, length, axis):
 def build():
     F, R, W, T = K.F, K.R, K.WEB_IN, K.WEB_T
     peg, fy = K.peg(), K.Y_FACE
-    flat("Bottom web", "nose", STEEL, K.BODY, -W - T, -W)
+    flat("Bottom web", "nose", STEEL, K.BODY.difference(box(-6.1, F - 0.7, -0.4, F + 1)), -W - T, -W)
+    side("Sill, slopes from the lip into the cup", "nose", STEEL, [(fy - 0.7, -W), (fy, -K.LIP_IN), (fy, -K.LIP_IN - 0.85), (fy - 0.7, -W - T)], -6.1, -0.4)
     flat("Top web", "nose", STEEL, K.BODY, W, W + T)
     flat("Walls", "nose", STEEL, K.BODY.difference(K.chamber()), -W, W)
     flat("Peg roof", "nose", PALE, peg, 1.9, K.PEG_HALF)
     flat("Peg floor", "nose", PALE, peg, -K.PEG_HALF, -1.9)
-    flat("Peg outer wall", "nose", PALE, peg.intersection(box(R + 1.55, F - 0.6, 20, 20)), -1.9, 1.9)
+    flat("Peg outer wall, cut away for the other hook", "nose", PALE, K.peg_wall(cut=True), -K.HOOK_SLOT, K.HOOK_SLOT)
+    for s in (1, -1):
+        flat("Peg outer wall, rib along the edge", "nose", PALE, K.peg_wall(), *sorted((s * K.HOOK_SLOT, s * 1.9)))
     flat("Guide horn", "nose", GREEN, K.horn(), -K.HORN_TALL / 2, K.HORN_TALL / 2)
-    for s, w in ((1, "Top"), (-1, "Bottom")):
-        side(f"{w} guide lip", "nose", GREEN, [(fy, s * K.LIP_IN), (fy + K.LIP_FWD, s * K.LIP_OUT), (fy + K.LIP_FWD, s * (K.LIP_OUT + 0.6)), (fy, s * (K.LIP_IN + 0.85))], -7.0, -0.4)
+    side("Bottom guide lip", "nose", GREEN, [(fy, -K.LIP_IN), (fy + K.LIP_FWD, -K.LIP_OUT), (fy + K.LIP_FWD, -K.LIP_OUT - 0.6), (fy, -K.LIP_IN - 0.85)], *K.LIP_X)
+    for x in (-6.7, -1.3):
+        side("Rib under the guide lip", "nose", GREEN, [(fy + y, z) for y, z in list(K.rib().exterior.coords)[:-1]], x, x + 0.5)
     for x in (-6.6, 0.0, 6.6):
         cy("Spring face pad", "nose", DARK, (x, fy + 0.1, -2.92 if x else 2.92), 0.45, 0.5, "y")
     cy("Back flange", "nose", STEEL, (0, Y0 + K.BACK - 0.4, 0), 4.0, 0.8, "y")
@@ -77,38 +87,50 @@ def build():
     for x, n, c in ((-3.4, "Power pin, plus", RED), (-1.7, "Power pin, minus", BLUE), (1.7, "Power socket, minus", BLUE), (3.4, "Power socket, plus", RED)):
         pin = "pin" in n
         cy(n, "power-head", c, (x, fy - 0.2 + (0.55 if pin else 0.0), 10.7), 0.34 if pin else 0.55, 1.1 if pin else 0.25, "y")
-    bx("Earth contact", "power-head", GREEN, (0, fy - 0.1, 10.7), (0.9, 0.3, 0.9))
+    bx("Earth contact", "power-head", GREEN, (0, fy - 0.15, 10.7), (0.9, 0.3, 0.9))
     for x in (-4.2, 4.2):
-        bx("Data and pilot pins", "power-head", GOLD, (x, fy - 0.1, 9.75), (0.7, 0.3, 0.7))
+        bx("Data and pilot pins", "power-head", GOLD, (x, fy - 0.15, 9.75), (0.7, 0.3, 0.7))
     bx("Flip lid", "power-lid", PALE, (0, fy + 0.35, 10.4), (10.0, 0.15, 2.7))
 
     back = Y0 + K.BACK - 0.8
     cy("Neck rod with the planned break", "neck", STEEL, (0, (K.Y_PIVOT + 2.0 + back) / 2, 0), K.ROD_D / 2, back - K.Y_PIVOT - 2.0, "y")
     cy("Crumple sleeve", "neck", GOLD, (0, back - 4.6, 0), 2.27, 8.0, "y")
     cy("Sleeve collar", "neck", STEEL, (0, back - 0.3, 0), 2.8, 0.6, "y")
-    cy("Eye with ball bearing", "neck", STEEL, (0, K.Y_PIVOT, 0), 2.3, 2.4, "z")
-
-    py = K.Y_PIVOT
-    cy("Pivot pin", "spring-stem", DARK, (0, py, 0), K.PIVOT_D / 2, 7.0, "z")
-    for s in (1, -1):
-        bx("Fork lug", "spring-stem", STEEL, (0, py - 0.6, s * 1.75), (4.5, 5.0, 0.9))
-    cy("Plunger", "spring-stem", STEEL, (0, py - 5.6, 0), 2.0, 5.4, "y")
-    cy("Pull rod through the spring", "spring-stem", DARK, (0, py - 17.0, 0), K.PULL_D / 2, 17.0, "y")
+    py, ew, iw, br = K.Y_PIVOT, K.BEAR["outer_w"], K.BEAR["inner_w"], K.BEAR["od"] / 2
+    pivot = Point(0, py - Y0)
+    flat("Eye of the neck", "neck", STEEL, pivot.buffer(K.EYE_R).difference(pivot.buffer(br)), -ew / 2, ew / 2)
+    flat("Ball bearing, tilts 17 degrees", "neck", GOLD, pivot.buffer(br).difference(pivot.buffer(K.PIVOT_D / 2)), -ew / 2, ew / 2)
 
     yp = K.Y_PLATE
+    cap, back_of = K.CAP_FRONT - K.CAP_T, py - K.FORK_FACE
+    cy("Pivot pin", "spring-stem", DARK, (0, py, 0), K.PIVOT_D / 2, 5.4, "z")
+    for s in (1, -1):
+        bx("Fork lug", "spring-stem", STEEL, (0, py + (K.LUG_FWD - K.FORK_FACE) / 2, s * (K.LUG_IN + K.LUG_T / 2)), (K.LUG_W, K.LUG_FWD + K.FORK_FACE, K.LUG_T))
+        cy("Spacer beside the bearing", "spring-stem", DARK, (0, py, s * (iw / 2 + K.LUG_IN) / 2), 1.3, K.LUG_IN - iw / 2, "z")
+        for x in (-2.05, 2.05):
+            bx("Rubber pad, keeps the neck from rolling", "spring-stem", DARK, (x, py, s * (0.95 + K.LUG_IN) / 2), (0.6, 0.7, K.LUG_IN - 0.95))
+    cy("Fork, round back end", "spring-stem", STEEL, (0, (cap + back_of) / 2, 0), K.FORK_R, back_of - cap, "y")
+    cy("Plunger", "spring-stem", STEEL, (0, cap - 3.0, 0), 2.0, 6.0, "y")
+    cy("Pull rod through the spring", "pull-rod", DARK, (0, yp + 7.85, 0), K.PULL_D / 2, 15.5, "y")
+
     bx("Housing flange, bolts to the car", "mount", STEEL, (0, yp + K.FLANGE_T / 2, 0), (12.0, K.FLANGE_T, 12.0))
-    cy("Ring spring housing", "mount", PALE, (0, yp + 11.0, 0), K.TUBE_OD / 2, 20.0, "y")
-    cy("Housing front cap", "mount", STEEL, (0, yp + 21.4, 0), 4.0, 1.25, "y")
+    tube("Ring spring housing", "mount", PALE, K.TUBE_OD / 2, K.TUBE_ID / 2, yp + K.FLANGE_T, cap)
+    tube("Housing front cap", "mount", STEEL, 4.0, K.FORK_R + 0.05, cap, K.CAP_FRONT)
     for x in (-4.75, 0.0, 4.75):
         for z in (-4.75, 0.0, 4.75):
             if x or z:
-                cy("Mounting bolt", "mount", DARK, (x, yp + K.FLANGE_T + 0.25, z), 0.56, 0.5, "y")
+                cy("Mounting bolt", "mount", DARK, (x, yp + K.FLANGE_T + 0.25, z), 0.66, 0.55, "y")
+    half = K.ROD_D / 2 + 0.015
     for s in (1, -1):
-        bx("Centering spring arm", "mount", STEEL, (s * 5.2, yp + 18.5, -1.0), (1.0, 35.0, 1.5))
-        cy("Centering spring", "mount", GREEN, (s * 3.9, py + 7.0, -1.0), 0.9, 2.6, "x")
-    bx("Neck support arm", "mount", STEEL, (0, yp + 20.0, -8.4), (2.4, 38.0, 0.9))
-    cy("Neck support spring", "mount", GREEN, (0, yp + 37.0, -5.2), 1.3, 5.6, "z")
-    bx("Safety sling", "mount", GOLD, (3.2, yp + 44.0, -5.6), (0.5, 12.0, 0.5))
+        bx("Centering spring arm", "mount", STEEL, (s * 6.05, yp + 19.0, 0), (1.0, 36.0, 1.5))
+        cy("Centering spring in its cup", "mount", GREEN, (s * 5.35, py + 8.65, 0), 0.65, 3.1, "x")
+        cy("Centering push rod", "soft-pad", DARK, (s * (half + 0.3 + 3.8) / 2, py + 8.65, 0), 0.35, 3.8 - half - 0.3, "x")
+        bx("Centering pad, presses on the neck", "soft-pad", DARK, (s * (half + 0.15), py + 8.65, 0), (0.3, 1.2, 4.4))
+    bx("Neck support arm", "mount", STEEL, (0, yp + 22.5, -8.4), (2.4, 43.0, 0.9))
+    cy("Neck support spring", "soft-pad", GREEN, (0, py + 7.0, (-7.95 - half - 0.3) / 2), 1.0, 7.95 - half - 0.3, "z")
+    bx("Neck support saddle", "soft-pad", STEEL, (0, py + 7.0, -half - 0.15), (7.2, 1.7, 0.3))
+    bx("Safety sling", "mount", GOLD, (0, yp + 41.75, -6.0), (10.0, 5.5, 0.5))
+    bx("Post under the sling", "mount", STEEL, (0, yp + 42.0, -7.1), (2.4, 2.0, 1.7))
 
     for s, w in ((-1, "left"), (1, "right")):
         cy(f"Cable to the {w} lever", "side-levers", DARK, (s * 26.0, 248.5, 5.0), 0.4, 40.0, "x")
@@ -124,6 +146,8 @@ def bounds(p):
         return [(p["at"][i] - h[i], p["at"][i] + h[i]) for i in range(3)]
     a, b = zip(*p["points"])
     span = (p["from"], p["to"])
+    if p["plane"] == "xz":
+        return [(min(a), max(a)), span, (min(b), max(b))]
     return [(min(a), max(a)), (min(b), max(b)), span] if p["plane"] == "xy" else [span, (min(a), max(a)), (min(b), max(b))]
 
 
@@ -133,7 +157,7 @@ def main():
     still = dict(axis="z", about=[0, 0, 0], degrees=0)
     moves = [dict(what="servo turns the hook plate open to let go", group="hook-plate", slide=[0, 0, 0], turn=dict(axis="z", about=[0, Y0, Z0], degrees=K.PHI_OPEN), start_s=0, end_s=0.45),
              dict(what="the link rides on the hook plate", group="link", slide=[round(K.R * (c - 1), 2), round(K.R * c, 2), 0], turn=still, start_s=0, end_s=0.45),
-             dict(what="the lid over the power pins flips up as two cars meet", group="power-lid", slide=[0, 0, 0], turn=dict(axis="x", about=[0, K.Y_FACE, Z0 + 11.8], degrees=100), start_s=1.0, end_s=1.3)]
+             dict(what="the lid over the power pins flips up as two cars meet", group="power-lid", slide=[0, 0, 0], turn=dict(axis="x", about=[0, K.Y_FACE, Z0 + 11.8], degrees=180), start_s=1.0, end_s=1.3)]
     labels = [dict(text=t, at=[x, y, z]) for t, x, y, z in (
         ("Hook plate", -3.5, 256, 36), ("Link", 3.5, 268, 36), ("Guide horn", -13, 268, 38), ("Servo and gearbox", 3, 253, 43), ("Power and data", 0, 259, 47),
         ("Crumple sleeve and planned break", 0, 244, 38), ("Swings here", 0, 227, 39), ("Ring spring inside", 0, 211, 39), ("Hand lever", 46, 248, 28))]

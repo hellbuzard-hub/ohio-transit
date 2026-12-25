@@ -1,0 +1,458 @@
+{
+ "type": "FeatureCollection",
+ "note": "Points are [longitude, latitude]. Costs in millions of 2026 dollars: 5 in 100, middle, 95 in 100. A plan on paper: no railroad, port or landowner has agreed to anything.",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Rickenbacker",
+    "goods": "mixed goods in boxes",
+    "handles_now": "335,607 train lifts in 2025; about 41,000 tons by air",
+    "boxes_a_day_low": 0,
+    "boxes_a_day_likely": 248.0,
+    "boxes_a_day_high": 1118.7,
+    "build": "yes, first",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.957,
+     39.785
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Cleveland",
+    "goods": "iron ore, stone, salt, cement; the lake's only box dock",
+    "handles_now": "9.2 million tons (2022); 1,114 metric tons of it in boxes (2025)",
+    "boxes_a_day_low": 0.2,
+    "boxes_a_day_likely": 0.3,
+    "boxes_a_day_high": 141.0,
+    "build": "second, when about 1,000 boxes a day go to Cleveland. For the docks alone, no",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.702,
+     41.504
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Toledo",
+    "goods": "iron ore, coal, grain",
+    "handles_now": "10.2 million tons (2022); no boxes",
+    "boxes_a_day_low": 0,
+    "boxes_a_day_likely": 0,
+    "boxes_a_day_high": 141.0,
+    "build": "wait",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.4593,
+     41.6592
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Cincinnati",
+    "goods": "coal, stone, chemicals, by barge",
+    "handles_now": "13.5 million tons on the Ohio side (2022); no boxes",
+    "boxes_a_day_low": 0,
+    "boxes_a_day_likely": 0,
+    "boxes_a_day_high": 130.0,
+    "build": "no track; truck",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.541,
+     39.096
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Conneaut",
+    "goods": "iron ore, scrap",
+    "handles_now": "2.9 million tons (2022); no boxes",
+    "boxes_a_day_low": 0,
+    "boxes_a_day_likely": 0,
+    "boxes_a_day_high": 0,
+    "build": "no",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.55,
+     41.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Sandusky",
+    "goods": "coal",
+    "handles_now": "1.8 million tons (2022); no boxes",
+    "boxes_a_day_low": 0,
+    "boxes_a_day_likely": 0,
+    "boxes_a_day_high": 0,
+    "build": "no",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.714,
+     41.456
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Fairport Harbor",
+    "goods": "limestone, salt",
+    "handles_now": "about 1.5 million tons (2022); no boxes",
+    "boxes_a_day_low": 0,
+    "boxes_a_day_likely": 0,
+    "boxes_a_day_high": 0,
+    "build": "no",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.279,
+     41.757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Ashtabula",
+    "goods": "stone, coal",
+    "handles_now": "1.1 million tons (2022); no boxes",
+    "boxes_a_day_low": 0,
+    "boxes_a_day_likely": 0,
+    "boxes_a_day_high": 0,
+    "build": "no",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.797,
+     41.908
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Lorain",
+    "goods": "stone, sand",
+    "handles_now": "0.9 million tons (2022); no boxes",
+    "boxes_a_day_low": 0,
+    "boxes_a_day_likely": 0,
+    "boxes_a_day_high": 0,
+    "build": "no",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.185,
+     41.469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Mid-Ohio Valley",
+    "goods": "coal, stone, sand",
+    "handles_now": "13 million tons on the Ohio side (2022); no boxes",
+    "boxes_a_day_low": 0,
+    "boxes_a_day_likely": 0,
+    "boxes_a_day_high": 0,
+    "build": "no",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.455,
+     39.41
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "port",
+    "name": "Portsmouth and Wheelersburg",
+    "goods": "coal, stone",
+    "handles_now": "no count of its own; its county is in both the Cincinnati and the Huntington port areas; no boxes",
+    "boxes_a_day_low": 0,
+    "boxes_a_day_likely": 0,
+    "boxes_a_day_high": 0,
+    "build": "no",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.87,
+     38.733
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "hub",
+    "name": "Hub site: Rickenbacker South Industrial Rail Park",
+    "what": "671 acres listed for sale; not confirmed as free",
+    "build": "yes, in steps",
+    "place": "approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.96685,
+     39.78397
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "link",
+    "name": "Rickenbacker hub link",
+    "follows": "open ground west of the CSX main line",
+    "miles": 0.9,
+    "cost_low_musd": 23.7,
+    "cost_likely_musd": 27.0,
+    "cost_high_musd": 31.2,
+    "boxes_a_day": 1000,
+    "build": "with the crane hub",
+    "place": "a straight sketch, not surveyed"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.9799,
+      39.77574
+     ],
+     [
+      -82.96685,
+      39.78397
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "link",
+    "name": "Cleveland link",
+    "follows": "middle of I-71 to mile 234.06, 0.69 mile west, then CSX's quiet Cleveland track and river track to Clark Yard",
+    "miles": 16.7,
+    "cost_low_musd": 347.6,
+    "cost_likely_musd": 444.9,
+    "cost_high_musd": 557.8,
+    "boxes_a_day": 1072,
+    "build": "second, when about 1,000 boxes a day go to Cleveland",
+    "place": "the 0.69 mile is a straight sketch"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.81172,
+      41.31481
+     ],
+     [
+      -81.81558,
+      41.32602
+     ],
+     [
+      -81.8163,
+      41.32888
+     ],
+     [
+      -81.81669,
+      41.33177
+     ],
+     [
+      -81.81783,
+      41.34912
+     ],
+     [
+      -81.81824,
+      41.35199
+     ],
+     [
+      -81.81846,
+      41.35284
+     ],
+     [
+      -81.82952,
+      41.35837
+     ],
+     [
+      -81.82952,
+      41.35837
+     ],
+     [
+      -81.75803,
+      41.44109
+     ],
+     [
+      -81.75462,
+      41.4472
+     ],
+     [
+      -81.75267,
+      41.44838
+     ],
+     [
+      -81.74966,
+      41.44849
+     ],
+     [
+      -81.74261,
+      41.44591
+     ],
+     [
+      -81.74034,
+      41.44567
+     ],
+     [
+      -81.7389,
+      41.44603
+     ],
+     [
+      -81.72971,
+      41.45093
+     ],
+     [
+      -81.72195,
+      41.45192
+     ],
+     [
+      -81.72003,
+      41.45159
+     ],
+     [
+      -81.70013,
+      41.4441
+     ],
+     [
+      -81.69748,
+      41.44411
+     ],
+     [
+      -81.69386,
+      41.4465
+     ],
+     [
+      -81.6895,
+      41.4483
+     ],
+     [
+      -81.68729,
+      41.45091
+     ],
+     [
+      -81.68693,
+      41.45302
+     ],
+     [
+      -81.68785,
+      41.45745
+     ],
+     [
+      -81.68645,
+      41.463
+     ],
+     [
+      -81.68239,
+      41.46774
+     ],
+     [
+      -81.67525,
+      41.47781
+     ],
+     [
+      -81.67543,
+      41.47708
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "layer": "link",
+    "name": "Toledo spur",
+    "follows": "farmland north from the Turnpike, east of Pearson Metropark, then beside Norfolk Southern's dock track",
+    "miles": 11.66,
+    "cost_low_musd": 133.2,
+    "cost_likely_musd": 165.4,
+    "cost_high_musd": 206.9,
+    "boxes_a_day": 0,
+    "build": "wait",
+    "place": "a straight sketch, not surveyed"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.418,
+      41.5125
+     ],
+     [
+      -83.418,
+      41.648
+     ],
+     [
+      -83.4484,
+      41.6535
+     ],
+     [
+      -83.4593,
+      41.6592
+     ]
+    ]
+   }
+  }
+ ]
+}

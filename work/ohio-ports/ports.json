@@ -1,0 +1,1698 @@
+{
+ "facts": {
+  "trips_2025": {
+   "low": 3931,
+   "likely": 3931,
+   "high": 3931,
+   "unit": "ship trips through the Seaway's locks in 2025, both ways",
+   "source": "https://greatlakes-seaway.com/wp-content/uploads/2026/03/traffic_report_2025_en.pdf (read by me)"
+  },
+  "trips_best": {
+   "low": 8284,
+   "likely": 8284,
+   "high": 8284,
+   "unit": "ship trips in 1973, the most I found",
+   "source": "Canada Year Book 1974, https://www66.statcan.gc.ca/eng/1974/197406020590_p.%20590.pdf (read by me)"
+  },
+  "season_days": {
+   "low": 296,
+   "likely": 296,
+   "high": 296,
+   "unit": "days open in 2025, March 22 to January 11",
+   "source": "https://greatlakes-seaway.com/wp-content/uploads/2026/03/traffic_report_2025_en.pdf (read by me)"
+  },
+  "ship_boxes": {
+   "low": 430,
+   "likely": 500,
+   "high": 750,
+   "unit": "40 ft boxes on the biggest box ship that fits (740 x 78 ft, 26.5 ft deep)",
+   "source": "860 TEU really used at Cleveland, https://www.portofcleveland.com/cleveland-europe-express/ ; 1,000 and 'up to 1,500 TEUs', https://www.maritime-executive.com/editorials/improved-prospects-for-container-ships-on-the-st-lawrence-seaway"
+  },
+  "cle_box_tonnes": {
+   "low": 1114,
+   "likely": 1114,
+   "high": 1114,
+   "unit": "metric tons in boxes landed at Cleveland in 2025; none sent out",
+   "source": "https://greatlakes-seaway.com/wp-content/uploads/2026/03/traffic_report_2025_en.pdf table C5 (read by me)"
+  },
+  "box_tonnes": {
+   "low": 20,
+   "likely": 14,
+   "high": 9,
+   "unit": "metric tons of goods in a 40 ft box",
+   "source": "guess"
+  },
+  "cle_teu_2022": {
+   "low": 10000,
+   "likely": 10000,
+   "high": 10000,
+   "unit": "TEU at Cleveland in 2022, its best year ('nearly')",
+   "source": "https://www.progressiverailroading.com/RailPrime/Details/Small-but-resilient-the-Port-of-Cleveland-targets-more-rail-business--68724 (search summary)"
+  },
+  "sail_montreal_h": {
+   "low": 62,
+   "likely": 62,
+   "high": 62,
+   "unit": "hours Cleveland to Montreal with the locks",
+   "source": "https://greatlakes-seaway.com/en/the-seaway/facts-figures/"
+  },
+  "port_days": {
+   "low": 1,
+   "likely": 2,
+   "high": 3,
+   "unit": "days in port for each round trip",
+   "source": "guess"
+  },
+  "tow_boxes": {
+   "low": 375,
+   "likely": 375,
+   "high": 375,
+   "unit": "40 ft boxes on a 15-barge tow, 50 loaded TEU a barge",
+   "source": "Ingram Barge talk, https://onlinepubs.trb.org/onlinepubs/mb/Joint_Meeting/Mark_Hammond.pdf (search summary)"
+  },
+  "lock_min": {
+   "low": 45,
+   "likely": 45,
+   "high": 30,
+   "unit": "minutes for a tow to pass one lock",
+   "source": "https://en.wikipedia.org/wiki/Container_on_barge (no source given there)"
+  },
+  "lockages_now": {
+   "low": 10000,
+   "likely": 7000,
+   "high": 4000,
+   "unit": "tows a year through an Ohio River lock now",
+   "source": "4,000 to 10,000, https://www.nationalacademies.org/read/21763/chapter/13 (search summary); middle is a guess"
+  },
+  "barge_days": {
+   "low": 18,
+   "likely": 18,
+   "high": 18,
+   "unit": "days, New Orleans to Cincinnati by barge",
+   "source": "https://forms.livingstonintl.com/services/global-forwarding/barge-freight/ (search summary)"
+  },
+  "strip": {
+   "low": 1.3601036269430051,
+   "likely": 3.0539390538275857,
+   "high": 4.747774480712166,
+   "unit": "$M a mile to buy a railroad strip",
+   "source": "low: Virginia, 386 miles for $525M, https://www.npr.org/local/2021/03/31/983044429/virginia-finalizes-3-7-billion-deal-to-acquire-tracks-from-csx ; high: Cincinnati Southern, a busy main line, 337 miles for $1.6B, https://www.railwayage.com/?p=138159 ; likely: halfway, guess (all search summaries)"
+  },
+  "tracks": {
+   "low": 1,
+   "likely": 1.3333333333333333,
+   "high": 2,
+   "unit": "tracks: one, one with passing places, two",
+   "source": "guess"
+  },
+  "street_lift": {
+   "low": 14,
+   "likely": 27,
+   "high": 38.28,
+   "unit": "$M to take one busy street over or under a railroad in Ohio",
+   "source": "Hudson $14M, Salem $27M, Columbus $38.28M: https://sykes.house.gov/media/press-releases/rep-sykes-announces-over-13-million-in-federal-funding-for-railway-improvements-in-hudson , https://www.wfmj.com/story/53269248/ , https://morpc.org/2023/wp-content/uploads/2024/06/CRISI-Hilliard-Rome-Road-Project-Narrative.pdf (search summaries)"
+  },
+  "gates": {
+   "low": 0.3,
+   "likely": 0.5,
+   "high": 1.0,
+   "unit": "$M for gates and sensors at one street crossing",
+   "source": "guess"
+  },
+  "city_homes": {
+   "low": 10,
+   "likely": 25,
+   "high": 60,
+   "unit": "$M to buy homes and shops on the 0.69 mile from I-71 to the railroad",
+   "source": "guess"
+  },
+  "bend": {
+   "low": 1.1,
+   "likely": 1.2,
+   "high": 1.4,
+   "unit": "real miles for each straight mile of a new spur",
+   "source": "guess"
+  },
+  "dock_mill_share": {
+   "low": 0,
+   "likely": 0.5,
+   "high": 1,
+   "unit": "share of Cleveland boxes whose own door is on the link, so no truck at all",
+   "source": "guess"
+  },
+  "cars_a_string": {
+   "low": 5.4,
+   "likely": 5.4,
+   "high": 5.4,
+   "unit": "cars in a string on average",
+   "source": "spec/numbers.json, string_cars note"
+  },
+  "rush": {
+   "low": 2.0,
+   "likely": 2.5,
+   "high": 3.0,
+   "unit": "busiest hour against the average hour",
+   "source": "work/port-engineer/spots.py"
+  },
+  "pair_use": {
+   "low": 0.75,
+   "likely": 0.6,
+   "high": 0.6,
+   "unit": "most of an hour a cart pair may be busy",
+   "source": "work/port-engineer/spots.py; low is a guess"
+  },
+  "lifts_a_box": {
+   "low": 1.1,
+   "likely": 1.4,
+   "high": 2.0,
+   "unit": "crane lifts a box, some wait in a pile for their train",
+   "source": "guess"
+  },
+  "crane_year": {
+   "low": 129600.0,
+   "likely": 115571.42857142857,
+   "high": 62500.0,
+   "unit": "lifts one wide crane makes a year",
+   "source": "low: 30 an hour (EPRI, https://restservice.epri.com/publicdownload/000000000001018865/0/Product) x 24 x 300 days, 60% busy; likely: 809,000 boxes with 7 cranes at CSX North Baltimore, https://www.freightwaves.com/news/csx-opens-ohio-terminal and https://midamericafreight.org/?p=4484 (search summaries); high: 500,000 with 8 cranes at Kansas City, https://www.progressiverailroading.com/bnsf_railway/article/Kansas-logistics-park-offers-big-intermodal-growth-potential-for-BNSF--50535 (search summary)"
+  },
+  "crane_2009": {
+   "low": 5.0,
+   "likely": 6.5,
+   "high": 8.0,
+   "unit": "$M each about 2009, with $0.5M of software",
+   "source": "$4.5M to $7.5M, https://restservice.epri.com/publicdownload/000000000001018865/0/Product (read by me); likely is the middle"
+  },
+  "crane_beam_ft": {
+   "low": 500,
+   "likely": 800,
+   "high": 1500,
+   "unit": "$ a ft of crane rail on its concrete beam",
+   "source": "guess"
+  },
+  "crane_ft": {
+   "low": 8000,
+   "likely": 8000,
+   "high": 8000,
+   "unit": "ft of working track under a line of cranes",
+   "source": "https://www.progressiverailroading.com/bnsf_railway/article/Kansas-logistics-park-offers-big-intermodal-growth-potential-for-BNSF--50535 (search summary)"
+  },
+  "cranes_a_line": {
+   "low": 10,
+   "likely": 10,
+   "high": 10,
+   "unit": "most cranes on one 8,000 ft line",
+   "source": "guess"
+  },
+  "train_boxes": {
+   "low": 600,
+   "likely": 500,
+   "high": 400,
+   "unit": "boxes a train drops and takes, added together",
+   "source": "guess: 250 off and 250 on; double-stacked that is about 6,600 ft of train"
+  },
+  "train_hours": {
+   "low": 6,
+   "likely": 8,
+   "high": 12,
+   "unit": "hours a train stands under the cranes",
+   "source": "guess"
+  },
+  "train_bunch": {
+   "low": 1.25,
+   "likely": 1.5,
+   "high": 2.0,
+   "unit": "busiest time for trains against the average",
+   "source": "guess"
+  },
+  "car_min": {
+   "low": 5,
+   "likely": 10,
+   "high": 20,
+   "unit": "minutes one of our cars waits under the cranes",
+   "source": "guess"
+  },
+  "pile_hours": {
+   "low": 6,
+   "likely": 10,
+   "high": 16,
+   "unit": "hours a box waits in the pile, when it has to",
+   "source": "guess"
+  },
+  "crane_line_wide": {
+   "low": 300,
+   "likely": 300,
+   "high": 300,
+   "unit": "ft across one crane line and its roads",
+   "source": "cranes about 250 ft wide, https://www.progressiverailroading.com/railPrime/details/UP-is-high-on-high-tech-cranes-for-Chicago-area-intermodal-terminal--64852 ; plus 50 ft, guess"
+  },
+  "yard_extra": {
+   "low": 1.2,
+   "likely": 1.35,
+   "high": 1.6,
+   "unit": "times the acres, for drains, roads and buildings",
+   "source": "guess"
+  },
+  "power_hookup": {
+   "low": 5,
+   "likely": 10,
+   "high": 20,
+   "unit": "$M to bring in power for electric cranes",
+   "source": "guess"
+  },
+  "land": {
+   "low": 35000.0,
+   "likely": 60000.0,
+   "high": 175000.0,
+   "unit": "$ an acre, asking prices",
+   "source": "Circleville, Ashville Pike and Gahanna listings on crexi.com and commercialsearch.com (search summary)"
+  },
+  "lift_run": {
+   "low": 8,
+   "likely": 15,
+   "high": 30,
+   "unit": "$ to run a lift: crew, power, repairs",
+   "source": "guess"
+  },
+  "quick_stay_h": {
+   "low": 0.25,
+   "likely": 0.5,
+   "high": 1,
+   "unit": "hours a box waits on a stand when a yard truck brings it and a car takes it",
+   "source": "guess"
+  },
+  "yard_truck_mi": {
+   "low": 1.5,
+   "likely": 2,
+   "high": 3,
+   "unit": "road miles from the train yard to our port",
+   "source": "guess; 1.2 miles straight"
+  },
+  "ns_lifts": {
+   "low": 335607,
+   "likely": 335607,
+   "high": 335607,
+   "unit": "lifts at Norfolk Southern's Rickenbacker yard in 2025",
+   "source": "https://www.norfolksouthern.com/en/newsroom/story-yard/next-era-of-intermodal-growth-at-rickenbacker (opened by the sea-line agent)"
+  },
+  "ns_room": {
+   "low": 410000,
+   "likely": 410000,
+   "high": 410000,
+   "unit": "lifts a year it can do when its expansion is finished",
+   "source": "https://www.norfolksouthern.com/en/newsroom/story-yard/next-era-of-intermodal-growth-at-rickenbacker (opened by the sea-line agent)"
+  },
+  "ns_acres": {
+   "low": 175,
+   "likely": 175,
+   "high": 175,
+   "unit": "acres",
+   "source": "https://www.freightwaves.com/news/new-ohio-rail-terminal-opens and https://midamericafreight.org/?p=4512 (one gives 125, expandable to 300)"
+  },
+  "ns_cost_2008": {
+   "low": 68.5,
+   "likely": 68.5,
+   "high": 68.5,
+   "unit": "$M in 2008, for 250,000 lifts a year",
+   "source": "https://www.freightwaves.com/news/new-ohio-rail-terminal-opens"
+  },
+  "warn_s": {
+   "low": 20,
+   "likely": 30,
+   "high": 40,
+   "unit": "seconds a street's gates are down before and after a string",
+   "source": "guess"
+  },
+  "kwh_mile": {
+   "low": 1.5,
+   "likely": 2.0,
+   "high": 2.3,
+   "unit": "kWh a mile, full box",
+   "source": "work/sea-line/sea.json, about 2.0"
+  }
+ },
+ "how_to_read": "Three numbers in a row are the 5-in-100 low, the middle and the 95-in-100 high of 4,000 random draws (2,500 for the hub). _straight is the sum with every price at its likely.",
+ "ships": {
+  "spare_trips": [
+   4353,
+   4353,
+   4353
+  ],
+  "more_ships_a_season": [
+   2176.5,
+   2176.5,
+   2176.5
+  ],
+  "more_ships_a_day": [
+   7.35304054054054,
+   7.35304054054054,
+   7.35304054054054
+  ],
+  "most_boxes_a_day_all_lake_ports": [
+   6755.508119126071,
+   7969.6855946390315,
+   9931.791608451247
+  ],
+  "one_ship_a_week": [
+   131.24809840578368,
+   154.83751343987092,
+   192.95791513908756
+  ],
+  "one_ship_a_day": [
+   918.7366888404857,
+   1083.8625940790964,
+   1350.7054059736129
+  ],
+  "ships_a_day_for_5000": [
+   3.7017694442378493,
+   4.615578767445628,
+   5.442255719982592
+  ],
+  "more_lock_trips_for_5000": [
+   0.5574783797987297,
+   0.6950960646979933,
+   0.8195918051970731
+  ],
+  "ships_needed_to_montreal_for_5000": [
+   27,
+   33,
+   41
+  ],
+  "days_shut": [
+   69,
+   69,
+   69
+  ],
+  "cleveland_boxes_a_year_2025": [
+   61.35459209094119,
+   78.40391220688548,
+   104.0926317857517
+  ],
+  "cleveland_boxes_a_day_2025": [
+   0.20451530696980397,
+   0.2613463740229516,
+   0.346975439285839
+  ],
+  "cleveland_boxes_a_day_2022": [
+   16.666666666666668,
+   16.666666666666668,
+   16.666666666666668
+  ],
+  "_straight": {
+   "spare_trips": 4353,
+   "more_ships_a_season": 2176.5,
+   "more_ships_a_day": 7.35304054054054,
+   "most_boxes_a_day_all_lake_ports": 7255.0,
+   "one_ship_a_week": 140.95238095238093,
+   "one_ship_a_day": 986.6666666666665,
+   "ships_a_day_for_5000": 5.0675675675675675,
+   "more_lock_trips_for_5000": 0.7631645891630628,
+   "ships_needed_to_montreal_for_5000": 37,
+   "days_shut": 69,
+   "cleveland_boxes_a_year_2025": 79.57142857142857,
+   "cleveland_boxes_a_day_2025": 0.2652380952380952,
+   "cleveland_boxes_a_day_2022": 16.666666666666668
+  }
+ },
+ "barges": {
+  "spare_tows_a_year": [
+   3575.622865118399,
+   6188.632274113519,
+   9398.983183934643
+  ],
+  "most_boxes_a_day": [
+   4469.528581397999,
+   7735.790342641898,
+   11748.728979918304
+  ],
+  "one_tow_a_week_each_way": [
+   130.0,
+   130.0,
+   130.0
+  ],
+  "_straight": {
+   "spare_tows_a_year": 4680.0,
+   "most_boxes_a_day": 5850.0,
+   "one_tow_a_week_each_way": 130.0
+  }
+ },
+ "links": {
+  "cleveland": {
+   "I-71's tight middle, mile 231.4 to 234.06": [
+    75.59023005672057,
+    98.61687715417975,
+    135.61220263559497
+   ],
+   "both tracks leave the middle": [
+    19.189998474851716,
+    26.79569812532342,
+    35.29413974422935
+   ],
+   "0.69 mile across to the railroad: track, a bridge at Pearl Road, one at the parkway": [
+    26.59343979699367,
+    35.27250209417997,
+    43.44710748541281
+   ],
+   "homes and shops on that part": [
+    15.949493183518433,
+    30.58676173832134,
+    50.5890072427421
+   ],
+   "buy 13.36 miles of CSX strip": [
+    24.84605929307026,
+    40.638898485797995,
+    56.18087143643893
+   ],
+   "new track, fence and signals on it": [
+    62.10617014421372,
+    82.13954900054796,
+    110.5438465214262
+   ],
+   "15 streets: bridges or gates": [
+    40.57334220295772,
+    126.15617386947265,
+    223.36132460892918
+   ],
+   "cost": [
+    347.63654320049346,
+    444.8684584552866,
+    557.7642997945103
+   ],
+   "saved_a_box": [
+    70.56948627757086,
+    98.5893750866266,
+    142.95083022088977
+   ],
+   "pays_at": [
+    628.490349705467,
+    983.3572828289582,
+    1471.6967431056664
+   ],
+   "in_sight": [
+    609.4805734499623,
+    931.9560573695716,
+    1113.8841943037519
+   ],
+   "enough": 0.38525,
+   "whole_line_when_it_pays": [
+    1812.081738699088,
+    2835.244448329529,
+    4243.2390478779425
+   ],
+   "truck_from_strongsville": [
+    94.84371295809218,
+    138.21240750523833,
+    182.54716035866858
+   ],
+   "truck_last_4_miles": [
+    33.8893623776887,
+    75.23202672257413,
+    117.60250915243888
+   ],
+   "raised_to_downtown": [
+    3642.5932532258844,
+    4647.850912142385,
+    5964.440912036075
+   ],
+   "one_track_can_take": [
+    1053.0,
+    1053.0,
+    1053.0
+   ],
+   "gates_shut_min_in_busy_hour": [
+    10.283423836183637,
+    13.079368642277514,
+    16.14553264271978
+   ],
+   "battery_share": [
+    0.22951387918716726,
+    0.2718629903148446,
+    0.30476959672022225
+   ],
+   "long_way": [
+    549.3986239516182,
+    708.2455929058809,
+    919.6458522033477
+   ],
+   "short_way_and_the_highway_it_needs": [
+    878.334667755026,
+    1030.588937858026,
+    1212.2776201063023
+   ],
+   "long_way_saves": [
+    91.15129841549162,
+    319.85591477455546,
+    543.7871596995434
+   ],
+   "_straight": {
+    "I-71's tight middle, mile 231.4 to 234.06": 86.9819999999999,
+    "both tracks leave the middle": 26.4,
+    "0.69 mile across to the railroad: track, a bridge at Pearl Road, one at the parkway": 35.129,
+    "homes and shops on that part": 25,
+    "buy 13.36 miles of CSX strip": 40.800625759136544,
+    "new track, fence and signals on it": 73.03466666666665,
+    "15 streets: bridges or gates": 140.0,
+    "cost": 427.3462924258031,
+    "saved_a_box": 99.40298507462688,
+    "pays_at": 922.0047091830816,
+    "in_sight": 1071.715,
+    "enough": 1.0,
+    "whole_line_when_it_pays": 2658.3509154726044,
+    "truck_from_strongsville": 136.86567164179107,
+    "truck_last_4_miles": 74.92537313432835,
+    "raised_to_downtown": 4350.774,
+    "one_track_can_take": 1053.0,
+    "gates_shut_min_in_busy_hour": 13.11657449380962,
+    "battery_share": 0.27849999999999997,
+    "long_way": 661.5368295306038,
+    "short_way_and_the_highway_it_needs": 919.886292425803,
+    "long_way_saves": 258.3494628951993
+   },
+   "miles": 16.709999999999997,
+   "streets": {
+    "FOWLES": 10919.0,
+    "ENGLE": 6330.0,
+    "BAGLEY": 26941.0,
+    "FRY": 4784.0,
+    "SMITH": 10587.0,
+    "HOLLAND": 9700.0,
+    "HUMMEL": 5500.0,
+    "W 130TH": 12416.0,
+    "BROOKPARK": 19120.0,
+    "AMERICAN": 4291.0,
+    "W 14TH": 1898.0,
+    "JENNINGS": 8050.0,
+    "OLD DENISON": 1937.0,
+    "BELTLINE": 292.0,
+    "W 3RD": 1674.0
+   },
+   "share_of_all_boxes": 0.3468333333333333,
+   "streets_bridged": [
+    0,
+    5,
+    9
+   ],
+   "long_way_streets": [
+    46,
+    [
+     0,
+     7,
+     18
+    ]
+   ]
+  },
+  "toledo": {
+   "way out of the middle of the Turnpike": [
+    19.40169696617072,
+    27.117179453914368,
+    37.05531542956164
+   ],
+   "11.66 miles of new single track": [
+    42.65121180441676,
+    50.24616163903591,
+    60.61251032097147
+   ],
+   "road bridges, gates on the rest of 22 roads": [
+    49.52316694794832,
+    79.41516530804738,
+    119.0410337897906
+   ],
+   "bridges over railroads, Norfolk Southern's Chicago line first": [
+    3.520095530145782,
+    7.21172063604506,
+    11.267867797438184
+   ],
+   "cost": [
+    133.2139387277641,
+    165.38982916880633,
+    206.94308605570393
+   ],
+   "road_bridges": [
+    8,
+    13,
+    19
+   ],
+   "truck_a_box": [
+    62.39337904907883,
+    103.98816523797001,
+    146.48343844921965
+   ],
+   "pays_at": [
+    254.60074235409417,
+    381.2134933719048,
+    658.3495260650485
+   ],
+   "a_box_with_the_iron_alone": [
+    419.82044806153135,
+    517.8142851803099,
+    639.4059711777328
+   ],
+   "_straight": {
+    "way out of the middle of the Turnpike": 25.5,
+    "11.66 miles of new single track": 47.806,
+    "road bridges, gates on the rest of 22 roads": 73.39999999999999,
+    "bridges over railroads, Norfolk Southern's Chicago line first": 6.396133333333334,
+    "cost": 153.1021333333333,
+    "road_bridges": 13,
+    "truck_a_box": 103.28358208955224,
+    "pays_at": 346.2896549540813,
+    "a_box_with_the_iron_alone": 469.3705512363855
+   },
+   "miles": 11.66,
+   "roads": 22
+  },
+  "cincinnati": {
+   "truck_a_box": [
+    125.06663848053068,
+    169.5315998893273,
+    213.88662731938095
+   ],
+   "raised": [
+    6624.452834957677,
+    8406.4899706668,
+    10836.981801624965
+   ],
+   "old_track": [
+    901.8042244960023,
+    1817.252544977267,
+    2893.389561797065
+   ],
+   "old_track_pays_at": [
+    1107.733603002202,
+    2198.0741983289295,
+    3767.8039648443614
+   ],
+   "_straight": {
+    "truck_a_box": 166.34328358208955,
+    "raised": 7911.199999999999,
+    "old_track": 1738.5906541103434,
+    "old_track_pays_at": 2119.672301332374
+   },
+   "gap_miles": 8.339089512804282,
+   "streets": [
+    49,
+    [
+     0,
+     7,
+     13
+    ]
+   ]
+  },
+  "small_ports": {
+   "Sandusky": {
+    "miles": [
+     8.315265756198405,
+     8.965331701093069,
+     9.828132412972597
+    ],
+    "cost": [
+     95.98316625011569,
+     124.31332390970334,
+     158.8159312174944
+    ],
+    "truck_a_box": [
+     52.91566982837368,
+     94.4179877756951,
+     136.0427680775452
+    ],
+    "_straight": {
+     "miles": 8.76,
+     "cost": 113.17963636363635,
+     "truck_a_box": 92.68656716417911
+    }
+   },
+   "Lorain": {
+    "miles": [
+     7.631819255688948,
+     8.228455122921035,
+     9.020340707796766
+    ],
+    "cost": [
+     90.23642834860155,
+     116.29122114949597,
+     148.0630356685392
+    ],
+    "truck_a_box": [
+     50.39947898382431,
+     91.67164570196755,
+     133.0769669696158
+    ],
+    "_straight": {
+     "miles": 8.04,
+     "cost": 105.97309090909089,
+     "truck_a_box": 90.0
+    }
+   },
+   "Fairport Harbor": {
+    "miles": [
+     40.55115903022784,
+     43.721343638207294,
+     47.92897450709924
+    ],
+    "cost": [
+     370.4267674561246,
+     499.921240780377,
+     662.8882311477811
+    ],
+    "truck_a_box": [
+     175.75953312698402,
+     227.31173614186196,
+     282.8608469399446
+    ],
+    "_straight": {
+     "miles": 42.72,
+     "cost": 453.08836363636357,
+     "truck_a_box": 219.40298507462688
+    }
+   },
+   "Ashtabula": {
+    "miles": [
+     57.979044793219025,
+     62.511696381594135,
+     68.5276629890829
+    ],
+    "cost": [
+     518.2019057626862,
+     702.4833847728701,
+     935.2699873045929
+    ],
+    "truck_a_box": [
+     238.7605327084844,
+     298.8958971717198,
+     366.41956755436536
+    ],
+    "_straight": {
+     "miles": 61.08,
+     "cost": 636.8552727272727,
+     "truck_a_box": 287.91044776119406
+    }
+   },
+   "Conneaut": {
+    "miles": [
+     65.61086404890797,
+     70.74015150451517,
+     77.54800369687966
+    ],
+    "cost": [
+     583.1709239328321,
+     791.5683477284293,
+     1055.210803205934
+    ],
+    "truck_a_box": [
+     266.3473325155073,
+     330.01285077256523,
+     403.59135821965083
+    ],
+    "_straight": {
+     "miles": 69.12,
+     "cost": 717.3283636363636,
+     "truck_a_box": 317.91044776119406
+    }
+   },
+   "Portsmouth and Wheelersburg": {
+    "miles": [
+     81.78576456096515,
+     88.17956385458662,
+     96.6657407193743
+    ],
+    "cost": [
+     720.7765190470707,
+     979.9914047389091,
+     1308.1945846930573
+    ],
+    "truck_a_box": [
+     324.36653058700904,
+     395.60286844176636,
+     483.38899165125656
+    ],
+    "_straight": {
+     "miles": 86.16,
+     "cost": 887.8832727272726,
+     "truck_a_box": 381.4925373134329
+    }
+   },
+   "Mid-Ohio Valley": {
+    "miles": [
+     65.9525872991627,
+     71.10858979360118,
+     77.95189954946758
+    ],
+    "cost": [
+     586.0432337315467,
+     795.5583688346093,
+     1060.61515532723
+    ],
+    "truck_a_box": [
+     267.5651744038781,
+     331.3806367205555,
+     405.3470697376615
+    ],
+    "_straight": {
+     "miles": 69.47999999999999,
+     "cost": 720.9316363636361,
+     "truck_a_box": 319.25373134328356
+    }
+   }
+  }
+ },
+ "rickenbacker_first_step": {
+  "lifts_a_day_now": [
+   1118.69,
+   1118.69,
+   1118.69
+  ],
+  "spare_a_day": [
+   247.97666666666666,
+   247.97666666666666,
+   247.97666666666666
+  ],
+  "stands": [
+   16,
+   24,
+   32
+  ],
+  "cost": [
+   5.76337095505861,
+   10.234058945474102,
+   16.840947936035434
+  ],
+  "yard_truck_a_box": [
+   27.83528857611483,
+   68.46932785323251,
+   108.6490231195831
+  ],
+  "under_a_truck": [
+   -3.9307249381380416,
+   43.79426509634493,
+   90.66805341312232
+  ],
+  "_straight": {
+   "lifts_a_day_now": 1118.69,
+   "spare_a_day": 247.97666666666666,
+   "stands": 16,
+   "cost": 7.52,
+   "yard_truck_a_box": 67.46268656716418,
+   "under_a_truck": 46.537313432835845
+  }
+ },
+ "hub": {
+  "1000": {
+   "stand_count": [
+    362,
+    362,
+    362
+   ],
+   "stand_carts": [
+    46,
+    46,
+    46
+   ],
+   "stand_acres": [
+    30.92875766566639,
+    36.79493127779218,
+    43.927573609412356
+   ],
+   "stand_cost": [
+    120.013221530711,
+    176.12999091259988,
+    243.29031362163167
+   ],
+   "swap_pairs": [
+    5,
+    6,
+    8
+   ],
+   "swap_stands": [
+    10,
+    12,
+    16
+   ],
+   "swap_aisle_ft": [
+    2280,
+    2736,
+    3648
+   ],
+   "swap_acres": [
+    3.768595041322314,
+    4.522314049586777,
+    6.0297520661157025
+   ],
+   "swap_cost": [
+    17.53518679694109,
+    24.019002094740095,
+    32.41904361167425
+   ],
+   "lifts": [
+    365959.86327399046,
+    442969.31859838613,
+    551867.778494499
+   ],
+   "cranes": [
+    4,
+    5,
+    7
+   ],
+   "crane_lines": [
+    1,
+    1,
+    1
+   ],
+   "trains_a_day": [
+    1.7563958697365882,
+    2.0027828305952893,
+    2.3180968441781
+   ],
+   "train_tracks": [
+    2,
+    2,
+    2
+   ],
+   "waiting_tracks": [
+    2,
+    2,
+    2
+   ],
+   "our_tracks": [
+    2,
+    2,
+    2
+   ],
+   "our_cars_at_once": [
+    11.809003047367401,
+    19.638572724456402,
+    30.22925414567778
+   ],
+   "pile": [
+    142.41586107111982,
+    327.9073855542363,
+    637.5512985782185
+   ],
+   "acres": [
+    77.6832605603715,
+    85.16508773414223,
+    94.5355514083484
+   ],
+   "lifts_an_acre": [
+    4181.786559350384,
+    5193.9976755651405,
+    6577.145370423496
+   ],
+   "works": [
+    159.2370400032576,
+    192.3446124162083,
+    242.2399235693152
+   ],
+   "cost": [
+    232.6825285521654,
+    280.94689940465116,
+    341.75525851472446
+   ],
+   "a_box": [
+    64.10921796827292,
+    80.51857667354537,
+    101.65115061258206
+   ],
+   "door_to_door": [
+    439.56641209675155,
+    468.7144473088898,
+    498.56584006598706
+   ],
+   "under_a_truck": [
+    24.43415993401294,
+    54.33245639773554,
+    83.43358790324845
+   ],
+   "_straight": {
+    "stand_count": 362,
+    "stand_carts": 46,
+    "stand_acres": 35.52685950413223,
+    "stand_cost": 170.14,
+    "swap_pairs": 6,
+    "swap_stands": 12,
+    "swap_aisle_ft": 2736,
+    "swap_acres": 4.522314049586777,
+    "swap_cost": 20.859593455555554,
+    "lifts": 420000.0,
+    "cranes": 4,
+    "crane_lines": 1,
+    "trains_a_day": 2.0,
+    "train_tracks": 2,
+    "waiting_tracks": 2,
+    "our_tracks": 2,
+    "our_cars_at_once": 17.361111111111107,
+    "pile": 249.99999999999994,
+    "acres": 83.67768595041322,
+    "lifts_an_acre": 5019.259259259259,
+    "works": 160.37909066666668,
+    "cost": 225.3792950413995,
+    "a_box": 64.78230293303344,
+    "door_to_door": 449.7823029330334,
+    "under_a_truck": 73.2176970669666
+   }
+  },
+  "3000": {
+   "stand_count": [
+    1086,
+    1086,
+    1086
+   ],
+   "stand_carts": [
+    136,
+    136,
+    136
+   ],
+   "stand_acres": [
+    92.78627299699917,
+    110.38479383337655,
+    131.78272082823707
+   ],
+   "stand_cost": [
+    360.03966459213297,
+    528.3899727377997,
+    729.8709408648951
+   ],
+   "swap_pairs": [
+    14,
+    18,
+    24
+   ],
+   "swap_stands": [
+    28,
+    36,
+    48
+   ],
+   "swap_aisle_ft": [
+    6384,
+    8208,
+    10944
+   ],
+   "swap_acres": [
+    10.552066115702479,
+    13.566942148760331,
+    18.08925619834711
+   ],
+   "swap_cost": [
+    50.401038112157515,
+    68.29340835373527,
+    92.94747178758348
+   ],
+   "lifts": [
+    1097879.5898219715,
+    1328907.9557951584,
+    1655603.335483497
+   ],
+   "cranes": [
+    10,
+    13,
+    19
+   ],
+   "crane_lines": [
+    1,
+    2,
+    2
+   ],
+   "trains_a_day": [
+    5.269187609209764,
+    6.008348491785869,
+    6.9542905325343
+   ],
+   "train_tracks": [
+    3,
+    4,
+    5
+   ],
+   "waiting_tracks": [
+    3,
+    4,
+    5
+   ],
+   "our_tracks": [
+    2,
+    4,
+    4
+   ],
+   "our_cars_at_once": [
+    35.4270091421022,
+    58.91571817336921,
+    90.68776243703334
+   ],
+   "pile": [
+    427.24758321335946,
+    983.7221566627092,
+    1912.6538957346554
+   ],
+   "acres": [
+    105.97547868320136,
+    169.72907876541234,
+    192.1816631407876
+   ],
+   "lifts_an_acre": [
+    6297.849751314918,
+    7901.593504489129,
+    10797.229991866912
+   ],
+   "works": [
+    327.06799233740594,
+    438.53509526693887,
+    579.4657123209125
+   ],
+   "cost": [
+    409.7922821059267,
+    524.5276480545069,
+    669.2746688623123
+   ],
+   "a_box": [
+    45.020238552282834,
+    59.975950504019124,
+    79.2978337772845
+   ],
+   "door_to_door": [
+    420.18662048739714,
+    447.9609882657436,
+    476.97701152604793
+   ],
+   "under_a_truck": [
+    46.02298847395207,
+    75.0488885954394,
+    102.81337951260286
+   ],
+   "_straight": {
+    "stand_count": 1086,
+    "stand_carts": 136,
+    "stand_acres": 106.5805785123967,
+    "stand_cost": 510.42,
+    "swap_pairs": 17,
+    "swap_stands": 34,
+    "swap_aisle_ft": 7752,
+    "swap_acres": 12.813223140495868,
+    "swap_cost": 59.102181457407404,
+    "lifts": 1260000.0,
+    "cranes": 11,
+    "crane_lines": 2,
+    "trains_a_day": 6.0,
+    "train_tracks": 3,
+    "waiting_tracks": 3,
+    "our_tracks": 4,
+    "our_cars_at_once": 52.083333333333336,
+    "pile": 749.9999999999999,
+    "acres": 162.70661157024796,
+    "lifts_an_acre": 7743.999999999999,
+    "works": 347.81382533333334,
+    "cost": 412.81402970806613,
+    "a_box": 47.73115839436336,
+    "door_to_door": 432.7311583943634,
+    "under_a_truck": 90.26884160563662
+   }
+  },
+  "5000": {
+   "stand_count": [
+    1810,
+    1810,
+    1810
+   ],
+   "stand_carts": [
+    227,
+    227,
+    227
+   ],
+   "stand_acres": [
+    154.64378832833194,
+    183.9746563889609,
+    219.63786804706177
+   ],
+   "stand_cost": [
+    600.066107653555,
+    880.6499545629995,
+    1216.4515681081587
+   ],
+   "swap_pairs": [
+    24,
+    30,
+    39
+   ],
+   "swap_stands": [
+    48,
+    60,
+    78
+   ],
+   "swap_aisle_ft": [
+    10944,
+    13680,
+    17784
+   ],
+   "swap_acres": [
+    18.08925619834711,
+    22.611570247933884,
+    29.39504132231405
+   ],
+   "swap_cost": [
+    83.27085086730379,
+    112.76002938791167,
+    153.82659809034385
+   ],
+   "lifts": [
+    1829799.3163699524,
+    2214846.5929919304,
+    2759338.892472495
+   ],
+   "cranes": [
+    17,
+    22,
+    31
+   ],
+   "crane_lines": [
+    2,
+    3,
+    4
+   ],
+   "trains_a_day": [
+    8.78197934868294,
+    10.013914152976447,
+    11.590484220890499
+   ],
+   "train_tracks": [
+    5,
+    6,
+    8
+   ],
+   "waiting_tracks": [
+    5,
+    6,
+    8
+   ],
+   "our_tracks": [
+    4,
+    6,
+    8
+   ],
+   "our_cars_at_once": [
+    59.04501523683701,
+    98.192863622282,
+    151.1462707283889
+   ],
+   "pile": [
+    712.0793053555991,
+    1639.536927771182,
+    3187.756492891093
+   ],
+   "acres": [
+    168.81241615268266,
+    246.6052683742371,
+    323.0017347484106
+   ],
+   "lifts_an_acre": [
+    7226.684540042879,
+    9673.823252614271,
+    12623.057152848458
+   ],
+   "works": [
+    488.5593994269065,
+    670.8435619702814,
+    936.1361364070052
+   ],
+   "cost": [
+    568.552036021725,
+    759.4144074851932,
+    1022.0674257782866
+   ],
+   "a_box": [
+    40.71665079786399,
+    55.49900317400031,
+    75.28432480812754
+   ],
+   "door_to_door": [
+    415.7775644085094,
+    443.4751807246497,
+    472.7717316602807
+   ],
+   "under_a_truck": [
+    50.22826833971931,
+    79.52557741879366,
+    107.22243559149058
+   ],
+   "_straight": {
+    "stand_count": 1810,
+    "stand_carts": 227,
+    "stand_acres": 177.63429752066116,
+    "stand_cost": 850.7,
+    "swap_pairs": 27,
+    "swap_stands": 54,
+    "swap_aisle_ft": 12312,
+    "swap_acres": 20.350413223140496,
+    "swap_cost": 93.86817055,
+    "lifts": 2100000.0,
+    "cranes": 19,
+    "crane_lines": 2,
+    "trains_a_day": 10.0,
+    "train_tracks": 5,
+    "waiting_tracks": 5,
+    "our_tracks": 4,
+    "our_cars_at_once": 86.80555555555557,
+    "pile": 1249.9999999999998,
+    "acres": 172.00413223140498,
+    "lifts_an_acre": 12209.009009009007,
+    "works": 508.56949733333335,
+    "cost": 573.5697017080662,
+    "a_box": 43.28439167739819,
+    "door_to_door": 428.28439167739816,
+    "under_a_truck": 94.71560832260184
+   }
+  }
+ },
+ "hub_link": {
+  "cost": [
+   23.671426162007425,
+   27.032234388944005,
+   31.150802728052255
+  ],
+  "drive_through": [
+   38.243390174105045,
+   53.561214859542545,
+   70.21759392127396
+  ],
+  "_straight": {
+   "cost": 24.74020437473282,
+   "drive_through": 52.8
+  },
+  "miles": 0.8951468749674173
+ },
+ "box_car_to_car_s": 111.52888888888887,
+ "airport_heights": {
+  "middle of the rail park": {
+   "ground_ft": 709.0,
+   "tallest_ft": 185.0,
+   "ft_from_runway": 9154.987433896113,
+   "ceiling_ft": 894.0,
+   "set_by": "the flat ceiling",
+   "tell_faa_above_ft": 828.347104440349,
+   "spare_ft_over_a_75_ft_crane": 110.0,
+   "tell_the_faa_75_ft": false,
+   "spare_ft_over_a_90_ft_crane": 95.0,
+   "tell_the_faa_90_ft": false
+  },
+  "the corner nearest the runway": {
+   "ground_ft": 718.4,
+   "tallest_ft": 122.83717669133102,
+   "ft_from_runway": 5345.955229172249,
+   "ceiling_ft": 841.237176691331,
+   "set_by": "runway 5R's landing slope",
+   "tell_faa_above_ft": 790.2508618924365,
+   "spare_ft_over_a_75_ft_crane": 47.837176691331024,
+   "tell_the_faa_75_ft": true,
+   "spare_ft_over_a_90_ft_crane": 32.837176691331024,
+   "tell_the_faa_90_ft": true
+  }
+ },
+ "lifts_an_acre_real_yards": {
+  "Norfolk Southern Rickenbacker, 2025": 1917.7542857142857,
+  "BNSF Kansas City at opening": 1136.3636363636363,
+  "BNSF Kansas City when full": 3409.090909090909,
+  "CSX North Baltimore, best year": 1618.0
+ },
+ "acres_as_roomy_as_real_yards": {
+  "1000": {
+   "Norfolk Southern Rickenbacker, 2025": 230.98335480105473,
+   "BNSF Kansas City at opening": 389.81300036657984,
+   "BNSF Kansas City when full": 129.93766678885993,
+   "CSX North Baltimore, best year": 273.77584585808785
+  },
+  "3000": {
+   "Norfolk Southern Rickenbacker, 2025": 692.9500644031642,
+   "BNSF Kansas City at opening": 1169.4390010997395,
+   "BNSF Kansas City when full": 389.8130003665798,
+   "CSX North Baltimore, best year": 821.3275375742635
+  },
+  "5000": {
+   "Norfolk Southern Rickenbacker, 2025": 1154.9167740052735,
+   "BNSF Kansas City at opening": 1949.065001832899,
+   "BNSF Kansas City when full": 649.6883339442996,
+   "CSX North Baltimore, best year": 1368.879229290439
+  }
+ },
+ "table": [
+  {
+   "port": "Rickenbacker",
+   "at": [
+    -82.957,
+    39.785
+   ],
+   "handles": "335,607 train lifts in 2025; about 41,000 tons by air",
+   "goods": "mixed goods in boxes",
+   "boxes_a_year": 335607,
+   "source": "https://www.norfolksouthern.com/en/newsroom/story-yard/next-era-of-intermodal-growth-at-rickenbacker (opened by the sea-line agent) ; air: https://flycolumbus.com/wp-content/uploads/2026/01/December-2025-Monthly-Stats-Report.pdf (its months add to 82.2 million, its own year total says 77.5; no unit printed, taken as pounds)",
+   "link": "yard truck, 2 miles, to our own port; crane hub later",
+   "miles": 2,
+   "cost": [
+    5.76337095505861,
+    10.234058945474102,
+    16.840947936035434
+   ],
+   "boxes": [
+    0,
+    247.97666666666666,
+    1118.69
+   ],
+   "build": "yes, first"
+  },
+  {
+   "port": "Cleveland",
+   "at": [
+    -81.702,
+    41.504
+   ],
+   "handles": "9.2 million tons (2022); 1,114 metric tons of it in boxes (2025)",
+   "goods": "iron ore, stone, salt, cement; the lake's only box dock",
+   "boxes_a_year": 78.40391220688548,
+   "source": "https://www.clevelandmetroparks.com/getmedia/efb2c4ee-c08a-4247-99be-d854ff525e94/OMPInfographic.pdf ; https://greatlakes-seaway.com/wp-content/uploads/2026/03/traffic_report_2025_en.pdf",
+   "link": "I-71 to mile 234.06, then quiet CSX track to Clark Yard; truck the last 4 miles to the docks",
+   "miles": 16.709999999999997,
+   "cost": [
+    347.63654320049346,
+    444.8684584552866,
+    557.7642997945103
+   ],
+   "boxes": [
+    0.20451530696980397,
+    0.2613463740229516,
+    140.95238095238093
+   ],
+   "boxes_on_the_link": 1071.715,
+   "build": "second, when about 1,000 boxes a day go to Cleveland. For the docks alone, no"
+  },
+  {
+   "port": "Toledo",
+   "at": [
+    -83.4593,
+    41.6592
+   ],
+   "handles": "10.2 million tons (2022); no boxes",
+   "goods": "iron ore, coal, grain",
+   "boxes_a_year": 0,
+   "source": "https://www.clevelandmetroparks.com/getmedia/efb2c4ee-c08a-4247-99be-d854ff525e94/OMPInfographic.pdf",
+   "link": "new spur north from the Turnpike, once the loop is there",
+   "miles": 11.66,
+   "cost": [
+    133.2139387277641,
+    165.38982916880633,
+    206.94308605570393
+   ],
+   "boxes": [
+    0,
+    0,
+    140.95238095238093
+   ],
+   "build": "wait"
+  },
+  {
+   "port": "Cincinnati",
+   "at": [
+    -84.541,
+    39.096
+   ],
+   "handles": "13.5 million tons on the Ohio side (2022); no boxes",
+   "goods": "coal, stone, chemicals, by barge",
+   "boxes_a_year": 0,
+   "source": "https://www.clevelandmetroparks.com/getmedia/efb2c4ee-c08a-4247-99be-d854ff525e94/OMPInfographic.pdf ; Ohio DOT port profile CNKY_071425.pdf",
+   "link": "truck from Mason",
+   "miles": 28.5,
+   "cost": [
+    0,
+    0,
+    0
+   ],
+   "boxes": [
+    0,
+    0,
+    130.0
+   ],
+   "build": "no track; truck"
+  },
+  {
+   "port": "Conneaut",
+   "at": [
+    -80.55,
+    41.97
+   ],
+   "handles": "2.9 million tons (2022); no boxes",
+   "goods": "iron ore, scrap",
+   "boxes_a_year": 0,
+   "source": "https://www.clevelandmetroparks.com/getmedia/efb2c4ee-c08a-4247-99be-d854ff525e94/OMPInfographic.pdf",
+   "link": "new spur to the nearest planned track",
+   "miles": 70.74015150451517,
+   "cost": [
+    583.1709239328321,
+    791.5683477284293,
+    1055.210803205934
+   ],
+   "boxes": [
+    0,
+    0,
+    0
+   ],
+   "build": "no"
+  },
+  {
+   "port": "Sandusky",
+   "at": [
+    -82.714,
+    41.456
+   ],
+   "handles": "1.8 million tons (2022); no boxes",
+   "goods": "coal",
+   "boxes_a_year": 0,
+   "source": "https://www.clevelandmetroparks.com/getmedia/efb2c4ee-c08a-4247-99be-d854ff525e94/OMPInfographic.pdf",
+   "link": "new spur to the nearest planned track",
+   "miles": 8.965331701093069,
+   "cost": [
+    95.98316625011569,
+    124.31332390970334,
+    158.8159312174944
+   ],
+   "boxes": [
+    0,
+    0,
+    0
+   ],
+   "build": "no"
+  },
+  {
+   "port": "Fairport Harbor",
+   "at": [
+    -81.279,
+    41.757
+   ],
+   "handles": "about 1.5 million tons (2022); no boxes",
+   "goods": "limestone, salt",
+   "boxes_a_year": 0,
+   "source": "https://www.dvidshub.net/news/498374 (search summary)",
+   "link": "new spur to the nearest planned track",
+   "miles": 43.721343638207294,
+   "cost": [
+    370.4267674561246,
+    499.921240780377,
+    662.8882311477811
+   ],
+   "boxes": [
+    0,
+    0,
+    0
+   ],
+   "build": "no"
+  },
+  {
+   "port": "Ashtabula",
+   "at": [
+    -80.797,
+    41.908
+   ],
+   "handles": "1.1 million tons (2022); no boxes",
+   "goods": "stone, coal",
+   "boxes_a_year": 0,
+   "source": "https://www.clevelandmetroparks.com/getmedia/efb2c4ee-c08a-4247-99be-d854ff525e94/OMPInfographic.pdf",
+   "link": "new spur to the nearest planned track",
+   "miles": 62.511696381594135,
+   "cost": [
+    518.2019057626862,
+    702.4833847728701,
+    935.2699873045929
+   ],
+   "boxes": [
+    0,
+    0,
+    0
+   ],
+   "build": "no"
+  },
+  {
+   "port": "Lorain",
+   "at": [
+    -82.185,
+    41.469
+   ],
+   "handles": "0.9 million tons (2022); no boxes",
+   "goods": "stone, sand",
+   "boxes_a_year": 0,
+   "source": "https://www.clevelandmetroparks.com/getmedia/efb2c4ee-c08a-4247-99be-d854ff525e94/OMPInfographic.pdf",
+   "link": "new spur to the nearest planned track",
+   "miles": 8.228455122921035,
+   "cost": [
+    90.23642834860155,
+    116.29122114949597,
+    148.0630356685392
+   ],
+   "boxes": [
+    0,
+    0,
+    0
+   ],
+   "build": "no"
+  },
+  {
+   "port": "Mid-Ohio Valley",
+   "at": [
+    -81.455,
+    39.41
+   ],
+   "handles": "13 million tons on the Ohio side (2022); no boxes",
+   "goods": "coal, stone, sand",
+   "boxes_a_year": 0,
+   "source": "https://www.clevelandmetroparks.com/getmedia/efb2c4ee-c08a-4247-99be-d854ff525e94/OMPInfographic.pdf",
+   "link": "new spur to the nearest planned track",
+   "miles": 71.10858979360118,
+   "cost": [
+    586.0432337315467,
+    795.5583688346093,
+    1060.61515532723
+   ],
+   "boxes": [
+    0,
+    0,
+    0
+   ],
+   "build": "no"
+  },
+  {
+   "port": "Portsmouth and Wheelersburg",
+   "at": [
+    -82.87,
+    38.733
+   ],
+   "handles": "no count of its own; its county is in both the Cincinnati and the Huntington port areas; no boxes",
+   "goods": "coal, stone",
+   "boxes_a_year": 0,
+   "source": "https://www.clevelandmetroparks.com/getmedia/efb2c4ee-c08a-4247-99be-d854ff525e94/OMPInfographic.pdf",
+   "link": "new spur to the nearest planned track",
+   "miles": 88.17956385458662,
+   "cost": [
+    720.7765190470707,
+    979.9914047389091,
+    1308.1945846930573
+   ],
+   "boxes": [
+    0,
+    0,
+    0
+   ],
+   "build": "no"
+  }
+ ]
+}

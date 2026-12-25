@@ -134,12 +134,16 @@ def main():
     add("Nose", "top and bottom webs beside the main pin", USE / 1000 / (2 * K.WEB_T * (2 * K.HALF_W - 2 * K.BOSS_R)) * 2.5, G, 1.0, "2.5 = crowding round the hole (guess, usual tables)")
     add("Nose", "back wall, where the neck rod pulls", USE / 1000 * ((2 * K.WEB_IN + K.WEB_T) / 4 - 3.5 / 8) / (8.0 * (K.WALL + 0.8) ** 2 / 6), G, 1.5)
     add("Neck rod", "plain part", USE / 1000 / (math.pi / 4 * K.ROD_D ** 2) * 1.3, V, 1.0, "1.3 = thread and shoulder (guess)")
-    add("Eye", "beside the bearing", USE / 1000 / (2 * 0.60 * 2.4) * 1.5, V)
-    add("Pivot pin", "bending", pin_moment(USE / 1000, 2.4, 0.9, 0.10) / disc_z(K.PIVOT_D), V, 1.7)
-    add("Fork", "lugs beside the pin", USE / 1000 / (2 * 0.9 * (4.5 - K.PIVOT_D)) * 2.0, V, 1.0)
+    add("Eye", "beside the bearing", USE / 1000 / (2 * (K.EYE_R - K.BEAR["od"] / 2) * K.BEAR["outer_w"]) * 1.5, V)
+    add("Ball bearing", "maker's static load against the pull", USE / 1000, dict(name=K.BEAR["name"], y=K.BEAR["static_lb"] / 1000, u=K.BEAR["static_lb"] / 1000), 1.0, "ksi column is the load in 1,000 lb; " + K.BEAR["src"])
+    add("Pivot pin", "bending", pin_moment(USE / 1000, K.BEAR["inner_w"], K.LUG_T, K.LUG_IN - K.BEAR["inner_w"] / 2) / disc_z(K.PIVOT_D), V, 1.7)
+    add("Fork", "lugs beside the pin", USE / 1000 / (2 * K.LUG_T * (K.LUG_W - K.PIVOT_D)) * 2.0, V, 1.0)
+    tilt = math.sin(math.radians(K.TILT))
+    root = math.sqrt(K.FORK_R ** 2 - K.LUG_IN ** 2) + math.sqrt(K.FORK_R ** 2 - (K.LUG_IN + K.LUG_T) ** 2)      # in, average width where a lug joins the round back end
+    add("Fork", f"root of one lug, neck tilted {K.TILT} degrees", USE / 1000 * tilt * K.FORK_FACE / (root * K.LUG_T ** 2 / 6) + USE / 2000 / (root * K.LUG_T), V, 1.5, "one lug takes all the lean")
     add("Pull rod", "through the ring spring", USE / 1000 / (math.pi / 4 * K.PULL_D ** 2) * 1.3, V)
-    up = math.degrees(K.HEIGHT_GAP / (2 * K.ARM))
-    lean = math.hypot(6.8, up)                                               # worst swing with the lock shut (curves.py) and worst height step together
+    up = K.TILT
+    lean = math.hypot(6.8, up)                                               # worst swing with the lock shut (curves.py) and worst tilt together
     side = USE / 1000 * math.sin(math.radians(lean))
     ang = f"pulled {lean:.1f} degrees off straight"
     tube_a = math.pi / 4 * (K.TUBE_OD ** 2 - K.TUBE_ID ** 2)
@@ -147,17 +151,19 @@ def main():
     reach = K.Y_PIVOT + K.TRAVEL - K.Y_PLATE
     add("Spring housing", "tube at the flange, " + ang, USE / 1000 / tube_a + side * reach / tube_z, G, 1.2)
     per = USE / 1000 / 8
-    add("Housing flange", "between tube and bolts", per * 1.7 / (math.pi * K.TUBE_OD / 8 * K.FLANGE_T ** 2 / 6), G, 1.5)
+    add("Housing flange", "between tube and worst bolt, " + ang, (per + side * reach * 4.75 / (6 * 4.75 ** 2)) * 1.7 / (math.pi * K.TUBE_OD / 8 * K.FLANGE_T ** 2 / 6), G, 1.5)
     bolt = per + side * reach * 4.75 / (6 * 4.75 ** 2)
-    add("Eight 3/4 in bolts", "worst bolt, " + ang, bolt / 0.334, dict(B, y=B["proof"]), 1.0, f"{bolt * 1000:,.0f} lb on it")
-    zr = side * (K.TRAVEL + 5.0) / (math.pi * (4.0 ** 4 - 3.0 ** 4) / (32 * 4.0))
-    add("Plunger", "side load in its guide", zr + USE / 1000 / (math.pi / 4 * 7.0) * 0.5, V, 1.2)
+    add("Eight 7/8 in bolts", "worst bolt, " + ang, bolt / K.BOLT_A, dict(B, y=B["proof"]), 1.0, f"{bolt * 1000:,.0f} lb on it")
+    guide = K.CAP_FRONT - K.CAP_T - 0.375                                     # middle of the front pressure ring, which the plunger slides through
+    zr = side * (K.Y_PIVOT + K.TRAVEL - guide) / (math.pi * (4.0 ** 4 - 3.0 ** 4) / (32 * 4.0))
+    add("Plunger", "in its guide, spring pulled out 3 in, " + ang, zr + USE / 1000 / (math.pi / 4 * 7.0), V, 1.2)
+    add("Housing cap", "holds the spring in when pulled", USE / 1000 / (2 * math.pi * 3.05) * 0.41 / (K.CAP_T ** 2 / 6), G, 1.5)
 
     neck_a = K.NECK_LB / 1000 / V["u"]
     print("THE PULL, PART BY PART (50,000 lb is each link's 25,000 lb twice)")
-    print(f"{'part':20s}{'where':58s}{'ksi at 50,000':>14s}{'stays bent at':>15s}{'breaks at':>12s}   steel")
+    print(f"{'part':20s}{'where':74s}{'ksi at 50,000':>14s}{'stays bent at':>15s}{'breaks at':>12s}   steel")
     for r in rows:
-        print(f"{r[0]:20s}{r[1]:58s}{r[2]:14.1f}{r[4]:12,.0f} lb{r[5]:9,.0f} lb   {r[3]}{'; ' + r[6] if r[6] else ''}")
+        print(f"{r[0]:20s}{r[1]:74s}{r[2]:14.1f}{r[4]:12,.0f} lb{r[5]:9,.0f} lb   {r[3]}{'; ' + r[6] if r[6] else ''}")
     weak = min(rows, key=lambda r: r[4])
     weak_b = min(rows, key=lambda r: r[5])
     neck_bend = math.floor(neck_a * V["y"] * 10) * 100

@@ -19,7 +19,6 @@
 8. Steel, Jeffersonville: scrap yard with cranes, melt shop with furnace and electrodes glowing, caster, tunnel furnace, hot mill, cold mill, galvanizing tower, baghouses, coil store, slag, water plant, substation, rail yard, our port.
 9. Chips, New Albany: eight fabs, one cut open to show the clean room, filters and sub-floor; utility buildings, gas towers, ultrapure water, reuse plant, wafer plant, offices, parking, trees.
 10. Whirlpool, Clyde: today's plant and three more like it, motor shops, other goods, docks, test tower, port.
-11. Lockheed Martin and RTX near Toledo: two plants making military goods, guarded gate, loading place with an earth bank round it, a Tomahawk box opened to show the canisters, the guarded string.
 12. Amazon: one center (3 million sq ft, five floors), the own-brand factory next door, vans, truck yard, port with 53 ft boxes.
 13. Water: Columbus reuse plant (filters, membranes, ultraviolet), pumps, pipes to the mill and the chip plants, clean-water tanks, lake intake for the lake side.
 14. The car, inside and out, and the lock closing (already there: car3d.js).

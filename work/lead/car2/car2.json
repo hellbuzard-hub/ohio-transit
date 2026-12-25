@@ -1,7 +1,7 @@
 {
- "car_lb": 31445,
- "low": 29873,
- "high": 35218,
+ "car_lb": 31484,
+ "low": 29909,
+ "high": 35262,
  "cg_in": 23.9,
  "taken_out_lb": 2246,
  "hill_mph": 58.7,
@@ -9,7 +9,7 @@
  "fits": true,
  "fails": [
   "ride: FAIL  side wind at 45 mph in a curve, 10% of load left at, mph               107        66       242    75 or more",
-  "ride: FAIL  side push over load, 300 ft factory curve                class 1      1.19      1.19      1.18    1.0 or less",
+  "ride: FAIL  side push over load, 300 ft factory curve                class 1      1.19      1.20      1.18    1.0 or less",
   "ride: FAIL  snow plow stays 3 to 6 in above the rail (49 CFR 229.123, for locomotives): 3.1 in under a full box, 5.2 empty, 6.2 with no box",
   "ride: FAIL  side wind at 45 mph in a curve, 10% of load left at, mph: empty box",
   "ride: FAIL  side push over load, 300 ft factory curve on class 1 track: full box, empty box, no box",

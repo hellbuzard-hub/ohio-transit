@@ -1,0 +1,651 @@
+{
+ "first_line_miles": 227.0,
+ "stops_miles_from_south_end": {
+  "Cincinnati": 0.0,
+  "Jeffersonville": 40.5,
+  "Columbus South": 79.8,
+  "Columbus North": 114.6,
+  "Mansfield": 168.6,
+  "Cleveland": 227.0
+ },
+ "break_even_miles": [
+  55.27871869446153,
+  34.005161359802514,
+  183.32268492321145,
+  112.91367798427382
+ ],
+ "in_sight": 3094.983333333333,
+ "in_sight_i71_trips": 1686.0124548591878,
+ "in_sight_flows": [
+  {
+   "frm": "Jeffersonville",
+   "to": "Columbus South",
+   "what": "steel coil",
+   "boxes": 63.9,
+   "first_line_miles": 39.3,
+   "loop_miles": 0,
+   "road_miles": 47.3,
+   "cheaper_than_truck_pct": 24
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Columbus North",
+   "what": "steel coil",
+   "boxes": 54.8,
+   "first_line_miles": 74.1,
+   "loop_miles": 0,
+   "road_miles": 65.2,
+   "cheaper_than_truck_pct": 26
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Cleveland",
+   "what": "steel coil, some to go on by lake, river or rail",
+   "boxes": 68.5,
+   "first_line_miles": 186.5,
+   "loop_miles": 0,
+   "road_miles": 168.0,
+   "cheaper_than_truck_pct": 47
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Toledo",
+   "what": "steel coil, some to go on by lake, river or rail",
+   "boxes": 63.9,
+   "first_line_miles": 40.5,
+   "loop_miles": 207.0,
+   "road_miles": 183.3,
+   "cheaper_than_truck_pct": 40
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Sidney-Anna",
+   "what": "steel coil",
+   "boxes": 41.1,
+   "first_line_miles": 40.5,
+   "loop_miles": 95.0,
+   "road_miles": 79.2,
+   "cheaper_than_truck_pct": 11
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Dayton",
+   "what": "steel coil",
+   "boxes": 36.5,
+   "first_line_miles": 40.5,
+   "loop_miles": 57.0,
+   "road_miles": 40.0,
+   "cheaper_than_truck_pct": -42
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Cincinnati",
+   "what": "steel coil, some to go on by lake, river or rail",
+   "boxes": 45.6,
+   "first_line_miles": 40.5,
+   "loop_miles": 0,
+   "road_miles": 42.5,
+   "cheaper_than_truck_pct": 15
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Findlay",
+   "what": "steel coil",
+   "boxes": 22.9,
+   "first_line_miles": 40.5,
+   "loop_miles": 162.0,
+   "road_miles": 141.7,
+   "cheaper_than_truck_pct": 34
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Sandusky-Norwalk",
+   "what": "steel coil",
+   "boxes": 18.3,
+   "first_line_miles": 186.5,
+   "loop_miles": 56.0,
+   "road_miles": 147.8,
+   "cheaper_than_truck_pct": 27
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Lordstown",
+   "what": "steel coil",
+   "boxes": 18.3,
+   "first_line_miles": 186.5,
+   "loop_miles": 55.0,
+   "road_miles": 205.7,
+   "cheaper_than_truck_pct": 47
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Mansfield",
+   "what": "steel coil",
+   "boxes": 13.6,
+   "first_line_miles": 128.1,
+   "loop_miles": 0,
+   "road_miles": 117.6,
+   "cheaper_than_truck_pct": 42
+  },
+  {
+   "frm": "Jeffersonville",
+   "to": "Mingo Junction",
+   "what": "steel coil, some to go on by lake, river or rail",
+   "boxes": 9.1,
+   "first_line_miles": 39.3,
+   "loop_miles": 147.0,
+   "road_miles": 187.6,
+   "cheaper_than_truck_pct": 53
+  },
+  {
+   "frm": "Cleveland",
+   "to": "Jeffersonville",
+   "what": "steel scrap, riding back in the coil boxes",
+   "boxes": 29.8,
+   "first_line_miles": 186.5,
+   "loop_miles": 0,
+   "road_miles": 168.0,
+   "cheaper_than_truck_pct": 47
+  },
+  {
+   "frm": "Columbus South",
+   "to": "Jeffersonville",
+   "what": "steel scrap, riding back in the coil boxes",
+   "boxes": 24.7,
+   "first_line_miles": 39.3,
+   "loop_miles": 0,
+   "road_miles": 47.3,
+   "cheaper_than_truck_pct": 24
+  },
+  {
+   "frm": "Cincinnati",
+   "to": "Jeffersonville",
+   "what": "steel scrap, riding back in the coil boxes",
+   "boxes": 19.8,
+   "first_line_miles": 40.5,
+   "loop_miles": 0,
+   "road_miles": 42.5,
+   "cheaper_than_truck_pct": 15
+  },
+  {
+   "frm": "Toledo",
+   "to": "Jeffersonville",
+   "what": "steel scrap, riding back in the coil boxes",
+   "boxes": 14.8,
+   "first_line_miles": 40.5,
+   "loop_miles": 207.0,
+   "road_miles": 183.3,
+   "cheaper_than_truck_pct": 40
+  },
+  {
+   "frm": "Dayton",
+   "to": "Jeffersonville",
+   "what": "steel scrap, riding back in the coil boxes",
+   "boxes": 9.9,
+   "first_line_miles": 40.5,
+   "loop_miles": 57.0,
+   "road_miles": 40.0,
+   "cheaper_than_truck_pct": -42
+  },
+  {
+   "frm": "Cleveland",
+   "to": "Columbus North",
+   "what": "chip factory supplies, spare parts and packing; nothing dangerous",
+   "boxes": 19.6,
+   "first_line_miles": 112.4,
+   "loop_miles": 0,
+   "road_miles": 116.5,
+   "cheaper_than_truck_pct": 29
+  },
+  {
+   "frm": "Columbus North",
+   "to": "Cleveland",
+   "what": "empty packing, scrap parts, plain waste",
+   "boxes": 9.8,
+   "first_line_miles": 112.4,
+   "loop_miles": 0,
+   "road_miles": 116.5,
+   "cheaper_than_truck_pct": 29
+  },
+  {
+   "frm": "Toledo",
+   "to": "Columbus North",
+   "what": "chip factory supplies, spare parts and packing; nothing dangerous",
+   "boxes": 14.0,
+   "first_line_miles": 112.4,
+   "loop_miles": 111.0,
+   "road_miles": 140.8,
+   "cheaper_than_truck_pct": 4
+  },
+  {
+   "frm": "Columbus North",
+   "to": "Toledo",
+   "what": "empty packing, scrap parts, plain waste",
+   "boxes": 7.0,
+   "first_line_miles": 112.4,
+   "loop_miles": 111.0,
+   "road_miles": 140.8,
+   "cheaper_than_truck_pct": 4
+  },
+  {
+   "frm": "Cincinnati",
+   "to": "Columbus North",
+   "what": "chip factory supplies, spare parts and packing; nothing dangerous",
+   "boxes": 14.0,
+   "first_line_miles": 114.6,
+   "loop_miles": 0,
+   "road_miles": 103.5,
+   "cheaper_than_truck_pct": 19
+  },
+  {
+   "frm": "Columbus North",
+   "to": "Cincinnati",
+   "what": "empty packing, scrap parts, plain waste",
+   "boxes": 7.0,
+   "first_line_miles": 114.6,
+   "loop_miles": 0,
+   "road_miles": 103.5,
+   "cheaper_than_truck_pct": 19
+  },
+  {
+   "frm": "Dayton",
+   "to": "Columbus North",
+   "what": "chip factory supplies, spare parts and packing; nothing dangerous",
+   "boxes": 8.4,
+   "first_line_miles": 34.8,
+   "loop_miles": 70.0,
+   "road_miles": 91.1,
+   "cheaper_than_truck_pct": 13
+  },
+  {
+   "frm": "Columbus North",
+   "to": "Dayton",
+   "what": "empty packing, scrap parts, plain waste",
+   "boxes": 4.2,
+   "first_line_miles": 34.8,
+   "loop_miles": 70.0,
+   "road_miles": 91.1,
+   "cheaper_than_truck_pct": 13
+  },
+  {
+   "frm": "Cleveland",
+   "to": "Columbus South",
+   "what": "cold-rolled steel coil to be coated, one coil in a box",
+   "boxes": 26.7,
+   "first_line_miles": 147.2,
+   "loop_miles": 0,
+   "road_miles": null,
+   "cheaper_than_truck_pct": null
+  },
+  {
+   "frm": "Middletown",
+   "to": "Columbus South",
+   "what": "cold-rolled steel coil to be coated, one coil in a box",
+   "boxes": 26.7,
+   "first_line_miles": 0,
+   "loop_miles": 94.0,
+   "road_miles": null,
+   "cheaper_than_truck_pct": null
+  },
+  {
+   "frm": "Lima",
+   "to": "Dayton",
+   "what": "bottled laundry soap and softener",
+   "boxes": 24.4,
+   "first_line_miles": 0,
+   "loop_miles": 72.0,
+   "road_miles": null,
+   "cheaper_than_truck_pct": null
+  },
+  {
+   "frm": "Columbus North",
+   "to": "Cleveland",
+   "what": "beer in cans and bottles",
+   "boxes": 7.6,
+   "first_line_miles": 112.4,
+   "loop_miles": 0,
+   "road_miles": null,
+   "cheaper_than_truck_pct": null
+  },
+  {
+   "frm": "Columbus South",
+   "to": "Sidney-Anna",
+   "what": "baled paper and cardboard for recycling",
+   "boxes": 6.1,
+   "first_line_miles": 0,
+   "loop_miles": 108.0,
+   "road_miles": null,
+   "cheaper_than_truck_pct": null
+  },
+  {
+   "frm": "Columbus South",
+   "to": "Dayton",
+   "what": "baled steel and aluminum cans",
+   "boxes": 0.8,
+   "first_line_miles": 0,
+   "loop_miles": 70.0,
+   "road_miles": null,
+   "cheaper_than_truck_pct": null
+  }
+ ],
+ "in_sight_long_way_round": 46.43333333333333,
+ "in_sight_i71_trips_if_all_clyde_runs_to_rickenbacker": 2090.72543560971,
+ "washers_with_two_ends": 51.85961315776998,
+ "in_sight_strict": 2677.40961315777,
+ "in_sight_strict_i71_trips": 1475.2317708187134,
+ "people_north_end": 4034376,
+ "people_south_end": 2420747,
+ "people_near": {
+  "Cincinnati": 2420747,
+  "Jeffersonville": 913211,
+  "Columbus South": 1249848,
+  "Columbus North": 1474945,
+  "Mansfield": 1706321,
+  "Cleveland": 4034376
+ },
+ "iron_tons": [
+  837748.0,
+  2094370.0,
+  2890841.8131359853
+ ],
+ "steel_park_tons": [
+  250000.0,
+  900000.0,
+  1500000.0
+ ],
+ "truckloads_a_car": 0.2212830013895322,
+ "car_parts": [
+  36.8805002315887,
+  88.51320055581289,
+  177.02640111162574
+ ],
+ "import_boxes_a_person": 0.042358216791545854,
+ "ohio_import_boxes": 1666.0119213485737,
+ "drink_lb_a_person": 718.9497,
+ "campus_people": 8465490.0,
+ "ohio_old_boxes_tons": 1174785.4236558143,
+ "paper_mill_tons": [
+  117478.54236558144,
+  293696.35591395356,
+  469914.16946232575
+ ],
+ "ohio_scrap_tons": [
+  2340000.0,
+  3120000.0,
+  3900000.0
+ ],
+ "more_scrap": [
+  0,
+  61.22397260273975,
+  190.3335616438356
+ ],
+ "flows_that_fail_the_truck_test": [],
+ "projects": {
+  "Lake iron plant": {
+   "boxes": [
+    96,
+    239,
+    330
+   ],
+   "i71_average_trips": [
+    132,
+    330,
+    456
+   ]
+  },
+  "Scrap yards at the ports": {
+   "boxes": [
+    0,
+    61,
+    190
+   ],
+   "i71_average_trips": [
+    0,
+    44,
+    135
+   ]
+  },
+  "Steel users' park": {
+   "boxes": [
+    29,
+    103,
+    171
+   ],
+   "i71_average_trips": [
+    34,
+    121,
+    202
+   ]
+  },
+  "Car plant and its parts makers": {
+   "boxes": [
+    37,
+    89,
+    177
+   ],
+   "i71_average_trips": [
+    50,
+    120,
+    240
+   ]
+  },
+  "Import warehouses at both ends": {
+   "boxes": [
+    36,
+    91,
+    273
+   ],
+   "i71_average_trips": [
+    33,
+    83,
+    248
+   ]
+  },
+  "Farm goods in the boxes going back": {
+   "boxes": [
+    4,
+    27,
+    137
+   ],
+   "i71_average_trips": [
+    3,
+    19,
+    96
+   ]
+  },
+  "Food and drinks campus": {
+   "boxes": [
+    64,
+    154,
+    342
+   ],
+   "i71_average_trips": [
+    67,
+    161,
+    356
+   ]
+  },
+  "Recycled paper mill": {
+   "boxes": [
+    23,
+    57,
+    91
+   ],
+   "i71_average_trips": [
+    18,
+    44,
+    71
+   ]
+  },
+  "Four makers of bulky goods": {
+   "boxes": [
+    8,
+    24,
+    52
+   ],
+   "i71_average_trips": [
+    7,
+    19,
+    39
+   ]
+  },
+  "Data center gear": {
+   "boxes": [
+    5,
+    20,
+    60
+   ],
+   "i71_average_trips": [
+    4,
+    17,
+    50
+   ]
+  }
+ },
+ "new_boxes": [
+  301.6088736547177,
+  865.0239460139387,
+  1823.0398846521127
+ ],
+ "new_i71_trips": [
+  347.5202248699092,
+  957.367341933186,
+  1892.4417138400042
+ ],
+ "all_boxes": [
+  1631.6088736547176,
+  3960.007279347272,
+  5223.039884652113
+ ],
+ "all_i71_trips": [
+  1072.0464414772318,
+  2643.379796792374,
+  3744.613996896318
+ ],
+ "all_boxes_strict": 3542.4335591717086,
+ "all_i71_trips_strict": 2432.599112751899,
+ "short_of_5000": 1039.9927206527282,
+ "share_of_payback": 48.770844959268885,
+ "times_upkeep": 3.247395327754759,
+ "share_of_track_paid_pct": 39.717320816160964,
+ "hang_on_the_mill": [
+  958.7303652968037,
+  24.210318256153084,
+  46.59374273055972
+ ],
+ "share_of_us_market": {
+  "Lake iron plant": "one buyer: 72% of the iron the mill eats",
+  "Scrap yards at the ports": "2.2% of US scrap, with the 99 boxes already counted",
+  "Steel users' park": "0.9% of the steel the US uses",
+  "Car plant and its parts makers": "1.9% of US car and light truck sales",
+  "Import warehouses at both ends": "0.2% of US box imports",
+  "Food and drinks campus": "0.5% of US bottled water and soft drinks, 0.15% of food and household goods",
+  "Recycled paper mill": "0.9% of US old cardboard",
+  "Four makers of bulky goods": "1 to 3% each (guess)",
+  "Data center gear": "not known",
+  "Farm goods in the boxes going back": "3% of Ohio's soybeans"
+ },
+ "iron_train": [
+  69.81233333333334,
+  1.4324116560111153
+ ],
+ "pratt_share_of_ohio_old_boxes_pct": 36.176819310325,
+ "lost_if_a_truck_does_one_end": [
+  452.8828942563725,
+  407.1147819644918
+ ],
+ "needs_the_53_ft_box": [
+  132.52419851739845,
+  109.8699264449241
+ ],
+ "loop_leg_to_lorain": [
+  24.0,
+  750.6607929515418
+ ],
+ "road_salt": [
+  15.962884322678844,
+  17.402123257602685,
+  11.435853583933147
+ ],
+ "trash": [
+  81.65884879999999,
+  38.04709077027763
+ ],
+ "pellets": [
+  95.94092592592592,
+  0
+ ],
+ "aluminum": [
+  95.53266666666667,
+  22.641242
+ ],
+ "one_national_plant": 11.033960246334038,
+ "likely_with_trash_and_pellets": [
+  4137.607054073197,
+  2681.4268875626512
+ ],
+ "half_the_imports_adds": [
+  630.5405478537585,
+  530.9866365337533
+ ],
+ "mill_at_its_top_adds": [
+  541.6745370957044,
+  411.81901098091896
+ ],
+ "with_both": [
+  5132.222364296735,
+  3586.185444307046,
+  66.16578310529606
+ ],
+ "box_miles_needed": 731700,
+ "end_to_end_boxes_needed": 1651.2939534494694,
+ "trucks_passing_through": [
+  -28,
+  -3
+ ],
+ "steel_boxes_north_south_empty_pct": [
+  38982.701847711825,
+  58097.15595782159,
+  16.45042153525279
+ ],
+ "closed_boxes_north_south_empty_pct": [
+  35608.19795770821,
+  26828.38779182403,
+  12.328355083163636
+ ],
+ "yard_spare_lifts": 247.97666666666666,
+ "yard_lifts_needed": 213.6049996333959,
+ "yard_lifts_in_the_stretch_case": [
+  1183.6673809468705,
+  4.773301443469966
+ ],
+ "workers": [
+  7330,
+  14910,
+  24230
+ ],
+ "power_mw": [
+  123.5,
+  251,
+  452
+ ],
+ "water_mgd": [
+  3.7,
+  8.0,
+  16.0
+ ],
+ "cost_musd": [
+  4805,
+  7990,
+  13360
+ ],
+ "power_left_mw": 812,
+ "workers_with_the_plan": 45010,
+ "share_of_unemployed_pct": 21.54619435136429,
+ "spurs": [
+  46.95010914058629,
+  192.49544747640377
+ ],
+ "flows_kept": 24,
+ "sites": 15
+}

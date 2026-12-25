@@ -2,6 +2,7 @@
 
 Run: python3 work/lock-engineer/sums.py      runs in a second. "guess" marks what I could not look up.
 """
+import csv
 import math
 import os
 import sys
@@ -17,18 +18,35 @@ MPA = 145.04                                    # psi per MPa
 def reach():
     print("REACH, up and down (sideways and angle are in join.py)")
     can = K.LIP_OUT - K.PEG_HALF
-    dip, hump = 0.5, K.ARM * math.sin(math.radians(1.0))                       # guess: half an inch of track dip; 1 degree of hump or valley
-    need = K.HEIGHT_GAP + dip + hump
-    print(f"  Locks can meet {K.HEIGHT_GAP} in apart in height (one car empty on new wheels, one full on worn ones), plus {dip} in of track dip and {hump:.1f} in of hump: {need:.1f} in.")
-    print(f"  The guide lips take in {can:.2f} in up or down: {'PASS' if can >= need else 'MISS'}")
+    need = K.HEIGHT_NEED_6040
+    print(f"  Locks can meet {K.HEIGHT_GAP} in apart in height (one car empty on new wheels, one full on worn ones), and {K.HEIGHT_NEED} in with dips, humps and the 53 ft car, or {need} in with a full box loaded 60/40 (work/car-engineer/long53/report.md).")
+    print(f"  The guide lip takes in {can:.2f} in up or down: {'PASS' if can >= need else 'MISS'}")
     k, mu = 100.0, 0.3                                                          # lb per in at the face, neck support spring (guess)
     lift = need / 2 * k
     push = lift * (1 + mu) / (1 - mu)
-    print(f"  Lifting one nose and pressing the other down takes {push:,.0f} lb of push on the 45 degree lips; the car gives {4000:,} lb.")
-    tilt = math.degrees(K.HEIGHT_GAP / (2 * K.ARM))
-    print(f"  Locked, the two necks then slope {tilt:.1f} degrees, and 50,000 lb of pull leans {50000 * math.sin(math.radians(tilt)):,.0f} lb up on one car and down on the other. In strength.py.")
-    print("  Tilt: the ball bearing at the pivot turns 5 degrees; two cars on good track lean 1 to 2 degrees differently (guess).")
+    print(f"  Lifting one nose and pressing the other down takes {push:,.0f} lb of push on the 45 degree lip; a creeping car may push 1,000 lb (creep_push_lb). In motion: height.py.")
+    print(f"  Tilt: the neck needs {K.TILT} degrees; the bearing turns {K.BEAR['tilt']:.0f} (maker's sheet) and nothing touches at {K.TILT} (clash.py).")
     return can >= need
+
+
+def lean():
+    """Does a 50,000 lb pull or push on a tilted neck lift the end wheels of a bare car?"""
+    print("\nLEAN ON THE CAR (neck tilted, bare car)")
+    rows = [r for r in csv.reader(open(os.path.join(HERE, "load_table.csv"), encoding="utf-8")) if len(r) > 3]
+    worst = max(max(float(r[1]), float(r[2])) for r in rows if r[3] in ("normal running", "towing", "joining", "emergency stop, brakes matched to load"))
+    car, pull = 31445.0, 50000.0                                                # lb, spec/numbers.json car_lb
+    axle, arm = car / 2, (K.Y_PIVOT + 168) / 336                                # lb on one axle; the pull acts at the pivot, outside the axles
+    up = pull * math.sin(math.radians(K.TILT))
+    print(f"  At {K.TILT} degrees a {pull:,.0f} lb pull leans {up:,.0f} lb. A pull lifts the LOWER of two cars, a push lifts the HIGHER one. The bare car is the higher one beside a full car, so a pull presses it down and a push lifts it.")
+    left = axle - up * arm
+    print(f"  Lifted at one end, the near axle of a {car:,.0f} lb car keeps {left:,.0f} of its {axle:,.0f} lb ({left / axle:.0%}): the wheels stay down. They would lift at {axle / arm / math.sin(math.radians(K.TILT)):,.0f} lb.")
+    keep, least = 0.51, 0.10                                                    # share of wheel load kept in the worst class 4 dip or twist, and the least the car engineer allows: work/car-engineer/report.md, ride.py
+    lim = lambda deg: (keep - least) * axle / arm / math.sin(math.radians(deg))
+    print(f"  But bouncing through a dip at 45 mph a wheel already drops to {keep:.0%} of its load, and the car engineer wants {least:.0%} always left. That leaves room for {lim(K.TILT):,.0f} lb at {K.TILT} degrees and {lim(7.0):,.0f} at 7.0.")
+    side = math.sin(math.radians(6.8 + math.degrees(2 * 1.4 / (2 * K.ARM))))    # swing on a 300 ft curve with loose play, as in loads.py
+    curve = (0.4 * axle + 5000) / arm / (side + 0.4 * math.sin(math.radians(K.TILT)))
+    print(f"  On a 300 ft curve at walking pace, the side-force limit (loads.py) allows {curve:,.0f} lb with the neck tilted {K.TILT} degrees the lifting way.")
+    print(f"LEAN: 50,000 lb does not lift the wheels of a standing bare car, but the limit with the neck at {K.TILT} degrees in motion should be {math.floor(min(lim(K.TILT), curve) / 1000) * 1000:,.0f} lb. Planned running, towing and joining peak at {worst:,.0f} lb (loads.py): {'PASS' if min(lim(K.TILT), curve) > worst else 'MISS'}")
 
 
 def opening():
@@ -107,7 +125,7 @@ def rescue():
     print("  Too heavy to lift by hand, so it is hung on the locomotive with the shop hoist, in the yard, with nothing in front of it. One at each hub. No car carries one.")
     lo, hi = 31.5, 34.5                                                         # in, locomotive and car coupler height: https://www.law.cornell.edu/cfr/text/49/231.31
     worst = max(hi - (K.Z_FULL - 1.0), 35.5 - lo)
-    print(f"  A locomotive's coupler sits {lo} to {hi} in up. Our lock sits {K.Z_FULL - 1.0:.1f} to 35.5. Worst step {worst:.1f} in, the guide lips take {K.LIP_OUT - K.PEG_HALF:.2f}: {'PASS' if worst < K.LIP_OUT - K.PEG_HALF else 'MISS'}")
+    print(f"  A locomotive's coupler sits {lo} to {hi} in up. Our lock sits {K.Z_FULL - 1.0:.1f} to 35.5. Worst step {worst:.1f} in, the guide lip takes {K.LIP_OUT - K.PEG_HALF:.2f}: {'PASS' if worst < K.LIP_OUT - K.PEG_HALF else 'MISS'}")
     ten = 10 * K.FULL_LB * (0.03 + 0.002)
     print(f"  Pull for ten dead full cars up 3%: {ten:,.0f} lb, under the 50,000 lb the lock works at. One: {ten / 10:,.0f} lb.")
     print("  Brakes: springs hold a dead car's brakes on. The locomotive's 74 V supply (guess) feeds a small box that holds them off through the lock's data pins; lose the locomotive, the air pipe or the lock, and they clamp.")
@@ -116,6 +134,7 @@ def rescue():
 
 def main():
     a = reach()
+    lean()
     servo = opening()
     cold(servo)
     power()

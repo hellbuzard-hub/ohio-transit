@@ -39,56 +39,56 @@ ENGINE AND POWER                                                                
    Backup battery, 24 volts, for track brakes and computers                     1 x    110 =    110   guess
    Battery 2, 60 kWh, fast-charge kind, where the engine was                    1 x  1,945 =  1,945   other
    Battery fire wall and vent ducts                                             1 x     85 =     85   guess
-PICKUP, SENSORS, PLOWS, LOCKS, COVERS                                            2,296 lb   (old car 2,456)
+PICKUP, SENSORS, PLOWS, LOCKS, COVERS                                            2,332 lb   (old car 2,456)
    Pickup shoe arms, one each side                                              2 x    120 =    240   other
    Sensor pods: radar, laser scanner, cameras, lamps                            4 x    105 =    420   guess
    Snow plows                                                                   2 x    222 =    444   count
-   End locks                                                                    2 x    515 =  1,030   other
+   End locks                                                                    2 x    533 =  1,066   other
    Side covers, lamps, steps                                                    1 x    162 =    162   guess
-ALLOWANCE                                                                        2,329 lb   (old car 2,467)
-   Allowance: wiring, pipes, welds, bolts, paint and coolant, 8%                1 x  2,329 =  2,329   guess
+ALLOWANCE                                                                        2,332 lb   (old car 2,467)
+   Allowance: wiring, pipes, welds, bolts, paint and coolant, 8%                1 x  2,332 =  2,332   guess
 
-EMPTY CAR: 31,445 lb likely, 29,873 low, 35,218 high (guess: 5% under to 12% over)
-   of that, makers' pages 1,459, counted from size 19,020, other engineers 5,560, guesses 5,406 lb
-   14,235 lb lighter than the old car (45,680 lb)
+EMPTY CAR: 31,484 lb likely, 29,909 low, 35,262 high (guess: 5% under to 12% over)
+   of that, makers' pages 1,459, counted from size 19,020, other engineers 5,596, guesses 5,409 lb
+   14,196 lb lighter than the old car (45,680 lb)
    center of gravity 23.9 in above the rail, -0.8 in along the car from the middle
    weight on each axle that does not ride on the springs: 4,878 lb
-   with full box: 98,645 lb, 24,661 lb a wheel, center of gravity 77.8 in
-   with empty box: 40,245 lb, 10,061 lb a wheel, center of gravity 41.2 in
+   with full box: 98,684 lb, 24,671 lb a wheel, center of gravity 77.8 in
+   with empty box: 40,284 lb, 10,071 lb a wheel, center of gravity 41.2 in
 
 LOAD ON ONE WHEEL  (limit 32,875 lb for a 33 in P-33 wheel; 27,500 for the thinner J-33: AAR M-107/M-208 Fig. B.9)
-  PASS  full 67,200 lb box, loaded evenly: 24,661 lb
-  PASS  full 67,200 lb box, 60% of it at one end: 28,021 lb
-  PASS  newest 79,366 lb box, loaded evenly: 27,703 lb
-  PASS  newest 79,366 lb box, 60% of it at one end: 31,671 lb
+  PASS  full 67,200 lb box, loaded evenly: 24,671 lb
+  PASS  full 67,200 lb box, 60% of it at one end: 28,031 lb
+  PASS  newest 79,366 lb box, loaded evenly: 27,712 lb
+  PASS  newest 79,366 lb box, 60% of it at one end: 31,681 lb
 
 DONE WHEN
-  PASS  38,000 lb or less, empty, even at the high end: 31,445 lb likely, 35,218 lb high
+  PASS  38,000 lb or less, empty, even at the high end: 31,484 lb likely, 35,262 lb high
 
 
 ===== frame.py
 FRAME STRENGTH
   Side beam: 12 in wide, 19 in deep, 0.5 in top and bottom, 0.25 in sides; area 21.0 in2, stiffness 1,270 in4, 71 lb a foot
   Model: 210 joints, 226 short beams. Steel: A572 grade 50, yields at 50,000 psi, breaks at 65,000
-  Weight on the springs without a box: 21,689 lb (weigh.py says 21,689)
-  Check: the eight springs hold up 88,889 lb of 88,889 (PASS)
+  Weight on the springs without a box: 21,728 lb (weigh.py says 21,728)
+  Check: the eight springs hold up 88,928 lb of 88,928 (PASS)
   Check by hand: 33,600 lb x 56.9 in of overhang = 1.91 million lb-in at the outer spring; the model says 1.91 (PASS, within 3%)
 
   Load                                                                       worst stress  times as strong   where
-  Standing still, full box                                                      8,387 psi       5.96 x   PASS (need 2)  side beam, 13.1 ft from mid-car
-  Full box bouncing 30% on rough track, 50,000 lb pull                         13,561 psi       3.69 x   PASS (need 2)  side beam, 11.8 ft from mid-car
-  TWICE a full box on the corners                                              16,864 psi       2.96 x   PASS (need 2)  side beam, 11.8 ft from mid-car
-  TWICE a full box and a 50,000 lb pull                                        19,300 psi       2.59 x   PASS (need 2)  side beam, 11.8 ft from mid-car
-  TWICE a full box and a 50,000 lb push                                        19,774 psi       2.53 x   PASS (need 2)  side beam, 11.8 ft from mid-car
-  The same pull, 7 degrees to one side                                         19,602 psi       2.55 x   PASS (need 2)  side beam, 11.8 ft from mid-car
-  Box loaded 60/40 end to end, twice over, and the pull                        22,008 psi       2.27 x   PASS (need 1.5)  side beam, 11.8 ft from mid-car
-  Box shoved sideways at 0.3 of its weight, and the pull                       12,026 psi       4.16 x   PASS (need 1.5)  side beam, 11.8 ft from mid-car
-  Lock proof: full box and a 100,000 lb pull                                   16,513 psi       3.03 x   PASS (need 1)  cross beam inside the axle, 11.8 ft from mid-car
-  Lock proof: full box and a 100,000 lb pull, 7 degrees                        17,812 psi       2.81 x   PASS (need 1)  cross beam at the lock, 16.2 ft from mid-car
-  Lock limit: full box and a 150,000 lb pull, 7 degrees (against breaking)     26,157 psi       2.49 x   PASS (need 1)  cross beam at the lock, 16.2 ft from mid-car
-  Twice the newest 79,366 lb box and the pull                                  22,226 psi       2.25 x   PASS (need 1.5)  side beam, 11.8 ft from mid-car
+  Standing still, full box                                                      8,391 psi       5.96 x   PASS (need 2)  side beam, 13.1 ft from mid-car
+  Full box bouncing 30% on rough track, 50,000 lb pull                         13,567 psi       3.69 x   PASS (need 2)  side beam, 11.8 ft from mid-car
+  TWICE a full box on the corners                                              16,869 psi       2.96 x   PASS (need 2)  side beam, 11.8 ft from mid-car
+  TWICE a full box and a 50,000 lb pull                                        19,305 psi       2.59 x   PASS (need 2)  side beam, 11.8 ft from mid-car
+  TWICE a full box and a 50,000 lb push                                        19,780 psi       2.53 x   PASS (need 2)  side beam, 11.8 ft from mid-car
+  The same pull, 7 degrees to one side                                         19,607 psi       2.55 x   PASS (need 2)  side beam, 11.8 ft from mid-car
+  Box loaded 60/40 end to end, twice over, and the pull                        22,012 psi       2.27 x   PASS (need 1.5)  side beam, 11.8 ft from mid-car
+  Box shoved sideways at 0.3 of its weight, and the pull                       12,031 psi       4.16 x   PASS (need 1.5)  side beam, 11.8 ft from mid-car
+  Lock proof: full box and a 100,000 lb pull                                   16,514 psi       3.03 x   PASS (need 1)  cross beam inside the axle, 11.8 ft from mid-car
+  Lock proof: full box and a 100,000 lb pull, 7 degrees                        17,803 psi       2.81 x   PASS (need 1)  cross beam at the lock, 16.2 ft from mid-car
+  Lock limit: full box and a 150,000 lb pull, 7 degrees (against breaking)     26,148 psi       2.49 x   PASS (need 1)  cross beam at the lock, 16.2 ft from mid-car
+  Twice the newest 79,366 lb box and the pull                                  22,231 psi       2.25 x   PASS (need 1.5)  side beam, 11.8 ft from mid-car
 
-  By part, twice a full box and the pull: side beam 19,300, cross beam at the lock 10,221, cross beam inside the axle 10,014, hangers 5,781, center beam 5,774, ties 870 psi
+  By part, twice a full box and the pull: side beam 19,305, cross beam at the lock 10,212, cross beam inside the axle 10,016, hangers 5,779, center beam 5,776, ties 870 psi
 
 SAG  (box corners below the frame over the axles; middle of the frame above it; from the empty car)
   full box                           corners 0.42 in down, middle 0.44 in up
@@ -101,7 +101,7 @@ SAG  (box corners below the frame over the axles; middle of the frame above it; 
   PASS  side plates are thick enough not to buckle first: 72, limit 137 (same rule)
 
 WEARING OUT  (steel cracks if bent often enough; US bridge rule for ordinary cross welds, 'category C': seen in a search result, page not opened, so guess)
-  PASS  bouncing 30% each way swings the stress by 5,032 psi; below 10,000 it never cracks
+  PASS  bouncing 30% each way swings the stress by 5,035 psi; below 10,000 it never cracks
   PASS  loading and unloading swings it by 8,562 psi: good for 7.0 million loads; 25 years at 3 a day is 27,375
 
 TWIST  the frame gives 65.0 million lb-in per radian: a 2.25 in twist between axles would take 41,318 lb off a wheel if the springs were solid (ride.py uses this)
@@ -109,13 +109,13 @@ TWIST  the frame gives 65.0 million lb-in per radian: a 2.25 in twist between ax
 LOCK PLATE  50,000 lb goes into two plates behind it: 5,970 psi of shear; into 48 in of 3/8 in weld: 3,931 psi, 11,792 at 150,000 lb (21,000 allowed on 70 ksi weld metal, usual rule, guess)
 
 DONE WHEN
-  PASS  Frame at least twice as strong as the worst load: 2.53 times under yield, 19,774 psi with twice a full box and a 50,000 lb push (2.59 times with the pull)
+  PASS  Frame at least twice as strong as the worst load: 2.53 times under yield, 19,780 psi with twice a full box and a 50,000 lb push (2.59 times with the pull)
   PASS  every load in the table above
 
 
 ===== ride.py
 RIDE ON WORN TRACK
-  Car 31,445 lb, balance point 24 in up, 28 ft between axles, 33 in wheels, frame twists 65 million lb-in per radian
+  Car 31,484 lb, balance point 24 in up, 28 ft between axles, 33 in wheels, frame twists 65 million lb-in per radian
   Springs at each wheel: 2,200 lb/in up to 8,500 lb, then 8,000 lb/in. Dampers 600 lb per in/s with a full box, 300 without
   Check by hand: on 1.75 in of twist the lightest wheel of a full car keeps 79%; the model says 79% (PASS, within 3 points)
   Check by hand: a full car bounces 1.88 times a second; the model says 1.88 (PASS)
@@ -125,28 +125,28 @@ RIDE ON WORN TRACK
   PASS  sway, worn wheels: grows from, mph                                    120+      120+      120+    over 55
   PASS  sway, badly worn wheels: grows from, mph                                66       104      120+    over 55
   PASS  twisted track, standing: lightest wheel keeps %          class 3        76        78        77    10 or more
-  PASS  twisted track, standing: lightest wheel keeps %          class 4        79        82        79    10 or more
+  PASS  twisted track, standing: lightest wheel keeps %          class 4        79        82        80    10 or more
   PASS  one dip at 45 and 50 mph: lightest wheel keeps %         class 3        64        62        56    10 or more
   PASS  one twist, 10 to 50 mph: lightest wheel keeps %          class 3        44        50        54    10 or more
-  PASS  seven low joints, 5 to 50 mph: lightest wheel keeps %    class 3        56        69        71    10 or more
+  PASS  seven low joints, 5 to 50 mph: lightest wheel keeps %    class 3        56        69        72    10 or more
   PASS  five dips in a row, 10 to 50 mph: lightest wheel keeps % class 3        47        60        61    10 or more
   PASS  one dip at 45 and 50 mph: lightest wheel keeps %         class 4        68        66        61    10 or more
   PASS  one twist, 10 to 50 mph: lightest wheel keeps %          class 4        51        57        60    10 or more
-  PASS  seven low joints, 5 to 50 mph: lightest wheel keeps %    class 4        56        69        71    10 or more
+  PASS  seven low joints, 5 to 50 mph: lightest wheel keeps %    class 4        56        69        72    10 or more
   PASS  five dips in a row, 10 to 50 mph: lightest wheel keeps % class 4        53        64        65    10 or more
   PASS  side wind, parked: tips at, mph                                        133        88       266    75 or more
   FAIL  side wind at 45 mph in a curve, 10% of load left at, mph               107        66       242    75 or more
   PASS  sharpest main curve at 45 mph: lightest wheel keeps %                   85        93        96    60 or more
   PASS  side push over load, sharpest main curve                 class 3      0.81      0.89      0.97    1.0 or less
   PASS  side push over load, sharpest main curve                 class 4      0.77      0.84      0.92    1.0 or less
-  FAIL  side push over load, 300 ft factory curve                class 1      1.19      1.19      1.18    1.0 or less
+  FAIL  side push over load, 300 ft factory curve                class 1      1.19      1.20      1.18    1.0 or less
   PASS  side push over load, 300 ft factory curve                class 2      0.98      0.96      0.98    1.0 or less
   PASS  side push on one rail, factory curve                                  0.59      0.59      0.59    0.64 or less
   (Track classes are the federal ones. 45 mph freight needs class 4 by law: 49 CFR 213.9. Classes 1 to 3 are rougher.)
 
 WIND WITH AN EMPTY BOX ON BOARD  (wind at which the lightest wheel still keeps 10% of its load, in the sharpest main curve)
-  at 0 mph: 80 mph; at 15 mph: 79 mph; at 30 mph: 78 mph; at 45 mph: 66 mph; parked on straight track: 84 mph (tips over at 88)
-  If the car comes out light (29,873 lb): 64 mph at speed, tips parked at 86, heavy (35,218 lb): 71 mph at speed, tips parked at 92
+  at 0 mph: 80 mph; at 15 mph: 80 mph; at 30 mph: 78 mph; at 45 mph: 66 mph; parked on straight track: 84 mph (tips over at 88)
+  If the car comes out light (29,909 lb): 64 mph at speed, tips parked at 86, heavy (35,262 lb): 71 mph at speed, tips parked at 92
   Rule: with an empty box, slow to 30 mph when gusts pass 65 mph; stop on straight track when they pass 75. Full boxes need no rule: 10% left at 107 mph wind
 
 HOW FAR IT SINKS
@@ -154,12 +154,12 @@ HOW FAR IT SINKS
   Middle of the lock above the rail, new wheels: no box 35.5 in, empty box 34.5, full box 32.2; full box on wheels worn 1 in lower: 31.2
   So two cars that link up can differ by as much as 4.3 in in height (one bare on new wheels, one full on worn wheels)
   FAIL  snow plow stays 3 to 6 in above the rail (49 CFR 229.123, for locomotives): 3.1 in under a full box, 5.2 empty, 6.2 with no box
-  PASS  a full box can bounce 30% before the springs reach their stops: needs 2.95 in of 3.1
+  PASS  a full box can bounce 30% before the springs reach their stops: needs 2.94 in of 3.1
   PASS  a 79,366 lb box still rides on its springs: 2.49 in of 3.1, room to bounce 19%
 
 SPRING COILS  (one of two nests at each wheel)
-  PASS  outer: 1.1 in wire, 7.0 in coil, 5.6 turns, 1,100 lb/in, 42 lb; 101,622 psi under a full box, 119,578 on the stops (130,000 is usual, guess); squashed flat 7.8 in, room 8.7
-  PASS  inner: 1.0 in wire, 4.2 in coil, 6.7 turns, 2,900 lb/in, 24 lb; 73,461 psi under a full box, 115,678 on the stops (130,000 is usual, guess); squashed flat 8.2 in, room 8.7
+  PASS  outer: 1.1 in wire, 7.0 in coil, 5.6 turns, 1,100 lb/in, 42 lb; 101,644 psi under a full box, 119,658 on the stops (130,000 is usual, guess); squashed flat 7.8 in, room 8.7
+  PASS  inner: 1.0 in wire, 4.2 in coil, 6.7 turns, 2,900 lb/in, 24 lb; 73,513 psi under a full box, 115,867 on the stops (130,000 is usual, guess); squashed flat 8.2 in, room 8.7
 
 WHAT FAILS, IN PLAIN WORDS
   FAIL  side wind at 45 mph in a curve, 10% of load left at, mph: empty box

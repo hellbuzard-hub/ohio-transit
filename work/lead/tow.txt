@@ -1,0 +1,48 @@
+One car can push 12,022 lb. Dead cars are full. Hill 3%. Rule: no more than 22,000 lb steady through any lock.
+   live + dead  motors held to  hardest on a lock  push / need  half power / need
+    1e + 1full           100%          11,209 lb        2.70              1.35
+    1f + 1full           100%           7,883 lb        1.90              0.95
+    2e + 1full           100%          18,147 lb        4.19              2.10
+    2f + 1full           100%           9,816 lb        2.54              1.27
+    3e + 1full           100%          22,171 lb        5.14              2.57
+    3f + 1full           100%          10,889 lb        2.86              1.43
+    4e + 1full           100%          24,536 lb        5.79              2.89
+    4f + 1full           100%          11,697 lb        3.05              1.52
+    7e + 1full           100%          27,465 lb        6.91              3.46
+    7f + 1full           100%          12,250 lb        3.33              1.67
+    9e + 1full            95%          26,756 lb        6.97              3.67
+    9f + 1full           100%          12,258 lb        3.43              1.71
+    1e + 2full           100%          11,726 lb        1.58              0.79
+    1f + 2full           100%           9,059 lb        1.27              0.63
+    2e + 2full           100%          22,633 lb        2.70              1.35
+    2f + 2full           100%          15,254 lb        1.90              0.95
+    3e + 2full            98%          31,205 lb        3.48              1.77
+    3f + 2full           100%          17,924 lb        2.29              1.14
+    4e + 2full            83%          31,029 lb        3.48              2.10
+    4f + 2full           100%          19,267 lb        2.54              1.27
+    7e + 2full            63%          28,871 lb        3.48              2.75
+    7f + 2full           100%          23,538 lb        2.96              1.48
+    1e + 3full           100%          11,191 lb        1.12              0.56
+    1f + 3full           100%           8,881 lb        0.95              0.48
+    2e + 3full           100%          23,010 lb        2.00              1.00
+    2f + 3full           100%          17,617 lb        1.52              0.76
+    3e + 3full            86%          29,044 lb        2.32              1.35
+    3f + 3full           100%          23,353 lb        1.90              0.95
+    4e + 3full            71%          29,855 lb        2.32              1.64
+    4f + 3full           100%          26,194 lb        2.18              1.09
+    7e + 3full            51%          27,882 lb        2.32              2.28
+    7f + 3full            87%          28,060 lb        2.32              1.33
+
+TOW RULE: hardest on any lock 31,205 lb, limit 37,000: PASS
+Can't start up a 3% hill with this rule, dry: 1F+3F
+Can't start up a 3% hill if every tow is held to half power: 1F+1F, 1E+2F, 1F+2F, 2F+2F, 1E+3F, 1F+3F, 2E+3F, 2F+3F, 3F+3F
+Can't start on wet rail, grip 0.10 (guess), for want of grip: 1E+1F, 1E+2F, 2E+2F, 1E+3F, 1F+3F, 2E+3F, 3E+3F
+
+EMERGENCY STOP from 45 mph, ten cars. First drawing's brake 13,067 lb a car, today's 19,323 lb, the same on every car whatever its load:
+  wet rail               first drawing's brake    same force on every car:    4,896 lb   cut back to match each load:    4,384 lb
+  wet rail               today's brake            same force on every car:    4,246 lb   cut back to match each load:    4,161 lb
+  dry rail, usual        first drawing's brake    same force on every car:   23,137 lb   cut back to match each load:   18,718 lb
+  dry rail, usual        today's brake            same force on every car:   17,900 lb   cut back to match each load:   17,881 lb
+  dry rail, best grip    first drawing's brake    same force on every car:   67,100 lb   cut back to match each load:   18,718 lb
+  dry rail, best grip    today's brake            same force on every car:   45,466 lb   cut back to match each load:   27,599 lb
+Limits: 50,000 lb in use, 46,488 lb of push before a bare car's wheel could climb on a tight S curve. Today's brake, unmatched: 45,466 lb: PASS

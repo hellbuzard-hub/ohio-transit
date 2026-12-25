@@ -16,7 +16,7 @@
    4,
    "right"
   ],
-  "what": "Four large reactors, enough to run the steel mill, the chip plants and the whole line with one reactor down for fuel. The biggest problem is finding an owner to carry the cost.",
+  "what": "Four large reactors. With one down for fuel, the other three still cover the average needs of the steel mill, the chip plants and the whole line, with about 810 megawatts to spare. If all of them peaked in the same hour it would fall about 140 short, so the plant stays tied to the grid. The biggest problem is finding an owner to carry the cost.",
   "facts": [
    [
     "Power",
@@ -32,7 +32,7 @@
    ],
    [
     "Power line south",
-    "232 miles, superconducting and buried beside our track: $5.6 to $14.4 billion. Towers would cost about $3.7 billion"
+    "232 miles, superconducting and buried beside our track. On paper about $4.6 billion or more, but nobody has built one this size. Ordinary buried cable would cost about $13.8 billion, and towers about $3.7 billion"
    ]
   ]
  },
@@ -69,7 +69,7 @@
    ],
    [
     "Containers out, a guess",
-    "about 390 a day"
+    "about 460 a day"
    ]
   ]
  },
@@ -106,7 +106,7 @@
    ],
    [
     "Containers in and out, a guess",
-    "about 70 a day"
+    "about 85 a day"
    ]
   ],
   "tag": [
@@ -183,19 +183,11 @@
    33,
    "center"
   ],
-  "what": "Two large plants making military goods. Parts and metal come in by the line like any other freight. Tomahawk missiles can ride it too, but never with nobody aboard: they go in a guarded string, with people in the first and last cars, empty cars between, and a missile car with no motors, batteries or radio.",
+  "what": "Two large plants making goods for the military. Parts and metal come in by the line like any other freight.",
   "facts": [
    [
-    "Shock in our worst touch",
-    "0.7 mph; the rail test is 8"
-   ],
-   [
-    "Clear land round the loading place",
-    "about 30 acres"
-   ],
-   [
-    "Who must say yes first",
-    "the Navy, the Defense Department and two federal transport agencies"
+    "Who has agreed",
+    "nobody yet"
    ]
   ]
  },

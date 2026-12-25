@@ -1,0 +1,616 @@
+{
+ "answers": {
+  "1": {
+   "what": "loaded weight",
+   "value": 98684,
+   "unit": "lb",
+   "low": 97109,
+   "high": 102462,
+   "how": "box + car"
+  },
+  "2a": {
+   "what": "up 3%, full, both packs",
+   "value": 45,
+   "unit": "mph",
+   "low": 45,
+   "high": 45,
+   "how": "motors limit it, 493 hp at the wheels; could do 49.9, held to 45"
+  },
+  "2b": {
+   "what": "up 3%, full, one pack",
+   "value": 32.68068643832704,
+   "unit": "mph",
+   "low": 30.105553549573788,
+   "high": 33.527068029696764,
+   "how": "pack limits it, 296 hp at the wheels"
+  },
+  "3a": {
+   "what": "stop from 45, flat, 0.3 s",
+   "value": 696.744116367253,
+   "unit": "ft",
+   "low": 583.9200969727109,
+   "high": 865.9801454590662,
+   "how": "v*t + v^2/2a; range is grip 0.12 to 0.08 g (guess)"
+  },
+  "3b": {
+   "what": "stop from 45, down 3%, 1.5 s",
+   "value": 1107.0818967817902,
+   "unit": "ft",
+   "low": 883.2889154969479,
+   "high": 1509.909263094506,
+   "how": "brakes less the hill; it speeds up during the delay"
+  },
+  "3c": {
+   "what": "speed that stops in 750 ft down 3%, 1.5 s",
+   "value": 36.49813315045426,
+   "unit": "mph",
+   "low": null,
+   "high": null,
+   "how": "same sum turned round"
+  },
+  "4": {
+   "what": "balance point, loaded",
+   "value": 77.76405090997527,
+   "unit": "in above rail",
+   "low": 75.46823212508052,
+   "high": 79.28445355219392,
+   "how": "weights times heights"
+  },
+  "5": {
+   "what": "side wind that tips it, empty box, parked",
+   "value": 97.20822845813265,
+   "unit": "mph",
+   "low": 81.36626659153693,
+   "high": 112.96913634346696,
+   "how": "0.00256 v^2 x 1.2 on 380 sq ft of box at 103 in, against half the wheel spacing"
+  },
+  "6a": {
+   "what": "box top above rail",
+   "value": 13.333333333333334,
+   "unit": "ft",
+   "low": null,
+   "high": null,
+   "how": "46 + 114 in"
+  },
+  "6b": {
+   "what": "box top above ground, slab track",
+   "value": 13.916666666666666,
+   "unit": "ft",
+   "low": null,
+   "high": null,
+   "how": "plus 7 in of rail"
+  },
+  "6c": {
+   "what": "room under the lowest bridge",
+   "value": 14.920000000000016,
+   "unit": "in",
+   "low": null,
+   "high": null,
+   "how": "bridge height taken as measured from the ground"
+  },
+  "7a": {
+   "what": "pull to start on 4%",
+   "value": 4144.728,
+   "unit": "lb",
+   "low": 4144.728,
+   "high": 4440.78,
+   "how": "weight x (hill + rolling); high has cold bearings, 0.005 (guess)"
+  },
+  "7b": {
+   "what": "pull, four motors",
+   "value": 11661.163636363635,
+   "unit": "lb",
+   "low": 9868.400000000001,
+   "high": 12021.81818181818,
+   "how": "low is the wet-rail grip limit, 0.1 of the weight"
+  },
+  "7c": {
+   "what": "pull, three motors",
+   "value": 8745.872727272726,
+   "unit": "lb",
+   "low": 7401.300000000001,
+   "high": 9016.363636363636,
+   "how": "low is the wet-rail grip limit on three wheels"
+  },
+  "8": {
+   "what": "pull through the lock, 7 haul 3 dead up 3%",
+   "value": 10066.428004094374,
+   "unit": "lb",
+   "low": 9473.664,
+   "high": 11481.09907166594,
+   "how": "three dead cars' hill, rolling and air at 39 mph"
+  },
+  "9a": {
+   "what": "push at 1 mph",
+   "value": 6597.881795514666,
+   "unit": "lb",
+   "low": 4123.676122196666,
+   "high": 8247.352244393333,
+   "how": "both springs used up, 6 in in all"
+  },
+  "9b": {
+   "what": "push at 0.6 mph",
+   "value": 3958.7290773087993,
+   "unit": "lb",
+   "low": 2375.23744638528,
+   "high": 5360.778958855666,
+   "how": "same springs, so push goes with speed; under 50,000 lb both times"
+  },
+  "10a": {
+   "what": "longest string",
+   "value": 436.70000000000005,
+   "unit": "ft",
+   "low": null,
+   "high": null,
+   "how": "10 cars end to end"
+  },
+  "10b": {
+   "what": "boxes a day one way, one track",
+   "value": 15514.24866159013,
+   "unit": "boxes a day",
+   "low": 4692.314912904135,
+   "high": 17606.03773584906,
+   "how": "gap taken tail to nose, no slack, every car with a box; high is nose to nose; low is a 71 s gap and 75% use"
+  },
+  "11a": {
+   "what": "kWh a car-mile, alone",
+   "value": 1.6407179500943994,
+   "unit": "kWh",
+   "low": 1.5475657621038592,
+   "high": 1.7514730395667284,
+   "how": "half the boxes full, half empty"
+  },
+  "11b": {
+   "what": "kWh a car-mile, in a string",
+   "value": 1.229607348429014,
+   "unit": "kWh",
+   "low": 1.1030677096717034,
+   "high": 1.383948441697337,
+   "how": "same, with string drag"
+  },
+  "12a": {
+   "what": "average power, whole line",
+   "value": 74.8924120417192,
+   "unit": "MW",
+   "low": 47.24347078214766,
+   "high": 111.16565857933858,
+   "how": "car-miles x kWh / 24 h"
+  },
+  "12b": {
+   "what": "average power, I-71",
+   "value": 39.69297838211118,
+   "unit": "MW",
+   "low": null,
+   "high": null,
+   "how": "53% of it"
+  },
+  "12c": {
+   "what": "amps for I-71 through one place",
+   "value": 26461.985588074116,
+   "unit": "A",
+   "low": null,
+   "high": null,
+   "how": "watts / 1500 V"
+  },
+  "13a": {
+   "what": "miles of strip, mild day",
+   "value": 37.68768374944386,
+   "unit": "mi",
+   "low": 25.120878128404755,
+   "high": 75.37536749888773,
+   "how": "full car alone, both packs; high is on one pack"
+  },
+  "13b": {
+   "what": "miles of strip, coldest day",
+   "value": 47.109604686804836,
+   "unit": "mi",
+   "low": 31.401097660505943,
+   "high": 94.21920937360967,
+   "how": "same, a quarter more; high (one pack) is over 86"
+  },
+  "14": {
+   "what": "charge left at the fourth strip",
+   "value": 0.1868696024184874,
+   "unit": "share of an old pack's full charge",
+   "low": -0.07673229489299264,
+   "high": 0.3649333584505931,
+   "how": "full car alone, 23.4 mi: 4.48 of end link, 19.0 on the line. Low: every gap 7.5 mi, 35 mi. High: average box in a string. No big hill counted",
+   "share_that_run_dry": 0.0,
+   "without_end_link": 0.2889640338003678,
+   "miles_it_can_go": 31.63291448448561,
+   "worst_case_at_30_mph": 0.14732388814142997
+  },
+  "15": {
+   "what": "cooling, two pipes, 243 mi",
+   "value": 20.531206079999997,
+   "unit": "MW",
+   "low": 11.24327952,
+   "high": 35.274567398399995,
+   "how": "metres x 2 x W/m x W per W"
+  },
+  "16a": {
+   "what": "cars Ohio must own",
+   "value": 3286.313657407408,
+   "unit": "cars",
+   "low": 1698.335390946502,
+   "high": 4078.0526620370374,
+   "how": "covers the rush, a box waits at most 1 h. Low: boxes spread evenly round the clock. High: no box waits"
+  },
+  "16b": {
+   "what": "one trip, door to door",
+   "value": 3.422222222222222,
+   "unit": "h",
+   "low": 2.2794444444444446,
+   "high": 4.3,
+   "how": "5 min on, 10 min for the string, the run, two slow-downs of 2.6 min, 5 min off; time on the stands not counted"
+  },
+  "17": {
+   "what": "stands, statewide",
+   "value": 4166.666666666667,
+   "unit": "stands",
+   "low": 2083.3333333333335,
+   "high": 8333.333333333334,
+   "how": "10,000 boxes x 2 ends x 2 h / 24 h x 2.5; none spare"
+  },
+  "18a": {
+   "what": "track clear after stuck brakes, average",
+   "value": 52.0,
+   "unit": "min",
+   "low": null,
+   "high": null,
+   "how": "find, drive, free, push 5 mi at 20 mph"
+  },
+  "18b": {
+   "what": "track clear after stuck brakes, worst",
+   "value": 67.0,
+   "unit": "min",
+   "low": null,
+   "high": null,
+   "how": "same, push 10 mi"
+  },
+  "19": {
+   "what": "truck trip, cost to the trucker",
+   "value": 514.1044776119403,
+   "unit": "$ a box",
+   "low": 394.427507925853,
+   "high": 618.6924996916117,
+   "how": "121.7 mi / (1 - 0.33 empty) x $2.50 + $60"
+  },
+  "20": {
+   "what": "our cost, public pays line and power",
+   "value": 226.58753649313383,
+   "unit": "$ a box",
+   "low": 207.7245866401416,
+   "high": 318.5720710894262,
+   "how": "cars, energy, repairs, insurance, upkeep, two ports"
+  },
+  "21": {
+   "what": "our cost, boxes pay for everything",
+   "value": 651.0210515430078,
+   "unit": "$ a box",
+   "low": 609.483459967186,
+   "high": 899.8961613501706,
+   "how": "plus line, power, fixes and tests at 5% over 40 years"
+  },
+  "22a": {
+   "what": "cheaper than the truck, swap yards",
+   "value": 39.62753681219344,
+   "unit": "%",
+   "low": 10.810582626317776,
+   "high": 46.236093693278065,
+   "how": "0.63 of a city leg at $133"
+  },
+  "22b": {
+   "what": "cheaper than the truck, ordinary legs",
+   "value": 24.309638713775694,
+   "unit": "%",
+   "low": -9.76648895141218,
+   "high": 33.741417467872616,
+   "how": "0.63 of a city leg at $258"
+  },
+  "23a": {
+   "what": "boxes a day that pay I-71 back in 40 years",
+   "value": 6083.635409448825,
+   "unit": "boxes a day",
+   "low": 5059.9148486379345,
+   "high": 15991.494634575909,
+   "how": "average-length trips, swap yards, the whole saving goes to the line, 5% interest"
+  },
+  "23b": {
+   "what": "boxes a day that cover I-71's upkeep",
+   "value": 784.7971160844507,
+   "unit": "boxes a day",
+   "low": 651.9611254808771,
+   "high": 2225.4777457880377,
+   "how": "same, upkeep only"
+  },
+  "24a": {
+   "what": "the whole bill",
+   "value": 25062.379159273536,
+   "unit": "$ million",
+   "low": 22925.621301971416,
+   "high": 35465.60104308909,
+   "how": "line, fixes, tests, power (loop by the mile), cars, ports"
+  },
+  "24b": {
+   "what": "the public part",
+   "value": 21848.674008810573,
+   "unit": "$ million",
+   "low": 19494.96956061449,
+   "high": 31608.458786397725,
+   "how": "without cars and ports"
+  },
+  "24c": {
+   "what": "Ohio's half, each Ohioan",
+   "value": 59.71173424060561,
+   "unit": "$ a year",
+   "low": 52.465212749139276,
+   "high": 87.25805131428012,
+   "how": "half the public part at 5% over 30 years"
+  },
+  "25a": {
+   "what": "public money a box",
+   "value": 424.4335150498741,
+   "unit": "$ a box",
+   "low": 370.7870144405577,
+   "high": 622.9579949202117,
+   "how": "with 5% interest over 40 years; without interest see extra",
+   "no_interest": 182.0722834067548
+  },
+  "25b": {
+   "what": "share the shipper's saving covers",
+   "value": 47.99972996827714,
+   "unit": "%",
+   "low": 8.923538630083106,
+   "high": 62.45990042655185,
+   "how": "saving with swap yards over public money with interest",
+   "no_interest": 111.89343996069657
+  },
+  "26": {
+   "what": "spare with one reactor down",
+   "value": 810.1658820613484,
+   "unit": "MW",
+   "low": 320.5448952333703,
+   "high": 889,
+   "how": "3 x 1,117 less mill, chips and line on average; low is all at their peaks (guess) less cable losses",
+   "after_cable_losses": 756.0960721413484
+  },
+  "27a": {
+   "what": "Columbus water to spare",
+   "value": 3,
+   "unit": "million gal a day",
+   "low": null,
+   "high": null,
+   "how": "40 less 15 less 22: enough, 7% to spare"
+  },
+  "27b": {
+   "what": "pipe for the total at 5 ft/s",
+   "value": 45.81729254372065,
+   "unit": "in",
+   "low": null,
+   "high": null,
+   "how": "37 million gallons a day; a 48 in pipe is the next size"
+  },
+  "28a": {
+   "what": "mill boxes a day",
+   "value": 342.4657534246575,
+   "unit": "boxes a day",
+   "low": 281.478701444924,
+   "high": 377.5034246575342,
+   "how": "29.2 short tons a box, 300 days; low 365 days; high metric tons"
+  },
+  "28b": {
+   "what": "washer boxes a day",
+   "value": 555.5555555555555,
+   "unit": "boxes a day",
+   "low": 456.62100456621005,
+   "high": 555.5555555555555,
+   "how": "96 a box, 300 days; low 365 days"
+  }
+ },
+ "extra": {
+  "cheaper_if_0.33_of_boxes_ride_empty_%": 9.441305218290175,
+  "cheaper_if_0.50_of_boxes_ride_empty_%": -20.744926375613115,
+  "cheaper_than_a_driverless_truck_%": 15.839188372495983,
+  "cheaper_if_trucks_run_16.7%_empty_%": 27.012255342918312,
+  "cheaper_if_boxes_come_evenly_%": 43.41677783428734,
+  "even_day_cars": 1698.335390946502,
+  "no_wait_cars": 4078.0526620370374,
+  "rush_factor_for_cars": 1.9350204175960244,
+  "cycle_min": 220.10426666666666,
+  "kwh_mi_used_full_alone": 1.7501902522608055,
+  "kwh_mi_used_avg_string": 1.1665963958109908,
+  "parts": {
+   "c_cars": 40.31513088748083,
+   "c_energy": 19.374272824603068,
+   "c_repairs": 36.54455,
+   "c_insurance": 8.770692,
+   "c_upkeep": 64.43337004405286,
+   "c_ports": 57.1495207369971,
+   "yard": 83.79,
+   "plain": 162.54,
+   "saving": 203.72694111880645,
+   "keep": 268.1603111628593,
+   "cap71": 7314.6,
+   "up_71": 63.13543165467627,
+   "up_all": 193.30011013215858,
+   "p_all": 4451.674008810573,
+   "carsM": 1255.3718171296298,
+   "portsM": 1958.3333333333335,
+   "cars": 3286.313657407408
+  },
+  "I71_boxes_in_average_trips_at_10000_statewide": 5300.0,
+  "chance_I71_pays_if_it_gets_10000_average_trips": 0.6898,
+  "chance_I71_pays_at_its_53_percent_share": 0.07105,
+  "swing_cheaper_pct_then_payback": {
+   "truck_empty": [
+    27.23814283595507,
+    53.57104914089247,
+    9032.059625833559,
+    3860.76687355116
+   ],
+   "trip_mi": [
+    26.03039308861336,
+    43.63660647795676,
+    9998.008073854255,
+    5178.592654484474
+   ],
+   "stand_h": [
+    45.18569893932192,
+    28.511212557936496,
+    5497.798275007027,
+    7731.308721732731
+   ],
+   "dwell": [
+    31.650632884009966,
+    45.93709880400373,
+    7837.17873635781,
+    4971.318922200681
+   ],
+   "stand": [
+    43.65287944457098,
+    34.06873031986255,
+    5647.784594043997,
+    6809.309310430533
+   ],
+   "car": [
+    42.706784215628026,
+    33.46904200532427,
+    5744.514329580999,
+    6898.076063408956
+   ],
+   "track": [
+    42.331267397184,
+    33.769453878047216,
+    5914.333696592341,
+    6450.455787304541
+   ],
+   "repairs": [
+    42.47089271290473,
+    33.94082501077088,
+    5769.150385464659,
+    6828.0498470883085
+   ],
+   "truck_mile": [
+    36.01014547126277,
+    44.52738927631885,
+    6823.110715373283,
+    5202.620199654229
+   ]
+  }
+ },
+ "own_values": {
+  "contact_in": [
+   59.0,
+   59.5,
+   60.0,
+   "in between the two wheel contact points",
+   "guess: standard 56.5 in track plus about one rail head"
+  ],
+  "side_coef": [
+   1.0,
+   1.2,
+   1.6,
+   "side force coefficient of a long box",
+   "guess; side force is highest at 70-90 degrees of yaw, https://me.buet.ac.bd/public/old/icme/icme2007/Proceedings/PDF/ICME07-FL-16.pdf"
+  ],
+  "box_len_ft": [
+   40.0,
+   40.0,
+   40.0,
+   "ft",
+   "a 40 ft box"
+  ],
+  "deck_side_ft2": [
+   40.0,
+   65.0,
+   90.0,
+   "sq ft of car side in the wind, middle at 33 in",
+   "guess"
+  ],
+  "gear_eff": [
+   0.95,
+   0.97,
+   0.98,
+   "motor shaft to wheel",
+   "guess"
+  ],
+  "mix_full": [
+   0.35,
+   0.5,
+   0.65,
+   "share of boxes that are full",
+   "guess: a full box out, an empty box back"
+  ],
+  "batt_eff": [
+   0.88,
+   0.92,
+   0.95,
+   "battery, in and out again",
+   "https://www.energy-storage.news/beyond-314ah-a-comparison-of-large-format-lfp-battery-cells-for-bess/ gives 90-95%; a little less at this fast charge is a guess"
+  ],
+  "grid_eff": [
+   0.92,
+   0.95,
+   0.97,
+   "meter to strip",
+   "guess"
+  ],
+  "stops": [
+   1.0,
+   2.0,
+   4.0,
+   "slow-downs a trip to join and split",
+   "guess"
+  ],
+  "fill_min": [
+   5.0,
+   10.0,
+   20.0,
+   "min a car waits at a port for its string",
+   "inputs: strings leave about every 10 min; range guess"
+  ],
+  "box_wait_min": [
+   0.0,
+   60.0,
+   120.0,
+   "min a box may wait for a car in the rush",
+   "guess: half of the 2 h it sits on the stand"
+  ],
+  "shop": [
+   0.06,
+   0.1,
+   0.15,
+   "share of cars in the shop",
+   "inputs, guess; range guess"
+  ],
+  "rush": [
+   1.6,
+   2.5,
+   2.5,
+   "busiest hour over average hour",
+   "inputs; low is a guess for the whole state"
+  ],
+  "stand_h": [
+   1.0,
+   2.0,
+   4.0,
+   "h a box sits on a stand",
+   "inputs"
+  ],
+  "stand_life": [
+   15.0,
+   25.0,
+   40.0,
+   "years a stand lasts",
+   "guess"
+  ],
+  "loop_scale": [
+   0.45,
+   1.0,
+   1.0,
+   "loop power price a mile over I-71's",
+   "1.0 = by the mile, since strips and stations come every few miles whatever the traffic; 0.45 = by traffic, (0.47/443)/(0.53/227)"
+  ]
+ }
+}

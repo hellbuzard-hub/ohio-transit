@@ -1,0 +1,50 @@
+THE BILL, $ million, 2026 dollars: middle (5% to 95%)
+  the whole line, ready for 10,000 a day                             28,003   (20,401 to 40,338)   most likely guess 25,446
+    the line itself: track, bridges, cable, strips, fixes            21,852   (16,440 to 31,015)   most likely guess 19,953
+    cars, stands and power stations                                  5,861   (3,768 to 8,902)   most likely guess 5,231
+    tests                                                            290   (192 to 421)   most likely guess 262
+  public part: the bill less cars and ports                          24,269   (17,839 to 35,217)   most likely guess 22,000
+  I-71: track, power line and fixes, before cars and ports           7,140   (5,365 to 10,139)   most likely guess 6,519
+  Ohio's half, $ million a year for 30 years                         789   (575 to 1,151)   most likely guess 716
+    for each Ohioan, $ a year                                        66.3   (48.3 to 96.7)   most likely guess 60.0
+  no federal help, for each Ohioan, $ a year                         132.6   (96.6 to 193.5)
+A BOX, $
+  by truck                                                           523   (441 to 627)
+  ours, a port at both doors                                         276   (237 to 319)
+  ours, swap yards at the city ends                                  361   (319 to 406)
+  ours, boxes pay for everything                                     741   (591 to 971)
+  cheaper than a truck, swap yards, %                                31   (15 to 45)
+  cheaper, a port at both doors, %                                   47   (34 to 58)
+  cheaper, ordinary truck legs, %                                    16   (-4 to 32)
+  public money in a box                                              464   (336 to 673)
+  saved a box, swap yards                                            162   (68 to 273)
+  saved a box, a port at both doors                                  248   (154 to 358)
+  the saving covers 35% of the public money with swap yards, 53% with a port at both doors
+BOXES A DAY THAT PAY IT BACK, 5% over 40 years
+  I-71, all paid back, a port at both doors                          5,422   (3,461 to 9,000)   most likely guess 4,626
+  I-71, upkeep only once it is built, a port at both doors           814   (529 to 1,251)   most likely guess 654
+    chance that 5,000 a day is enough: 39%
+  I-71, all paid back, swap yards at the city ends                   7,525   (4,419 to 14,409)   most likely guess 6,251
+  I-71, upkeep only once it is built, swap yards at the city ends    1,099   (671 to 1,887)   most likely guess 866
+    chance that 5,000 a day is enough: 11%
+  whole line, all paid back, a port at both doors                    17,632   (10,929 to 31,000)   most likely guess 14,890
+  whole line, upkeep only once it is built, a port at both doors     2,494   (1,619 to 3,830)   most likely guess 2,001
+  whole line, all paid back, swap yards at the city ends             25,081   (14,093 to 53,449)   most likely guess 20,495
+  whole line, upkeep only once it is built, swap yards at the city ends 3,366   (2,055 to 5,778)   most likely guess 2,652
+TWO THINGS THAT MOVE THE I-71 ANSWER, one each way
+  interest while it is being built, four years, a port at both doors 5,888   (3,746 to 9,811)
+  prices rise 2% a year and the bond payment is set to rise with them, a port at both doors 4,142   (2,670 to 6,753)
+  both at once, a port at both doors                                 4,477   (2,876 to 7,335)
+    chance that 5,000 a day is enough: 64%
+  interest while it is being built, four years, swap yards           8,168   (4,786 to 15,710)
+  prices rise 2% a year and the bond payment is set to rise with them, swap yards 5,707   (3,399 to 10,619)
+  both at once, swap yards                                           6,170   (3,662 to 11,509)
+    chance that 5,000 a day is enough: 27%
+  the first 94 miles, Jeffersonville to Intel, a port at both doors  4,269   (2,678 to 7,480)   most likely guess 3,631
+THE BIGGEST GUESS: how far trucks run empty. The sheet uses a third (17 to 50%); the national average was about a sixth in 2024
+  16.7% empty: a truck $432; ours is 17% cheaper with swap yards, 36% with a port at both doors
+  25.0% empty: a truck $474; ours is 24% cheaper with swap yards, 42% with a port at both doors
+  33.0% empty: a truck $523; ours is 31% cheaper with swap yards, 47% with a port at both doors
+  by the hour, 16.7% empty: 146 miles, 5.9 hours: $444 to $508; ours is 19% to 29% cheaper with swap yards
+  by the hour, 25.0% empty: 162 miles, 6.2 hours: $476 to $544; ours is 24% to 34% cheaper with swap yards
+  by the hour, 33.0% empty: 182 miles, 6.6 hours: $514 to $586; ours is 30% to 38% cheaper with swap yards

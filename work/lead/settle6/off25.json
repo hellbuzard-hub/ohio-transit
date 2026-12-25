@@ -1,0 +1,32 @@
+{
+ "port at both doors, 0% off": [
+  3523,
+  5409,
+  8546
+ ],
+ "port at both doors, 10% off": [
+  4123,
+  6421,
+  10354
+ ],
+ "port at both doors, 25% off": [
+  5527,
+  8931,
+  15286
+ ],
+ "swap yards, 0% off": [
+  4458,
+  7310,
+  12743
+ ],
+ "swap yards, 10% off": [
+  5447,
+  9275,
+  17474
+ ],
+ "swap yards, 25% off": [
+  8121,
+  15535,
+  42006
+ ]
+}

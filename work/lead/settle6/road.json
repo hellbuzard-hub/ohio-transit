@@ -1,0 +1,13 @@
+{
+ "about": "road miles by the shortest drive, OSRM demo server on OpenStreetMap roads, read December 25, 2026: https://router.project-osrm.org . Cleveland = our stop at Strongsville, Cincinnati = our stop at Mason, Columbus South = Rickenbacker",
+ "Clyde": {
+  "Cleveland": 70.4,
+  "Toledo": 38.9,
+  "Columbus South": 122.7,
+  "Mansfield": 58.5,
+  "Dayton": 148.9,
+  "Cincinnati": 182.8,
+  "Lima": 77.6,
+  "Jeffersonville": 148.8
+ }
+}

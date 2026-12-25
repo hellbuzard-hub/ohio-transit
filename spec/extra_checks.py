@@ -36,6 +36,17 @@ if os.path.exists(f):
     law = sum(x < 21 + n("rail_to_ground_in") / 12 for x in h)
     test("Every bridge on the route gives Ohio's 21 ft above the rail", law == 0, f"{law} of {len(h)} do not; whether the law reaches old bridges is open")
 
+# what the wave 3 attacks turned up (work/break-*)
+if "start_charge" in S:
+    test("Cars leave port with 75% charge or more", n("start_charge") >= .75, f"{n('start_charge'):.0%}; at 60% aged packs ran flat with three power strips dead")
+    test("A car with stuck brakes is off the line in 30 minutes", n("dead_car_by_hand_min") <= 30, f"{n('dead_car_by_hand_min')} minutes with a rescue track every {n('rescue_track_every_mi')} miles; about 1 dead car in 4 (guess)")
+    if "on_time_track_shut" in S: test("95% on time even on the worst day, worst track shut 2 hours", S["on_time_track_shut"]["low"] >= .95, f"{S['on_time_track_shut']['low']:.1%} at 10,000 a day on the real hills; {n('on_time_track_shut'):.1%} on an average day. {n('cars_for_worst_day'):,} cars, not {n('cars_owned'):,}, would pass")
+    test("9 in 10 boxes on time even with both tracks shut 14.5 hours", n("long_block_on_time") >= .9, f"{n('long_block_on_time'):.0%} within an hour of plan; a battery fire shut I-80 that long")
+    # wave 4, the blind check: a city end without a port of its own needs a short truck leg, so the higher gate is the honest one
+    test("The freight we can see today pays for I-71", n("freight_in_sight") >= n("break_even_i71_yards"), f"{n('freight_in_sight'):,} a day in sight, all guesses; {n('break_even_i71'):,} needed with a port at both doors, {n('break_even_i71_yards'):,} with swap yards")
+    test("25% cheaper even if trucks run only a sixth of their miles empty", n("cheaper_pct_sixth_empty") >= 25, f"{n('cheaper_pct_sixth_empty')}%; the 31% rests on a guess that short trips run a third empty")
+    test("Worn batteries cross three dead strips on the coldest day", n("worst_battery_left") >= .05, f"{n('worst_battery_left'):.1%} left, because everyone slows to {n('dead_strip_mph')} mph past them; at 45 mph the worst cars go flat")
+
 # design results must come from a script that still prints them, not from typing
 for key, item in DONE.items():
     if not isinstance(item, dict) or item.get("value") is None: continue

@@ -7,8 +7,8 @@ import json, os
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 def tidy(x): return round(x, 2) if isinstance(x, float) else [tidy(y) for y in x] if isinstance(x, list) else {k: tidy(v) for k, v in x.items()} if isinstance(x, dict) else x
 out = {}
-for who in ("car", "lock", "port"):
-    m = json.load(open(os.path.join(ROOT, "work", *(("lead", "car2") if who == "car" else (f"{who}-engineer",)), "model3d.json"), encoding="utf-8"))
+for who, where in (("car", ("lead", "car2")), ("long", ("car-engineer", "long53")), ("lock", ("lock-engineer",)), ("port", ("port-engineer",))):      # long: the sister car for 53 ft boxes
+    m = json.load(open(os.path.join(ROOT, "work", *where, "model3d.json"), encoding="utf-8"))
     for p in m["parts"]:
         p.pop("name", None)
         if p.get("turn") == [0, 0, 0]: p.pop("turn")

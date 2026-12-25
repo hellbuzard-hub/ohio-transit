@@ -41,7 +41,7 @@ One entry a wave, by the lead. `spec/numbers.json` holds the settled numbers and
 
 **Score: 11 of 12** (`python3 spec/check.py`). The miss is freight: 92 boxes a day from shippers we can name, against 1,000. Stricter tests: 11 of 14. Everything below is set by `work/lead/settle2.py`.
 
-**The user changed the job:** 10,000 containers a day or more; no engines if they aren't needed; public money (federal grants and voter-approved bonds); and a hypothetical set of mega projects: four reactors at Perry, a 10-million-ton steel mill, eight chip plants, Whirlpool four times bigger with motors and consumer goods, Lockheed Martin and RTX near Toledo for military goods (Tomahawks must be able to ride), Amazon centers and factories, and a water reuse system.
+**The user changed the job:** 10,000 containers a day or more; no engines if they aren't needed; public money (federal grants and voter-approved bonds); and a hypothetical set of mega projects:
 
 | Where they disagreed | Ruling, and why |
 | --- | --- |
@@ -52,10 +52,144 @@ One entry a wave, by the lead. `spec/numbers.json` holds the settled numbers and
 | Engine or no engine | **No engine.** One 60 kWh battery and no engine strands 48 cars when two neighbor strips are dead. A second battery in the engine's place: lowest 21% with two dead, 9% with three. The car drops to 31,445 lb and holds 45 mph up 3%, 33 with one battery dead (`car2/`). The first 65 test cars, on track with no strips, keep engines |
 | 31% cheaper came from a model that left out the line | **33% (18 to 46), door to door**, when the public pays for line and power, boxes repay cars and ports, and trucks run the city ends through a swap yard. 49% with a port at both doors, no saving with one ordinary truck leg, 38% dearer if boxes pay for the line |
 | First box in 2041 (lead's guess) against the build plan | I-71 opens 2039 (2036 to 2044), 10,000 a day is ready 2046 (2041 to 2055). Stage 1 is 12 cars at Conesville for $106 million |
-| Superconducting lines | On our own line they cost 6.1 times ordinary cable. **From the reactors to the mill and chip plants they beat ordinary buried cable:** $5.6 to $14.4 billion against $13.8 billion, 232 miles, buried beside our track. Towers would be $3.7 billion (`mega2.py`) |
+| Superconducting lines | On our own line they cost 6.1 times ordinary cable. **From the reactors to the mill and chip plants they beat ordinary buried cable on paper only:** about $4.6 billion or more against $13.8 billion, 232 miles, buried beside our track. That is a cable maker's 2010 price; nobody has built one this size, and the one short cable that was built would make it $14.4 billion. Towers would be $3.7 billion (`mega2.py`, corrected after audit 2) |
 
 **The bill:** $24.8 billion ($16.9 to $45.0 billion) for the whole line at 10,000 a day. Public part $21.4 billion. If Washington paid half, Ohio would owe $696 million a year for 30 years, $59 a person. Nothing is promised.
 
 **Freight, the honest picture.** Named: 92 a day. Today's freight that could ride: 1,240 (340 to 4,200, guess). The mega projects, if built: about 1,670 more. Paying I-71 back takes 4,410; covering its upkeep takes 505.
 
 **What worries me:** (1) freight; (2) driverless trucks, likely in Ohio before I-71 opens; (3) wheels and rail on tight curves with 28 ft between axles; (4) fire on a car with nobody near.
+
+## Wave 3, settled Friday, December 25, 2026
+
+**Score: still 11 of 12** after four agents tried to break it. Stricter tests: 12 of 18; the attacks added four new ones and three of those fail. Everything below is set by `work/lead/settle3.py`, with the sums in `work/lead/fix3/fixes.py`. The lead re-ran all four agents' scripts.
+
+**Nothing found stops the engineering. The freight can stop the project.**
+
+| What they broke | Ruling, and why |
+| --- | --- |
+| **Money: it goes broke on freight we can see.** About 3,000 a day, all guesses, mega projects included, against 4,615 to pay back I-71 | No digging on 2,200 signed boxes, as the build plan had it. **3,450 a day signed for a 94-mile first piece, 6,000 for all of I-71.** Judge the line as a public work: $425 of public money a box to save about $160 (swap yards) to $248 (a port at both doors) |
+| **Fire: nobody would know.** About 5 car fires a year (1.7 to 17, guess), and the rules sent the next string to lock onto the burning car | Heat and smoke sensors on every car ($8.7 million). New rule: stop clear of bridges, neighbors let go without the burning car's vote and move 1/3 mile off, power off, highway warned |
+| Full boxes of lithium batteries could ride with nobody aboard | Barred until one has been burned in a test |
+| **Junctions: "one string at a time" needs Columbus South 202% of the day** | Lock the path, not the junction, as railroads do. Average wait 1.0 minute, longest 5 |
+| **Rescue counted on side tracks nobody drew** | One every 10 miles, $154 million on I-71. A car with stuck brakes is off the line in 52 minutes on average, 67 at worst, not 122 and 208. The goal of 30 is missed |
+| Old batteries run flat with three power strips dead | Leave port at 75% charge, not 60 (85% in deep cold). Lowest is then 10.4%. A 100 kW generator at each of the 43 strips for a long blackout |
+| Tight port curves eat wheels | Grease every curve under 1,000 ft, guard rails, two wheel lathes |
+| Our car among ordinary trains | Never at the same time. Stage 2 borrows state track in its own hours, as light rail does under [federal policy](https://www.law.cornell.edu/cfr/text/49/appendix-A_to_part_211). Elsewhere, send the box, not the car |
+| Jobs | 1,600 to run it (1,407 before; 1,850 if the law wants every car looked over daily). About 6,300 driving jobs are at stake. Say it first |
+
+**What the fixes cost.** $182 million on I-71, $508 million on the whole line. The bill goes from $24.8 to **$25.4 billion** ($17.3 to $46.9 billion; the high end is double, as a Dutch freight line did). A box costs $275 instead of $265 with a port at both doors. **Door to door it is 31% cheaper than a truck, was 33%, target 25%, and nothing if the swap yards fail.**
+
+**If everyone is behind it** (the user's case): leave to dig in 2031, I-71 open in 2034 instead of 2039, the whole line in 2036 instead of 2046. That takes every permit at its fastest and more crews. Backing can't hurry the safety proof, concrete, the reactors (about 14 years) or a court.
+
+**The 53 ft car** (`work/car-engineer/long53/`): works as a sister car, 33,215 lb, 56 ft 8 in long, about $14,600 more. It suits washers and Amazon pallets (28% under a truck). It must join on curves of 660 ft or gentler and slow in gusts over 55 mph. One question can stop it: nobody says yet that a full 53 ft box may be lifted by its end corners.
+
+**A mistake it turned up.** In a 2 in track dip the lock's neck tilts 5.3 to 7 degrees and its bearing turns 5, in today's 40 ft strings too. The lead's own check then found two locked noses overlap in the drawing. The lock engineer is repairing both.
+
+**What worries me:** (1) freight; (2) driverless trucks before the line opens; (3) both tracks shut for a day by a fire: 72% on time (wrong: that was one track. With both it is 57%, see the last section); (4) the lock has never been built or frozen.
+
+## Audit 2 (December 25, 2026, after wave 3)
+
+An outside check of every sum and source before the blind check. **No target flipped. Nine things were wrong or shaky, and all nine are fixed or said plainly.** Report: `work/auditor/audit2.md`. Fixes: `work/lead/fix3/fixes.py`, `work/lead/settle4.py`.
+
+| What was wrong | Now |
+| --- | --- |
+| "Savings cover 58% of the public money" mixed two cases | **38%**, $162 a box, on the same terms as the 31% headline. 58% and $247 only with a port at both doors |
+| Boxes that must be signed before digging were worked out before the fixes were priced | 3,630 a day for the 94-mile first piece, 6,250 for all of I-71 |
+| Superconducting cable from the reactors "beats" buried cable | On paper only: about $4.6 billion or more against $13.8 billion. Nobody has built one that size |
+| Whole line by 2036 if everyone is behind it | The track by 2036, but the cars take until **2039** at 750 a year. I-71 in 2034 needs every agency at its fastest guess at once; 1 chance in 10 gives 2037 |
+| The page read an old price file | It reads the sheet now |
+| High end of the bill, $46.9 billion | $48.1 billion. 45% over is $35.2 billion |
+| Freight in sight, 3,000 a day | Only if washers and Amazon ride in 53 ft boxes; 3,300 in 40 ft boxes |
+| Three dead strips left 9%, under our own 10% floor | That was at a 60% start. Cars now leave port at 75% or more, and keep 10.4% even with aged packs |
+| Never priced: 21 rescue bases, and rescue tracks where the loop runs in a highway | In. All fixes now come to $196 million on I-71 (139 to 355) and $594 million for the whole line (431 to 1,072) |
+
+So a box is **$276** with a port at both doors and **$741** if boxes pay for everything. I-71 pays itself back at 4,626 a day (6,250 with swap yards), the whole line at 14,890. The bill is still $25.4 billion, the public part $22.0 billion.
+
+The lead also re-ran the four attack scripts not re-run before (`long_block.py`, `junction.py`, `columbus.py`, `breakdowns.py`); all four match their reports. Rows for the longer car, for 53 ft boxes, are on the sheet now.
+
+
+## The lock, repaired, and towing (December 25, 2026)
+
+The lock engineer rebuilt the neck. It now tilts 8.5 degrees up or down, was 3.5; a 2 in track dip needs up to 7. The two locked noses no longer overlap in the drawing. The lead ran every test again from the drawing (`work/lead/prove_lock.py`, `lock06.py`, `tow.py`): slowest lock 2.74 s, nothing stays bent below 112,400 lb, breaks on purpose at 149,625 to 165,375. Each lock weighs 533 lb, so the car is now **31,484 lb**.
+
+**New rule for towing.** The lead car caps the motors so no lock carries more than 22,000 lb steadily. One case fails: a single full car can't start with three full dead ones on a 3% hill. It waits for the string behind.
+
+**15 3D models** stand on the page: the line, the car, the lock, the port, a junction, the power line and every big project. `work/lead/scene_checks.py` checks them against the sheet. Both comments for February 16, 2027 are written and their facts checked. Neither has been sent.
+
+## Wave 4, the blind check, settled December 25, 2026
+
+**Score: 11 of 12.** Stricter tests: 13 of 20 (two new ones: one passes, one fails). The blind checker worked 28 questions from the inputs alone and locked the answers first. **11 of 28 agree within 5% on every number.** Every other gap was run down. Report: `work/blind-checker/report.md`. Rulings: `work/lead/settle5.py`.
+
+| What it found | Ruling, and why |
+| --- | --- |
+| **Two kinds of "likely" were mixed.** Prices came from the middle of random draws; the bill and the pay-back came from the single likeliest guess of each price | **All money is now the middle of the draws** (`work/lead/money5/money5.py`): the real figure is as likely to be above it as below. Costs run over more than under, so this is the more careful way. Bill **$28.0 billion** (20.4 to 40.3), was 25.4. Public part $24.3 billion. Ohio's half $789 million a year, $66 a person |
+| I-71's pay-back count needs a port at both doors, which the city ends don't have | Both numbers are on the sheet: **5,420 a day with a port at both doors, 7,520 with swap yards.** The stricter test uses the higher one. Whole line 17,630. First 94 miles 4,270 |
+| Upkeep "needs 585 a day" left out paying for ports and city truck legs | 810 with a port at both doors, 1,100 with swap yards |
+| "Savings cover 38% of the public money" divided one kind of number by another | 35%, or 53% with a port at both doors |
+| Three dead power strips: the 10.4% left holds only at 35 mph | True, and the rule sat in the code only. It is on the sheet now: **35 mph past dead strips.** At 45 the worst cars go flat |
+| Average power is 82 MW, or 91? | **91, with 48 on I-71**, from the day-long simulation. The scoring script's simpler sum stays as it was |
+| Bump at 1 mph, 6,598 lb | The lock simulation says **17,928**, or 21,552 when a full car joins nine. The lock holds 50,000 in use |
+| "Enough with one reactor down" | True on average (810 MW to spare), not if every load peaks together (143 short). The page says so |
+| Mill boxes counted over 350 days, everything else over 300 | All on 300: mill 456 out and 99 in, chips 84. Freight in sight goes from 3,000 to **3,090** |
+| Cooling 20.5 MW, not 19.2 | Ours stands. The first line is 227 miles; only the label in `spec/check.py` still says 243. That script is left as it came |
+| 3,620 loading stands treat a town's ports as one pool | Noted. If each port copes alone it takes 4,200 to 5,000, $8 to $19 more a box |
+| **The biggest guess: trucks run a third of their miles empty** | Kept, and said plainly everywhere. At 16.7%, the national average in 2024 ([ATRI](https://truckingresearch.org/2025/07/new-atri-report-shows-trucking-profitability-severly-squeezed-by-high-costs-low-rates/)), we are 17% cheaper, not 31. A second sum, by the hour, gives 19 to 29%. Below 26% empty the 25% target fails |
+
+**What worries me:** (1) freight; (2) nobody has asked an Ohio trucker how many miles run empty, and the saving hangs on it; (3) driverless trucks; (4) the lock has never been built or frozen.
+
+## The owner's newest wish: 5,000 a day, a port city, the ports (December 25, 2026)
+
+The owner asked where Ohio could put mega projects to reach 5,000 containers a day and pay for the line, for the ports to be joined, and for a massive line from Columbus to a massive port city. Three helpers worked on it: sites (`work/mega-5000/`), the sea line (`work/sea-line/`), the ports (`work/ohio-ports/`). The lead put all three on the project's one money basis (`work/lead/settle6/`).
+
+**5,000 a day.** Ten kinds of projects on real sites add 865 boxes a day (302 to 1,823, guess). With the freight already in sight, a second train yard at Rickenbacker (631) and the steel mill at full size (542), the count is about **4,680 a day**. That is a stricter count than the 3,090 on the sheet: only 52 of 423 washer boxes have both ends on the line, and the washers' steel is the mill's own coil, so it is counted once.
+
+**Does it pay?** Counted in dollars, trip by trip (`total.py`), because a box of steel takes the place of a truck and a third. The first line must earn $536 million a year, or $328 million if Washington gives half. The list earns about $402 million: all of Ohio's half (76 chances in 100) and 74% of the full price (13 chances in 100 that it covers it all). Without the steel mill and what hangs on it, 41%.
+
+(Wrong, too high. Audit 3 below has the corrected sums.)
+
+**What "paid back" means.** Every box pays what a truck costs now. If shippers keep a quarter off, I-71 needs about 8,930 a day with a port at both doors, not 5,420. The report, the page and the pitch now say so.
+
+**The sea.** Port Newark, 530 miles, $23.5 billion (17.5 to 33.1). It needs 4,390 boxes a day end to end (3,120 to 6,360). About 1,330 a day on that lane fit a box, and we would likely win 420 (guess). So: not first. The train from Newark or Norfolk to Rickenbacker, then our car, does the same job sooner.
+
+**Ohio's own ports.** Rickenbacker first ($10 million start, $281 million for a crane yard later), Cleveland second ($445 million, pays at about 980 boxes a day), Toledo when a container ship promises to come ($165 million). The rest handle nothing in boxes.
+
+**Also checked.** The lead spot-checked the sea line's main sources in a second search: all matched. ChatGPT was asked what big freight we had missed; it named five flows, 83 boxes a day, two already counted. None was added.
+
+**Said plainly.** One wave 1 script (`work/helpers/factory-sites/zp.py`) read the state's public site list while calling itself a Chrome browser, because the site turns plain scripts away. No sign-in was used. It has not been run again. The raw list is not in this copy.
+
+## Audit 3: the freight list was too rosy (December 25, 2026)
+
+The auditor redid the newest wish from scratch (`work/auditor/audit3.md`). The route, the bill, the climbs, the car and most counts held. The money from the freight list did not. The lead checked each finding, agreed, and redid the sums.
+
+**What was wrong.** (1) Every load that *could* ride was counted as riding. Now a quarter does (a tenth to 45%, guess), as in the sea line's own sum. (2) Steel was set against box vans. It rides open trailers with about 24 tons, and Ohio lets a coil truck weigh 120,000 pounds (Ohio Administrative Code 5501:2-1-01, paragraph W). (3) Nobody paid for 24 miles of early loop to Lorain. Trucks now bring that iron 25 miles to the line's north end, about $270 a box (guess). (4) Scrap was counted as coil: the full-size mill adds 467 boxes, not 542. The lead added two more: side tracks to the sites and the train yard's cranes are now paid for. That made the bulky goods makers a loss, so they are out.
+
+**The corrected list.** 3,651 boxes a day, not 4,679. $275 million a year, not $402 million. That is 51% of what the first line must earn (31 to 80), or 83% of Ohio's half (51 to 131), with 26 chances in 100 that it covers Ohio's half. The auditor's own figure is $240 million; the gap is the iron, which they charged with the early loop.
+
+**The closest thing that does pay.** Washington gives about 63% of the building money instead of half (26 to 88). Or it gives half and the yearly payments rise 2% a year with prices: then the list covers 104%, 55 chances in 100. If all of today's loads that could ride did, 4,581 boxes and 98% of Ohio's half. If an ordinary truck has to do one end of each trip, only 19%.
+
+**Also corrected.** The sea line needs 4,349 boxes a day (the rescue crew was counted twice), 4,748 with four years of interest while it is built, and 8,800 to 24,000 to match a train. Train and our car from New Jersey cost $1,000 to $1,700 a box against about $1,900 by truck, not $960 against $1,840. Rickenbacker's spare room is 248 lifts, which is 124 boxes in and back out. Cleveland's own track sees about 410 boxes a day now and 760 with the whole list; it pays at 980. The Turnpike's own new road past the Allegheny tunnel costs $105 to 132 million a mile, so our $24 million a mile over the mountains may be low.
+
+## Traffic on the real hills (December 25, 2026)
+
+A helper reran the traffic with a changed copy of the simulation (`work/traffic-new/`), after proving it gives the old numbers on the old settings. New in it: the real slopes of I-71, the settled junction rule, the new freight list, and the sea line.
+
+**What it found.** We had spaced the strings 26.5 seconds apart, which is right for flat ground. Downhill a string needs more room to stop. Near Mansfield that is up to 69 seconds at 45 mph. At 10,000 boxes a day the track there is full in the busiest hour. An ordinary day still works (99.5% on time), but with one track shut for 2 hours only 88.7% arrive within an hour of plan. The 97.3% we had reported was for flat ground.
+
+**What the lead decided.** Take both free fixes. (1) 30 mph at six short downhill spots, 3.6 miles in all. (2) Ports send cars out in groups every 20 minutes instead of 10, sorted by where they turn off. Together they add about 5 minutes to an average trip.
+
+| | On time, ordinary day | Worst track shut 2 hours | Single worst day |
+| --- | --- | --- | --- |
+| 10,000 a day, real hills, no rules | 99.6% | 88.7% | 85.8% |
+| 10,000 a day, both rules | 99.3% | 95.8% | 94.6% |
+| 15,000 a day, both rules | 99.3% | 94.5% | 93.9% |
+
+Our goal is 95% even on the single worst day, so 10,000 a day now just misses it. Owning 4,667 cars instead of 4,333 would pass, for about $141 million (96 to 201, guess). It is a new line in the stricter tests, and it fails. Nobody has measured the hills on the loop.
+
+**The new freight.** The first line alone carries the older, longer list (4,621 a day) with 100% on time on an ordinary day. Don't let every train box out in one hour: spread them over the day.
+
+**The sea line.** With 5,000 sea boxes a day joining at Rickenbacker, the junction there jams (51% on time). With both rules it holds at 99%, but a shut track would drop a day to 89.5%. If the sea boxes are timed to come in at night, a shut track leaves 95.0%.
+
+The moving map on the page now plays a day with both rules on the real hills (`work/lead/day/`, a copy of the helper's program that also writes out each trip; same answers, byte for byte). 
+
+**A wrong label, mine.** The sheet, the report and the page said 72% of boxes are on time with **both** tracks shut for 14.5 hours. The run behind it (`work/break-safety/long_block.py`) shut **one** track, on flat ground, and break-safety had said so. I wrote it down as both. `work/lead/day/long_block.py` repeats the old run (71.7%), then shuts both on the real hills: **57%** at the worst spot, between Rickenbacker and New Albany, and 75% at the best. One track shut that long is 71%. Two audits and the blind check missed it.

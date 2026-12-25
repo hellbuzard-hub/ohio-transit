@@ -1,6 +1,6 @@
 """Proves each "done when" line, or says it misses. Runs the other scripts one after another and prints what they found.
 
-Run: python3 work/lock-engineer/prove.py      about three minutes. Or run any one of the scripts named below on its own.
+Run: python3 work/lock-engineer/prove.py      about six minutes. Or run any one of the scripts named below on its own.
 """
 import csv
 import os
@@ -25,11 +25,13 @@ def lines(rows, *starts):
 
 def main():
     shape, join, iced, reach = run("lock.py"), run("join.py"), run("join.py", "--iced"), run("join.py", "--reach")
-    strong, go, bad, small, load = run("strength.py"), run("release.py"), run("faults.py"), run("sums.py"), run("loads.py")
+    strong, go, bad, load, small = run("strength.py"), run("release.py"), run("faults.py"), run("loads.py"), run("sums.py")
+    run("model3d.py")
+    touch, high = run("clash.py"), run("height.py")
     fails = list(csv.DictReader(open(os.path.join(HERE, "failures.csv"), encoding="utf-8")))
     between = [f for f in fails if not f["does anyone stand between the cars"].startswith("no")]
     checks = [
-        ("1. Locks in 3 seconds at 1 mph or less", "join.py", lines(join, "LOCK TIME", "MISS", "FALSE YES")),
+        ("1. Locks in 3 seconds at 1 mph or less", "join.py", lines(join, "LOCK TIME", "MISS", "RUN TWICE", "FALSE YES")),
         ("2. Holds 50,000 lb with twice that in reserve", "strength.py", lines(strong, "HOLD")),
         ("3. Works at 20 below with packed snow. Sums and simulation only: nothing has been frozen yet", "join.py --iced, sums.py",
          lines(iced, "ICED HOOK", "FALSE YES") + lines(small, "Hook plate frozen", "Side lever on a hook frozen", "Snow", "Cup", "Packed snow")),
@@ -42,7 +44,7 @@ def main():
             print("      " + f)
     print("\nAlso")
     for rows, starts in ((reach, ("SIDEWAYS REACH",)), (go, ("LET GO", "HOLD ON", "Deepest")), (bad, ("POWER OFF",)), (load, ("LOADS:", "The lock is sized", "main line curve", "turnout", "factory curve", "300 ft S curve")),
-                         (small, ("The guide lips", "SUMS")), (shape, ("WEIGHT", "Two noses overlap"))):
+                         (small, ("The guide lip takes", "LEAN:", "SUMS")), (touch, ("LOCKED CLASH", "TILT")), (high, ("HEIGHT REACH", "COMING LEVEL", "HEIGHT AND LOCK")), (shape, ("WEIGHT", "Two noses overlap"))):
         for f in lines(rows, *starts):
             print("   " + f)
 

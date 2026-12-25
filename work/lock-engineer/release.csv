@@ -1,12 +1,12 @@
 how,pull_lb,cars_free_s,most_twist_lb_ft,twist_on_the_other_block_lb_ft
 "Both servos, no pull",0,1.45,678,
-"Both servos, 5,000 lb of pull, 300 ft curve, ice",5000,0.62,678,
-"Both servos, 11,000 lb of pull, ice",11000,0.41,678,
-"Both servos, 16,000 lb of pull",16000,0.23,678,
-"One servo broken: push together at 3,000 lb first",-3000,1.56,678,
+"Both servos, 5,000 lb of pull, 300 ft curve, ice",5000,0.61,678,
+"Both servos, 11,000 lb of pull, ice",11000,0.42,678,
+"Both servos, 16,000 lb of pull",16000,0.39,678,
+"One servo broken: push together at 3,000 lb first",-3000,1.56,677,
 "One servo broken, 300 ft curve, ice, push first",-3000,1.57,678,
 "Both dead: side lever on one car, then the other, ice",0,2.11,211,
-"MISTAKE: car A opens, car B still blocked, no pull",0,,678,643
-"MISTAKE: the same with 5,000 lb of pull",5000,,678,598
-"MISTAKE: the same with 16,000 lb of pull",16000,,678,770
-"MISTAKE: the same, pushed together, curve",-3000,,678,658
+"MISTAKE: car A opens, car B still blocked, no pull",0,,678,641
+"MISTAKE: the same with 5,000 lb of pull",5000,,678,603
+"MISTAKE: the same with 16,000 lb of pull",16000,,678,753
+"MISTAKE: the same, pushed together, curve",-3000,,678,666

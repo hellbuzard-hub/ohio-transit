@@ -166,7 +166,7 @@
     inside: () => wide() ? { yaw: -2.78, tilt: .42, far: 700, at: V(0, 0, 24) } : { yaw: -2.32, tilt: .5, far: 1020, at: V(0, 0, 24) },
     sizes: () => wide() ? { yaw: -2.5, tilt: .2, far: 880, at: V(0, 0, 74) } : { yaw: -2.24, tilt: .24, far: 1290, at: V(0, 0, 74) },
     gap: () => ({ yaw: -2.72, tilt: .3, far: wide() ? 640 : 800, at: V(0, -290, 50) }),
-    lock: () => ({ yaw: -2.86, tilt: .98, far: wide() ? 165 : 190, at: V(2, -262, 34) }),
+    lock: () => ({ yaw: -2.86, tilt: .98, far: wide() ? 112 : 128, at: V(2, -262, 34) }),
     pair: () => ({ yaw: -2.3, tilt: .2, far: wide() ? 1360 : 2050, at: V(0, -262, 60) }),
     port: () => ({ yaw: -2.62, tilt: .42, far: wide() ? 900 : 1420, at: V(110, 0, 52) }),
   };
@@ -179,9 +179,11 @@
   const say = t => { const e = $('say'); if (e.textContent !== t) e.textContent = t; };
   let act = null, act2 = 0, t0 = 0, names = '', last = 0, busy = 0, roll = 0;
   const see = (g, on) => { g.visible = on; };
+  // the two noses that meet: covers glassy, so the red hooks and yellow links inside show
+  const peek = on => { for (const l of [A.back, B.front]) for (const [k, a] of [['nose', .2], ['power-head', .07], ['power-lid', .07], ['servo', .16]]) if (l.parts[k]) clear(l.parts[k], on ? a : 1); };
   function rest() {
     act = null; see(dims, false); A.g.position.set(0, 0, 0); A.load.position.set(0, 0, 0); A.load.matrixAutoUpdate = true; B.g.position.y = -LEN - 900; see(B.g, false); see(port, false); see(strip, true); see(A.load, true); see(A.body.parts.covers, true); see(man, true); man.position.set(-104, 150, -16.6);
-    see(A.body.parts['corner-locks'], true); for (const c of [A, B]) for (const l of [c.front, c.back]) { l.lid = 0; hook(l, 0); }
+    peek(false); see(A.body.parts['corner-locks'], true); for (const c of [A, B]) for (const l of [c.front, c.back]) { l.lid = 0; hook(l, 0); }
     for (const c of [A, B]) { clear(c.load, 1); clear(c.body.parts.frame, 1); clear(c.body.parts.sensors, 1); clear(c.body.parts.covers, 1); }
   }
   const acts = {
@@ -196,13 +198,13 @@
     if (act === 'lock') {
       const V6 = 10.56, GAP = 74, go1 = GAP / V6, u = t - go1;     // 0.6 mph is 10.56 in a second, shown at true speed
       B.g.position.y = -LEN - Math.max(0, GAP - V6 * t);
-      if (t > 2.4 && !act2) { act2 = 1; go('lock'); for (const c of [A, B]) { clear(c.load, .13); clear(c.body.parts.sensors, .2); clear(c.body.parts.frame, .35); } }
+      if (t > 2.4 && !act2) { act2 = 1; go('lock'); peek(true); for (const c of [A, B]) { clear(c.load, .13); clear(c.body.parts.sensors, .2); clear(c.body.parts.frame, .35); } }
       const open = u < 0 ? 0 : u < .35 ? u / .35 : u < 1.1 ? 1 - ease((u - .35) / .75) : 0, lid = ease(u / .3);
       A.back.lid = B.front.lid = lid; hook(A.back, open); hook(B.front, open);
       if (u < 0) say(`Closing at 0.6 mph, slower than a stroll. Gap ${(GAP - V6 * t) < 24 ? Math.ceil(GAP - V6 * t) + ' in' : ((GAP - V6 * t) / FT).toFixed(1) + ' ft'}.`);
-      else if (u < 1.9) say(`Touch. The hooks turn, catch and are blocked: ${Math.min(u, 1.9).toFixed(1)} s`);
+      else if (u < 1.9) say(`Touch. The red hooks turn, catch and are blocked: ${Math.min(u, 1.9).toFixed(1)} s`);
       else if (u < 5.2) say('Locked and tug-tested in 1.1 to 2.1 seconds. The worst iced case takes 2.7.');
-      else { say('Now they run as one. Up to 10 cars ride in a string.'); if (act2 < 2) { act2 = 2; go('pair'); for (const c of [A, B]) { clear(c.load, 1); clear(c.body.parts.sensors, 1); clear(c.body.parts.frame, 1); } } roll = Math.min(66 * 12, (u - 5.2) * 240); if (u > 14) { roll = 0; act = null; } }
+      else { say('Now they run as one. Up to 10 cars ride in a string.'); if (act2 < 2) { act2 = 2; peek(false); go('pair'); for (const c of [A, B]) { clear(c.load, 1); clear(c.body.parts.sensors, 1); clear(c.body.parts.frame, 1); } } roll = Math.min(66 * 12, (u - 5.2) * 240); if (u > 14) { roll = 0; act = null; } }
       return act;
     }
     if (act === 'slide') {

@@ -4,7 +4,7 @@ window.makeKit = function (T, seed) {
   const bins = {}, V = (x, y, z) => new T.Vector3(x, y, z); let s0 = seed || 7;
   const rnd = (a = 1, b) => { s0 = (s0 * 16807) % 2147483647; const u = s0 / 2147483647; return b === undefined ? u * a : a + u * (b - a); };
   const pick = a => a[Math.floor(rnd(a.length))];
-  const C = { grass: '#a9b48b', field: '#c9bd8f', sand: '#e6dccd', gravel: '#cfc6b9', road: '#6d6763', line: '#f3eee6', wall: '#f5f0e8', wall2: '#e2dbd0', roof: '#cdc7bd', dark: '#4a4341', ink: '#2b1f1c', steel: '#a9b3b8', blue: '#6f9fba', water: '#78b4cf', glass: '#8fb7c9', rust: '#b23a1e', hot: '#ee6a2a', yellow: '#e8a92f', leaf: '#7f9b63', leaf2: '#93ab72', wood: '#a98663', white: '#fffdf8', con: '#d8d1c6', con2: '#c4bcb0', green: '#5f8f6b', copper: '#b8734a' };
+  const C = { grass: '#b4bf93', field: '#c9bd8f', sand: '#e6dccd', gravel: '#e4dccf', road: '#7a7470', line: '#f3eee6', wall: '#f5f0e8', wall2: '#e2dbd0', roof: '#cdc7bd', dark: '#4a4341', ink: '#2b1f1c', steel: '#a9b3b8', blue: '#6f9fba', water: '#78b4cf', glass: '#8fb7c9', rust: '#b23a1e', hot: '#ee6a2a', yellow: '#e8a92f', leaf: '#7f9b63', leaf2: '#93ab72', wood: '#a98663', white: '#fffdf8', con: '#d8d1c6', con2: '#c4bcb0', green: '#5f8f6b', copper: '#b8734a' };
   const memo = {}, lin = c => memo[c] || (memo[c] = (k => [k.r, k.g, k.b])(new T.Color(C[c] || c).convertSRGBToLinear()));
 
   // where the next part goes: shift, turn about z, scale
@@ -27,7 +27,7 @@ window.makeKit = function (T, seed) {
   // a bar or pipe between two points
   function rod(A, B, r, c, o = {}) {
     const n = o.n || 10, r2 = o.r2 === undefined ? r : o.r2, a = V(...A), d = V(...B).sub(a), up = Math.abs(d.z) > .9 * d.length() ? V(1, 0, 0) : V(0, 0, 1), e = d.clone().cross(up).normalize(), f = d.clone().cross(e).normalize(), k = lin(c), b = bin(o.skin || 'flat'), R = [];
-    for (let i = 0; i <= n; i++) { const g = i / n * 2 * Math.PI, w = e.clone().multiplyScalar(Math.cos(g)).addScaledVector(f, -Math.sin(g)); R.push([w, px(...a.clone().addScaledVector(w, r).toArray()), px(...a.clone().add(d).addScaledVector(w, r2).toArray())]); }
+    for (let i = 0; i <= n; i++) { const g = i / n * 2 * Math.PI, w = e.clone().multiplyScalar(Math.cos(g)).addScaledVector(f, Math.sin(g)); R.push([w, px(...a.clone().addScaledVector(w, r).toArray()), px(...a.clone().add(d).addScaledVector(w, r2).toArray())]); }
     const rot = w => { const s = M[5]; return [(M[0] * w.x - M[1] * w.y) / s, (M[1] * w.x + M[0] * w.y) / s, w.z]; }, L = d.length() * M[5], up1 = rot(d.clone().normalize());
     for (let i = 0; i < n; i++) { const p = R[i], q = R[i + 1], u = i / n * 6.283 * r * M[5], w = (i + 1) / n * 6.283 * r * M[5]; tri(b, p[1], q[1], q[2], k, rot(p[0]), rot(q[0]), rot(q[0]), [u, 0, w, 0, w, L]); tri(b, p[1], q[2], p[2], k, rot(p[0]), rot(q[0]), rot(p[0]), [u, 0, w, L, u, L]); }
     if (o.caps !== false) { const t = lin(o.top || c), m1 = px(...A), m2 = px(...B), dn = up1.map(v => -v), fb = bin('flat'); for (let i = 0; i < n; i++) { if (r2) tri(fb, m2, R[i][2], R[i + 1][2], t, up1, up1, up1); if (o.caps !== 'top' && r) tri(fb, m1, R[i + 1][1], R[i][1], t, dn, dn, dn); } }
@@ -65,8 +65,8 @@ window.makeKit = function (T, seed) {
   function ground(lx, ly, base = 'grass', o = {}) {
     const k = Math.min(o.px || 2048, 2048), cv = document.createElement('canvas'), big = Math.max(lx, ly), f = k / big; cv.width = Math.round(lx * f); cv.height = Math.round(ly * f);
     const g = cv.getContext('2d'); g.scale(f, -f); g.translate(lx / 2, -ly / 2); const col = c => C[c] || c; g.fillStyle = col(base); g.fillRect(-lx / 2, -ly / 2, lx, ly); g.lineJoin = g.lineCap = 'round';
-    for (let i = 0; i < 900; i++) { g.globalAlpha = .05; g.fillStyle = i % 2 ? '#fff' : '#5b5a36'; g.beginPath(); g.ellipse(rnd(-lx / 2, lx / 2), rnd(-ly / 2, ly / 2), big * rnd(.004, .03), big * rnd(.003, .014), rnd(3), 0, 7); g.fill(); } g.globalAlpha = 1;
-    plate = { lx, ly, cv, deep: o.deep || big * .022 }; const path = p => { g.beginPath(); p.forEach((q, i) => i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1])); };
+    for (let i = 0; i < 900; i++) { g.globalAlpha = .045; g.fillStyle = i % 2 ? '#fff' : '#6d6b45'; g.beginPath(); g.ellipse(rnd(-lx / 2, lx / 2), rnd(-ly / 2, ly / 2), big * rnd(.004, .03), big * rnd(.003, .014), rnd(3), 0, 7); g.fill(); } g.globalAlpha = 1;
+    plate = { lx, ly, cv, deep: o.deep || big * .022, land: o.land, fall: o.fall || 26, only: o.only }; const path = p => { g.beginPath(); p.forEach((q, i) => i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1])); };
     G = {
       g, col, f,
       rect(x, y, w, h, c, r = 0) { g.fillStyle = col(c); g.beginPath(); if (r) { const a = x - w / 2, b = y - h / 2; g.moveTo(a + r, b); g.arcTo(a + w, b, a + w, b + h, r); g.arcTo(a + w, b + h, a, b + h, r); g.arcTo(a, b + h, a, b, r); g.arcTo(a, b, a + w, b, r); } else g.rect(x - w / 2, y - h / 2, w, h); g.fill(); },
@@ -81,6 +81,12 @@ window.makeKit = function (T, seed) {
       word(t, x, y, size, c = 'line', deg = 0) { g.save(); g.translate(x, y); g.rotate(deg * Math.PI / 180); g.scale(1, -1); g.fillStyle = col(c); g.font = `700 ${size}px Overpass,"Segoe UI",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, 0, 0); g.restore(); },
     };
     return G;
+  }
+
+  // takes in a ready three.js shape: the engineers' own parts
+  function solid(g, c, skin = 'flat') {
+    const q = g.index ? g.toNonIndexed() : g, a = q.attributes.position.array, m = q.attributes.normal.array, b = bin(skin), k = lin(c), s = M[5], co = M[0] / s, si = M[1] / s;
+    for (let i = 0; i < a.length; i += 3) { b.p.push(...px(a[i], a[i + 1], a[i + 2])); b.n.push(co * m[i] - si * m[i + 1], si * m[i] + co * m[i + 1], m[i + 2]); b.c.push(...k); b.u.push(0, 0); }
   }
 
   // ---- things
@@ -142,7 +148,7 @@ window.makeKit = function (T, seed) {
   function pond(pts, c = 'water') { const p = smooth(pts.concat([pts[0]]), 7); if (G) { G.area(p, '#8f9a78'); } prism(p.slice(0, -1).map(q => [q[0], q[1]]), .25, .02, c, { roof: 'ripple' }); }
 
   // ---- turning the bins into meshes
-  const SKIN = {}; function skins() {
+  const SKIN = makeKit.skin || (makeKit.skin = {}); function skins() { // the same paint for every model
     const tex = (w, h, ftx, fty, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, w, h); draw(g, w, h); const t = new T.CanvasTexture(c); t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(1 / ftx, 1 / fty); t.encoding = T.sRGBEncoding; t.anisotropy = 8; return t; };
     const bars = (n, a) => (g, w, h) => { for (let i = 0; i < n; i++) { const x = i * w / n, k = g.createLinearGradient(x, 0, x + w / n, 0); k.addColorStop(0, `rgba(60,40,30,${a})`); k.addColorStop(.35, 'rgba(60,40,30,0)'); k.addColorStop(.75, 'rgba(60,40,30,0)'); k.addColorStop(1, `rgba(60,40,30,${a * .6})`); g.fillStyle = k; g.fillRect(x, 0, w / n + 1, h); } };
     const m = (map, o = {}) => new T.MeshPhongMaterial({ vertexColors: true, map: map || null, specular: 0, shininess: 0, ...o });
@@ -159,11 +165,17 @@ window.makeKit = function (T, seed) {
   function done(into) {
     if (!SKIN.flat) skins(); const root = into || new T.Group(); let n = 0;
     for (const k in bins) { const b = bins[k], g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(new Float32Array(b.p), 3)); g.setAttribute('normal', new T.BufferAttribute(new Float32Array(b.n), 3)); g.setAttribute('color', new T.BufferAttribute(new Float32Array(b.c), 3)); if (SKIN[k].map) g.setAttribute('uv', new T.BufferAttribute(new Float32Array(b.u), 2)); const m = new T.Mesh(g, SKIN[k]); m.castShadow = !['mesh', 'see', 'glow'].includes(k); m.receiveShadow = k !== 'glow'; m.name = k; if (k === 'mesh' || k === 'see') m.renderOrder = 2; root.add(m); n += b.p.length / 9; delete bins[k]; }
+    if (plate && plate.land) { // land with a lake beside it, lower down
+      const { lx, ly, cv, deep, land, fall } = plate, t = new T.CanvasTexture(cv), P = (c, m) => new T.MeshPhongMaterial({ specular: 0, shininess: 0, ...(m || { color: new T.Color(c).convertSRGBToLinear(), polygonOffset: true, polygonOffsetFactor: 2, polygonOffsetUnits: 60 }) }), S = new T.Shape(land.map(q => new T.Vector2(q[0], q[1]))), put = (g, m, z) => { const e = new T.Mesh(g, m); e.position.z = z; e.receiveShadow = e.castShadow = true; root.add(e); return e; }; t.encoding = T.sRGBEncoding; t.anisotropy = 8;
+      const top = new T.ShapeGeometry(S), q = top.attributes.position, u = top.attributes.uv; for (let i = 0; i < q.count; i++) u.setXY(i, q.getX(i) / lx + .5, q.getY(i) / ly + .5); put(top, P(0, { map: t }), 0).castShadow = false; put(new T.ExtrudeGeometry(S, { depth: fall, bevelEnabled: false }), P('#b59c78'), -fall - .03);
+      if (plate.only) { let z = -fall - .03; for (const [c, h] of [['#8d6f4e', deep * .5], ['#8f877c', deep * .5]]) { z -= h; put(new T.ExtrudeGeometry(S, { depth: h, bevelEnabled: false }), P(c), z); } plate = null; root.tris = n; return root; }
+      if (!SKIN.flat) skins(); const sea = P(C.water, { map: SKIN.ripple.map, color: new T.Color(C.water).convertSRGBToLinear(), specular: new T.Color('#4d5f68'), shininess: 60 }), w = new T.PlaneGeometry(lx, ly), wu = w.attributes.uv; for (let i = 0; i < wu.count; i++) wu.setXY(i, wu.getX(i) * lx, wu.getY(i) * ly); put(w, sea, -fall + 5).castShadow = false; put(new T.BoxGeometry(lx, ly, 14), P('#5f9ab5'), -fall - 2.1); let z = -fall - 9.1; for (const [c, h] of [['#b79c78', deep * .5], ['#8f877c', deep * .5]]) { put(new T.BoxGeometry(lx, ly, h), P(c), z - h / 2); z -= h; } plate = null;
+    }
     if (plate) {
       const { lx, ly, cv, deep } = plate, t = new T.CanvasTexture(cv); t.encoding = T.sRGBEncoding; t.anisotropy = 8; const top = new T.Mesh(new T.PlaneGeometry(lx, ly), new T.MeshPhongMaterial({ map: t, specular: 0, shininess: 0 })); top.receiveShadow = true; top.position.z = 0; root.add(top);
-      const layers = [['#6f5a45', deep * .3], ['#b79c78', deep * .4], ['#8f877c', deep * .3]]; let z = -.02; for (const [c, h] of layers) { const m = new T.Mesh(new T.BoxGeometry(lx, ly, h), new T.MeshPhongMaterial({ color: new T.Color(c).convertSRGBToLinear(), specular: 0, shininess: 0 })); m.position.z = z - h / 2; m.receiveShadow = m.castShadow = true; root.add(m); z -= h; } plate = null;
+      const layers = [['#6f5a45', deep * .3], ['#b79c78', deep * .4], ['#8f877c', deep * .3]]; let z = -.02; for (const [c, h] of layers) { const m = new T.Mesh(new T.BoxGeometry(lx, ly, h), new T.MeshPhongMaterial({ color: new T.Color(c).convertSRGBToLinear(), specular: 0, shininess: 0, polygonOffset: true, polygonOffsetFactor: 2, polygonOffsetUnits: 60 })); m.position.z = z - h / 2; m.receiveShadow = m.castShadow = true; root.add(m); z -= h; } plate = null;
     }
     root.tris = n; return root;
   }
-  return { T, V, C, rnd, pick, at, px: (...p) => px(...p), quad, box, rod, cyl, lathe, ball, prism, side, ribbon, arc, smooth, walk, ground, car, truck, van, tree, woods, treeRow, fence, ring, lamp, man, stairs, shed, office, tank, stack, puff, tower, cooler, rack, pipe, conveyor, gantry, pylon, wire, powerLine, trafo, yard, basin, clarifier, pond, done, lin, bin, tri, SKIN, get G() { return G; } };
+  return { solid, T, V, C, rnd, pick, at, px: (...p) => px(...p), quad, box, rod, cyl, lathe, ball, prism, side, ribbon, arc, smooth, walk, ground, car, truck, van, tree, woods, treeRow, fence, ring, lamp, man, stairs, shed, office, tank, stack, puff, tower, cooler, rack, pipe, conveyor, gantry, pylon, wire, powerLine, trafo, yard, basin, clarifier, pond, done, lin, bin, tri, SKIN, get G() { return G; } };
 };

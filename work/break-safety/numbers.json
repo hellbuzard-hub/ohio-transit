@@ -1,3 +1,9 @@
 {
-  "_status": "ROUGH, saved early on December 24, 2026 by break-safety. No proposals yet; sums are still being built in safety_sums.py."
+  "_status": "Proposals from break-safety, wave 3, December 25, 2026. Sums: work/break-safety/safety_sums.py and long_block.py. Nothing in spec/ was changed.",
+  "car_fires_a_year": {"value": 5, "low": 1.7, "high": 17, "unit": "fires a year at 10,000 boxes a day", "why": "New number. 31 truck fires per billion truck miles (6,917 a year over 223 billion, 2003-2008), times 537 million car miles, times 0.3 (guess, 0.1 to 1) for a car with no engine or fuel but big batteries.", "source": "https://rosap.ntl.bts.gov/view/dot/9671/dot_9671_DS1.pdf ; safety_sums.py part 1"},
+  "fire_zone_ft": {"value": 1640, "unit": "ft each way, both tracks and I-71", "why": "New number. The federal guide clears 500 m round a burning rail car or trailer of lithium batteries, firefighters included.", "source": "https://cameochemicals.noaa.gov/erg_guides/en/Guide_147.pdf"},
+  "blocked_track_test_h": {"value": 14.5, "low": 2, "high": 40, "unit": "hours", "why": "The fleet is sized for a 2 hour block. A battery fire shut I-80 for 14 and 15 hours. On-time then falls to 71.7%, worst of four days 69.4%, in a model that cannot run round a block.", "source": "https://www.ntsb.gov/investigations/Pages/HWY24FH015.aspx ; long_block.py"},
+  "lithium_as_freight": {"value": false, "unit": "", "why": "Today's rule bars only explosive and toxic loads, so a box of lithium batteries may ride alone. Bar it until a fire test says otherwise.", "source": "safety_sums.py part 2"},
+  "wall_alarm_miles": {"value": 227, "unit": "miles, wired to the lease computers", "why": "Priced today only on the 160.5 miles in I-71. The 66.5 farmland miles add about $7.0 million ($3.5 to $14.0 million) at $5, $10 or $20 a ft (guess).", "source": "work/line-engineer/costs.py lines 44, 93 and 100 ; safety_sums.py part 4"},
+  "heat_sensors": {"value": 2000, "low": 500, "high": 5000, "unit": "$ a car, guess", "why": "Heat and smoke sensors in the battery bays and at the box floor. $8.7 million for 4,333 cars.", "source": "guess"}
 }

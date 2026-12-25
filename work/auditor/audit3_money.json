@@ -1,0 +1,156 @@
+{
+ "bill, $ million": [
+  17467.858,
+  23439.703,
+  33091.702
+ ],
+ "must earn, $ million a year, rescue crew counted once": [
+  1148.863,
+  1542.053,
+  2162.1
+ ],
+ "must earn with the rescue crew counted twice, as sea_money.py does": [
+  1164.204,
+  1557.116,
+  2177.533
+ ],
+ "a truck, $": [
+  1562.413,
+  1713.351,
+  1910.829
+ ],
+ "ours without the line, $": [
+  439.063,
+  524.902,
+  623.227
+ ],
+ "BOXES A DAY to match a truck": [
+  3074.602,
+  4344.804,
+  6309.001
+ ],
+ "  the same, crew counted twice": [
+  3114.6,
+  4387.991,
+  6356.106
+ ],
+ "  with interest while it is built, 4 years, as the shared sheet does for I-71": [
+  3339.826,
+  4740.019,
+  6911.936
+ ],
+ "  with interest while it is built, 8 years (guess)": [
+  3628.323,
+  5176.954,
+  7579.764
+ ],
+ "BOXES A DAY to match the train at $742 (500 to 1,000)": [
+  11527.773,
+  24037.601,
+  188575.734
+ ],
+ "train beats our running cost, share of draws": 0.027309999999999945,
+ "BOXES A DAY to match a driverless truck at a $0.25 fee": [
+  5554.879,
+  8201.211,
+  12585.05
+ ],
+ "price a box if only the likely riders come (347 full trips a day)": [
+  11558.597,
+  15341.602,
+  21296.062
+ ],
+ "riders likely, boxes": 422,
+ "riders likely, full-length trips": 347,
+ "truck all the way, 591 miles, trucker's own cost": [
+  1734.417,
+  1900.77,
+  2119.335
+ ],
+ "train at $742 (500 to 1,000) plus our 60 miles, 6,000 average trips a day on I-71": [
+  822.547,
+  996.948,
+  1177.48
+ ],
+ "train at $742 (500 to 1,000) plus our 60 miles, 3,000 average trips a day on I-71": [
+  943.162,
+  1132.555,
+  1330.415
+ ],
+ "train at $742 (500 to 1,000) plus our 60 miles, 1,700 average trips a day on I-71": [
+  1116.032,
+  1337.989,
+  1586.165
+ ],
+ "rail part of that lane's price, two truck legs ($180 to $350 each) taken out": [
+  962.673,
+  1124.291,
+  1282.912
+ ],
+ "train at that price, our 60 miles, 6,000 average trips a day on I-71": [
+  1206.687,
+  1375.229,
+  1542.212
+ ],
+ "train at that price, our 60 miles, 1,700 average trips a day on I-71": [
+  1499.387,
+  1714.516,
+  1956.433
+ ],
+ "truck all the way at the same page's contract rate, $3.58 a mile": [
+  2115.78,
+  2115.78,
+  2115.78
+ ],
+ "I-71 must earn, $ million a year": [
+  393.509,
+  535.307,
+  759.205
+ ],
+ "new flows, as flows.py counts them, $ million a year": [
+  118.827,
+  118.827,
+  118.827
+ ],
+ "  heavy box = 1.19 truckloads (24.5 tons on an open trailer, 80,000 lb)": [
+  107.354,
+  107.354,
+  107.354
+ ],
+ "  and steel coil against a 120,000 lb coil permit truck, 39 tons, 15% dearer a mile (guess)": [
+  101.334,
+  101.334,
+  101.334
+ ],
+ "  the iron plant's own 24 miles of loop to Lorain cost, $ million a year": [
+  44.536,
+  44.536,
+  44.536
+ ],
+ "  its boxes earn the first line, and the loop, $ million a year": [
+  42.575,
+  42.575,
+  42.575
+ ],
+ "iron plant's own loop part of the earnings": 7.305045355801918,
+ "  new flows with both corrections and no iron plant": [
+  64.769,
+  64.769,
+  64.769
+ ],
+ "  share of what I-71 must earn, as flows.py and corrected": [
+  22.198,
+  22.198,
+  22.198
+ ],
+ "  share corrected": [
+  12.099,
+  12.099,
+  12.099
+ ],
+ "BOXES A DAY to match the train at that price, two truck legs taken out": [
+  5746.768,
+  8771.275,
+  14253.93
+ ]
+}

@@ -45,13 +45,26 @@
   }
 
   // things that stand still: factories, new sites, power. Buttons switch them on, a tap reads them out
-  const L = { ...window.FACTS.layers, mega: window.FACTS.mega.flatMap(m => (m.spots || [m]).map(s => ({ ...m, ...s, small: !!m.spots, t: m.spots ? `${m.name}: a center and factories. ${m.what}` : `${m.name}, first pick: ${m.place}. ${m.what}` }))) }, shows = { mega: true, plants: false, sites: false, power: false }; let spot = null;
+  const L = { ...window.FACTS.layers, mega: window.FACTS.mega.flatMap(m => (m.spots || [m]).map(s => ({ ...m, ...s, small: !!m.spots, t: m.spots ? `${m.name}: a center and factories. ${m.what}` : `${m.name}, first pick: ${m.place}. ${m.what}` }))) }, shows = { mega: true, fresh: false, ports: false, plants: false, sites: false, power: false }; let spot = null;
   const ICON = window.MEGA_ICON, where = q => { const p = XY(q.at); return q.off ? [p[0] + q.off[0] * (W < 520 ? .8 : 1), p[1] + q.off[1] * (W < 520 ? .8 : 1)] : p; };
+  const write = (q, words, dx, dy, al) => { const p = XY(q.at), small = W < 520; cx.font = `700 ${small ? 12.5 : 15}px Overpass, "Segoe UI", sans-serif`; cx.textAlign = al; cx.lineWidth = 4; cx.strokeStyle = css.field; words.forEach((t, i) => { const x = p[0] + dx * (small ? .8 : 1), y = p[1] + dy + i * (small ? 14 : 17); cx.strokeText(t, x, y); cx.fillStyle = css.ink; cx.fillText(t, x, y); }); };
+  // the newest wishes: more projects near the first line, and Ohio's own ports with the two short tracks that would reach them
+  function extra(k) {
+    if (k === 'ports') for (const l of L.links) { path(l.pts.map(XY)); cx.lineWidth = 4; cx.strokeStyle = css.string; cx.setLineDash(l.wait ? [6, 6] : []); cx.stroke(); cx.setLineDash([]); }
+    for (const q of L[k]) {
+      const p = XY(q.at), z = q === spot ? 8 : 5.6; cx.lineWidth = 2.4; cx.strokeStyle = css.field; cx.beginPath();
+      if (k === 'ports') { cx.arc(p[0], p[1], z, 0, 7); cx.stroke(); cx.fillStyle = q.yes ? css.string : css.soft; cx.fill(); }
+      else { cx.rect(p[0] - z, p[1] - z, 2 * z, 2 * z); cx.stroke(); cx.fillStyle = css.ink; cx.fill(); cx.fillStyle = css.lone; cx.fillRect(p[0] - z * .45, p[1] - z * .45, z * .9, z * .9); }
+    }
+    for (const q of L[k]) if (q.label && (W >= 520 || !q.wide)) write(q, q.tag, ...q.label);
+  }
   function mega() {
+    const quiet = shows.fresh || shows.ports;
     for (const m of L.mega) {
-      const z = (W < 520 ? .6 : .8) * (m.small ? .7 : 1);
+      const z = (W < 520 ? .6 : .8) * (m.small ? .7 : 1) * (quiet ? .8 : 1);
       const p = where(m), [body, hot] = ICON[m.kind].map(d => new Path2D(d)), [dx, dy, al] = m.label || [], big = m === spot;
-      cx.save(); cx.translate(p[0], p[1]); cx.scale(big ? z * 1.2 : z, big ? z * 1.2 : z); cx.lineWidth = 9; cx.strokeStyle = css.field; cx.stroke(body); cx.fillStyle = css.ink; cx.fill(body); cx.fillStyle = css.lone; cx.fill(hot); cx.restore();
+      cx.save(); if (quiet && !big) cx.globalAlpha = .3; cx.translate(p[0], p[1]); cx.scale(big ? z * 1.2 : z, big ? z * 1.2 : z); cx.lineWidth = 9; cx.strokeStyle = css.field; cx.stroke(body); cx.fillStyle = css.ink; cx.fill(body); cx.fillStyle = css.lone; cx.fill(hot); cx.restore();
+      if (quiet) continue;
       if (m.label) cx.font = `700 ${W < 520 ? 13.5 : 16}px Overpass, "Segoe UI", sans-serif`; cx.textAlign = al || 'left'; cx.lineWidth = 4; cx.strokeStyle = css.field; const x = p[0] + dx * z * 1.25, y = p[1] + dy; (m.label ? m.tag || [m.name] : []).forEach((t, i) => { const q = y + i * (W < 520 ? 15 : 18); cx.strokeText(t, x, q); cx.fillStyle = css.ink; cx.fillText(t, x, q); });
     }
   }
@@ -75,8 +88,10 @@
     }
     cx.font = `600 ${W < 520 ? 12.5 : 14}px Overpass, "Segoe UI", sans-serif`; cx.lineWidth = 3.5; cx.strokeStyle = css.field;
     const say = { Cleveland: [-8, -10, 'right'], Toledo: [0, -12, 'center'], Cincinnati: [4, 21, 'left'], Dayton: [-11, 5, 'right'], 'Columbus North': [-10, -3, 'right'], 'Columbus South': [11, 15, 'left'], Mansfield: [11, 5, 'left'], Lima: [-10, 5, 'right'], Lordstown: [2, 19, 'center'], 'Mingo Junction': [4, -11, 'right'], Findlay: [11, 5, 'left'], 'Sidney-Anna': [11, 5, 'left'], Jeffersonville: [-9, -9, 'right'] };
-    O.hubs.forEach((h, i) => { const p = XY(h.at), big = i === hub; dot(p, big ? 7 : 4.6, css.bg); dot(p, big ? 5 : 3, css.ink); const n = say[h.name]; if (!n && !big) return; if (W < 520 && !big && ['Jeffersonville', 'Findlay', 'Sidney-Anna'].includes(h.name)) return; const [dx, dy, al] = n || [10, 5, 'left']; cx.textAlign = al; cx.strokeText(h.name, p[0] + dx, p[1] + dy); cx.fillStyle = css.ink; cx.fillText(h.name, p[0] + dx, p[1] + dy); });
+    const moved = { ...(shows.fresh ? { Cleveland: [6, -12, 'left'], Cincinnati: [0, 23, 'center'], Mansfield: null, Lordstown: null, 'Columbus South': null } : {}), ...(shows.ports ? { Toledo: null, Cleveland: null, Cincinnati: null, 'Columbus South': null } : {}) };
+    O.hubs.forEach((h, i) => { const p = XY(h.at), big = i === hub; dot(p, big ? 7 : 4.6, css.bg); dot(p, big ? 5 : 3, css.ink); const n = h.name in moved ? moved[h.name] : say[h.name]; if (!n && !big) return; if (W < 520 && !big && ['Jeffersonville', 'Findlay', 'Sidney-Anna'].includes(h.name)) return; const [dx, dy, al] = n || [10, 5, 'left']; cx.textAlign = al; cx.strokeText(h.name, p[0] + dx, p[1] + dy); cx.fillStyle = css.ink; cx.fillText(h.name, p[0] + dx, p[1] + dy); });
     if (shows.mega) mega();
+    for (const k of ['fresh', 'ports']) if (shows[k]) extra(k);
     if (follow) { const c = w.run.find(c => c.b === follow); if (c) { const p = on(c.e, c.s * legs[c.e].len, c.way); cx.beginPath(); cx.arc(p[0], p[1], 11, 0, 7); cx.lineWidth = 2.5; cx.strokeStyle = css.ink; cx.stroke(); } }
 
     const riding = w.run.length - w.wait, set = (id, v) => { if ($(id).textContent !== v) $(id).textContent = v; };
@@ -101,6 +116,7 @@
   });
   cv.addEventListener('click', e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = 30, k = null; spot = null; for (const g in shows) if (shows[g]) for (const q of L[g]) { const p = where(q), d = Math.hypot(p[0] - x, p[1] - y) - (g === 'mega' ? 14 : 0); if (d < best) { best = d; spot = q; } } if (!spot) O.hubs.forEach((h, i) => { const p = XY(h.at), d = Math.hypot(p[0] - x, p[1] - y); if (d < best) { best = d; k = i; } }); hub = k; follow = null; paint(); });
   document.querySelectorAll('[data-show]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.show; shows[k] = !shows[k]; b.setAttribute('aria-pressed', shows[k]); if (!shows[k] && spot && L[k].includes(spot)) spot = null; if (shows[k]) { spot = L[k][0]; hub = follow = null; } paint(); }));
+  document.querySelectorAll('[data-map]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.map, t = document.querySelector(`[data-show="${k}"]`); if (!shows[k]) t.click(); $('mapbox').scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' }); }));
   const ro = new ResizeObserver(size); ro.observe(cv.parentElement);
   const io = new IntersectionObserver(es => { shown = es[0].isIntersecting; wake(); }); io.observe(cv);
   new MutationObserver(size).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', size);

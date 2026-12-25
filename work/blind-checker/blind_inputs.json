@@ -1,0 +1,447 @@
+{
+ "about": "Inputs only. Made by work/lead/blind_pack.py",
+ "design": {
+  "box_full_lb": {
+   "value": 67200,
+   "unit": "lb"
+  },
+  "box_empty_lb": {
+   "value": 8800,
+   "unit": "lb"
+  },
+  "car_lb": {
+   "value": 31484,
+   "unit": "lb",
+   "low": 29909,
+   "high": 35262
+  },
+  "car_cg_in": {
+   "value": 23.9,
+   "unit": "in above rail",
+   "low": 23,
+   "high": 26
+  },
+  "length_ft": {
+   "value": 43.67,
+   "unit": "ft"
+  },
+  "wheelbase_ft": {
+   "value": 28,
+   "unit": "ft"
+  },
+  "width_in": {
+   "value": 96,
+   "unit": "in"
+  },
+  "box_floor_in": {
+   "value": 46,
+   "unit": "in above rail"
+  },
+  "box_height_in": {
+   "value": 114,
+   "unit": "in"
+  },
+  "wheel_in": {
+   "value": 33,
+   "unit": "in"
+  },
+  "motor_hp": {
+   "value": 127,
+   "unit": "hp each, continuous"
+  },
+  "motor_peak_lbft": {
+   "value": 435,
+   "unit": "lb-ft each"
+  },
+  "gear": {
+   "value": 9.5,
+   "unit": "to 1"
+  },
+  "engine_to_wheel": {
+   "value": 0.9,
+   "unit": "efficiency"
+  },
+  "battery_kwh": {
+   "value": 120,
+   "unit": "kWh"
+  },
+  "battery_kw": {
+   "value": 250,
+   "unit": "kW"
+  },
+  "bumper_stroke_in": {
+   "value": 3,
+   "unit": "in"
+  },
+  "lock_strength_lb": {
+   "value": 50000,
+   "unit": "lb"
+  },
+  "string_cars": {
+   "value": 10,
+   "unit": "cars"
+  },
+  "cruise_mph": {
+   "value": 45,
+   "unit": "mph"
+  },
+  "switch_gap_s": {
+   "value": 26.5,
+   "unit": "s",
+   "low": 26.5,
+   "high": 71
+  },
+  "brake_g": {
+   "value": 0.1,
+   "unit": "g"
+  },
+  "rolling": {
+   "value": 0.002,
+   "unit": ""
+  },
+  "hill_allowance": {
+   "value": 0.001,
+   "unit": ""
+  },
+  "cda_m2": {
+   "value": 8.0,
+   "unit": "m2"
+  },
+  "swarm_drag": {
+   "value": 0.604,
+   "unit": "of solo drag",
+   "low": 0.563,
+   "high": 0.656
+  },
+  "onboard_kw": {
+   "value": 5,
+   "unit": "kW"
+  },
+  "avg_trip_mi": {
+   "value": 135.1,
+   "unit": "mi",
+   "low": 95,
+   "high": 153
+  },
+  "boxes_per_day": {
+   "value": 10000,
+   "unit": "boxes"
+  },
+  "empty_run": {
+   "value": 0.082,
+   "unit": "extra miles run empty",
+   "low": 0.04,
+   "high": 0.26
+  },
+  "i71_mi": {
+   "value": 227.0,
+   "unit": "mi"
+  },
+  "i71_share": {
+   "value": 0.53,
+   "unit": "of box-miles"
+  },
+  "rail_to_ground_in": {
+   "value": 7,
+   "unit": "in"
+  },
+  "bridge_clear_ft": {
+   "value": 15.16,
+   "unit": "ft"
+  },
+  "feeder_volts": {
+   "value": 1500,
+   "unit": "V DC"
+  },
+  "cable_heat_w_per_m": {
+   "value": 1.75,
+   "unit": "W/m per pipe",
+   "low": 1.15,
+   "high": 2.05
+  },
+  "cooling_w_per_w": {
+   "value": 15,
+   "unit": "W of power per W of heat",
+   "low": 12.5,
+   "high": 22
+  },
+  "berth_minutes": {
+   "value": 5,
+   "unit": "min",
+   "low": 2,
+   "high": 7
+  },
+  "join_mph": {
+   "value": 0.6,
+   "unit": "mph",
+   "low": 0.55,
+   "high": 0.65
+  },
+  "minutes_per_stop": {
+   "value": 2.6,
+   "unit": "min",
+   "low": 1.1,
+   "high": 5
+  },
+  "line_cost_musd_per_mile": {
+   "value": 23.8,
+   "unit": "$ million a mile",
+   "low": 19.0,
+   "high": 41.4
+  },
+  "port_stand_cost": {
+   "value": 470000,
+   "unit": "$ each",
+   "low": 260000,
+   "high": 760000
+  },
+  "port_each": {
+   "value": 24,
+   "unit": "$ a slide",
+   "low": 5,
+   "high": 123
+  },
+  "end_link_mi": {
+   "value": 4.48,
+   "unit": "mi",
+   "low": 3.1,
+   "high": 5.0
+  },
+  "truck_trip_mi": {
+   "value": 121.7,
+   "unit": "road mi",
+   "low": 90,
+   "high": 135
+  },
+  "power_line_ordinary_musd": {
+   "value": 1349,
+   "unit": "$ million",
+   "low": 421,
+   "high": 2987
+  },
+  "power_line_mix_musd": {
+   "value": 1454,
+   "unit": "$ million",
+   "low": 483,
+   "high": 3175
+  },
+  "power_line_superconducting_musd": {
+   "value": 8267,
+   "unit": "$ million",
+   "low": 4119,
+   "high": 17069
+  },
+  "borrow_rate": {
+   "value": 0.05,
+   "unit": "a year",
+   "low": 0.04,
+   "high": 0.06
+  },
+  "start_charge": {
+   "value": 0.75,
+   "unit": "of full, least, to leave port"
+  },
+  "rescue_track_every_mi": {
+   "value": 10,
+   "unit": "miles"
+  }
+ },
+ "prices": [
+  {
+   "number": "atri_2025",
+   "low": "2.336",
+   "likely": "2.336",
+   "high": "2.336",
+   "unit": "$/mile, truck's own cost, 2025",
+   "source or guess": "https://truckingresearch.org/2026/07/new-atri-report-details-accelerating-costs-and-low-profitability-despite-cuts/"
+  },
+  {
+   "number": "truck_mile",
+   "low": "2.34",
+   "likely": "2.5",
+   "high": "2.75",
+   "unit": "$/mile, December 2026",
+   "source or guess": "guess: ATRI $1.854 without fuel up 2%, plus $0.48 of fuel scaled from $3.67 to $4.60 a gallon (Midwest, https://www.eia.gov/petroleum/gasdiesel/)"
+  },
+  {
+   "number": "truck_empty",
+   "low": "0.17",
+   "likely": "0.33",
+   "high": "0.5",
+   "unit": "share of truck miles run empty, short in-state trips",
+   "source or guess": "guess, sim/costs.py"
+  },
+  {
+   "number": "truck_dwell",
+   "low": "0",
+   "likely": "60",
+   "high": "120",
+   "unit": "$/trip, driver and truck time at docks beyond the average in ATRI",
+   "source or guess": "guess"
+  },
+  {
+   "number": "driver_mile",
+   "low": "1.02",
+   "likely": "1.05",
+   "high": "1.08",
+   "unit": "$/mile, wages and benefits",
+   "source or guess": "81.8 + 21 cents in 2025, https://truckinginfo.com/news/trucking-fleets-faced-record-operating-costs-during-third-year-of-freight-recession, up 2% (guess)"
+  },
+  {
+   "number": "robot_today",
+   "low": "0.85",
+   "likely": "0.85",
+   "high": "1.0",
+   "unit": "$/mile, driverless service fee from 2027",
+   "source or guess": "'$0.85 or more', https://www.investing.com/news/transcripts/aurora-at-goldman-sachs-conference-driverless-trucking-shifts-to-scale-93CH-4897020"
+  },
+  {
+   "number": "robot_later",
+   "low": "0.1",
+   "likely": "0.25",
+   "high": "0.5",
+   "unit": "$/mile, driverless fee once it is common",
+   "source or guess": "guess, sim/costs.py"
+  },
+  {
+   "number": "car_with_engine",
+   "low": "250000.0",
+   "likely": "400000.0",
+   "high": "700000.0",
+   "unit": "$/car",
+   "source or guess": "guess, sim/costs.py"
+  },
+  {
+   "number": "engine_out",
+   "low": "30000.0",
+   "likely": "50000.0",
+   "high": "80000.0",
+   "unit": "$/car taken off",
+   "source or guess": "guess, lead"
+  },
+  {
+   "number": "battery_in",
+   "low": "20000.0",
+   "likely": "30000.0",
+   "high": "45000.0",
+   "unit": "$/car, second 60 kWh battery",
+   "source or guess": "work/power-engineer, range a guess"
+  },
+  {
+   "number": "car_years",
+   "low": "12",
+   "likely": "15",
+   "high": "20",
+   "unit": "years a car lasts",
+   "source or guess": "guess; was 12"
+  },
+  {
+   "number": "car_repairs",
+   "low": "0.15",
+   "likely": "0.25",
+   "high": "0.45",
+   "unit": "$/car-mile, with one battery change; no engine",
+   "source or guess": "guess; a truck's repairs and tires are $0.265 (ATRI)"
+  },
+  {
+   "number": "insurance",
+   "low": "0.03",
+   "likely": "0.06",
+   "high": "0.15",
+   "unit": "$/car-mile",
+   "source or guess": "guess; a truck's is $0.106 (https://www.freightwaves.com/news/trucking-costs-outpaced-consumer-inflation-in-25-atri)"
+  },
+  {
+   "number": "kwh_price",
+   "low": "0.08",
+   "likely": "0.1024",
+   "high": "0.14",
+   "unit": "$/kWh",
+   "source or guess": "Ohio industrial, 2026 to October, https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_b; range guess"
+  },
+  {
+   "number": "track_upkeep",
+   "low": "60000.0",
+   "likely": "120000.0",
+   "high": "250000.0",
+   "unit": "$/line-mile/year",
+   "source or guess": "guess; US freight railroads spend about $25 billion a year on 134,000 miles, $187,000 a mile, on upkeep AND rebuilding, https://www.aar.org/wp-content/uploads/2023/06/AAR-Investments-Fact-Sheet.pdf"
+  },
+  {
+   "number": "control_mile",
+   "low": "20000.0",
+   "likely": "35000.0",
+   "high": "80000.0",
+   "unit": "$/line-mile/year, control room, safety, radio",
+   "source or guess": "guess: 225 people (build-planner) at $100,000"
+  },
+  {
+   "number": "power_upkeep",
+   "low": "0.01",
+   "likely": "0.015",
+   "high": "0.025",
+   "unit": "share of the power system's price a year",
+   "source or guess": "guess, power-engineer"
+  },
+  {
+   "number": "port_stand",
+   "low": "260000.0",
+   "likely": "470000.0",
+   "high": "760000.0",
+   "unit": "$/stand",
+   "source or guess": "work/port-engineer/cost.py"
+  },
+  {
+   "number": "stand_run",
+   "low": "3700.0",
+   "likely": "7800.0",
+   "high": "15900.0",
+   "unit": "$/stand/year, upkeep and watching",
+   "source or guess": "worked out from work/port-engineer/cost.py: machine x 3-5% + $20-80k, over 8 stands"
+  },
+  {
+   "number": "leg_plain",
+   "low": "180",
+   "likely": "258",
+   "high": "350",
+   "unit": "$/short truck leg",
+   "source or guess": "guess, sim/costs.py and work/inventor"
+  },
+  {
+   "number": "leg_yard",
+   "low": "103",
+   "likely": "133",
+   "high": "170",
+   "unit": "$/leg with a swap yard",
+   "source or guess": "guess, work/inventor/report.md"
+  },
+  {
+   "number": "rate",
+   "low": "0.04",
+   "likely": "0.05",
+   "high": "0.06",
+   "unit": "interest a year",
+   "source or guess": "top-rated state bonds on December 24, 2026: 4.70% for 20 years, 5.10% for 30, https://www.hennionandwalsh.com/other-investments/municipal-market-yields/; range guess. The rest of the project uses 4%"
+  }
+ ],
+ "more": {
+  "line to build": "695 miles: 227 on I-71, 443 on the loop, 25 of city ends. The price per mile leaves out cable, power stations, cars and ports",
+  "power system": "the mix price is for I-71 alone, 227 miles, everything from the grid to the strips. The loop has not been drawn: scale it and say how",
+  "power strips on I-71": "43 strips, each 2 miles long, middles 3 to 7.5 miles apart (5.4 on average). While on a strip a car takes in up to 250 kW per battery pack; it has two packs of 60 kWh",
+  "fixes added after the attacks": "$196 million on I-71, $594 million on the whole line; $2,000 more a car; 188 more jobs at $100,000 on the whole line",
+  "test stages": "$106 million, then $156 million",
+  "city ends": "the line stops at the edge of Cleveland and Cincinnati. On average a trip has 0.63 of a city leg by truck (a leg costs leg_yard with a swap yard, leg_plain without)",
+  "stands": "a box sits about 2 hours at a stand (1 to 4). The busiest time is about 2.5 times the average hour, day and night taken together. Eight stands share a pair of carts",
+  "shop": "10% of cars in the shop (guess). Strings leave a port about every 10 minutes. A car waits at each port as long as it takes to fill a string",
+  "coldest day": "a car then needs about a quarter more energy a mile than on a mild day",
+  "aged battery": "an old pack holds 80% of a new one",
+  "working days": "300 a year for freight and money",
+  "steel mill": "10 million tons a year, 711 MW on average, 15 million gallons of water a day; about 3 in 10 tons leave in containers (guess), the rest by train and truck",
+  "chip plants": "1,751 MW on average, 22 million gallons of water a day",
+  "reactors": "four of 1,117 MW each, near Cleveland, 232 miles of cable from the mill and chip plants",
+  "washers": "16 million a year; 96 fit in a 40 ft box, 126 in a 53 ft box",
+  "Columbus water": "the city cleans 179 million gallons of used water a day and has said 40 million could be used again",
+  "dead car": "stuck brakes: 2 minutes to find it, 25 to drive there, 10 to free the brakes, then it is pushed at 20 mph to the next rescue track",
+  "Ohioans": 11901242
+ }
+}

@@ -1,6 +1,6 @@
 {
  "about": {
-  "value": "53 ft sister car, December 25, 2026. New rows for the shared sheet; no row already there changes",
+  "value": "53 ft sister car, December 25, 2026. New rows for the shared sheet. One old row changes: lock_height_by_load_in",
   "low": null,
   "high": null,
   "unit": "",
@@ -24,11 +24,11 @@
   "source": "work/car-engineer/long53/long53.py"
  },
  "long_car_lb": {
-  "value": 33072,
-  "low": 31418,
-  "high": 37040,
+  "value": 33215,
+  "low": 31555,
+  "high": 37201,
   "unit": "lb empty",
-  "why": "1,627 lb of noses, plates, ties, sensor arms and cables on the 31,445 lb car. Range is a guess, as for that car",
+  "why": "1,771 lb of noses, plates, ties, sensor arms and cables on the 31,445 lb car. Range is a guess, as for that car",
   "source": "work/car-engineer/long53/long53.py"
  },
  "long_car_cg_in": {
@@ -41,19 +41,19 @@
  },
  "box53_empty_lb": {
   "value": 10300.0,
-  "low": 10200.0,
+  "low": 10000.0,
   "high": 11070.0,
   "unit": "lb",
   "why": "steel 53 ft domestic box",
-  "source": "https://www.up.com/shipping/intermodal/emp/empcont ; high https://www.seabox.com/products/detail/SB5531.9-53ft-dry-freight"
+  "source": "https://www.up.com/shipping/intermodal/emp/empcont ; low https://www.stgusa.com/wp-content/uploads/2024/03/Domestic-Container-Specification.pdf ; high https://www.seabox.com/products/detail/SB5531.9-53ft-dry-freight"
  },
  "box53_full_lb": {
   "value": 67200.0,
   "low": null,
   "high": null,
   "unit": "lb",
-  "why": "same top weight as our 40 ft box",
-  "source": "https://www.up.com/shipping/intermodal/emp/empcont"
+  "why": "same top weight as our 40 ft box. Some 53 ft boxes are rated 71,650 lb: this car takes them only up to 67,200",
+  "source": "https://www.up.com/shipping/intermodal/emp/empcont ; 71,650: https://www.stgusa.com/wp-content/uploads/2024/03/Domestic-Container-Specification.pdf"
  },
  "box53_width_in": {
   "value": 102.0,
@@ -92,7 +92,7 @@
   "low": null,
   "high": null,
   "unit": "ft radius, tightest curve to pass while locked",
-  "why": "the lock's neck stops at 12 degrees",
+  "why": "the lock's neck stops at 12 degrees. 630 ft where a curve turns straight into its mirror with no straight between",
   "source": "work/car-engineer/long53/long53.py"
  },
  "long_alone_curve_ft": {
@@ -123,52 +123,80 @@
   "source": "work/car-engineer/long53/long53.py"
  },
  "long_frame_strength_x": {
-  "value": 2.39,
+  "value": 2.16,
   "low": null,
   "high": null,
   "unit": "times under yield",
-  "why": "twice a full box and 50,000 lb at the lock",
+  "why": "twice a full box and 50,000 lb at the lock, neck hard over at 12 degrees. At 7 degrees 2.39, where the 40 ft car has 2.53",
   "source": "work/car-engineer/long53/long53.py"
  },
  "long_climb_mph": {
-  "value": 57.3,
-  "low": 32.7,
+  "value": 57.2,
+  "low": 32.6,
   "high": null,
   "unit": "mph up 3%, full box; low is with one battery dead",
   "why": "motors have room to spare; the line's limit is 45",
   "source": "work/car-engineer/long53/long53.py"
  },
  "long_extra_usd": {
-  "value": 13400.0,
-  "low": 9800.0,
-  "high": 17600.0,
+  "value": 14600.0,
+  "low": 10600.0,
+  "high": 19200.0,
   "unit": "$ a car, over the 40 ft car",
   "why": "extra steel at the port engineer's $5 to $12 a pound (guess). Design and testing not priced",
   "source": "work/car-engineer/long53/long53.py"
  },
  "long_mile_cost_x": {
-  "value": 1.04,
-  "low": null,
-  "high": null,
+  "value": 1.041,
+  "low": 1.036,
+  "high": 1.047,
   "unit": "times the 40 ft car's cost a mile, light goods",
   "why": "the inventor guessed 1.06",
   "source": "work/car-engineer/long53/long53.py"
  },
  "long_saving_light_pct": {
   "value": 28,
-  "low": null,
-  "high": null,
+  "low": 13,
+  "high": 42,
   "unit": "% below a truck, a pallet, running cost only",
   "why": "26 pallets against 20",
   "source": "https://rxo.com/resources/shipper/intermodal-containers/ ; work/car-engineer/long53/long53.py"
  },
  "port53_stand_usd": {
-  "value": 470000.0,
+  "value": 510000.0,
   "low": 280000.0,
   "high": 820000.0,
   "unit": "$ a stand built for 53 ft boxes",
   "why": "8% more than for 40 ft: 70 ft from stand to stand, not 57",
   "source": "work/car-engineer/long53/long53.py with work/port-engineer/cost.py"
+ },
+ "lock_updown_reach_wanted_in": {
+  "value": 7.8,
+  "low": 6.6,
+  "high": null,
+  "unit": "in the guide lips must take, up or down; 5.65 today",
+  "why": "every load next to every other, long and 40 ft cars mixed. Low covers all but a box loaded 60/40. Two 40 ft cars need 5.7, and 6.7 with 60/40",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "lock_tilt_wanted_deg": {
+  "value": 8.5,
+  "low": 7.5,
+  "high": null,
+  "unit": "degrees the neck's ball bearing must turn; 5 today",
+  "why": "bare car locked to a full one on worn wheels, through a 2 in dip, box loaded 60/40; low is a box loaded evenly. Two 40 ft cars need 6.2",
+  "source": "work/car-engineer/long53/long53.py"
+ },
+ "lock_height_by_load_in": {
+  "value": {
+   "no_box": 35.5,
+   "empty_box": 34.4,
+   "full_box": 31.9
+  },
+  "low": null,
+  "high": null,
+  "unit": "in above the rail, lock face, 40 ft car, new wheels",
+  "why": "CORRECTS my first job (35.5, 34.5, 32.2). I measured at the lock's plate; its face hangs 62 in further out and droops more. The worst step between two 40 ft cars is 4.6 in, not 4.3",
+  "source": "work/car-engineer/long53/long53.py"
  },
  "long_cars_needed": {
   "value": 410.0,
