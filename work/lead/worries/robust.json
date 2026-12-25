@@ -1,0 +1,47 @@
+{
+ "the plan today": {
+  "ordinary": 0.9934,
+  "ordinary_worst": 0.9811,
+  "worst_track": "Lodi and Seville > North end back",
+  "average": 0.9601,
+  "worst_day": 0.9462,
+  "days_under_95": 1,
+  "days": 384
+ },
+ "3% of boxes out of the rush": {
+  "ordinary": 0.9944,
+  "ordinary_worst": 0.9844,
+  "worst_track": "Lodi and Seville > North end back",
+  "average": 0.9635,
+  "worst_day": 0.9549,
+  "days_under_95": 0,
+  "days": 384
+ },
+ "5% of boxes out of the rush": {
+  "ordinary": 0.9947,
+  "ordinary_worst": 0.986,
+  "worst_track": "Lodi and Seville > North end back",
+  "average": 0.9647,
+  "worst_day": 0.9547,
+  "days_under_95": 0,
+  "days": 384
+ },
+ "wet rail, slower speeds, the plan today": {
+  "ordinary": 0.9914,
+  "ordinary_worst": 0.9806,
+  "worst_track": "Lodi and Seville > North end back",
+  "average": 0.9585,
+  "worst_day": 0.9441,
+  "days_under_95": 3,
+  "days": 384
+ },
+ "wet rail, slower speeds, 3% out of the rush": {
+  "ordinary": 0.9919,
+  "ordinary_worst": 0.9828,
+  "worst_track": "Lodi and Seville > North end back",
+  "average": 0.9615,
+  "worst_day": 0.9501,
+  "days_under_95": 0,
+  "days": 384
+ }
+}

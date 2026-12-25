@@ -1,0 +1,106 @@
+{
+ "wet end to end, min, north": 12.4,
+ "wet slowest mph, north": 37.3,
+ "wet end to end, min, south": 12.6,
+ "wet slowest mph, south": 37.3,
+ "wet avg trip min": 7.4,
+ "wet top speed": {
+  "0": 44.1,
+  "0.01": 42.0,
+  "0.02": 39.8,
+  "0.03": 37.3
+ },
+ "flat wet slow brake ft": 776,
+ "rush": {
+  "1": {
+   "busiest_hour": 2.5,
+   "moved": 0.0,
+   "ordinary": 0.9909,
+   "average": 0.9577,
+   "worst": 0.9462
+  },
+  "0.95": {
+   "busiest_hour": 2.42,
+   "moved": 0.016,
+   "ordinary": 0.9914,
+   "average": 0.9593,
+   "worst": 0.9507
+  },
+  "0.9": {
+   "busiest_hour": 2.35,
+   "moved": 0.033,
+   "ordinary": 0.9925,
+   "average": 0.9619,
+   "worst": 0.9549
+  },
+  "0.85": {
+   "busiest_hour": 2.27,
+   "moved": 0.049,
+   "ordinary": 0.9929,
+   "average": 0.9639,
+   "worst": 0.9583
+  },
+  "0.8": {
+   "busiest_hour": 2.2,
+   "moved": 0.066,
+   "ordinary": 0.9921,
+   "average": 0.9644,
+   "worst": 0.9568
+  },
+  "0.7": {
+   "busiest_hour": 2.05,
+   "moved": 0.099,
+   "ordinary": 0.9937,
+   "average": 0.9672,
+   "worst": 0.9619
+  }
+ },
+ "hold": {
+  "3": {
+   "average": 0.9909,
+   "worst": 0.9811
+  },
+  "5": {
+   "average": 0.9909,
+   "worst": 0.9813
+  },
+  "10": {
+   "average": 0.9909,
+   "worst": 0.9815
+  },
+  "20": {
+   "average": 0.9908,
+   "worst": 0.9816
+  }
+ },
+ "dead": {
+  "by hand": {
+   "average": 52.0,
+   "worst": 67.0,
+   "on_time": 0.9901,
+   "worst_day": 0.9808
+  },
+  "through the lock": {
+   "average": 22.0,
+   "worst": 37.0,
+   "on_time": 0.9908,
+   "worst_day": 0.9811
+  }
+ },
+ "joins a year": 2750000.0,
+ "2000 clean joins prove": {
+  "one_in": 668,
+  "bad_a_year": 4111,
+  "days_nonstop": 0.5
+ },
+ "30000 clean joins prove": {
+  "one_in": 10015,
+  "bad_a_year": 274,
+  "days_nonstop": 6.9
+ },
+ "300000 clean joins prove": {
+  "one_in": 100143,
+  "bad_a_year": 27,
+  "days_nonstop": 69.4
+ }
+}

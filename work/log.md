@@ -142,7 +142,7 @@ The lock engineer rebuilt the neck. It now tilts 8.5 degrees up or down, was 3.5
 
 The owner asked where Ohio could put mega projects to reach 5,000 containers a day and pay for the line, for the ports to be joined, and for a massive line from Columbus to a massive port city. Three helpers worked on it: sites (`work/mega-5000/`), the sea line (`work/sea-line/`), the ports (`work/ohio-ports/`). The lead put all three on the project's one money basis (`work/lead/settle6/`).
 
-**5,000 a day.** Ten kinds of projects on real sites add 865 boxes a day (302 to 1,823, guess). With the freight already in sight, a second train yard at Rickenbacker (631) and the steel mill at full size (542), the count is about **4,680 a day**. That is a stricter count than the 3,090 on the sheet: only 52 of 423 washer boxes have both ends on the line, and the washers' steel is the mill's own coil, so it is counted once.
+**5,000 a day.** Ten kinds of projects on real sites add 865 boxes a day (302 to 1,823, guess). With the freight already in sight, a second train yard at Rickenbacker (631) and the steel mill at full size (70% of its coil by box, a high guess; the mill itself is 10 million tons either way) (542), the count is about **4,680 a day**. That is a stricter count than the 3,090 on the sheet: only 52 of 423 washer boxes have both ends on the line, and the washers' steel is the mill's own coil, so it is counted once.
 
 **Does it pay?** Counted in dollars, trip by trip (`total.py`), because a box of steel takes the place of a truck and a third. The first line must earn $536 million a year, or $328 million if Washington gives half. The list earns about $402 million: all of Ohio's half (76 chances in 100) and 74% of the full price (13 chances in 100 that it covers it all). Without the steel mill and what hangs on it, 41%.
 
@@ -193,3 +193,63 @@ Our goal is 95% even on the single worst day, so 10,000 a day now just misses it
 The moving map on the page now plays a day with both rules on the real hills (`work/lead/day/`, a copy of the helper's program that also writes out each trip; same answers, byte for byte). 
 
 **A wrong label, mine.** The sheet, the report and the page said 72% of boxes are on time with **both** tracks shut for 14.5 hours. The run behind it (`work/break-safety/long_block.py`) shut **one** track, on flat ground, and break-safety had said so. I wrote it down as both. `work/lead/day/long_block.py` repeats the old run (71.7%), then shuts both on the real hills: **57%** at the worst spot, between Rickenbacker and New Albany, and 75% at the best. One track shut that long is 71%. Two audits and the blind check missed it.
+
+## Our worries, and what ChatGPT would do (December 25, 2026)
+
+The owner asked to give ChatGPT what worries us and let it solve it. It had two rounds: three prompts, then two more with our test results and what had failed. Prompts and answers are in `work/chatgpt/worry*.md` (not in the public copy). Every idea was tested here (`work/lead/worries/`) and every source we kept was opened.
+
+**Taken into the plan.**
+- **Thin out the rush.** 3.3% of boxes (about 330 a day) leave outside the busiest hours. Worst of 384 days with each track of the first line shut in turn: 95.5% on time, was 94.6%. It replaces 334 more cars, about $141 million. At 15,000 a day it takes 9.9% (worst day 95.8%). `robust.py`, `rush15.py`
+- **Wet rail speeds.** 44 mph flat, 42, 39 and 37 down 1, 2 and 3%, so a car stops in 750 ft even with one brake 1.5 s late. Dry rail needs no rule (507 ft down 3%). 7 minutes more on an average trip; the worst wet day is 95.0% on time. ChatGPT also saw that flat wet track failed the slow-brake case, 776 ft. `ideas_line.py`, `ideas_line2.py`
+- **Stuck brakes freed through the lock** by the next string: 22 minutes, 37 at worst, not 52 and 67. About $43 million of pumps and wiring (guess), $1.40 a box, not in the box price yet.
+- **300,000 test joins, not 2,000,** and a bought coupler beside ours. Dellner's freight coupler: 1,000 kN of pull against our 498, 5.5 in up or down against our 7.8, rated to -25 C against our -29.
+- **14 locked crossings for ambulances.** $4 to 14 million (guess). A lawyer must look at ORC 4957.27.
+- **Crews aboard at first, if the law is late:** $78 a box, still $84 under a truck with swap yards.
+- **Contracts before digging.** Our gates now mean signed yearly minimum payments. A gas terminal in Louisiana did this in 2011.
+
+**Open, for the owner: leave the middle of I-71.** Its own land about a mile east for 145 miles, farmland round Columbus as now, the last 13 miles still in the middle. $6.5 billion (4.8 to 9.1) against $7.1 billion (5.4 to 10.1). 5,030 boxes a day pay it all back, not 5,420. The list covers 88% of Ohio's half, not 83%; 110% with payments that rise 2% a year, not 104%. 2.5 miles steeper than 2%, not 16.3, and all six 30 mph spots are on the part that would move (traffic not rerun). One 3% hill near Cleveland stays (`steep.py`). 7 old bridges instead of 110. A fire burns about a mile from the highway, except on the last 13 miles. It takes about 2,300 more acres. The lead thinks it is the better road. The plan still says the middle, because every other price rests on it. `own_land.py`, `ideas_money2.py`
+
+**The money, step by step** (chance that the list pays Ohio's half; Washington gives the other half; payments rise 2% a year; the list itself taken as given): middle of I-71 55 in 100, own land 62, plus a share of the new plants' property tax 74, plus pay for truck miles 83. With bids first and a rule to dig only if the yearly bill is under 97% of signed income, we would dig in 87 of 100 cases and it would pay in 90 of 100 of those. With level payments the last two are only 33 (own land) and 56 (with both).
+
+**Fire.** The goal is both tracks open again in 2 hours (95.1% on time; 14.5 hours is 57%). On its own land the line could have a fire spur every 8 miles that ends a third of a mile away, 14 minutes from the alarm (guess). ChatGPT then found the holes: one fire in seven starts in a front car with nobody to pull it, wind feeds it, burning pieces fall. So it is not counted in any on-time number.
+
+**What didn't hold up.** Existing bridge law (4957.36 leaves out main tracks). Land rent ($28,500 an acre a year). 45 ambulance bridges. Dropping the sea line (the owner wants it). A delivery guarantee.
+
+**ChatGPT's slips.** It charged 40 road crossings that our price already has (175). It ran the plant tax for 40 years; the law stops at 30. It counted only full truck miles. It didn't mention that Ohio's gas tax may go only to highways. It said I-71 needs 7,234 boxes, not 5,420; that one came from our own unclear words, because the $276 a box already holds $82 of the line's upkeep.
+
+**The lead's slips.** The first own-land price only raised the track and never cut a hill ($7.3 billion). The first truck-mile sum missed the steel. The first print of the new chapter said no hill over 2%, which is only true of the 145 miles on our own land. All three were caught and fixed.
+
+**Score.** 11 of 12, as before. Stricter tests: 16 of 21, was 13. The three that turned are rules and designs on paper. Still missed: fire, freight, the empty-miles guess, one unmeasured bridge, and the 21 ft law.
+
+Refresh order: `settle6/sheet.py`, then `worries/sheet.py`, then `web/build_facts.py`.
+
+## The megalopolis tax (December 25, 2026)
+
+The owner decided who pays: "Raise the top 10% of earners an extra 6% in tax. Call it megalopolis tax." It takes the place of the loan in the plan. The report, the pitch and the page now say so, and say what it can't do.
+
+**How the lead read it.** 6 cents on each dollar above the line where Ohio's top 10% begins: $160,389 of income on one tax return, 2023 returns. The first dollars stay as they are, the way income tax works now. Two other readings are in the report: 6% on every dollar they earn ($9.4 billion a year on paper, but one dollar over the line would cost $9,623), and 6% on top of the state tax they pay now (about $250 million a year).
+
+**What it raises.** $5.23 billion a year on paper, on income as Ohio counts it. People would move or shift income, so we count 71 cents of each dollar (guess, 49 to 87): **$3.7 billion a year (2.6 to 4.5).** `work/lead/tax/megalopolis.py`
+
+**What it buys.** The whole public part, $24.3 billion, in **6.8 years (4.5 to 10.9)** with no loan and nothing from Washington. The first line alone takes 2 years. A line to Port Newark would take about 6.7 more. By loan the same work would cost $47.3 billion over 30 years.
+
+| Income on one return | Ohio income tax now | Megalopolis tax |
+| --- | --- | --- |
+| $150,000 | $3,741 | nothing |
+| $200,000 | $5,116 | $2,377 |
+| $300,000 | $7,866 | $8,377 |
+| $1,000,000 | $27,116 | $50,377 |
+
+**Rules the lead added,** for the owner to accept or change. It starts in 2034, only if the tests have passed and the first freight is signed. It goes into its own fund. The line moves up with incomes. It ends when the line is paid for, about 2041, and needs a new vote after ten years. If the project stops, what is left goes back. Wages earned in Ohio count wherever the earner lives.
+
+**The law.** Ordinary law is enough (Ohio Constitution XII, 3). Two rules matter. Half of all income tax must go back to where it came from (XII, 9): `work/lead/tax/counties.py` checks all 88 counties against the state's own books, and only Delaware County would be owed anything, about $15 million a year. And Ohio doesn't tax wages that people from the five states next door earn here, so a high earner could move across the river and skip it. The new law has to close that. A lawyer must check all of this.
+
+**ChatGPT's part.** It worked the sum without seeing ours and also got $3.7 billion. It found the hole with the states next door, and that West Virginia's top rate is now 4.58%, not the 4.82% we had. Its largest warning, that half the tax might have to go home, didn't hold up.
+
+**What it can't fix.** It moves the bill to other people; it doesn't make it smaller. It brings no freight. Ohio's top rate goes from 2.75% to 8.75%, against 2.95 to 4.58% next door. The top 1% would pay 62% of it, so if a quarter of their income left Ohio, about $800 million a year goes with it. With the line paid for in cash, freight has to cover only upkeep, $81 million a year. Our list earns $275 million at full truck prices.
+
+**The lead's slips.** The Port Newark row first used the wrong middle. The first print had the new figure and sources out of order. On a narrow phone the largest income ran off the screen. All fixed.
+
+**Score.** 11 of 12, as before. The tax doesn't change any test.
+
+Refresh order for the tax: `work/lead/tax/megalopolis.py`, `counties.py`, then `worries/sheet.py`, then `web/build_facts.py`.

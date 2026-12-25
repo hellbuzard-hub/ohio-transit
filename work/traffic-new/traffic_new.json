@@ -8417,6 +8417,80 @@
    "shut_with_far_more_cars": 0.9507
   }
  },
+ "every_track_shut": {
+  "10,000 a day, the plan's cars": {
+   "cars": 3900,
+   "tracks": 16,
+   "lowest_average": {
+    "track": "North end > Lodi and Seville",
+    "average": 0.9577,
+    "worst": 0.951,
+    "days": 8,
+    "cars": 3900
+   },
+   "worst_single_day": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.9661,
+    "worst": 0.9462,
+    "days": 8,
+    "cars": 3900
+   }
+  },
+  "10,000 a day, more cars": {
+   "cars": 4200,
+   "tracks": 16,
+   "lowest_average": {
+    "track": "North end > Lodi and Seville",
+    "average": 0.9591,
+    "worst": 0.9511,
+    "days": 8,
+    "cars": 4200
+   },
+   "worst_single_day": {
+    "track": "North end > Lodi and Seville",
+    "average": 0.9591,
+    "worst": 0.9511,
+    "days": 8,
+    "cars": 4200
+   }
+  },
+  "sea line, boxes in the usual rush": {
+   "cars": 5860,
+   "tracks": 16,
+   "lowest_average": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.8948,
+    "worst": 0.8848,
+    "days": 8,
+    "cars": 5860
+   },
+   "worst_single_day": {
+    "track": "Jeffersonville > Columbus South",
+    "average": 0.919,
+    "worst": 0.8008,
+    "days": 8,
+    "cars": 5860
+   }
+  },
+  "sea line, boxes in at night": {
+   "cars": 5520,
+   "tracks": 16,
+   "lowest_average": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.9496,
+    "worst": 0.9384,
+    "days": 8,
+    "cars": 5520
+   },
+   "worst_single_day": {
+    "track": "Columbus South > Columbus North",
+    "average": 0.9496,
+    "worst": 0.9384,
+    "days": 8,
+    "cars": 5520
+   }
+  }
+ },
  "stands": {
   "first, likely": {
    "South end": 94,
@@ -8596,54 +8670,60 @@
   }
  },
  "for_the_sheet": {
+  "cars_owned": {
+   "value": 4667,
+   "low": null,
+   "high": null,
+   "on_the_sheet_when_run": 4333,
+   "why": "10,000 a day on real hills with both rules. With 3,900 working, a day with Columbus South > Columbus North shut falls to 94.6%. With 4,200 working no track has a day under 95.1%. 10% in the shop is a guess",
+   "source": "work/traffic-new/traffic_new.py"
+  },
+  "group_min": {
+   "value": 20,
+   "low": null,
+   "high": null,
+   "on_the_sheet_when_run": 20,
+   "why": "groups leave every 20 minutes, sorted by where they turn off",
+   "source": "work/traffic-new/traffic_new.py"
+  },
+  "hill_slow_mph": {
+   "value": 30,
+   "low": null,
+   "high": null,
+   "on_the_sheet_when_run": 30,
+   "why": "at the six spots in `rule`, slowing down before each",
+   "source": "work/traffic-new/traffic_new.py"
+  },
   "switch_gap_s": {
    "value": 26.5,
    "low": 26.5,
    "high": 71,
-   "why": "right on flat ground only. On the first line each track has its own gap (hills, in this file): the first line's tightest places need 30 to 53 s, with 30 mph at six downhill spots",
+   "on_the_sheet_when_run": 26.5,
+   "why": "flat ground only. On the first line each track has its own (`hills`): 30 to 53 s with the 30 mph spots",
    "source": "work/traffic-new/traffic_new.py"
   },
-  "group_minutes": {
-   "value": 20,
-   "why": "groups leave every 20 minutes, sorted by where they turn off, not every 10",
+  "on_time_normal": {
+   "value": 0.993,
+   "low": null,
+   "high": null,
+   "on_the_sheet_when_run": 0.993,
+   "why": "10,000 a day, real hills, both rules",
    "source": "work/traffic-new/traffic_new.py"
   },
-  "hill_speed_mph": {
-   "value": 30,
-   "why": "at the six spots in `rule`, slowing down before each",
-   "source": "work/traffic-new/traffic_new.py"
-  },
-  "on_time_one_track_shut_2_h": {
-   "value": {
-    "average": 0.9661,
-    "worst": 0.9462,
-    "cars": 3900,
-    "days": 8
-   },
-   "at_15000": {
-    "average": 0.9517,
-    "worst": 0.9428,
-    "cars": 6600,
-    "days": 8
-   },
-   "full_list_first_line": {
-    "average": 0.9567,
-    "worst": 0.9476,
-    "cars": 2220,
-    "days": 8
-   },
-   "why": "real hills, both free fixes, Rickenbacker to New Albany shut 8 to 10 am; the sheet's 97.3% and 96.0% were run on flat ground",
-   "source": "work/traffic-new/traffic_new.py"
-  },
-  "cars_owned": {
-   "value": 4667,
-   "why": "at 10,000 a day on real hills with both fixes, so that the worst day with a track shut is back at 95%",
+  "on_time_track_shut": {
+   "value": 0.958,
+   "low": 0.946,
+   "high": null,
+   "on_the_sheet_when_run": 0.958,
+   "why": "10,000 a day, real hills, both rules, 3,900 cars, the worst of 16 tracks; low is the worst single day",
    "source": "work/traffic-new/traffic_new.py"
   },
   "junction_wait_min": {
    "value": 0.8,
-   "high": 5.6,
-   "why": "Rickenbacker with both fixes. Without them 1.6 on average and 10.7 at the longest: groups on one track cannot pass each other, which the railroad report's sum allowed",
+   "low": null,
+   "high": 7.5,
+   "on_the_sheet_when_run": 0.8,
+   "why": "Rickenbacker, both rules; high is the longest wait at any junction",
    "source": "work/traffic-new/traffic_new.py"
   }
  },
@@ -8666,6 +8746,6 @@
   "running round a shut track, or past it on the other one",
   "the cars the sea line needs outside Ohio"
  ],
- "seconds": 243,
- "simulated_days": 2241
+ "seconds": 298,
+ "simulated_days": 2753
 }

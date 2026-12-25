@@ -20,9 +20,9 @@ test("The motors alone can hold 30 mph up a 3% hill", R["motors_kw"] >= R["hill_
 test("No rounding: the hill speed is really 30 mph", R["hill_mph"] >= t("hill_mph"), f"{R['hill_mph']:.1f} mph")
 three = 0.75 * R["start_have_lb"]
 test("Starts a full box on a 4% hill with one motor out", three >= R["start_need_lb"], f"needs {R['start_need_lb']:,.0f} lb, three motors pull {three:,.0f}")
-worst = stop(n("cruise_mph"), 1.5, 0.03)
-safe = next(m / 10 for m in range(700, 0, -1) if stop(m / 10, 1.5, 0.03) <= t("stop_ft"))
-test("Stops in 750 ft down a 3% hill with a slow brake (1.5 s)", worst <= t("stop_ft"), f"{worst:,.0f} ft; it would need to slow to {safe:.0f} mph")
+slow = [(n("wet_mph"), 0.0), (42, .01), (39, .02), (S["wet_mph"]["low"], .03)]; worst = max(stop(v, 1.5, gr) for v, gr in slow)      # the wet rail rule; dry rail grips at 0.20 or more
+dry = stop(n("cruise_mph"), 1.5, .03, .196)
+test("Stops in 750 ft even with a slow brake (1.5 s), wet or dry", max(worst, dry) <= t("stop_ft"), f"{worst:,.0f} ft on wet rail, slowed to {n('wet_mph')} mph flat and {S['wet_mph']['low']} down 3%; {dry:,.0f} ft dry at 45 down 3%. At 45 on wet rail it needs {stop(45, 1.5):,.0f} flat, {stop(45, 1.5, .03):,.0f} down 3%")
 test("Loaded center of gravity 90 in or lower", R["cg_in"] <= 90, f"{R['cg_in']:.1f} in (some freight cars are held to 90, not 98)")
 
 # the line, against measured bridges on the route we would build (work/line-engineer)
@@ -39,8 +39,8 @@ if os.path.exists(f):
 # what the wave 3 attacks turned up (work/break-*)
 if "start_charge" in S:
     test("Cars leave port with 75% charge or more", n("start_charge") >= .75, f"{n('start_charge'):.0%}; at 60% aged packs ran flat with three power strips dead")
-    test("A car with stuck brakes is off the line in 30 minutes", n("dead_car_by_hand_min") <= 30, f"{n('dead_car_by_hand_min')} minutes with a rescue track every {n('rescue_track_every_mi')} miles; about 1 dead car in 4 (guess)")
-    if "on_time_track_shut" in S: test("95% on time even on the worst day, worst track shut 2 hours", S["on_time_track_shut"]["low"] >= .95, f"{S['on_time_track_shut']['low']:.1%} at 10,000 a day on the real hills; {n('on_time_track_shut'):.1%} on an average day. {n('cars_for_worst_day'):,} cars, not {n('cars_owned'):,}, would pass")
+    test("A car with stuck brakes is off the line in 30 minutes", n("dead_car_by_hand_min") <= 30, f"{n('dead_car_by_hand_min')} minutes ({S['dead_car_by_hand_min']['high']} at worst) if the next string frees them through the lock; 52 by hand. About 1 dead car in 4 (guess)")
+    if "on_time_track_shut" in S: test("95% on time even on the worst day, worst track shut 2 hours", S["on_time_track_shut"]["low"] >= .95, f"{S['on_time_track_shut']['low']:.1%} on the worst of 384 days at 10,000 a day, on the real hills, once {S['rush_moved']['value']:.1%} of boxes leave the rush; 94.6% without that")
     test("9 in 10 boxes on time even with both tracks shut 14.5 hours", n("long_block_on_time") >= .9, f"{n('long_block_on_time'):.0%} within an hour of plan; a battery fire shut I-80 that long")
     # wave 4, the blind check: a city end without a port of its own needs a short truck leg, so the higher gate is the honest one
     test("The freight we can see today pays for I-71", n("freight_in_sight") >= n("break_even_i71_yards"), f"{n('freight_in_sight'):,} a day in sight, all guesses; {n('break_even_i71'):,} needed with a port at both doors, {n('break_even_i71_yards'):,} with swap yards")
@@ -54,7 +54,7 @@ for key, item in DONE.items():
     if not m or not os.path.exists(os.path.join(ROOT, m[0])): test(f"'{key}' has a script that proves it", False, "no script named, or it is missing"); continue
     if "--proofs" not in sys.argv: test(f"'{key}' has a script that proves it", True, m[0] + " (not run now)"); continue
     try:
-        out = subprocess.run([sys.executable if m[0].endswith("py") else "node", m[0]], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=240)
+        out = subprocess.run([sys.executable if m[0].endswith("py") else "node", m[0]], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=600)
         want = item["value"]; seen = [float(x.replace(",", "")) for x in re.findall(r"\d[\d,]*\.?\d*", out.stdout)]
         good = out.returncode in (0, 1) and (want is True or any(abs(x - float(want)) <= 0.005 * max(1, abs(float(want))) for x in seen))
         test(f"'{key}' = {want} is what its script prints", good, m[0])

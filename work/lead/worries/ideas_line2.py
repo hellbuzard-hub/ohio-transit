@@ -1,0 +1,27 @@
+"""Round two with ChatGPT, safety: is slowing down needed on dry rail, how far apart fire spurs should be, who gets caught at the front, and how many crossings ambulances need.
+Run: python3 work/lead/worries/ideas_line2.py     (seconds)      Writes ideas_line2.json"""
+import contextlib, io, json, math, os, sys
+H = os.path.dirname(os.path.abspath(__file__)); W = os.path.abspath(os.path.join(H, "..", "..")); sys.dont_write_bytecode = True
+for p in ("car-engineer", "line-engineer"): sys.path.insert(0, os.path.join(W, p))
+with contextlib.redirect_stdout(io.StringIO()): import brakes as B, costs as C
+R = {}; FT = 5280 / 3600; G = 32.174
+stop = lambda mph, grade, grip, late=1.5: late * mph * FT + (mph * FT) ** 2 / (2 * G * (grip - grade))
+# 1. dry rail. Wheels grip at 0.20 of the weight on ordinary dry rail (work/lead/tow.py); the brake itself can pull this hard on a full box
+cal = B.caliper_g(lb=98684); dry = min(.20, cal); need = (45 * FT) ** 2 / (2 * G * (750 - 1.5 * 45 * FT)) + .03; R["dry"] = dict(brake_can_pull_g=round(cal, 3), used_g=round(dry, 3), needed_g=round(need, 3), ft_down_3pct=round(stop(45, .03, dry)), ft_flat=round(stop(45, 0, dry)))
+print(f"DRY RAIL, one brake 1.5 s late, 45 mph: the brake can pull {cal:.3f} g on a full box, {need:.3f} is needed down 3%; it stops in {stop(45, .03, dry):.0f} ft down 3% and {stop(45, 0, dry):.0f} on the flat. So the slow-down is for wet rail only")
+R["wet"] = {s: round(stop(v, g, .10)) for s, v, g in (("44 mph flat", 44, 0), ("42 down 1%", 42, .01), ("39 down 2%", 39, .02), ("37 down 3%", 37, .03))}; print("WET RAIL:", R["wet"], "ft")
+# 2. fire spurs. Europe asks brakes and motors of a burning train to work for 15 minutes (Regulation 1302/2014, 4.2.10.4.4). 2 min to find the fire, throw the switch and slow down, a third of a mile of spur at 15 mph (both ChatGPT's guesses)
+FIX = 2 + (1 / 3) / 15 * 60; trip = lambda mi, mph: FIX + mi / mph * 60; R["spur minutes"] = {f"{mi} miles apart": [round(trip(mi, 45), 1), round(trip(mi, 40), 1)] for mi in (10, 8, 6)}; print("FIRE SPURS, minutes from the alarm to the end of the spur, dry at 45 and wet at 40 mph:", R["spur minutes"])
+MI = json.load(open(os.path.join(W, "..", "spec", "numbers.json"), encoding="utf-8")); mi71 = MI["i71_mi"]["value"]; I = json.load(open(os.path.join(H, "ideas_money.json"))); one, med = I["a fire spur, $ million each"], I["a rescue track in the highway, $ million each"]
+own = mi71 - 13; n8, n10 = math.ceil(own / 8), 21; R["spurs"] = dict(every=8, own_land=n8, median=2, musd=[round(n8 * a + 2 * b) for a, b in zip(one, med)], more_than_every_10=[round((n8 - n10) * a) for a in one]); print(f"   one every 8 miles is {n8} on our own land and 2 rescue tracks in the last 13 miles: $ million {R['spurs']['musd']}, {R['spurs']['more_than_every_10']} more than every 10 miles")
+# 3. the burning car at the front of a string has nobody ahead to pull it, and pushing blows the flames back on the cars behind
+L = 6.5; R["burning car leads"] = round(1 / L, 2); print(f"   one car in {L} leads its string (6.5 cars on average), so about {1 / L:.0%} of fires start in a front car. It must get there on its own motors, or be fought where it stands")
+# 4. ambulances: exits already on I-71, and locked crossings so no gap is over 5 miles
+E = C.INTERCHANGES; seg = [[26.5] + [e for e in E if e < 100] + [94.8], [139.2] + [e for e in E if e > 100] + [231.4]]; add = sum(max(0, math.ceil((b - a) / 5 - 1e-9) - 1) for s in seg for a, b in zip(s, s[1:])); gap = max(b - a for s in seg for a, b in zip(s, s[1:]))
+own_seg = [[218] + [e for e in E if e > 218] + [231.4]]; add_own = sum(max(0, math.ceil((b - a) / 5 - 1e-9) - 1) for s in own_seg for a, b in zip(s, s[1:])); R["crossings"] = dict(median=add, on_own_land=add_own, longest_gap_now=round(gap, 1), musd=[round(add * .3, 1), round(add * 1.0, 1)]); print(f"AMBULANCES: {add} locked crossings in the middle of I-71 keep every gap to 5 miles (longest today {gap:.0f}); ${add * .3:.0f} to {add * 1.0:.0f} million (guess: $0.3 to 1 million each). With the line on its own land: {add_own}")
+v = 45 * FT; a = .045 * G; t = v / a; R["crossing opens s"] = [round(15 + t), round(15 + v / ((.045 - .02) * G))]; print(f"   strings brake gently to a stop in {t:.0f} s and {v * v / 2 / a:,.0f} ft on the flat; with 15 s for the call and the gate (guess), {R['crossing opens s'][0]} to {R['crossing opens s'][1]} seconds until it is safe to cross")
+# 5. the brake release through the lock: a small pump and its wiring on every car (ChatGPT: $5,000 to 15,000 each, guess)
+R["brake release musd"] = [round(MI["cars_owned"]["value"] * x / 1e6) for x in (5e3, 1e4, 1.5e4)]; print(f"BRAKE RELEASE through the lock on {MI['cars_owned']['value']:,} cars: $ million {R['brake release musd']} (guess)")
+# 6. a bought coupler against what our lock must do: Dellner's own sheet, https://www.dellner.com/wp-content/uploads/2024/09/Dellner-DAC_2024_ENG.pdf (page 3)
+kn = 4.4482 / 1e3; need_ = dict(pull_no_bend_kn=112000 * kn, side_in=5.6, height_in=7.8, tilt=8.3, cold_f=-20, join_mph=.6); has = dict(pull_no_bend_kn=1000, side_in=275 / 25.4, height_in=140 / 25.4, tilt=[9, 4], cold_f=-25 * 1.8 + 32, join_mph=.5 / 1.609); R["bought coupler"] = dict(need={k: round(v, 1) for k, v in need_.items()}, has={k: v if isinstance(v, list) else round(v, 1) for k, v in has.items()}); print("A BOUGHT COUPLER:", R["bought coupler"])
+json.dump(R, open(os.path.join(H, "ideas_line2.json"), "w", encoding="utf-8", newline="\n"), indent=1)

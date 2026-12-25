@@ -1,0 +1,205 @@
+{
+ "counted, share of the state's subsidies": {
+  "Delaware": 0.66,
+  "Warren": 0.646,
+  "Geauga": 0.625,
+  "Union": 0.576,
+  "Medina": 0.69,
+  "Hamilton": 0.672
+ },
+ "our split, middle": {
+  "counties short": [
+   [
+    "Delaware",
+    15.2
+   ]
+  ],
+  "owed_musd": 15.2,
+  "owed today_musd": 0.0,
+  "share of the tax": 0.0041,
+  "tightest": [
+   [
+    "Delaware",
+    0.95
+   ],
+   [
+    "Geauga",
+    1.09
+   ],
+   [
+    "Warren",
+    1.53
+   ],
+   [
+    "Union",
+    1.58
+   ],
+   [
+    "Medina",
+    1.87
+   ],
+   [
+    "Holmes",
+    2.37
+   ]
+  ]
+ },
+ "split that fits the tax they pay, middle": {
+  "counties short": [
+   [
+    "Delaware",
+    17.5
+   ]
+  ],
+  "owed_musd": 17.5,
+  "owed today_musd": 0.0,
+  "share of the tax": 0.0047,
+  "tightest": [
+   [
+    "Delaware",
+    0.94
+   ],
+   [
+    "Geauga",
+    1.13
+   ],
+   [
+    "Warren",
+    1.52
+   ],
+   [
+    "Union",
+    1.56
+   ],
+   [
+    "Medina",
+    1.87
+   ],
+   [
+    "Clermont",
+    2.44
+   ]
+  ]
+ },
+ "our split, the tax at its best": {
+  "counties short": [
+   [
+    "Delaware",
+    36.0
+   ]
+  ],
+  "owed_musd": 36.0,
+  "owed today_musd": 0.0,
+  "share of the tax": 0.0079,
+  "tightest": [
+   [
+    "Delaware",
+    0.89
+   ],
+   [
+    "Geauga",
+    1.02
+   ],
+   [
+    "Warren",
+    1.44
+   ],
+   [
+    "Union",
+    1.49
+   ],
+   [
+    "Medina",
+    1.77
+   ],
+   [
+    "Holmes",
+    2.23
+   ]
+  ]
+ },
+ "richest counties half again as much": {
+  "counties short": [
+   [
+    "Delaware",
+    46.4
+   ],
+   [
+    "Geauga",
+    1.1
+   ]
+  ],
+  "owed_musd": 47.5,
+  "owed today_musd": 0.0,
+  "share of the tax": 0.0128,
+  "tightest": [
+   [
+    "Delaware",
+    0.86
+   ],
+   [
+    "Geauga",
+    0.99
+   ],
+   [
+    "Warren",
+    1.4
+   ],
+   [
+    "Union",
+    1.45
+   ],
+   [
+    "Medina",
+    1.72
+   ],
+   [
+    "Holmes",
+    2.45
+   ]
+  ]
+ },
+ "from these counties, share": {
+  "Delaware": 0.05,
+  "Geauga": 0.017,
+  "Warren": 0.038,
+  "Union": 0.009,
+  "Hamilton": 0.103,
+  "Medina": 0.021
+ },
+ "largest": [
+  [
+   "Franklin",
+   0.125
+  ],
+  [
+   "Cuyahoga",
+   0.116
+  ],
+  [
+   "Hamilton",
+   0.103
+  ],
+  [
+   "Delaware",
+   0.05
+  ],
+  [
+   "Summit",
+   0.048
+  ],
+  [
+   "Warren",
+   0.038
+  ],
+  [
+   "Montgomery",
+   0.035
+  ],
+  [
+   "Butler",
+   0.031
+  ]
+ ],
+ "share from counties that touch another state": 0.271
+}

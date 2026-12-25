@@ -18,11 +18,13 @@
 
 The design in short: a 31,484 lb car with a motor at each of its four wheels and two batteries, no engine. 45 mph on its own fenced track, mostly down the middle of I-71. Two miles of power strip every few miles fill the batteries on the move. Boxes slide off sideways at the factory wall, no crane.
 
-## New: more freight, a line to the sea, Ohio's ports
+## New: who pays, more freight, a line to the sea, Ohio's ports
 
-- **Getting to 5,000 a day.** Nine more kinds of projects on real sites, a full-size steel mill and a second train yard at Rickenbacker bring the count to about 3,650 containers a day (guess). That earns about half of what the first line must earn. Ohio breaks even on it if Washington gives about 63% of the building money. Nobody who owns or lists that land has been asked. `work/mega-5000/`, `work/lead/settle6/`
+- **Who pays: the megalopolis tax.** Ohio's top 10% of earners pay 6 cents more on each dollar above about $160,000 a year. We make that about $3.7 billion a year (2.6 to 4.5, partly a guess). It pays for the whole line in about 7 years (4.5 to 10.9) with no loan, then it ends. It doesn't bring freight, and some people may move to miss it. `work/lead/tax/`
+- **Getting to 5,000 a day.** Nine more kinds of projects on real sites, more of the steel mill's freight and a second train yard at Rickenbacker bring the count to about 3,650 containers a day (guess). That earns about half of what the first line must earn to pay itself back, or three times its upkeep if the tax pays for the line. Nobody who owns or lists that land has been asked. `work/mega-5000/`, `work/lead/settle6/`
 - **A line to the sea.** Columbus to Port Newark, 530 miles, about $23.5 billion. Too few containers go that way to pay for it yet. `work/sea-line/`
 - **Ohio's ports.** Rickenbacker first, Cleveland second, Toledo when a container ship promises to come. `work/ohio-ports/`
+- **What worries us, and what could fix it.** We gave our worries to ChatGPT and tested its answers. Moving 3% of containers out of the rush keeps even the worst day 95% on time. Slower speeds on wet rail, brakes freed through the lock and 300,000 test joins are in the plan too. Its biggest idea, building beside I-71 instead of in its middle, would cost about $6.5 billion instead of $7.1. That is still open. `work/lead/worries/`
 
 ## Try it
 
@@ -41,8 +43,9 @@ Open an issue. Say what is wrong, show the sum or the link, and we will fix it o
 1. **Freight.** Do you ship containers between Ohio plants, or know how many move on a given lane? We can name only 92 a day, all guesses. This is the test we fail.
 2. **Rail people.** Look at the ride, the wheels and the switches: `work/car-engineer/`, `work/line-engineer/`. A two-axle car with 28 ft between axles is unusual. Tell us what we missed.
 3. **Power people.** 1,500 volt power strips, ice, blackouts: `work/power-engineer/`, `work/lead/power_route/`.
-4. **Fire and rescue.** 120 kWh of batteries on each car, between the lanes of I-71. How would you reach a fire?
+4. **Fire and rescue.** 120 kWh of batteries on each car, between the lanes of I-71. How would you reach a fire? Our best idea is a side track every 8 miles that ends a third of a mile away. How would you attack it?
 5. **Truck drivers and dispatchers.** What do trips really cost, and how many miles run empty?
+6. **Tax people.** How much of a new top rate is lost when people move or shift their income? We count 71 cents of each dollar, a guess.
 
 Please don't post anything private or secret about a real shipper, plant or shipment.
 

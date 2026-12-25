@@ -1,0 +1,51 @@
+{
+ "parts of our $276, $ a box": {
+  "cars": 57.3,
+  "repairs": 40.4,
+  "power": 27.4,
+  "insurance": 11.2,
+  "line and power upkeep, control room": 82.4,
+  "ports, running": 10.7,
+  "stands": 41.9
+ },
+ "line upkeep inside the $276": 82.4,
+ "what a box leaves for the line, upkeep not taken out twice": 330.2,
+ "what a box leaves if the full $276 is taken off": 247.5,
+ "boxes a day, our sum": [
+  3461,
+  5422,
+  9000
+ ],
+ "must earn, $M a year, full price": [
+  394.2,
+  536.2,
+  758.8
+ ],
+ "must earn, $M a year, half": [
+  239.3,
+  328.3,
+  461.2
+ ],
+ "must earn, $M a year, half, rising 2%": [
+  192.0,
+  263.0,
+  366.9
+ ],
+ "must earn, $M a year, no building money at all: upkeep and power stations": [
+  82.1,
+  120.4,
+  166.7
+ ],
+ "the rate, 5/50/95": [
+  0.0431,
+  0.05,
+  0.0568
+ ],
+ "once, 5/50/95": [
+  5365,
+  7140,
+  10139
+ ],
+ "first-year payment on half, today's dollars": 153.0,
+ "first-year payment on half, in the first year's own dollars": 156.1
+}

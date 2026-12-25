@@ -1,0 +1,26 @@
+{
+ "1": {
+  "moved": 0.0,
+  "ordinary": 0.9912,
+  "average": 0.9445,
+  "worst": 0.9388
+ },
+ "0.9": {
+  "moved": 0.033,
+  "ordinary": 0.9925,
+  "average": 0.95,
+  "worst": 0.9443
+ },
+ "0.8": {
+  "moved": 0.066,
+  "ordinary": 0.9933,
+  "average": 0.9555,
+  "worst": 0.9476
+ },
+ "0.7": {
+  "moved": 0.099,
+  "ordinary": 0.9947,
+  "average": 0.9608,
+  "worst": 0.9582
+ }
+}

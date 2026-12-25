@@ -34,8 +34,8 @@ build = [["Everything", whole, "695 miles of line, 4,333 cars, 3,620 loading sta
          ["Superconducting cable for I-71", [x / 1000 for x in rng("power_line_superconducting_musd")], f"instead of ${n('power_line_mix_musd') / 1000:.1f} billion with ordinary buried cable. Not in the total. On paper it pays off on the line from the reactors to the mill and the chip plants, but nobody has built one that size"]]
 trip = lambda k: list(rng(k))
 price = [["By truck today", trip("truck_cost_box"), "what it costs the trucker"],
-         ["On our line, the public pays for the line", trip("swarm_cost_box"), "the boxes pay for running, cars and loading stands"],
-         ["On our line, the boxes pay for all of it", trip("swarm_cost_box_all_in"), "line, power, cars and stands, paid back over 40 years at 5%"]]
+         ["On our line, the public pays for the line", trip("swarm_cost_box"), "the containers pay for running, cars and loading stands"],
+         ["On our line, containers pay for all of it", trip("swarm_cost_box_all_in"), "line, power, cars and stands, paid back over 40 years at 5%"]]
 
 pt = lambda f: [round(c, 4) for c in f["geometry"]["coordinates"][:2]]
 sites = load("work", "factory-planner", "sites.geojson")["features"]; strips = load("work", "lead", "power_route", "strips.geojson")["features"]; route = load("work", "line-engineer", "route.geojson")["features"]
@@ -76,9 +76,13 @@ say = {"cheaper": S["results"]["cheaper_pct"]["value"], "public": f"{n('public_p
        "bill": f"{n('bill_10000_musd') / 1000:.0f}", "over": f"{FIX['bill_45pct_over']:.1f}", "fast71": round(FIX["full_support"]["I-71, 1 in 10"]), "fastall": round(FIX["full_support"]["whole line, 1 in 10"]), "first": int(FIX["full_support"]["first test"]), "dig": int(FIX["full_support"]["leave to dig"] + .1),
        "fires": n("car_fires_a_year"), "late": round(100 * n("long_block_on_time")), "lost": f"{n('driving_jobs_lost'):,}", "jobs": f"{n('jobs_running'):,}", "named": 92}
 sys.path.insert(0, os.path.join(ROOT, 'spec')); import extra_checks as X          # the stricter tests: how far a car needs to stop down a hill, and how slow it must go until the track brakes are proven
-hill = next(t for t in X.rows if "3% hill with a slow brake" in t[1]); say["stop"], say["slow"] = re.match(r"([\d,]+) ft; it would need to slow to (\d+) mph", hill[2]).groups()
+hill = next(t for t in X.rows if "even with a slow brake" in t[1]); say["stop"] = re.search(r"needs [\d,]+ flat, ([\d,]+) down 3%", hill[2])[1]; say["slow"], say["slowflat"] = S["wet_mph"]["low"], n("wet_mph")
+WM = json.load(open(os.path.join(ROOT, "work", "lead", "worries", "ideas_money2.json"), encoding="utf-8")); odds = lambda k: round(100 * next(v for q, v in WM.items() if q.strip() == k)["chance"])
+say.update(rush=round(1e4 * n("rush_moved"), -1).__int__(), worstday=f"{100 * S['on_time_track_shut']['low']:.1f}", days=json.load(open(os.path.join(ROOT, "work", "lead", "worries", "robust.json")))["3% of boxes out of the rush"]["days"], joins=f"{n('lock_test_joins'):,}", own=f"{n('own_land_musd') / 1000:.1f}", first71=f"{n('i71_built_musd') / 1000:.1f}", crossings=n("ambulance_crossings"), release=n("brake_release_musd"), crew=n("crew_usd_box"), odds0=odds("in the middle of I-71"), odds1=odds("own land with ChatGPT's extra costs and a spur every 8 miles"), odds2=odds("and the state pays for the truck miles at their federal worth"))
+TX = json.load(open(os.path.join(ROOT, "work", "lead", "tax", "counties.json"), encoding="utf-8"))["our split, middle"]; assert [q[0] for q in TX["counties short"]] == ["Delaware"]          # the page names the one county
+say.update(taxpct=n("megalopolis_tax_pct"), taxline=f"{n('megalopolis_tax_line'):,}", taxbn=f"{n('megalopolis_tax_musd') / 1000:.1f}", taxyears=round(n("megalopolis_tax_years")), taxspan=f"{S['megalopolis_tax_years']['low']} to {S['megalopolis_tax_years']['high']}", delaware=round(TX["owed_musd"]), taxlost=round(100 * json.load(open(os.path.join(ROOT, "work", "lead", "tax", "megalopolis.json"), encoding="utf-8"))["lost to reaction"]["used"][1]))
 low = next(t for t in X.rows if "21 ft above the rail" in t[1]); say["low"], say["seen"] = re.match(r"(\d+) of (\d+) do not", low[2]).groups()
-facts = {"say": say, "parts": parts, "plate": plate, "tests": tests, "score": [int(score[1]), int(score[2])], "build": build, "price": price, "layers": layers, "ports": ports,
+facts = {"say": say, "tax": [n("megalopolis_tax_line"), n("megalopolis_tax_pct") / 100], "parts": parts, "plate": plate, "tests": tests, "score": [int(score[1]), int(score[2])], "build": build, "price": price, "layers": layers, "ports": ports,
          "mega": json.load(open(os.path.join(ROOT, "web", "mega.json"), encoding="utf-8")),
          "size": {"len": n("length_ft") * 12, "floor": n("box_floor_in"), "top": top}}
 curl = lambda o: {k: curl(v) for k, v in o.items()} if isinstance(o, dict) else [curl(v) for v in o] if isinstance(o, list) else re.sub(r"(?<=\w)'(?=\w|\s)", "’", o) if isinstance(o, str) else o   # typographer's apostrophes in the words; the keys stay as they are

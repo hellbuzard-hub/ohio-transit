@@ -1,0 +1,154 @@
+{
+ "crossings already priced on the 145 miles": {
+  "road road over": 120,
+  "road closed": 46,
+  "road line over": 9,
+  "railroad line over": 15,
+  "stream bridge": 57,
+  "stream culvert": 116
+ },
+ "ChatGPT's extras, $M (guess)": {
+  "land_fights": 100,
+  "farm_drains": 30,
+  "streams_and_wetlands": 120,
+  "noise": 45,
+  "total": 295,
+  "low": 150,
+  "high": 590
+ },
+ "the missing miles": 1.8,
+ "plant tax, $M a year": [
+  15,
+  27,
+  44
+ ],
+ "plant tax spread over the 40-year loan": [
+  14,
+  24,
+  39
+ ],
+ "truck miles a year, millions": [
+  68,
+  73
+ ],
+ "cents a truck mile, 80,000 lb, today": 31.2,
+ "worth, $M a year": 26,
+ "own land": {
+  "chance": 0.664,
+  "covers": [
+   0.7018,
+   1.1329,
+   1.7812
+  ],
+  "gap_90": 64
+ },
+ "own land with ChatGPT's extra costs and a spur every 8 miles": {
+  "chance": 0.621,
+  "covers": [
+   0.6775,
+   1.0965,
+   1.7288
+  ],
+  "gap_90": 75
+ },
+ "  and a share of the new plants' tax": {
+  "chance": 0.735,
+  "covers": [
+   0.7567,
+   1.1965,
+   1.8605
+  ],
+  "gap_90": 50
+ },
+ "  and the state pays for the truck miles at their federal worth": {
+  "chance": 0.831,
+  "covers": [
+   0.8388,
+   1.3001,
+   1.9944
+  ],
+  "gap_90": 25
+ },
+ "in the middle of I-71": {
+  "chance": 0.549,
+  "covers": [
+   0.6387,
+   1.038,
+   1.6308
+  ],
+  "gap_90": 93
+ },
+ "in the middle of I-71, with both": {
+  "chance": 0.773,
+  "covers": [
+   0.7899,
+   1.2316,
+   1.8794
+  ],
+  "gap_90": 43
+ },
+ "own land with extras, level payments": {
+  "chance": 0.331,
+  "covers": [
+   0.5431,
+   0.8815,
+   1.3958
+  ],
+  "gap_90": 152
+ },
+ "own land with extras, level payments, and both": {
+  "chance": 0.565,
+  "covers": [
+   0.6718,
+   1.0456,
+   1.6107
+  ],
+  "gap_90": 101
+ },
+ "gate": {
+  "k": 0.97,
+  "we_dig": 0.87,
+  "then_it_pays": 0.9
+ },
+ "gate, freight alone": {
+  "k": 0.86,
+  "we_dig": 0.39
+ },
+ "built, own land with extras, $M": [
+  4799,
+  6521,
+  9101
+ ],
+ "must earn": {
+  "full": [
+   362,
+   500,
+   698
+  ],
+  "half": [
+   223,
+   310,
+   431
+  ],
+  "both": [
+   180,
+   250,
+   345
+  ]
+ },
+ "washington must give": [
+  0.18,
+  0.5965,
+  0.8716
+ ],
+ "covers half": [
+  0.5431,
+  0.8815,
+  1.3958
+ ],
+ "boxes a day": [
+  3255,
+  5026,
+  7890
+ ]
+}

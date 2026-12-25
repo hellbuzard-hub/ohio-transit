@@ -1,0 +1,247 @@
+{
+ "plan": [
+  4303,
+  5403,
+  9407
+ ],
+ "east, 1.5%": {
+  "total": [
+   3814,
+   4934,
+   8224
+  ],
+  "own_miles": 145.3,
+  "per_mile": [
+   16.8,
+   21.7,
+   36.5
+  ],
+  "cy_a_mile": 214090,
+  "long_bridge_ft": 10560,
+  "acres": 2455,
+  "deepest_cut": 152,
+  "highest_bank": 133,
+  "steepest": [
+   1.42,
+   1.42,
+   1.42
+  ],
+  "by_part": [
+   {
+    "miles": 7.7,
+    "cy_a_mile": 319901,
+    "long_bridge_ft": 0
+   },
+   {
+    "miles": 58.7,
+    "cy_a_mile": 22163,
+    "long_bridge_ft": 0
+   },
+   {
+    "miles": 78.9,
+    "cy_a_mile": 346553,
+    "long_bridge_ft": 10560
+   }
+  ]
+ },
+ "east, 2.0%": {
+  "total": [
+   3503,
+   4464,
+   7382
+  ],
+  "own_miles": 145.3,
+  "per_mile": [
+   14.6,
+   18.5,
+   30.7
+  ],
+  "cy_a_mile": 119534,
+  "long_bridge_ft": 2112,
+  "acres": 2317,
+  "deepest_cut": 138,
+  "highest_bank": 132,
+  "steepest": [
+   1.99,
+   1.99,
+   1.99
+  ],
+  "by_part": [
+   {
+    "miles": 7.7,
+    "cy_a_mile": 137966,
+    "long_bridge_ft": 0
+   },
+   {
+    "miles": 58.7,
+    "cy_a_mile": 12432,
+    "long_bridge_ft": 0
+   },
+   {
+    "miles": 78.9,
+    "cy_a_mile": 197417,
+    "long_bridge_ft": 2112
+   }
+  ]
+ },
+ "east, 3.0%": {
+  "total": [
+   3365,
+   4260,
+   6991
+  ],
+  "own_miles": 145.3,
+  "per_mile": [
+   13.7,
+   17.1,
+   28.0
+  ],
+  "cy_a_mile": 55783,
+  "long_bridge_ft": 1584,
+  "acres": 2206,
+  "deepest_cut": 105,
+  "highest_bank": 122,
+  "steepest": [
+   2.84,
+   2.84,
+   2.84
+  ],
+  "by_part": [
+   {
+    "miles": 7.7,
+    "cy_a_mile": 83711,
+    "long_bridge_ft": 0
+   },
+   {
+    "miles": 58.7,
+    "cy_a_mile": 7001,
+    "long_bridge_ft": 0
+   },
+   {
+    "miles": 78.9,
+    "cy_a_mile": 89349,
+    "long_bridge_ft": 1584
+   }
+  ]
+ },
+ "west, 1.5%": {
+  "total": [
+   3728,
+   4796,
+   7991
+  ],
+  "own_miles": 145.3,
+  "per_mile": [
+   16.2,
+   20.8,
+   34.9
+  ],
+  "cy_a_mile": 198599,
+  "long_bridge_ft": 6336,
+  "acres": 2457,
+  "deepest_cut": 120,
+  "highest_bank": 128,
+  "steepest": [
+   1.42,
+   1.42,
+   1.42
+  ],
+  "by_part": [
+   {
+    "miles": 7.7,
+    "cy_a_mile": 410527,
+    "long_bridge_ft": 0
+   },
+   {
+    "miles": 58.7,
+    "cy_a_mile": 16385,
+    "long_bridge_ft": 528
+   },
+   {
+    "miles": 78.9,
+    "cy_a_mile": 313481,
+    "long_bridge_ft": 5808
+   }
+  ]
+ },
+ "west, 2.0%": {
+  "total": [
+   3427,
+   4343,
+   7174
+  ],
+  "own_miles": 145.3,
+  "per_mile": [
+   14.1,
+   17.7,
+   29.3
+  ],
+  "cy_a_mile": 90774,
+  "long_bridge_ft": 528,
+  "acres": 2275,
+  "deepest_cut": 105,
+  "highest_bank": 126,
+  "steepest": [
+   1.99,
+   1.99,
+   1.99
+  ],
+  "by_part": [
+   {
+    "miles": 7.7,
+    "cy_a_mile": 118883,
+    "long_bridge_ft": 0
+   },
+   {
+    "miles": 58.7,
+    "cy_a_mile": 12297,
+    "long_bridge_ft": 528
+   },
+   {
+    "miles": 78.9,
+    "cy_a_mile": 146416,
+    "long_bridge_ft": 0
+   }
+  ]
+ },
+ "west, 3.0%": {
+  "total": [
+   3309,
+   4178,
+   6837
+  ],
+  "own_miles": 145.3,
+  "per_mile": [
+   13.3,
+   16.5,
+   27.0
+  ],
+  "cy_a_mile": 36504,
+  "long_bridge_ft": 528,
+  "acres": 2165,
+  "deepest_cut": 83,
+  "highest_bank": 122,
+  "steepest": [
+   2.84,
+   2.84,
+   2.84
+  ],
+  "by_part": [
+   {
+    "miles": 7.7,
+    "cy_a_mile": 59701,
+    "long_bridge_ft": 0
+   },
+   {
+    "miles": 58.7,
+    "cy_a_mile": 7918,
+    "long_bridge_ft": 528
+   },
+   {
+    "miles": 78.9,
+    "cy_a_mile": 55509,
+    "long_bridge_ft": 0
+   }
+  ]
+ }
+}

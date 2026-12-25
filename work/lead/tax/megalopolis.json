@@ -1,0 +1,231 @@
+{
+ "who": {
+  "returns": 530638,
+  "of": 5306380,
+  "line": 160389,
+  "income_bn": 188.2,
+  "share_of_income": 0.413,
+  "above_line_bn": 103.1,
+  "top1_returns": 53064,
+  "top1_line": 523155,
+  "top1_pays": 0.616,
+  "median_income": 224421,
+  "median_pays": 3842
+ },
+ "one return": {
+  "150000": {
+   "now": 3741,
+   "more": 0
+  },
+  "200000": {
+   "now": 5116,
+   "more": 2377
+  },
+  "250000": {
+   "now": 6491,
+   "more": 5377
+  },
+  "300000": {
+   "now": 7866,
+   "more": 8377
+  },
+  "500000": {
+   "now": 13366,
+   "more": 20377
+  },
+  "1000000": {
+   "now": 27116,
+   "more": 50377
+  }
+ },
+ "before reaction, $bn": {
+  "irs": 6.19,
+  "ohio": 5.23,
+  "no_business_break": 5.97,
+  "every_dollar": 9.39,
+  "their_tax_now": 4.15,
+  "six_pct_of_their_tax": 0.25,
+  "cliff": 9623
+ },
+ "average, $ a return": 9862,
+ "lost to reaction": {
+  "textbook": {
+   "0.12": 0.028,
+   "0.25": 0.057,
+   "0.4": 0.092
+  },
+  "california": [
+   0.452,
+   0.609
+  ],
+  "used": [
+   0.13,
+   0.29,
+   0.51
+  ]
+ },
+ "raises, $M a year": [
+  2570.0,
+  3700.0,
+  4540.0
+ ],
+ "years": {
+  "the first line": [
+   1.35,
+   2.0,
+   3.17
+  ],
+  "the first line on its own land": [
+   1.22,
+   1.82,
+   2.86
+  ],
+  "the whole line": [
+   4.51,
+   6.81,
+   10.95
+  ],
+  "the whole line, Washington gives half": [
+   2.26,
+   3.41,
+   5.47
+  ],
+  "Ohio's ports": [
+   0.2,
+   0.24,
+   0.35
+  ],
+  "a line to Port Newark": [
+   4.37,
+   6.66,
+   10.64
+  ],
+  "the first line with its power stations": [
+   1.45,
+   2.19,
+   3.5
+  ],
+  "the whole line, business income counted like wages": [
+   3.96,
+   5.97,
+   9.59
+  ]
+ },
+ "chance done in": {
+  "4": 0.01,
+  "5": 0.122,
+  "6": 0.33,
+  "7": 0.537,
+  "8": 0.709,
+  "10": 0.91,
+  "12": 0.975,
+  "15": 0.998
+ },
+ "start 2034": {
+  "ends": [
+   2038.5,
+   2040.8,
+   2044.9
+  ],
+  "short": 0.022,
+  "deepest_musd": 0,
+  "fullest_bn": [
+   6.5,
+   13.5,
+   17.1
+  ]
+ },
+ "start 2035": {
+  "ends": [
+   2039.5,
+   2041.8,
+   2045.9
+  ],
+  "short": 1.0,
+  "deepest_musd": 477,
+  "fullest_bn": [
+   3.8,
+   11.3,
+   14.6
+  ]
+ },
+ "rate that spreads it to the end of building": {
+  "years": 12.2,
+  "rate": 0.0324
+ },
+ "rate over 30 years, no loan": 0.0131,
+ "loan": {
+  "all_by_loan_bn": 47.3,
+  "cash_bn": 24.3,
+  "interest_saved_bn": 23.1,
+  "interest_saved_half_bn": 11.6
+ },
+ "freight with no loan": {
+  "list_musd": 275,
+  "upkeep_musd": 81,
+  "left_musd": [
+   107,
+   194,
+   295
+  ],
+  "chance_upkeep": 1.0,
+  "in_sight_musd": 98,
+  "in_sight_chance": 0.766,
+  "boxes_upkeep": [
+   525,
+   807,
+   1235
+  ],
+  "back_a_year": 0.0245
+ },
+ "shippers keep this much off the truck price": {
+  "10%": {
+   "musd": 227,
+   "chance_upkeep": 0.999
+  },
+  "20%": {
+   "musd": 179,
+   "chance_upkeep": 0.971
+  },
+  "25%": {
+   "musd": 154,
+   "chance_upkeep": 0.915
+  },
+  "31%": {
+   "musd": 126,
+   "chance_upkeep": 0.789
+  }
+ },
+ "business income counted like wages raises more by": 0.141,
+ "moving to Kentucky saves, $ a year": {
+  "200000": {
+   "now": -1884,
+   "then": 492
+  },
+  "300000": {
+   "now": -2634,
+   "then": 5742
+  },
+  "500000": {
+   "now": -4134,
+   "then": 16242
+  },
+  "1000000": {
+   "now": -7884,
+   "then": 42492
+  }
+ },
+ "a quarter of the top 1%'s income gone, $M a year less": 805,
+ "the line in 2034 if incomes grow 3% a year (guess)": 222016,
+ "interest on the pot at 3% (guess), $bn": 2.7,
+ "loan on Ohio's half of the first line, $M a year": [
+  154,
+  208,
+  298
+ ],
+ "half goes home": {
+  "income_tax_fy25_musd": 10986,
+  "with_tax_musd": 14681,
+  "half_musd": 7340
+ }
+}

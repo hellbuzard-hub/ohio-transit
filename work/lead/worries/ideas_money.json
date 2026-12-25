@@ -1,0 +1,190 @@
+{
+ "a fire spur, $ million each": [
+  5.2,
+  6.5,
+  10.1
+ ],
+ "a rescue track in the highway, $ million each": [
+  6.1,
+  8.0,
+  14.4
+ ],
+ "in the middle of I-71": {
+  "built_musd": [
+   5365,
+   7140,
+   10139
+  ],
+  "must_earn": [
+   394,
+   536,
+   759
+  ],
+  "must_earn_half": [
+   239,
+   328,
+   461
+  ],
+  "must_earn_both": [
+   192,
+   263,
+   367
+  ],
+  "covers": [
+   0.3105,
+   0.5077,
+   0.7971
+  ],
+  "covers_half": [
+   0.5093,
+   0.8306,
+   1.3084
+  ],
+  "chance_half": 0.26003333333333334,
+  "covers_both": [
+   0.6387,
+   1.038,
+   1.6308
+  ],
+  "chance_both": 0.5493833333333333,
+  "washington": [
+   0.2601,
+   0.633,
+   0.8842
+  ],
+  "boxes_a_day": [
+   3523,
+   5409,
+   8546
+  ],
+  "covers_half, 5% off the truck price": [
+   0.4503,
+   0.757,
+   1.2147
+  ],
+  "covers_both, 5% off the truck price": [
+   0.5649,
+   0.9463,
+   1.5164
+  ],
+  "covers_half, 10% off the truck price": [
+   0.3913,
+   0.6837,
+   1.1241
+  ],
+  "covers_both, 10% off the truck price": [
+   0.491,
+   0.854,
+   1.402
+  ]
+ },
+ "on its own land": {
+  "built_musd": [
+   4560,
+   6148,
+   8538
+  ],
+  "must_earn": [
+   348,
+   478,
+   665
+  ],
+  "must_earn_half": [
+   216,
+   299,
+   415
+  ],
+  "must_earn_both": [
+   175,
+   242,
+   333
+  ],
+  "covers": [
+   0.3519,
+   0.571,
+   0.8985
+  ],
+  "covers_half": [
+   0.5638,
+   0.9134,
+   1.4423
+  ],
+  "chance_half": 0.3764,
+  "covers_both": [
+   0.7018,
+   1.1329,
+   1.7812
+  ],
+  "chance_both": 0.6638,
+  "washington": [
+   0.1349,
+   0.5722,
+   0.8633
+  ],
+  "boxes_a_day": [
+   3127,
+   4809,
+   7527
+  ],
+  "covers_half, 5% off the truck price": [
+   0.499,
+   0.8327,
+   1.3396
+  ],
+  "covers_both, 5% off the truck price": [
+   0.6206,
+   1.0328,
+   1.6557
+  ],
+  "covers_half, 10% off the truck price": [
+   0.4332,
+   0.7523,
+   1.2377
+  ],
+  "covers_both, 10% off the truck price": [
+   0.5391,
+   0.933,
+   1.5313
+  ]
+ },
+ "gap, Washington gives half, $M a year": [
+  -81,
+  55,
+  211
+ ],
+ "acres on our ten sites": 1940,
+ "rent an acre a year to close it": 28505,
+ "1 aboard": {
+  "usd_a_box": [
+   32.8176,
+   39.2413,
+   47.3803
+  ],
+  "boxes_a_day": [
+   3909,
+   6148,
+   10053
+  ],
+  "save_yard": 123
+ },
+ "2 aboard": {
+  "usd_a_box": [
+   65.6352,
+   78.4827,
+   94.7607
+  ],
+  "boxes_a_day": [
+   4373,
+   7119,
+   12311
+  ],
+  "save_yard": 84
+ },
+ "most the first line may cost, Washington pays half, $M": [
+  2025,
+  5289,
+  9062
+ ],
+ "drivers' fund, $M": 110,
+ "drivers' fund, $ a box over ten years": 3.67
+}

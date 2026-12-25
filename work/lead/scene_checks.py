@@ -23,7 +23,7 @@ C = [
  ("longer car, lb", said(r"weighs ([\d,]+) lb empty"), [N["long_car_lb"]], 0),
  ("lock closing speed", said(r"creep together at ([\d.]+) mph"), [N["join_mph"]], 0),
  ("battery pack, kWh", said(r"(\d+) kilowatt-hours each"), [N["battery_kwh"] / 2], 0),
- ("rescue track, miles", said(r"One every (\d+) miles\. A stuck"), [N["rescue_track_every_mi"]], 0),
+ ("rescue track, miles", said(r"One every (\d+) miles\. The next string"), [N["rescue_track_every_mi"]], 0),
  ("stuck car cleared, min", said(r"about (\d+) minutes\.'"), [N["dead_car_by_hand_min"]], 0),
  ("wait at a junction, min", said(r"busiest one: ([\d.]+) minute"), [N["junction_wait_min"]], .05),
  ("rescue base, miles: 695 over 21 bases", said(r"One about every (\d+) miles"), [695 / 21], .5),

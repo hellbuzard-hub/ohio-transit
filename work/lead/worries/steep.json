@@ -1,0 +1,33 @@
+{
+ "in the middle of I-71": {
+  "miles": 227.1,
+  "steepest": 3.04,
+  "at_route_mile": 189.8,
+  "miles_over_2": 16.3
+ },
+ "own land beside it": {
+  "steepest": 2.98,
+  "miles_over_2": 2.5,
+  "on_our_own_land": 1.99
+ },
+ "parts that stay as they are": {
+  "river bridge": {
+   "miles": 1.9,
+   "steepest": 2.8,
+   "at_route_mile": 8.2,
+   "miles_over_2": 0.6
+  },
+  "farmland round Columbus": {
+   "miles": 66.5,
+   "steepest": 2.05,
+   "at_route_mile": 88.9,
+   "miles_over_2": 0.5
+  },
+  "last miles, in the middle": {
+   "miles": 13.4,
+   "steepest": 2.98,
+   "at_route_mile": 217.2,
+   "miles_over_2": 1.4
+  }
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "groups": {
+  "12": {
+   "ordinary": {
+    "average": 0.9924,
+    "worst": 0.9824,
+    "hours": 3.579,
+    "string": 5.7
+   },
+   "shut": [
+    {
+     "average": 0.9549,
+     "worst": 0.9273,
+     "hours": 3.653,
+     "string": 5.73
+    },
+    {
+     "average": 0.9767,
+     "worst": 0.9668,
+     "hours": 3.616,
+     "string": 5.7
+    },
+    {
+     "average": 0.9543,
+     "worst": 0.9428,
+     "hours": 3.647,
+     "string": 5.7
+    }
+   ],
+   "worst_day": 0.9273,
+   "worst_average": 0.9543
+  },
+  "15": {
+   "ordinary": {
+    "average": 0.9911,
+    "worst": 0.9826,
+    "hours": 3.615,
+    "string": 6.02
+   },
+   "shut": [
+    {
+     "average": 0.9631,
+     "worst": 0.9448,
+     "hours": 3.673,
+     "string": 6.05
+    },
+    {
+     "average": 0.9764,
+     "worst": 0.966,
+     "hours": 3.645,
+     "string": 6.02
+    },
+    {
+     "average": 0.9548,
+     "worst": 0.9449,
+     "hours": 3.676,
+     "string": 6.02
+    }
+   ],
+   "worst_day": 0.9448,
+   "worst_average": 0.9548
+  },
+  "20": {
+   "ordinary": {
+    "average": 0.9909,
+    "worst": 0.9811,
+    "hours": 3.648,
+    "string": 6.47
+   },
+   "shut": [
+    {
+     "average": 0.9661,
+     "worst": 0.9462,
+     "hours": 3.698,
+     "string": 6.5
+    },
+    {
+     "average": 0.976,
+     "worst": 0.9668,
+     "hours": 3.677,
+     "string": 6.47
+    },
+    {
+     "average": 0.9577,
+     "worst": 0.951,
+     "hours": 3.703,
+     "string": 6.48
+    }
+   ],
+   "worst_day": 0.9462,
+   "worst_average": 0.9577
+  },
+  "25": {
+   "ordinary": {
+    "average": 0.9914,
+    "worst": 0.9822,
+    "hours": 3.693,
+    "string": 6.78
+   },
+   "shut": [
+    {
+     "average": 0.9662,
+     "worst": 0.9455,
+     "hours": 3.742,
+     "string": 6.8
+    },
+    {
+     "average": 0.976,
+     "worst": 0.9672,
+     "hours": 3.722,
+     "string": 6.78
+    },
+    {
+     "average": 0.9576,
+     "worst": 0.9499,
+     "hours": 3.747,
+     "string": 6.79
+    }
+   ],
+   "worst_day": 0.9455,
+   "worst_average": 0.9576
+  },
+  "30": {
+   "ordinary": {
+    "average": 0.9873,
+    "worst": 0.9798,
+    "hours": 3.745,
+    "string": 7.03
+   },
+   "shut": [
+    {
+     "average": 0.9642,
+     "worst": 0.9487,
+     "hours": 3.785,
+     "string": 7.05
+    },
+    {
+     "average": 0.9737,
+     "worst": 0.9642,
+     "hours": 3.768,
+     "string": 7.03
+    },
+    {
+     "average": 0.9566,
+     "worst": 0.9506,
+     "hours": 3.79,
+     "string": 7.03
+    }
+   ],
+   "worst_day": 0.9487,
+   "worst_average": 0.9566
+  }
+ },
+ "both tracks shut, worst spot": {
+  "1": {
+   "average": 0.9862,
+   "worst": 0.9771,
+   "hours": 3.662,
+   "string": 6.47
+  },
+  "2": {
+   "average": 0.9509,
+   "worst": 0.9327,
+   "hours": 3.727,
+   "string": 6.5
+  },
+  "3": {
+   "average": 0.8811,
+   "worst": 0.8589,
+   "hours": 3.862,
+   "string": 6.55
+  },
+  "4": {
+   "average": 0.8169,
+   "worst": 0.7979,
+   "hours": 4.056,
+   "string": 6.58
+  },
+  "6": {
+   "average": 0.6948,
+   "worst": 0.6738,
+   "hours": 4.611,
+   "string": 6.7
+  },
+  "10": {
+   "average": 0.5857,
+   "worst": 0.5734,
+   "hours": 5.957,
+   "string": 6.7
+  },
+  "14.5": {
+   "average": 0.567,
+   "worst": 0.552,
+   "hours": 7.542,
+   "string": 6.76
+  }
+ },
+ "one track shut, worst spot": {
+  "1": {
+   "average": 0.9886,
+   "worst": 0.9795,
+   "hours": 3.655,
+   "string": 6.47
+  },
+  "2": {
+   "average": 0.9661,
+   "worst": 0.9462,
+   "hours": 3.698,
+   "string": 6.5
+  },
+  "3": {
+   "average": 0.9179,
+   "worst": 0.8894,
+   "hours": 3.787,
+   "string": 6.53
+  },
+  "4": {
+   "average": 0.8837,
+   "worst": 0.851,
+   "hours": 3.904,
+   "string": 6.55
+  },
+  "6": {
+   "average": 0.8019,
+   "worst": 0.764,
+   "hours": 4.244,
+   "string": 6.61
+  },
+  "10": {
+   "average": 0.7237,
+   "worst": 0.6893,
+   "hours": 5.061,
+   "string": 6.63
+  },
+  "14.5": {
+   "average": 0.7079,
+   "worst": 0.6719,
+   "hours": 5.97,
+   "string": 6.59
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "dry": {
+  "brake_can_pull_g": 0.196,
+  "used_g": 0.196,
+  "needed_g": 0.134,
+  "ft_down_3pct": 507,
+  "ft_flat": 445
+ },
+ "wet": {
+  "44 mph flat": 744,
+  "42 down 1%": 748,
+  "39 down 2%": 721,
+  "37 down 3%": 735
+ },
+ "spur minutes": {
+  "10 miles apart": [
+   16.7,
+   18.3
+  ],
+  "8 miles apart": [
+   14.0,
+   15.3
+  ],
+  "6 miles apart": [
+   11.3,
+   12.3
+  ]
+ },
+ "spurs": {
+  "every": 8,
+  "own_land": 27,
+  "median": 2,
+  "musd": [
+   153,
+   192,
+   302
+  ],
+  "more_than_every_10": [
+   31,
+   39,
+   61
+  ]
+ },
+ "burning car leads": 0.15,
+ "crossings": {
+  "median": 14,
+  "on_own_land": 0,
+  "longest_gap_now": 14,
+  "musd": [
+   4.2,
+   14.0
+  ]
+ },
+ "crossing opens s": [
+  61,
+  97
+ ],
+ "brake release musd": [
+  22,
+  43,
+  65
+ ],
+ "bought coupler": {
+  "need": {
+   "pull_no_bend_kn": 498.2,
+   "side_in": 5.6,
+   "height_in": 7.8,
+   "tilt": 8.3,
+   "cold_f": -20,
+   "join_mph": 0.6
+  },
+  "has": {
+   "pull_no_bend_kn": 1000,
+   "side_in": 10.8,
+   "height_in": 5.5,
+   "tilt": [
+    9,
+    4
+   ],
+   "cold_f": -13.0,
+   "join_mph": 0.3
+  }
+ }
+}

@@ -1,0 +1,32 @@
+"""Round two with ChatGPT, money: tax from the new plants, pay for truck miles kept off the road, its extra costs for the own-land route, and how to get from 66 in 100 to 90. Same 60,000 draws as every other money number.
+Run: python3 work/lead/worries/ideas_money2.py    Writes ideas_money2.json. Needs ideas_money.py and ideas_line2.json"""
+import contextlib, io, json, os, sys
+HOME = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HOME)
+with contextlib.redirect_stdout(io.StringIO()): from ideas_money import *
+R2 = {}; rg = np.random.default_rng(12); n_ = len(LIST); tri = lambda a, b, c: rg.triangular(a, b, c, n_); L2 = json.load(open(os.path.join(HOME, "ideas_line2.json"))); rate = np.ravel(D["rate"]); ann = lambda y: (1 - (1 + rate) ** -y) / rate
+# 1. ChatGPT's extra costs for the own-land route. It adds $320M for 40 road crossings; those are in our price already
+import own_land as O; X = {k: round(v * 145.3) for k, v in ((" ".join(k), v) for k, v in O.per_mile.items())}; R2["crossings already priced on the 145 miles"] = X; more = [c0 - 0 for c0 in (150, 295, 590)]; sp_more = L2["spurs"]["more_than_every_10"]
+print("OWN LAND: crossings already in our price:", X); NEW2 = [a + b + c_ for a, b, c_ in zip(NEW71, more, sp_more)]; R2["ChatGPT's extras, $M (guess)"] = dict(land_fights=100, farm_drains=30, streams_and_wetlands=120, noise=45, total=295, low=150, high=590); W2 = world(NEW2)
+miss = 227 - 145.3 - 66.5 - 13.4; R2["the missing miles"] = round(miss, 1)
+# 2. tax from the new plants. $13 billion mill and $8.0 billion for ten others (guesses, on the sheet). Ohio taxes land and buildings, not machines (ORC 5701.02, 5701.03), at no more than 35% of true value (5715.01), here at 60 mills (guess; Mason's 2025 rate is 61.17)
+land_and_buildings, ours = tri(.10, .20, .30), tri(.15, .30, .50); TAX = 21.0e9 * land_and_buildings * .35 * tri(.050, .060, .070) * ours; TAX40 = TAX * ann(30) / ann(40)      # the law stops at 30 years, the loan runs 40
+R2["plant tax, $M a year"] = M3(TAX); R2["plant tax spread over the 40-year loan"] = M3(TAX40); print(f"PLANT TAX: ${np.median(TAX) / 1e6:.0f}M a year ({np.percentile(TAX, 5) / 1e6:.0f} to {np.percentile(TAX, 95) / 1e6:.0f}); the law stops it after 30 years and the loan runs 40, so it is worth ${np.median(TAX40) / 1e6:.0f}M a year ({np.percentile(TAX40, 5) / 1e6:.0f} to {np.percentile(TAX40, 95) / 1e6:.0f})")
+# 3. what a truck mile costs everybody else. Rural interstate, 80,000 lb: 12.7 cents of pavement, 0.88 of crashes, 2.42 of noise and jams, year 2000 dollars (rosap 13475, table ES-6). Prices since then: 336.040 / 172.2 (FRED CPIAUCNS, November 2026)
+up = 336.040 / 172.2; full_ = ("coil", "open", "heavy"); heavy_ = [f for f in ALL if f.kind in full_ and f.pays]; rest = [f for f in ALL if f.kind not in full_ and f.pays]; mi = lambda fs: sum(f.n[1] * f.road * 300 * (1 if f.long else LOADS[f.kind]) for f in fs); c80 = (12.7 + .88 + 2.42) / 100 * up; c_no = (.88 + 2.42) / 100 * up
+worth = mi(heavy_) * c80 + mi(rest) * c_no; R2["truck miles a year, millions"] = [round(mi(heavy_) / 1e6), round(mi(rest) / 1e6)]; R2["cents a truck mile, 80,000 lb, today"] = round(c80 * 100, 1); R2["worth, $M a year"] = round(worth / 1e6)
+print(f"TRUCK MILES: {mi(heavy_) / 1e6:.0f} million a year of heavy loads and {mi(rest) / 1e6:.0f} of ordinary ones. A heavy truck costs everybody else {c80 * 100:.1f} cents a mile today. Heavy loads at that, ordinary ones for crashes, noise and jams only (a 60,000 lb truck wears the road far less): ${worth / 1e6:.0f}M a year")
+# 4. the chances
+def look(name, need, income): c0 = float((income >= need).mean()); gap = need - income; q = dict(chance=round(c0, 3), covers=P3(income / need), gap_90=round(float(np.percentile(gap, 90)) / 1e6)); R2[name] = q; print(f"   {name:86s} {np.median(income / need):5.0%}   {c0:.0%} in 100   {max(0, q['gap_90']):4d}"); return q
+print(f"\nWASHINGTON GIVES HALF AND PAYMENTS RISE 2% A YEAR{'':38s} covers   chance   $M a year that would make it 90 in 100"); b1, b2 = W1["both"], W2["both"]
+look("own land", b1, LIST); look("own land with ChatGPT's extra costs and a spur every 8 miles", b2, LIST); look("  and a share of the new plants' tax", b2, LIST + TAX40); pay_ = worth; look("  and the state pays for the truck miles at their federal worth", b2, LIST + TAX40 + pay_); look("in the middle of I-71", W0["both"], LIST); look("in the middle of I-71, with both", W0["both"], LIST + TAX40 + pay_)
+print("   with level payments:"); look("own land with extras, level payments", W2["half"], LIST); look("own land with extras, level payments, and both", W2["half"], LIST + TAX40 + pay_)
+# 5. a gate: open the bids and sell the bonds first, then dig only if the known cost leaves enough room
+inc = LIST + TAX40 + pay_; md = float(np.median(inc)); best = None
+for k in np.arange(1.6, .3, -.01):
+    go = b2 <= k * md; ok = float((inc >= b2)[go].mean()) if go.any() else 1
+    if ok >= .90: best = (round(float(k), 2), float(go.mean()), ok); break
+R2["gate"] = dict(k=best[0], we_dig=round(best[1], 2), then_it_pays=round(best[2], 2)); print(f"\nTHE GATE: take bids first, then dig only if the yearly bill is under {best[0]:.0%} of the income signed for. We would dig in {best[1]:.0%} of cases, and in {best[2]:.0%} of those it pays")
+k_ = next(k for k in np.arange(1.6, .3, -.01) if ((LIST >= b2)[b2 <= k * np.median(LIST)]).mean() >= .9); R2["gate, freight alone"] = dict(k=round(float(k_), 2), we_dig=round(float((b2 <= k_ * np.median(LIST)).mean()), 2)); print(f"   with freight alone: dig in {(b2 <= k_ * np.median(LIST)).mean():.0%} of cases (bill under {k_:.0%} of the income)")
+R2["built, own land with extras, $M"] = W2["once"]; R2["must earn"] = dict(full=M3(W2["full"]), half=M3(W2["half"]), both=M3(W2["both"])); sh = 1 - (LIST - W2["free"]) / (W2["full"] - W2["free"]); R2["washington must give"] = P3(sh); R2["covers half"] = P3(LIST / W2["half"]); R2["boxes a day"] = [round(v) for v in np.percentile(W2["full"] / 300 / base, (5, 50, 95))]
+print(f"\nOWN LAND WITH EXTRAS: ${W2['once'][1]:,}M ({W2['once'][0]:,} to {W2['once'][2]:,}); Ohio's half ${np.median(W2['half']) / 1e6:.0f}M a year, ${np.median(b2) / 1e6:.0f}M with rising payments; the list covers {np.median(LIST / W2['half']):.0%} / {np.median(LIST / b2):.0%}; {R2['boxes a day'][1]:,} boxes a day pay it all back; the plan's own route ${W0['once'][1]:,}M")
+json.dump(R2, open(os.path.join(HOME, "ideas_money2.json"), "w", encoding="utf-8", newline="\n"), indent=1)
