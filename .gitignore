@@ -18,3 +18,7 @@ work/auditor/last/
 work/lead/legs/day_cache.jsonl
 work/lead/pilot/day_cache.jsonl
 work/lead/report/report_try.html
+# a project asked for and dropped the same evening (December 25, 2026): its sums, their audit and an unfinished model. Left on disk, unused
+work/lead/ge/
+work/model3d-ge/
+work/auditor/audit10_*

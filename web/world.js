@@ -4,7 +4,7 @@
   const $ = id => document.getElementById(id), host = $('world'), small = matchMedia('(max-width: 760px), (pointer: coarse)').matches;
   const GROUPS = [['The state', ['ohio']], ['The line', ['beside', 'farm', 'line', 'track', 'firespur', 'control']], ['Cars and ports', ['cars', 'port', 'swap']], ['Beating China', ['factorypark', 'factoryinside', 'robots', 'millinside']], ['To the sea', ['seaport', 'tunnel', 'lakeport', 'hub']], ['Big projects', ['nuclear', 'steel', 'chips', 'washers', 'hangar', 'parcels', 'water']], ['The last piece', ['lab']]];
   let st = null, names = null, cur = '', data = null, spot = null, busy = false, next = '', on = true;
-  $('wpick').innerHTML = GROUPS.map(([g, ks]) => `<div><b>${g}</b><div>${ks.map(k => `<button data-plan="${k}" aria-pressed="false">${SCENES[k].name}</button>`).join('')}</div></div>`).join('');
+  $('wpick').innerHTML = GROUPS.map(([g, ks]) => `<div><b>${g}</b><div>${ks.filter(k => SCENES[k]).map(k => `<button data-plan="${k}" aria-pressed="false">${SCENES[k].name}</button>`).join('')}</div></div>`).join('');
 
   const narrow = () => host.clientWidth / host.clientHeight < 1, eye = () => narrow() && data.s.tall || data.s.view;
   let from = null;      // the button in the text that opened a model, so you can go back to it

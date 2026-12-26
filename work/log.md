@@ -334,3 +334,11 @@ The lead changed one file in another agent's folder for this: `work/factory-plan
 **Left alone.** Labels that sit on lines in five figures. `spec/check.py` still prints an old mileage in one line of text; it is the owner's file. The pictures of the page tester were kept outside the project, and the lead took this computer's path out of two of its files.
 
 **Score.** 11 of 12, and 23 of 35 stricter tests, with every proof script run again.
+
+## Tenth audit: six spare gas plants (December 25, 2026)
+
+**Spare gas plants.** They were sized for the middle guess, so the test of them could not fail, and five fell about 30 megawatts short if the smaller loads ran at their high guess. Now six of the eight stay as spares. At the worst hour with one reactor down they leave about 300 megawatts over, and about 170 at the high guess. Even with all four reactors running, that hour asks for about 125 megawatts more than they make, and the mill covers it by switching furnaces off. `work/lead/china/power.py`, `spec/extra_checks.py`
+
+**Also.** The words about three reactors now come from the data in every place (page, report, chain), and the 3D section no longer breaks if one scene file is missing.
+
+**Score.** 11 of 12, and 23 of 35 stricter tests, with every proof script run again.

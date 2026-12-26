@@ -80,8 +80,8 @@
   "chip_plants_before_reactors": 6,
   "their_peak_mw": 1545,
   "blocks": 8,
-  "spare_blocks": 5,
-  "spare_mw": 1000,
+  "spare_blocks": 6,
+  "spare_mw": 1200,
   "cost_busd": [
    3.2,
    4.8,
@@ -91,6 +91,9 @@
  },
  "worst_hour_open_mw": 818,
  "worst_hour_open_mw_mill_low": 900,
+ "short_peak_one_down_high": 1375,
+ "worst_hour_to_spare_mw": 300,
+ "worst_hour_to_spare_high_mw": 167,
  "share_of_ohio_pct": 1.5,
  "water_mgd": 2.7
 }

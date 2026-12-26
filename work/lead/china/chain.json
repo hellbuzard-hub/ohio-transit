@@ -361,7 +361,7 @@
    "name": "Power",
    "state": "weak",
    "say": "With one reactor down for fuel, the other three make 3,351 megawatts. The whole plan needs about 3,365 sent out on average, so they are about even, with nothing to spare. At the worst hour they fall about 1,240 megawatts short, and the mill can switch off 424. The reactors have no owner, and the first will likely not run before 2041. By then six chip plants would already stand.",
-   "fix": "Until the reactors run, each chip plant brings its own gas power, as Meta does in New Albany. That 200-megawatt plant ran 14 months after the state said yes. Later five of them stay as spares and close the gap. The first factory park needs only about 86 megawatts, from the grid."
+   "fix": "Until the reactors run, each chip plant brings its own gas power, as Meta does in New Albany. That 200-megawatt plant ran 14 months after the state said yes. Later six of them stay as spares and close the gap. The first factory park needs only about 86 megawatts, from the grid."
   },
   {
    "name": "Water",

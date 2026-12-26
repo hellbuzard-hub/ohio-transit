@@ -19,7 +19,7 @@
   "slim": [
    "Nuclear"
   ],
-  "what": "Four large reactors. One is down for fuel about one month in five (guess). The other three make {three} megawatts (a megawatt is a million watts), and everything in this plan needs about {sent} sent out on average. So three are about even with it, with nothing to spare. If all of it peaked in the same hour they would fall about {short} short. Then the mill switches its furnaces off and {sparegas} spare gas plants help. Those gas plants come first: until the reactors run, each chip plant brings its own. A fifth reactor would do it without gas, for about ${fifth} billion more (guess). The biggest problem is finding an owner to carry the cost.",
+  "what": "Four large reactors. One is down for fuel about one month in five (guess). The other three make {three} megawatts (a megawatt is a million watts), and everything in this plan needs about {sent} sent out on average. {evenwords} If all of it peaked in the same hour they would fall about {short} short. Then the mill switches its furnaces off and {sparegas} spare gas plants help.{tight} Those gas plants come first: until the reactors run, each chip plant brings its own. A fifth reactor would do it without gas, for about ${fifth} billion more (guess). The biggest problem is finding an owner to carry the cost.",
   "facts": [
    [
     "Power",
