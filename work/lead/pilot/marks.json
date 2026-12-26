@@ -1,0 +1,44 @@
+{
+ "Wood tables, desks and shelves": {
+  "we_count_on_pct": 85,
+  "pass_mark_pct": 60,
+  "lead_if_robots_do_60": 3.2,
+  "chance_if_robots_do_60": 0.76
+ },
+ "Sofas and padded chairs": {
+  "we_count_on_pct": 64,
+  "pass_mark_pct": 54,
+  "lead_if_robots_do_60": 0.6,
+  "chance_if_robots_do_60": 0.56
+ },
+ "Plastic boxes, bottles and bags": {
+  "we_count_on_pct": 85,
+  "pass_mark_pct": 75,
+  "lead_if_robots_do_60": 0.4,
+  "chance_if_robots_do_60": 0.54
+ },
+ "Vinyl floors": {
+  "we_count_on_pct": 85,
+  "pass_mark_pct": 52,
+  "lead_if_robots_do_60": 4.5,
+  "chance_if_robots_do_60": 0.86
+ },
+ "Bottles and jars": {
+  "we_count_on_pct": 85,
+  "pass_mark_pct": 42,
+  "lead_if_robots_do_60": 8.1,
+  "chance_if_robots_do_60": 0.88
+ },
+ "Paper cups and boxes": {
+  "we_count_on_pct": 85,
+  "pass_mark_pct": 44,
+  "lead_if_robots_do_60": 5.7,
+  "chance_if_robots_do_60": 0.89
+ },
+ "Safety glass": {
+  "we_count_on_pct": 85,
+  "pass_mark_pct": 52,
+  "lead_if_robots_do_60": 5.5,
+  "chance_if_robots_do_60": 0.82
+ }
+}

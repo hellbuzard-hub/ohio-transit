@@ -1,0 +1,38 @@
+Ohio Swarm Line, one-page pitch
+[IMG alt=None src=(a full path on the owner's computer)]
+# Ohio
+Swarm
+Line
+For the governor and the Ohio Department of Transportation
+## What it is
+A shipping container on its own electric car. It slides on at the factory wall, with no crane. The car drives itself to a line built just for it, locks to up to nine others for the long run, and splits off at its stop.
+## Goods Ohio could make for less than China
+We priced 35 kinds of goods America buys from China. With no import tax, an ordinary Ohio plant loses on every one. With automated factories that never stop, our own steel and robots from Texas, 7 kinds could come out 5 to 13% cheaper at a door in Ohio: sofas, wood tables, plastic boxes, vinyl floors, bottles, paper cups and safety glass. At the prices Canada really pays, it is 1 to 11%. If China copies the robots, ours still win for most Americans, but only while today’s import taxes last. The plan: 24 factories beside the line, about 10,180 people.
+## What else Ohio gets
+Five cities joined by freight that costs 31% less than a truck, door to door, at 10,000 boxes a day, if the public pays for the line as it does for a highway. With the freight we can count, the first line alone saves 24% and the whole line nothing. At 10,000 it employs about 1,600 people and puts about 6,300 driving jobs at stake. Drivers get first call on the new jobs.
+## What it costs, and who pays
+$27.0 billion for all five cities ($19.5 to $38.7 billion). The first 227 miles, beside I-71 and mostly on their own land, are $6.1 billion of that before cars and ports. Freight should pay for the cars, the ports and the upkeep. The public pays for the line, $23.2 billion, through a megalopolis tax: the top 10% of earners pay 6 cents more on each dollar above about $160,000 a year. It pays for the whole line in about 6.5 years (4.3 to 10.4) with no loan, and ends.
+## Where the boxes could come from
+The factories, the steel mill, a second train yard and nine more projects bring the count to about 4,520 a day (guess). With the tax paying for the line, that earns 1.5 times what it costs to run. But the loop to Dayton and Toledo loses about $49 million a year. Two short branches would join the same five cities for $10.4 billion less, and would probably pay their own way. A line to Port Newark, $23.5 billion more, can wait.
+## What could stop it
+Buyers. No store has ordered the goods, and nobody the steel. Freight. Nothing is signed. We put four named shippers at 92 boxes a day; the rest are guesses. The first line needs 4,750 to 6,590 a day to earn back its price. Permission. The line needs seven yeses. All of them come through 1 time in 3 at best (guess). Time. The first line opens about 2040. Driverless trucks may be here first. The tax. Ohio’s top rate goes from 2.75% to 8.75%. Some earners would leave. Proof. On paper it meets 11 of its 12 targets. Nobody has built the lock.
+[SVG chart]
+  svg: Cleveland
+  svg: Columbus
+  svg: Cincinnati
+  svg: Dayton
+  svg: Toledo
+  svg: First: 227 miles
+  svg: Then:
+  svg: the loop
+[/SVG]
+## What we ask for
+- Trucks first. Sell the ride on hired trucks for 90 days, and see who books again.
+- $9 million in 2027 for test rigs: 300,000 lock-ups, and brakes on wet rail. Then a vote on 12 cars at Conesville: $106 million in all ($54 to $220 million).
+- One law. The megalopolis tax, from 2035, only if the tests pass and freight is signed.
+- Test orders. One container of each of the seven goods, made here with robots, to compare the price.
+- A word with Congress. These goods need a lasting import tax of about 29% (38% on sofas) on every low-wage country.
+- ODOT’s help to walk the 158 miles beside I-71.
+- A promise not to dig until signed freight pays the first line’s upkeep: $81 million a year, 1,110 boxes a day.
+- Last, a public research center with Washington and companies. It starts as a rented hall in 2028, $32 million.
+A hypothetical plan, December 25, 2026. No company, agency or railroad named here has agreed to any of it. Money is in 2026 dollars: the middle of our sums, with the range that holds nine tries in ten. The sums, sources and drawings are in the engineering report.

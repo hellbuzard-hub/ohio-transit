@@ -1,0 +1,5 @@
+// Runs many simulated days in one Node process, one after the other, so Node itself starts only once. Same program, same answers (checked in day_runs.py).
+// node --expose-gc many.js FOLDER PROGRAM.js < jobs.json     jobs.json: a list of argument lists. Prints one line of JSON for each, in order.
+const fs = require("fs"), path = require("path"), vm = require("vm"); const dir = path.resolve(process.argv[2]), file = path.join(dir, process.argv[3]), code = fs.readFileSync(file, "utf8"), jobs = JSON.parse(fs.readFileSync(0, "utf8"));
+process.chdir(dir); process.setMaxListeners(0); const wasm = fs.readFileSync(file.replace(/\.js$/, ".wasm")), run = vm.runInThisContext("(function (Module, require, __dirname, __filename, module, exports) {" + code + "\n})", { filename: file });
+(async () => { for (const a of jobs) { await new Promise((done, bad) => { run({ arguments: a, wasmBinary: wasm, onExit: c => c ? bad(new Error("exit " + c)) : setImmediate(done), onAbort: bad }, require, dir, file, { exports: {} }, {}); }); if (global.gc) gc(); } })().catch(e => { console.error(e); process.exit(1); });

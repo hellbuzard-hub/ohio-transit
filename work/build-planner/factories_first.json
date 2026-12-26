@@ -1,0 +1,3122 @@
+{
+ "_status": "December 25, 2026. The order to build in, for the 24 factories of flows24.py. Three numbers in a row are low, likely, high. Dates are years with decimals. Everything here is a guess unless a link or another agent's file stands beside it in factories_first.py. Nobody named has agreed to anything.",
+ "inputs_copied": {
+  "lead/china/beat.json": "19:41",
+  "lead/china/beat.py": "18:13",
+  "lead/china/canada.json": "19:33",
+  "lead/china/canada.py": "19:32",
+  "lead/china/chain.json": "21:49",
+  "lead/china/chain.py": "22:00",
+  "lead/china/factories.json": "19:43",
+  "lead/china/factories.py": "17:45",
+  "lead/china/fetch_costs.py": "17:35",
+  "lead/china/fetch_rivals.py": "17:51",
+  "lead/china/fetch_six.py": "17:39",
+  "lead/china/flows24.py": "18:57",
+  "lead/china/mill.json": "19:41",
+  "lead/china/mill.py": "19:31",
+  "lead/china/power.json": "22:00",
+  "lead/china/power.py": "22:00",
+  "lead/china/reach.json": "19:41",
+  "lead/china/reach.py": "17:52",
+  "lead/china/rivals.json": "17:51",
+  "lead/china/sheet.py": "22:00",
+  "lead/china/six.json": "17:39",
+  "lead/china/try_gpt3.json": "18:15",
+  "lead/china/try_gpt3.py": "18:15",
+  "law-and-permits/taxes.py": "19:31",
+  "law-and-permits/taxes.json": "19:31",
+  "law-and-permits/own_land_sums.json": "17:37",
+  "law-and-permits/sources/us_from_china_2025_hs6.json": "17:32",
+  "law-and-permits/sources/tax_lines_by_code.json": "17:37",
+  "lead/route/route.json": "19:42"
+ },
+ "real_plants": [
+  {
+   "plant": "LG washers, Clarksville, Tennessee",
+   "start": 2017.65,
+   "first": 2018.85,
+   "musd": 360,
+   "how": "first washers 'last fall' (page opened); ground breaking August 24, 2017 (search text)",
+   "link": "https://prnewswire.com/news-releases/lg-electronics-cuts-ribbon-on-360-million-home-appliance-factory-in-tennessee-300858786.html",
+   "months": 14
+  },
+  {
+   "plant": "Fuyao car glass in GM's old plant, Moraine, Ohio",
+   "start": 2014.05,
+   "first": 2015.8,
+   "musd": 600,
+   "how": "counted from the announcement, not from digging; 2,000 workers a year after the first glass (page opened)",
+   "link": "https://www.wyso.org/news/2016-10-25/fuyao-marks-milestone-at-former-gm-plant",
+   "months": 21
+  },
+  {
+   "plant": "Toto toilets, Morrow, Georgia",
+   "start": 2023.45,
+   "first": 2025.8,
+   "musd": 224,
+   "how": "building done November 2024, a year more before the first toilets (page opened)",
+   "link": "https://www.totousa.com/press/toto-opens-224m-georgia-manufacturing-facility",
+   "months": 28
+  },
+  {
+   "plant": "LEGO plastic toys, Chesterfield, Virginia",
+   "start": 2023.28,
+   "first": 2027.0,
+   "musd": 1500,
+   "how": "ground breaking April 13, 2023; bricks from 2027, still to come (page opened)",
+   "link": "https://www.lego.com/en-de/aboutus/news/2025/october/lego-manufacturing-virginia-reaches-major-construction-milestone-at-new-u-s-factory-ahead-of-2027-opening",
+   "months": 45
+  },
+  {
+   "plant": "Steel Dynamics mill, Sinton, Texas, 3 million tons",
+   "start": 2020.1,
+   "first": 2022.09,
+   "musd": 1900,
+   "how": "first coil about February 1, 2022 (search text); over 80% busy only at the end of 2024 (page opened)",
+   "busy80": 2024.87,
+   "link": "https://www.steelmarketupdate.com/2025/01/23/sdi-bullish-on-sinton-as-capacity-utilization-passes-80-threshold",
+   "months": 24
+  },
+  {
+   "plant": "Nucor mill, Apple Grove, West Virginia, 3 million tons",
+   "start": 2023.8,
+   "first": 2026.99,
+   "musd": 4000,
+   "how": "ground breaking October 20, 2023 and up to 2,000 builders (page opened); start planned for the end of 2026 (search text)",
+   "link": "https://www.energy.senate.gov/2023/10/manchin-celebrates-groundbreaking-of-nucor-steel-s-3-billion-mason-county-sheet-mill",
+   "months": 38
+  },
+  {
+   "plant": "Big River Steel, Osceola, Arkansas, first half 1.65 million tons",
+   "start": 2014.7,
+   "first": 2017.0,
+   "musd": 1300,
+   "how": "search text only. The second half took about 24 months more, opened November 18, 2020 and cost $716 million",
+   "link": "https://www.aist.org/AIST/aist/AIST/SteelNews/FOR-IMMEDIATE-RELEASE_3.pdf",
+   "months": 28
+  },
+  {
+   "plant": "Vogtle reactors 3 and 4, Georgia",
+   "start": 2009.5,
+   "first": 2023.55,
+   "musd": 30000,
+   "how": "site work 2009; planned for 2016 at $14 billion; ran July 2023 and April 2024 (page opened)",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=61963",
+   "months": 169
+  }
+ ],
+ "against_the_leads_file": {
+  "people": {
+   "here": 10176,
+   "his_factories_json": 10176
+  },
+  "people_today_way": {
+   "here": 34791,
+   "his_factories_json": 34791
+  },
+  "robots": {
+   "here": 12946,
+   "his_factories_json": 12946
+  },
+  "steel_tons": {
+   "here": 291317,
+   "his_factories_json": 291317
+  }
+ },
+ "waves": {
+  "0": {
+   "parks": [
+    "Ashland and Medina"
+   ],
+   "goods": {
+    "wood tables, desks and shelves": 1,
+    "plastic boxes, bottles and bags": 1
+   },
+   "plants": 2,
+   "full_size": 1.0,
+   "steel_tons": 4637,
+   "factories_musd": [
+    162,
+    276,
+    428
+   ]
+  },
+  "1": {
+   "parks": [
+    "Fayette"
+   ],
+   "goods": {
+    "wood tables, desks and shelves": 1,
+    "plastic boxes, bottles and bags": 1,
+    "paper cups and boxes": 1,
+    "vinyl floors": 1
+   },
+   "plants": 4,
+   "full_size": 4,
+   "steel_tons": 9274,
+   "factories_musd": [
+    640,
+    1073,
+    1657
+   ]
+  },
+  "2": {
+   "parks": [
+    "Morrow",
+    "Ashland and Medina"
+   ],
+   "goods": {
+    "wood tables, desks and shelves": 5,
+    "vinyl floors": 1,
+    "safety glass": 1,
+    "bottles and jars": 1,
+    "plastic boxes, bottles and bags": 3
+   },
+   "plants": 11,
+   "full_size": 10.5,
+   "steel_tons": 46370,
+   "factories_musd": [
+    2112,
+    3419,
+    5194
+   ]
+  },
+  "3": {
+   "parks": [
+    "Clinton",
+    "Ashland and Medina"
+   ],
+   "goods": {
+    "sofas and padded chairs": 7
+   },
+   "plants": 7,
+   "full_size": 7,
+   "steel_tons": 231086,
+   "factories_musd": [
+    1331,
+    2175,
+    3259
+   ]
+  }
+ },
+ "counts": {
+  "proving": 2,
+  "first_park": 4,
+  "all_but_the_sofas": 17,
+  "sofas": 7,
+  "all": 24
+ },
+ "goods": {
+  "wood tables, desks and shelves": {
+   "group": "Wood tables, desks and shelves",
+   "plants": 7,
+   "full_size": 6.5,
+   "tax_needed": 0.193,
+   "import_tax_older_only": 0.25,
+   "import_tax_today": 0.375,
+   "china_answers": {
+    "todays_robots": {
+     "none": [
+      -9.6,
+      -13.8,
+      -20.5,
+      0.0
+     ],
+     "older": [
+      3.6,
+      0.2,
+      -5.3,
+      0.04
+     ],
+     "today": [
+      8.1,
+      4.9,
+      -0.1,
+      0.35
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      1.8,
+      -2.2,
+      -8.6,
+      0.0
+     ],
+     "older": [
+      13.6,
+      10.4,
+      5.1,
+      0.77
+     ],
+     "today": [
+      17.5,
+      14.5,
+      9.6,
+      0.81
+     ]
+    }
+   },
+   "china_stands_still": {
+    "todays_robots": {
+     "none": [
+      -1.4,
+      -5.2,
+      -11.2,
+      0.0
+     ],
+     "older": [
+      11.2,
+      8.2,
+      3.3,
+      0.68
+     ],
+     "today": [
+      15.5,
+      12.7,
+      8.2,
+      0.79
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      9.3,
+      5.7,
+      0.0,
+      0.42
+     ],
+     "older": [
+      20.5,
+      17.6,
+      12.9,
+      0.84
+     ],
+     "today": [
+      24.2,
+      21.6,
+      17.2,
+      1.0
+     ]
+    }
+   },
+   "vietnam": {
+    "todays_robots": {
+     "stands_still": {
+      "older": [
+       -4.1,
+       -8.0,
+       -14.1,
+       0.0
+      ],
+      "today": [
+       1.7,
+       -1.8,
+       -7.4,
+       0.0
+      ]
+     },
+     "answers": {
+      "older": [
+       -11.3,
+       -15.5,
+       -22.4,
+       0.0
+      ],
+      "today": [
+       -5.3,
+       -9.2,
+       -15.3,
+       0.0
+      ]
+     }
+    },
+    "whole_plan": {
+     "stands_still": {
+      "older": [
+       6.9,
+       3.2,
+       -2.7,
+       0.18
+      ],
+      "today": [
+       11.9,
+       8.6,
+       3.2,
+       0.77
+      ]
+     },
+     "answers": {
+      "older": [
+       1.1,
+       -2.9,
+       -9.3,
+       0.0
+      ],
+      "today": [
+       6.3,
+       2.7,
+       -3.2,
+       0.16
+      ]
+     }
+    }
+   },
+   "who_sells_it_to_america_pct": {
+    "China": 12,
+    "Vietnam": 37,
+    "Mexico": 7,
+    "Canada": 11
+   },
+   "cost_without": {
+    "texas_robots": 9.8,
+    "our_mill": 0.9,
+    "our_line": 1.1,
+    "parts_makers_near": 6.3
+   },
+   "steel_kg_a_box": 461,
+   "steel_tons": 60227,
+   "factory_musd": [
+    1236,
+    2019,
+    3026
+   ],
+   "china_landed": 23201,
+   "stands": 1,
+   "waves": [
+    0,
+    1,
+    2
+   ],
+   "parks": [
+    "Ashland and Medina",
+    "Fayette",
+    "Morrow"
+   ]
+  },
+  "sofas and padded chairs": {
+   "group": "Sofas and padded chairs",
+   "plants": 7,
+   "full_size": 7,
+   "tax_needed": 0.344,
+   "import_tax_older_only": 0.232,
+   "import_tax_today": 0.423,
+   "china_answers": {
+    "todays_robots": {
+     "none": [
+      -16.6,
+      -20.8,
+      -27.5,
+      0.0
+     ],
+     "older": [
+      -3.2,
+      -6.6,
+      -12.1,
+      0.0
+     ],
+     "today": [
+      5.0,
+      2.0,
+      -2.8,
+      0.14
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      -7.2,
+      -11.3,
+      -17.9,
+      0.0
+     ],
+     "older": [
+      5.0,
+      1.6,
+      -3.8,
+      0.14
+     ],
+     "today": [
+      12.4,
+      9.4,
+      4.6,
+      0.77
+     ]
+    }
+   },
+   "china_stands_still": {
+    "todays_robots": {
+     "none": [
+      -5.3,
+      -8.9,
+      -14.6,
+      0.0
+     ],
+     "older": [
+      7.3,
+      4.4,
+      -0.3,
+      0.27
+     ],
+     "today": [
+      14.9,
+      12.4,
+      8.3,
+      0.81
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      5.3,
+      1.9,
+      -3.6,
+      0.14
+     ],
+     "older": [
+      16.6,
+      13.8,
+      9.3,
+      0.81
+     ],
+     "today": [
+      23.3,
+      20.9,
+      16.9,
+      1.0
+     ]
+    }
+   },
+   "vietnam": {
+    "todays_robots": {
+     "stands_still": {
+      "older": [
+       -11.6,
+       -15.5,
+       -21.7,
+       0.0
+      ],
+      "today": [
+       0.2,
+       -3.0,
+       -8.2,
+       0.0
+      ]
+     },
+     "answers": {
+      "older": [
+       -21.1,
+       -25.5,
+       -32.5,
+       0.0
+      ],
+      "today": [
+       -8.7,
+       -12.4,
+       -18.2,
+       0.0
+      ]
+     }
+    },
+    "whole_plan": {
+     "stands_still": {
+      "older": [
+       -0.5,
+       -4.2,
+       -10.1,
+       0.0
+      ],
+      "today": [
+       10.1,
+       7.0,
+       2.0,
+       0.68
+      ]
+     },
+     "answers": {
+      "older": [
+       -9.5,
+       -13.7,
+       -20.4,
+       0.0
+      ],
+      "today": [
+       1.6,
+       -1.9,
+       -7.6,
+       0.0
+      ]
+     }
+    }
+   },
+   "who_sells_it_to_america_pct": {
+    "China": 20,
+    "Vietnam": 46,
+    "Mexico": 10,
+    "Canada": 4
+   },
+   "cost_without": {
+    "texas_robots": 7.5,
+    "our_mill": 3.1,
+    "our_line": 1.0,
+    "parts_makers_near": 5.2
+   },
+   "steel_kg_a_box": 1641,
+   "steel_tons": 231090,
+   "factory_musd": [
+    1331,
+    2175,
+    3259
+   ],
+   "china_landed": 24645,
+   "stands": 3,
+   "waves": [
+    3
+   ],
+   "parks": [
+    "Clinton",
+    "Ashland and Medina"
+   ]
+  },
+  "plastic boxes, bottles and bags": {
+   "group": "Plastic boxes, bottles and bags",
+   "plants": 5,
+   "full_size": 4.5,
+   "tax_needed": 0.28,
+   "import_tax_older_only": 0.25,
+   "import_tax_today": 0.375,
+   "china_answers": {
+    "todays_robots": {
+     "none": [
+      -14.5,
+      -16.8,
+      -20.4,
+      0.0
+     ],
+     "older": [
+      1.7,
+      -0.1,
+      -3.0,
+      0.0
+     ],
+     "today": [
+      7.1,
+      5.5,
+      2.9,
+      0.68
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      -8.7,
+      -11.0,
+      -14.6,
+      0.0
+     ],
+     "older": [
+      6.6,
+      4.8,
+      2.0,
+      0.44
+     ],
+     "today": [
+      11.7,
+      10.0,
+      7.4,
+      0.83
+     ]
+    }
+   },
+   "china_stands_still": {
+    "todays_robots": {
+     "none": [
+      -2.3,
+      -4.3,
+      -7.4,
+      0.0
+     ],
+     "older": [
+      12.5,
+      10.9,
+      8.5,
+      0.86
+     ],
+     "today": [
+      17.4,
+      16.0,
+      13.8,
+      1.0
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      4.8,
+      2.9,
+      -0.1,
+      0.16
+     ],
+     "older": [
+      18.5,
+      17.1,
+      14.7,
+      1.0
+     ],
+     "today": [
+      23.0,
+      21.7,
+      19.5,
+      1.0
+     ]
+    }
+   },
+   "vietnam": {
+    "todays_robots": {
+     "stands_still": {
+      "older": [
+       -6.6,
+       -8.6,
+       -11.9,
+       0.0
+      ],
+      "today": [
+       0.6,
+       -1.3,
+       -4.1,
+       0.0
+      ]
+     },
+     "answers": {
+      "older": [
+       -17.1,
+       -19.5,
+       -23.2,
+       0.0
+      ],
+      "today": [
+       -9.4,
+       -11.6,
+       -14.9,
+       0.0
+      ]
+     }
+    },
+    "whole_plan": {
+     "stands_still": {
+      "older": [
+       0.8,
+       -1.2,
+       -4.3,
+       0.0
+      ],
+      "today": [
+       7.4,
+       5.6,
+       2.8,
+       0.68
+      ]
+     },
+     "answers": {
+      "older": [
+       -9.5,
+       -11.9,
+       -15.5,
+       0.0
+      ],
+      "today": [
+       -2.5,
+       -4.6,
+       -7.8,
+       0.0
+      ]
+     }
+    }
+   },
+   "who_sells_it_to_america_pct": {
+    "China": 17,
+    "Vietnam": 5,
+    "Mexico": 19,
+    "Canada": 24
+   },
+   "cost_without": {
+    "texas_robots": 7.1,
+    "our_mill": 0.0,
+    "our_line": 0.6,
+    "parts_makers_near": 6.7
+   },
+   "steel_kg_a_box": 0,
+   "steel_tons": 0,
+   "factory_musd": [
+    598,
+    1086,
+    1758
+   ],
+   "china_landed": 43558,
+   "stands": 2,
+   "waves": [
+    0,
+    1,
+    2
+   ],
+   "parks": [
+    "Ashland and Medina",
+    "Fayette",
+    "Morrow"
+   ]
+  },
+  "vinyl floors": {
+   "group": "Vinyl floors",
+   "plants": 2,
+   "full_size": 2,
+   "tax_needed": 0.24,
+   "import_tax_older_only": 0.25,
+   "import_tax_today": 0.375,
+   "china_answers": {
+    "todays_robots": {
+     "none": [
+      -10.6,
+      -13.1,
+      -17.0,
+      0.0
+     ],
+     "older": [
+      4.8,
+      2.8,
+      -0.3,
+      0.16
+     ],
+     "today": [
+      9.9,
+      8.1,
+      5.2,
+      0.79
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      -5.5,
+      -8.0,
+      -12.0,
+      0.0
+     ],
+     "older": [
+      9.1,
+      7.1,
+      3.9,
+      0.77
+     ],
+     "today": [
+      13.8,
+      12.0,
+      9.1,
+      0.84
+     ]
+    }
+   },
+   "china_stands_still": {
+    "todays_robots": {
+     "none": [
+      1.8,
+      -0.3,
+      -3.6,
+      0.0
+     ],
+     "older": [
+      15.8,
+      14.2,
+      11.5,
+      1.0
+     ],
+     "today": [
+      20.4,
+      19.0,
+      16.5,
+      1.0
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      8.8,
+      6.8,
+      3.6,
+      0.77
+     ],
+     "older": [
+      21.8,
+      20.2,
+      17.6,
+      1.0
+     ],
+     "today": [
+      26.0,
+      24.5,
+      22.2,
+      1.0
+     ]
+    }
+   },
+   "vietnam": {
+    "todays_robots": {
+     "stands_still": {
+      "older": [
+       -3.1,
+       -5.3,
+       -8.8,
+       0.0
+      ],
+      "today": [
+       3.7,
+       1.7,
+       -1.5,
+       0.06
+      ]
+     },
+     "answers": {
+      "older": [
+       -13.6,
+       -16.2,
+       -20.3,
+       0.0
+      ],
+      "today": [
+       -6.3,
+       -8.7,
+       -12.3,
+       0.0
+      ]
+     }
+    },
+    "whole_plan": {
+     "stands_still": {
+      "older": [
+       4.2,
+       2.1,
+       -1.4,
+       0.1
+      ],
+      "today": [
+       10.4,
+       8.5,
+       5.4,
+       0.79
+      ]
+     },
+     "answers": {
+      "older": [
+       -6.5,
+       -9.0,
+       -13.0,
+       0.0
+      ],
+      "today": [
+       0.2,
+       -2.1,
+       -5.7,
+       0.0
+      ]
+     }
+    }
+   },
+   "who_sells_it_to_america_pct": {
+    "China": 14,
+    "Vietnam": 46,
+    "Mexico": 4,
+    "Canada": 2
+   },
+   "cost_without": {
+    "texas_robots": 7.0,
+    "our_mill": 0.0,
+    "our_line": 0.6,
+    "parts_makers_near": 6.5
+   },
+   "steel_kg_a_box": 0,
+   "steel_tons": 0,
+   "factory_musd": [
+    317,
+    521,
+    801
+   ],
+   "china_landed": 39932,
+   "stands": 1,
+   "waves": [
+    1,
+    2
+   ],
+   "parks": [
+    "Fayette",
+    "Morrow"
+   ]
+  },
+  "bottles and jars": {
+   "group": "Bottles and jars",
+   "plants": 1,
+   "full_size": 1,
+   "tax_needed": 0.276,
+   "import_tax_older_only": 0.25,
+   "import_tax_today": 0.375,
+   "china_answers": {
+    "todays_robots": {
+     "none": [
+      -7.5,
+      -10.9,
+      -16.4,
+      0.0
+     ],
+     "older": [
+      6.6,
+      3.8,
+      -0.6,
+      0.14
+     ],
+     "today": [
+      11.7,
+      9.3,
+      5.2,
+      0.77
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      -3.5,
+      -7.0,
+      -12.6,
+      0.0
+     ],
+     "older": [
+      9.9,
+      7.1,
+      2.5,
+      0.42
+     ],
+     "today": [
+      14.8,
+      12.2,
+      8.1,
+      0.79
+     ]
+    }
+   },
+   "china_stands_still": {
+    "todays_robots": {
+     "none": [
+      5.4,
+      2.6,
+      -1.9,
+      0.04
+     ],
+     "older": [
+      18.3,
+      16.0,
+      12.4,
+      0.86
+     ],
+     "today": [
+      22.9,
+      20.9,
+      17.6,
+      1.0
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      12.6,
+      9.9,
+      5.5,
+      0.77
+     ],
+     "older": [
+      24.5,
+      22.3,
+      18.7,
+      1.0
+     ],
+     "today": [
+      28.8,
+      26.8,
+      23.5,
+      1.0
+     ]
+    }
+   },
+   "vietnam": {
+    "todays_robots": {
+     "stands_still": {
+      "older": [
+       -0.7,
+       -3.7,
+       -8.6,
+       0.0
+      ],
+      "today": [
+       6.0,
+       3.3,
+       -1.2,
+       0.1
+      ]
+     },
+     "answers": {
+      "older": [
+       -11.1,
+       -14.6,
+       -20.3,
+       0.0
+      ],
+      "today": [
+       -4.0,
+       -7.2,
+       -12.3,
+       0.0
+      ]
+     }
+    },
+    "whole_plan": {
+     "stands_still": {
+      "older": [
+       7.0,
+       4.0,
+       -0.8,
+       0.14
+      ],
+      "today": [
+       13.0,
+       10.4,
+       6.1,
+       0.77
+      ]
+     },
+     "answers": {
+      "older": [
+       -4.3,
+       -7.8,
+       -13.4,
+       0.0
+      ],
+      "today": [
+       2.2,
+       -0.9,
+       -6.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "who_sells_it_to_america_pct": {
+    "China": 16,
+    "Vietnam": 0,
+    "Mexico": 35,
+    "Canada": 6
+   },
+   "cost_without": {
+    "texas_robots": 7.2,
+    "our_mill": 0.0,
+    "our_line": 0.8,
+    "parts_makers_near": 3.3
+   },
+   "steel_kg_a_box": 0,
+   "steel_tons": 0,
+   "factory_musd": [
+    386,
+    542,
+    777
+   ],
+   "china_landed": 29581,
+   "stands": 2,
+   "waves": [
+    2
+   ],
+   "parks": [
+    "Morrow"
+   ]
+  },
+  "paper cups and boxes": {
+   "group": "Paper cups and boxes",
+   "plants": 1,
+   "full_size": 1,
+   "tax_needed": 0.176,
+   "import_tax_older_only": 0.25,
+   "import_tax_today": 0.375,
+   "china_answers": {
+    "todays_robots": {
+     "none": [
+      -4.9,
+      -8.4,
+      -13.9,
+      0.0
+     ],
+     "older": [
+      8.5,
+      5.7,
+      1.2,
+      0.45
+     ],
+     "today": [
+      13.0,
+      10.4,
+      6.3,
+      0.79
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      1.3,
+      -2.0,
+      -7.4,
+      0.0
+     ],
+     "older": [
+      13.9,
+      11.2,
+      6.8,
+      0.79
+     ],
+     "today": [
+      18.0,
+      15.5,
+      11.5,
+      0.84
+     ]
+    }
+   },
+   "china_stands_still": {
+    "todays_robots": {
+     "none": [
+      3.4,
+      0.4,
+      -4.5,
+      0.04
+     ],
+     "older": [
+      16.1,
+      13.7,
+      9.7,
+      0.83
+     ],
+     "today": [
+      20.3,
+      18.1,
+      14.5,
+      1.0
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      9.4,
+      6.5,
+      1.7,
+      0.57
+     ],
+     "older": [
+      21.3,
+      18.9,
+      15.0,
+      1.0
+     ],
+     "today": [
+      25.2,
+      23.0,
+      19.4,
+      1.0
+     ]
+    }
+   },
+   "vietnam": {
+    "todays_robots": {
+     "stands_still": {
+      "older": [
+       1.6,
+       -1.5,
+       -6.5,
+       0.0
+      ],
+      "today": [
+       7.5,
+       4.7,
+       0.2,
+       0.35
+      ]
+     },
+     "answers": {
+      "older": [
+       -6.2,
+       -9.6,
+       -15.2,
+       0.0
+      ],
+      "today": [
+       -0.0,
+       -3.2,
+       -8.2,
+       0.0
+      ]
+     }
+    },
+    "whole_plan": {
+     "stands_still": {
+      "older": [
+       7.7,
+       4.7,
+       -0.2,
+       0.27
+      ],
+      "today": [
+       13.1,
+       10.4,
+       6.0,
+       0.79
+      ]
+     },
+     "answers": {
+      "older": [
+       0.7,
+       -2.7,
+       -8.1,
+       0.0
+      ],
+      "today": [
+       6.3,
+       3.3,
+       -1.6,
+       0.16
+      ]
+     }
+    }
+   },
+   "who_sells_it_to_america_pct": {
+    "China": 15,
+    "Vietnam": 8,
+    "Mexico": 16,
+    "Canada": 19
+   },
+   "cost_without": {
+    "texas_robots": 6.0,
+    "our_mill": 0.0,
+    "our_line": 0.9,
+    "parts_makers_near": 6.3
+   },
+   "steel_kg_a_box": 0,
+   "steel_tons": 0,
+   "factory_musd": [
+    158,
+    261,
+    401
+   ],
+   "china_landed": 27489,
+   "stands": 1,
+   "waves": [
+    1
+   ],
+   "parks": [
+    "Fayette"
+   ]
+  },
+  "safety glass": {
+   "group": "Safety glass",
+   "plants": 1,
+   "full_size": 0.5,
+   "tax_needed": 0.272,
+   "import_tax_older_only": 0.25,
+   "import_tax_today": 0.375,
+   "china_answers": {
+    "todays_robots": {
+     "none": [
+      -7.5,
+      -11.5,
+      -17.8,
+      0.0
+     ],
+     "older": [
+      5.8,
+      2.6,
+      -2.7,
+      0.13
+     ],
+     "today": [
+      10.5,
+      7.6,
+      2.8,
+      0.65
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      -2.0,
+      -6.0,
+      -12.4,
+      0.0
+     ],
+     "older": [
+      10.5,
+      7.2,
+      2.0,
+      0.48
+     ],
+     "today": [
+      14.8,
+      11.9,
+      7.1,
+      0.79
+     ]
+    }
+   },
+   "china_stands_still": {
+    "todays_robots": {
+     "none": [
+      2.8,
+      -0.6,
+      -6.1,
+      0.0
+     ],
+     "older": [
+      15.3,
+      12.5,
+      8.0,
+      0.79
+     ],
+     "today": [
+      19.7,
+      17.2,
+      13.1,
+      0.86
+     ]
+    },
+    "whole_plan": {
+     "none": [
+      9.6,
+      6.3,
+      1.0,
+      0.36
+     ],
+     "older": [
+      21.2,
+      18.5,
+      14.1,
+      0.86
+     ],
+     "today": [
+      25.3,
+      22.8,
+      18.8,
+      1.0
+     ]
+    }
+   },
+   "vietnam": {
+    "todays_robots": {
+     "stands_still": {
+      "older": [
+       -1.0,
+       -4.7,
+       -10.5,
+       0.0
+      ],
+      "today": [
+       5.1,
+       1.8,
+       -3.4,
+       0.04
+      ]
+     },
+     "answers": {
+      "older": [
+       -9.8,
+       -13.9,
+       -20.4,
+       0.0
+      ],
+      "today": [
+       -3.4,
+       -7.1,
+       -13.0,
+       0.0
+      ]
+     }
+    },
+    "whole_plan": {
+     "stands_still": {
+      "older": [
+       6.0,
+       2.5,
+       -3.1,
+       0.1
+      ],
+      "today": [
+       11.6,
+       8.5,
+       3.4,
+       0.68
+      ]
+     },
+     "answers": {
+      "older": [
+       -2.7,
+       -6.7,
+       -13.1,
+       0.0
+      ],
+      "today": [
+       3.2,
+       -0.5,
+       -6.3,
+       0.0
+      ]
+     }
+    }
+   },
+   "who_sells_it_to_america_pct": {
+    "China": 28,
+    "Vietnam": 25,
+    "Mexico": 1,
+    "Canada": 5
+   },
+   "cost_without": {
+    "texas_robots": 6.8,
+    "our_mill": 0.0,
+    "our_line": 1.0,
+    "parts_makers_near": 4.4
+   },
+   "steel_kg_a_box": 0,
+   "steel_tons": 0,
+   "factory_musd": [
+    218,
+    340,
+    517
+   ],
+   "china_landed": 24640,
+   "stands": 2,
+   "waves": [
+    2
+   ],
+   "parks": [
+    "Ashland and Medina"
+   ]
+  }
+ },
+ "how_sure_when_china_answers": {
+  "either way": {
+   "note": "points at the average American's door",
+   "goods": {
+    "wood tables, desks and shelves": {
+     "older_taxes_only": 5.1,
+     "todays_taxes": 9.6
+    },
+    "plastic boxes, bottles and bags": {
+     "older_taxes_only": 2.0,
+     "todays_taxes": 7.4
+    },
+    "vinyl floors": {
+     "older_taxes_only": 3.9,
+     "todays_taxes": 9.1
+    },
+    "bottles and jars": {
+     "older_taxes_only": 2.5,
+     "todays_taxes": 8.1
+    },
+    "paper cups and boxes": {
+     "older_taxes_only": 6.8,
+     "todays_taxes": 11.5
+    },
+    "safety glass": {
+     "older_taxes_only": 2.0,
+     "todays_taxes": 7.1
+    }
+   },
+   "plants": 17,
+   "points_older_taxes_only": [
+    2.0,
+    6.8
+   ],
+   "points_todays_taxes": [
+    7.1,
+    11.5
+   ]
+  },
+  "if today's taxes stay": {
+   "note": "points at the average American's door",
+   "goods": {
+    "sofas and padded chairs": {
+     "older_taxes_only": -3.8,
+     "todays_taxes": 4.6
+    }
+   },
+   "plants": 7,
+   "points_older_taxes_only": [
+    -3.8,
+    -3.8
+   ],
+   "points_todays_taxes": [
+    4.6,
+    4.6
+   ]
+  },
+  "behind": {
+   "note": "points at the average American's door",
+   "goods": {},
+   "plants": 0,
+   "points_older_taxes_only": [
+    0,
+    0
+   ],
+   "points_todays_taxes": [
+    0,
+    0
+   ]
+  }
+ },
+ "vietnam": {
+  "sells_more_than_china": [
+   "wood tables, desks and shelves",
+   "vinyl floors",
+   "sofas and padded chairs"
+  ],
+  "full_size_plants": 15.5,
+  "share_of_our_imports_pct": {
+   "wood tables, desks and shelves": {
+    "China": 12,
+    "Vietnam": 37,
+    "Mexico": 7,
+    "Canada": 11
+   },
+   "sofas and padded chairs": {
+    "China": 20,
+    "Vietnam": 46,
+    "Mexico": 10,
+    "Canada": 4
+   },
+   "plastic boxes, bottles and bags": {
+    "China": 17,
+    "Vietnam": 5,
+    "Mexico": 19,
+    "Canada": 24
+   },
+   "vinyl floors": {
+    "China": 14,
+    "Vietnam": 46,
+    "Mexico": 4,
+    "Canada": 2
+   },
+   "bottles and jars": {
+    "China": 16,
+    "Vietnam": 0,
+    "Mexico": 35,
+    "Canada": 6
+   },
+   "paper cups and boxes": {
+    "China": 15,
+    "Vietnam": 8,
+    "Mexico": 16,
+    "Canada": 19
+   },
+   "safety glass": {
+    "China": 28,
+    "Vietnam": 25,
+    "Mexico": 1,
+    "Canada": 5
+   }
+  },
+  "tax_today": {
+   "wood tables, desks and shelves": 0.125,
+   "vinyl floors": 0.125,
+   "sofas and padded chairs": 0.221
+  },
+  "points_at_the_average_door": {
+   "stands_still_todays_taxes": {
+    "wood tables, desks and shelves": 3.2,
+    "vinyl floors": 5.4,
+    "sofas and padded chairs": 2.0
+   },
+   "answers_todays_taxes": {
+    "wood tables, desks and shelves": -3.2,
+    "vinyl floors": -5.7,
+    "sofas and padded chairs": -7.6
+   },
+   "stands_still_no_tax_on_vietnam": {
+    "wood tables, desks and shelves": -2.7,
+    "vinyl floors": -1.4,
+    "sofas and padded chairs": -10.1
+   },
+   "answers_no_tax_on_vietnam": {
+    "wood tables, desks and shelves": -9.3,
+    "vinyl floors": -13.0,
+    "sofas and padded chairs": -20.4
+   }
+  },
+  "note": "whole plan running. Vietnam is counted as paying half of China's wages (the lead's guess). The older taxes don't touch it. 'answers' uses my own line, not beat.py's hitv, which is too kind to us by about 45% of China's pay",
+  "all_seven_answer_todays_taxes": {
+   "wood tables, desks and shelves": -3.2,
+   "sofas and padded chairs": -7.6,
+   "plastic boxes, bottles and bags": -7.8,
+   "vinyl floors": -5.7,
+   "bottles and jars": -6.0,
+   "paper cups and boxes": -1.6,
+   "safety glass": -6.3
+  },
+  "all_seven_stand_still_todays_taxes": {
+   "wood tables, desks and shelves": 3.2,
+   "sofas and padded chairs": 2.0,
+   "plastic boxes, bottles and bags": 2.8,
+   "vinyl floors": 5.4,
+   "bottles and jars": 6.1,
+   "paper cups and boxes": 6.0,
+   "safety glass": 3.4
+  }
+ },
+ "proving": {
+  "goods": [
+   "wood tables, desks and shelves",
+   "plastic boxes, bottles and bags"
+  ],
+  "place": "standing buildings in Ashland and Medina Counties; none is picked",
+  "size": "half of a full-size plant each, 9,125 forty-foot boxes a year",
+  "boxes_a_year": 18250,
+  "musd": [
+   162,
+   276,
+   428
+  ],
+  "sales_musd": 609
+ },
+ "gate_1_odds": {
+  "wood tables, desks and shelves": {
+   "expected_points_under_china_older_taxes": 11.2,
+   "expected_points_under_vietnam_todays_tax": 1.7,
+   "beats_china_by_12": 0.43,
+   "level_with_vietnam": 0.64,
+   "go": 0.43,
+   "stop": 0.08,
+   "chinas_answer_is_worth_points": 7.6,
+   "the_trip_within_500_miles_costs_points": 3.4
+  },
+  "plastic boxes, bottles and bags": {
+   "expected_points_under_china_older_taxes": 12.5,
+   "expected_points_under_vietnam_todays_tax": 0.6,
+   "beats_china_by_12": 0.55,
+   "level_with_vietnam": 0.55,
+   "go": 0.53,
+   "stop": 0.04,
+   "chinas_answer_is_worth_points": 10.8,
+   "the_trip_within_500_miles_costs_points": 1.8
+  }
+ },
+ "gate_1_together": {
+  "both": 0.33,
+  "at_least_one": 0.63,
+  "note": "added by the lead: the two factories share the same draws for robots and power, so their luck goes together"
+ },
+ "share_of_imports_to_win": {
+  "wood tables, desks and shelves": {
+   "we_import_musd": 6595,
+   "our_plants_musd": 1632,
+   "pct": 25
+  },
+  "sofas and padded chairs": {
+   "we_import_musd": 7780,
+   "our_plants_musd": 1910,
+   "pct": 25
+  },
+  "plastic boxes, bottles and bags": {
+   "we_import_musd": 9205,
+   "our_plants_musd": 2512,
+   "pct": 27
+  },
+  "vinyl floors": {
+   "we_import_musd": 4323,
+   "our_plants_musd": 1007,
+   "pct": 23
+  },
+  "bottles and jars": {
+   "we_import_musd": 1571,
+   "our_plants_musd": 347,
+   "pct": 22
+  },
+  "paper cups and boxes": {
+   "we_import_musd": 1337,
+   "our_plants_musd": 316,
+   "pct": 24
+  },
+  "safety glass": {
+   "we_import_musd": 842,
+   "our_plants_musd": 136,
+   "pct": 16
+  }
+ },
+ "proving_and_first_park_must_win_pct": 9,
+ "steel_price_the_goods_can_live_with": {
+  "sofas and padded chairs": {
+   "only the older import taxes": "not even at $700 a ton",
+   "today's import taxes": "still ahead at $1,600 a ton"
+  }
+ },
+ "dates": {
+  "buyers signed for both proving factories": {
+   "low": 2027.65,
+   "likely": 2027.98,
+   "high": 2028.4,
+   "words": "late 2027 (mid 2027 to mid 2028)"
+  },
+  "proving factories, first goods": {
+   "low": 2028.83,
+   "likely": 2029.38,
+   "high": 2030.07,
+   "words": "mid 2029 (late 2028 to early 2030)"
+  },
+  "proving factories, both running": {
+   "low": 2028.97,
+   "likely": 2029.58,
+   "high": 2030.26,
+   "words": "mid 2029 (late 2028 to early 2030)"
+  },
+  "gate 1: a year of measured cost": {
+   "low": 2030.26,
+   "likely": 2031.07,
+   "high": 2031.99,
+   "words": "early 2031 (early 2030 to late 2031)"
+  },
+  "robots from Texas pass their trial": {
+   "low": 2029.2,
+   "likely": 2030.78,
+   "high": 2032.98,
+   "words": "late 2030 (early 2029 to late 2032)"
+  },
+  "robots from Texas at work in numbers": {
+   "low": 2031.08,
+   "likely": 2032.41,
+   "high": 2034.45,
+   "words": "mid 2032 (early 2031 to mid 2034)"
+  },
+  "first park, first goods": {
+   "low": 2031.91,
+   "likely": 2033.29,
+   "high": 2035.35,
+   "words": "early 2033 (late 2031 to mid 2035)"
+  },
+  "first park, all its plants": {
+   "low": 2032.46,
+   "likely": 2034.15,
+   "high": 2036.16,
+   "words": "early 2034 (mid 2032 to early 2036)"
+  },
+  "gate 2: two park plants busy for six months": {
+   "low": 2032.97,
+   "likely": 2034.65,
+   "high": 2036.97,
+   "words": "mid 2034 (late 2032 to late 2036)"
+  },
+  "17 plants open, all but the sofas": {
+   "low": 2036.5,
+   "likely": 2039.2,
+   "high": 2042.75,
+   "words": "early 2039 (mid 2036 to late 2042)"
+  },
+  "gate 3: two years of China's answer": {
+   "low": 2034.21,
+   "likely": 2035.96,
+   "high": 2038.4,
+   "words": "late 2035 (early 2034 to mid 2038)"
+  },
+  "first sofas": {
+   "low": 2036.33,
+   "likely": 2039.0,
+   "high": 2042.68,
+   "words": "early 2039 (early 2036 to late 2042)"
+  },
+  "all 24 plants open": {
+   "low": 2037.41,
+   "likely": 2040.54,
+   "high": 2044.53,
+   "words": "mid 2040 (mid 2037 to mid 2044)"
+  },
+  "gate 4: outside buyers signed for the mill's first half": {
+   "low": 2029.05,
+   "likely": 2030.26,
+   "high": 2031.79,
+   "words": "early 2030 (early 2029 to late 2031)"
+  },
+  "mill, first coil (1.5 million tons)": {
+   "low": 2031.99,
+   "likely": 2033.36,
+   "high": 2035.04,
+   "words": "mid 2033 (late 2031 to early 2035)"
+  },
+  "mill, second half (3 million tons)": {
+   "low": 2035.74,
+   "likely": 2038.24,
+   "high": 2041.19,
+   "words": "early 2038 (late 2035 to early 2041)"
+  },
+  "mill, all three lines (10 million tons)": {
+   "low": 2041.42,
+   "likely": 2046.05,
+   "high": 2051.58,
+   "words": "early 2046 (mid 2041 to mid 2051)"
+  },
+  "reactors, gate before concrete": {
+   "low": 2032.54,
+   "likely": 2033.42,
+   "high": 2034.35,
+   "words": "mid 2033 (mid 2032 to mid 2034)"
+  },
+  "first reactor runs": {
+   "low": 2039.81,
+   "likely": 2041.51,
+   "high": 2043.72,
+   "words": "mid 2041 (late 2039 to late 2043)"
+  },
+  "fourth reactor runs": {
+   "low": 2041.52,
+   "likely": 2044.26,
+   "high": 2047.57,
+   "words": "early 2044 (mid 2041 to mid 2047)"
+  },
+  "line, first test": {
+   "low": 2029.18,
+   "likely": 2029.98,
+   "high": 2030.88,
+   "words": "late 2029 (early 2029 to late 2030)"
+  },
+  "line, digging starts": {
+   "low": 2034.36,
+   "likely": 2035.91,
+   "high": 2037.71,
+   "words": "late 2035 (mid 2034 to late 2037)"
+  },
+  "first line opens": {
+   "low": 2037.61,
+   "likely": 2040.78,
+   "high": 2045.83,
+   "words": "late 2040 (mid 2037 to late 2045)"
+  },
+  "whole line open": {
+   "low": 2042.26,
+   "likely": 2047.63,
+   "high": 2057.33,
+   "words": "mid 2047 (early 2042 to early 2057)"
+  }
+ },
+ "plants_open": {
+  "mill, first coil (1.5 million tons)": [
+   2.0,
+   3.0,
+   6.0
+  ],
+  "line, digging starts": [
+   6.0,
+   6.0,
+   11.0
+  ],
+  "first line opens": [
+   15.0,
+   24.0,
+   24.0
+  ],
+  "first reactor runs": [
+   18.0,
+   24.0,
+   24.0
+  ],
+  "on the likely date of the first line": [
+   9.0,
+   24.0,
+   24.0
+  ]
+ },
+ "plants_open_by_year": {
+  "2029": [
+   0.0,
+   1.0,
+   2.0
+  ],
+  "2030": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "2031": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "2032": [
+   2.0,
+   2.0,
+   6.0
+  ],
+  "2033": [
+   2.0,
+   3.0,
+   6.0
+  ],
+  "2034": [
+   2.0,
+   6.0,
+   6.0
+  ],
+  "2035": [
+   3.0,
+   6.0,
+   11.0
+  ],
+  "2036": [
+   6.0,
+   6.0,
+   18.0
+  ],
+  "2037": [
+   6.0,
+   9.0,
+   24.0
+  ],
+  "2038": [
+   6.0,
+   13.0,
+   24.0
+  ],
+  "2039": [
+   6.0,
+   19.0,
+   24.0
+  ],
+  "2040": [
+   8.0,
+   23.0,
+   24.0
+  ],
+  "2041": [
+   12.0,
+   24.0,
+   24.0
+  ],
+  "2042": [
+   16.0,
+   24.0,
+   24.0
+  ],
+  "2043": [
+   20.0,
+   24.0,
+   24.0
+  ],
+  "2044": [
+   23.0,
+   24.0,
+   24.0
+  ],
+  "2045": [
+   24.0,
+   24.0,
+   24.0
+  ]
+ },
+ "line_on_its_own_land": {
+  "note": "the dates above are for our own land beside I-71. In the middle of the highway the line could be sooner by this many years (low, likely, high)",
+  "years_later": [
+   1.01,
+   1.47,
+   1.84
+  ],
+  "middle_of_the_highway": {
+   "digging": 2034.78,
+   "first_line_opens": 2039.3133333333333,
+   "whole_line_open": 2046.1633333333332
+  }
+ },
+ "factories_and_the_line": {
+  "line_must_earn_musd": 81,
+  "all_24_pay_musd": 23,
+  "all_24_pay_musd_range": [
+   8,
+   23,
+   38
+  ],
+  "all_but_the_sofas_pay_musd": 16,
+  "all_24_share_pct": 28,
+  "boxes_a_day_all_24": 746
+ },
+ "before_the_line": {
+  "factory_years": [
+   44.0,
+   86.0,
+   136.0
+  ],
+  "trucks_cost_musd_a_factory_year": 4.5,
+  "trucks_cost_musd": [
+   198.0,
+   389.0,
+   612.0
+  ],
+  "idle_factory_costs_musd_a_year": 35.9
+ },
+ "mill": {
+  "first_half_busd": 2.6,
+  "second_half_busd": 1.4,
+  "lines_2_and_3_busd": 9.3,
+  "a_ton_first_half": 1070,
+  "a_ton_full_size": 995,
+  "a_ton_full_size_range": [
+   913,
+   995,
+   1087
+  ],
+  "a_ton_60_pct_busy": 1087,
+  "our_own_plants_tons": {
+   "when_the_first_half_opens": 5000.0,
+   "all_24": 291367,
+   "of_that_sofas": 231086,
+   "pct_of_the_first_half": 19,
+   "pct_of_3_million": 10,
+   "pct_of_10_million": 3
+  },
+  "outside_buyers_must_sign_tons": 1050000,
+  "outside_if_3_million_at_once": 2100000,
+  "outside_if_10_million_at_once": 7000000,
+  "note": "70% of each piece, sold to outsiders before its money is spent. Our own plants are not counted: they would take 3% of the whole mill",
+  "us_price_now": 1415,
+  "price_may_2025": 801,
+  "price_september_2024": 695,
+  "mw_average_first_half": 107,
+  "mw_peak_first_half": 171,
+  "water_mgd_first_half": 2.2,
+  "steel_saved_musd_a_year": 101,
+  "if_nobody_signs": "leave it out: sofas lose 3.1 points, the other kinds 0.9 at most"
+ },
+ "who_needs_the_reactors": {
+  "one_reactor_mw": 1117,
+  "factories_line_and_3_million_ton_mill_mw": 567,
+  "share_of_one_reactor": 0.51,
+  "factories_line_and_whole_mill_mw": 1065,
+  "chip_plants_mw": 1751
+ },
+ "power": {
+  "reactor_usd_a_mwh": [
+   108.0,
+   134.0,
+   162.0
+  ],
+  "grid_usd_a_mwh": [
+   88.0,
+   106.0,
+   129.0
+  ],
+  "mwh_a_box": 5.4,
+  "reactors_cost_the_goods_points": [
+   -0.1,
+   0.5,
+   1.1
+  ],
+  "chance_reactor_power_is_dearer": 0.9,
+  "factories_mw": [
+   263,
+   368
+  ],
+  "factories_and_first_half_mill_mw": [
+   370,
+   539
+  ],
+  "proving_factories_mw": [
+   13,
+   18
+  ],
+  "first_park_mw": [
+   61,
+   86
+  ]
+ },
+ "robots": {
+  "texas_for_24": 12900.0,
+  "todays_robots_for_24": 4200.0,
+  "todays_robots_for_the_proving_two": 210.0,
+  "north_america_orders_a_quarter": 10989
+ },
+ "people": {
+  "the_24": {
+   "plants_as_run_today": 34791,
+   "todays_robots": [
+    15525.0,
+    20879.0,
+    27707.0
+   ],
+   "texas_robots": [
+    7134,
+    10176,
+    14340
+   ],
+   "the_two_proving_factories": {
+    "todays_robots": 910.0,
+    "texas_robots": 280.0
+   },
+   "one_full_size_plant": {
+    "todays_robots": 928,
+    "texas_robots": 452
+   }
+  },
+  "older_plan": [
+   {
+    "plant": "Chip plants, eight",
+    "before": 16000,
+    "after": 14080,
+    "after_range": [
+     11118.0,
+     13346.0,
+     15423.0
+    ],
+    "with_todays_robots": 15200,
+    "why": "Robots already carry the wafers. The people left are technicians and engineers, on four crews now"
+   },
+   {
+    "plant": "Steel mill, 10 million tons",
+    "before": 2667,
+    "after": 689,
+    "after_range": [
+     647.0,
+     1023.0,
+     1691.0
+    ],
+    "with_todays_robots": 2000,
+    "why": "The lead's count, 690; the newest mill's rate would give 2,000"
+   },
+   {
+    "plant": "More washers and dryers at Whirlpool",
+    "before": 9000,
+    "after": 2027,
+    "after_range": [
+     1701.0,
+     2649.0,
+     4208.0
+    ],
+    "with_todays_robots": 4939,
+    "why": "Hands put parts in and move them. The lead's own sum for washers"
+   },
+   {
+    "plant": "Four reactors",
+    "before": 2400,
+    "after": 2280,
+    "after_range": [
+     1897.0,
+     2323.0,
+     2824.0
+    ],
+    "with_todays_robots": 2400,
+    "why": "Federal rules set the guards and the control room crews"
+   },
+   {
+    "plant": "Car plant and parts makers",
+    "before": 6000,
+    "after": 2700,
+    "after_range": [
+     1928.0,
+     3079.0,
+     4793.0
+    ],
+    "with_todays_robots": 4800,
+    "why": "Welding and paint are robots now. Final assembly and small parts are hands"
+   },
+   {
+    "plant": "Food and drinks campus",
+    "before": 2100,
+    "after": 945,
+    "after_range": [
+     579.0,
+     1014.0,
+     1629.0
+    ],
+    "with_todays_robots": 1575,
+    "why": "Packing, stacking and loading go. Cleaning and food checks stay"
+   },
+   {
+    "plant": "Data center gear",
+    "before": 1000,
+    "after": 500,
+    "after_range": [
+     330.0,
+     592.0,
+     1008.0
+    ],
+    "with_todays_robots": 800,
+    "why": "Wiring by hand goes slowly"
+   },
+   {
+    "plant": "Import warehouses",
+    "before": 1000,
+    "after": 350,
+    "after_range": [
+     195.0,
+     358.0,
+     589.0
+    ],
+    "with_todays_robots": 650,
+    "why": "Unloading boxes and picking are what these robots are sold for"
+   },
+   {
+    "plant": "Steel users' park",
+    "before": 600,
+    "after": 240,
+    "after_range": [
+     123.0,
+     277.0,
+     504.0
+    ],
+    "with_todays_robots": 420,
+    "why": "Tube and cutting lines need loaders and minders"
+   },
+   {
+    "plant": "Paper mill",
+    "before": 220,
+    "after": 198,
+    "after_range": [
+     137.0,
+     205.0,
+     281.0
+    ],
+    "with_todays_robots": 220,
+    "why": "It runs by itself already"
+   },
+   {
+    "plant": "Lake iron plant",
+    "before": 200,
+    "after": 200,
+    "after_range": [
+     165.0,
+     214.0,
+     293.0
+    ],
+    "with_todays_robots": 200,
+    "why": "Almost nobody lifts anything there now"
+   },
+   {
+    "plant": "Scrap yards",
+    "before": 150,
+    "after": 105,
+    "after_range": [
+     70.0,
+     110.0,
+     161.0
+    ],
+    "with_todays_robots": 135,
+    "why": "Cranes and sorting go first"
+   },
+   {
+    "plant": "Farm goods",
+    "before": 40,
+    "after": 40,
+    "after_range": [
+     27.0,
+     44.0,
+     67.0
+    ],
+    "with_todays_robots": 40,
+    "why": "Too small to matter"
+   }
+  ],
+  "older_plan_total": 44977,
+  "older_plan_with_robots": 24354,
+  "older_plan_with_robots_range": [
+   22608.0,
+   25584.0,
+   28690.0
+  ],
+  "with_the_24": 34530,
+  "with_the_24_range": [
+   32286.0,
+   36104.0,
+   40116.0
+  ],
+  "line": 1600,
+  "car_plant": 660,
+  "minders_inside_the_24": 1695,
+  "robot_technicians": [
+   353,
+   661,
+   1058
+  ],
+  "toolmakers": [
+   195,
+   390,
+   642
+  ],
+  "everyone": 37841,
+  "share_of_jobless_pct": 17,
+  "older_share_of_jobless_pct": 22,
+  "with_todays_robots": 54258,
+  "at_work_in_the_factories_by_year": {
+   "2028": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "2029": [
+    0.0,
+    500.0,
+    900.0
+   ],
+   "2030": [
+    900.0,
+    900.0,
+    900.0
+   ],
+   "2031": [
+    500.0,
+    900.0,
+    900.0
+   ],
+   "2032": [
+    500.0,
+    900.0,
+    2300.0
+   ],
+   "2033": [
+    500.0,
+    900.0,
+    2300.0
+   ],
+   "2034": [
+    500.0,
+    2300.0,
+    2300.0
+   ],
+   "2035": [
+    900.0,
+    2300.0,
+    4500.0
+   ],
+   "2036": [
+    2300.0,
+    2300.0,
+    7500.0
+   ],
+   "2037": [
+    2300.0,
+    3600.0,
+    10200.0
+   ],
+   "2038": [
+    2300.0,
+    5400.0,
+    10200.0
+   ],
+   "2039": [
+    2300.0,
+    7900.0,
+    10200.0
+   ],
+   "2040": [
+    3200.0,
+    9700.0,
+    10200.0
+   ],
+   "2041": [
+    5000.0,
+    10200.0,
+    10200.0
+   ],
+   "2042": [
+    6600.0,
+    10200.0,
+    10200.0
+   ],
+   "2043": [
+    8400.0,
+    10200.0,
+    10200.0
+   ],
+   "2044": [
+    9700.0,
+    10200.0,
+    10200.0
+   ],
+   "2045": [
+    10200.0,
+    10200.0,
+    10200.0
+   ]
+  }
+ },
+ "training": {
+  "apprentices": 26901,
+  "finish_a_year": 3220,
+  "start_a_year": 14608,
+  "note": "one quarter times four (guess that it is an ordinary quarter); all trades, most of them building trades",
+  "need": 1051,
+  "need_a_year": 94,
+  "share_of_finishers_pct": 2.9,
+  "ohio_has": {
+   "mechatronics_technicians": 350,
+   "electronics_technicians": 3260,
+   "machinery_mechanics": 21950,
+   "tool_and_die_makers": 5520
+  },
+  "technicians_against_mechatronics": 1.9,
+  "toolmakers_share_pct": 7
+ },
+ "builders": {
+  "ohio_construction_jobs": 282100,
+  "by_year": {
+   "2027": {
+    "24 factories": 0.0,
+    "Steel mill": 0.0,
+    "First line": 0.0,
+    "Loop": 0.0,
+    "Reactors": 0.0,
+    "Chip plants": 0.0,
+    "Older projects": 0.0,
+    "all": 0.0
+   },
+   "2028": {
+    "24 factories": 250.0,
+    "Steel mill": 0.0,
+    "First line": 0.0,
+    "Loop": 0.0,
+    "Reactors": 0.0,
+    "Chip plants": 0.0,
+    "Older projects": 0.0,
+    "all": 250.0
+   },
+   "2029": {
+    "24 factories": 90.0,
+    "Steel mill": 0.0,
+    "First line": 0.0,
+    "Loop": 0.0,
+    "Reactors": 0.0,
+    "Chip plants": 3500.0,
+    "Older projects": 0.0,
+    "all": 3590.0
+   },
+   "2030": {
+    "24 factories": 0.0,
+    "Steel mill": 60.0,
+    "First line": 0.0,
+    "Loop": 0.0,
+    "Reactors": 0.0,
+    "Chip plants": 5600.0,
+    "Older projects": 0.0,
+    "all": 5660.0
+   },
+   "2031": {
+    "24 factories": 50.0,
+    "Steel mill": 1500.0,
+    "First line": 0.0,
+    "Loop": 0.0,
+    "Reactors": 0.0,
+    "Chip plants": 7700.0,
+    "Older projects": 870.0,
+    "all": 10120.0
+   },
+   "2032": {
+    "24 factories": 750.0,
+    "Steel mill": 1500.0,
+    "First line": 0.0,
+    "Loop": 0.0,
+    "Reactors": 0.0,
+    "Chip plants": 10500.0,
+    "Older projects": 870.0,
+    "all": 13630.0
+   },
+   "2033": {
+    "24 factories": 540.0,
+    "Steel mill": 540.0,
+    "First line": 0.0,
+    "Loop": 0.0,
+    "Reactors": 1740.0,
+    "Chip plants": 9800.0,
+    "Older projects": 870.0,
+    "all": 13500.0
+   },
+   "2034": {
+    "24 factories": 0.0,
+    "Steel mill": 0.0,
+    "First line": 0.0,
+    "Loop": 0.0,
+    "Reactors": 3240.0,
+    "Chip plants": 9800.0,
+    "Older projects": 870.0,
+    "all": 13910.0
+   },
+   "2035": {
+    "24 factories": 330.0,
+    "Steel mill": 0.0,
+    "First line": 380.0,
+    "Loop": 0.0,
+    "Reactors": 6000.0,
+    "Chip plants": 9800.0,
+    "Older projects": 870.0,
+    "all": 17380.0
+   },
+   "2036": {
+    "24 factories": 1560.0,
+    "Steel mill": 680.0,
+    "First line": 4180.0,
+    "Loop": 0.0,
+    "Reactors": 9480.0,
+    "Chip plants": 10500.0,
+    "Older projects": 870.0,
+    "all": 27270.0
+   },
+   "2037": {
+    "24 factories": 1860.0,
+    "Steel mill": 900.0,
+    "First line": 4180.0,
+    "Loop": 0.0,
+    "Reactors": 12240.0,
+    "Chip plants": 9800.0,
+    "Older projects": 870.0,
+    "all": 29850.0
+   },
+   "2038": {
+    "24 factories": 2040.0,
+    "Steel mill": 220.0,
+    "First line": 4180.0,
+    "Loop": 0.0,
+    "Reactors": 15000.0,
+    "Chip plants": 9800.0,
+    "Older projects": 870.0,
+    "all": 32110.0
+   },
+   "2039": {
+    "24 factories": 1090.0,
+    "Steel mill": 0.0,
+    "First line": 4180.0,
+    "Loop": 0.0,
+    "Reactors": 14420.0,
+    "Chip plants": 10500.0,
+    "Older projects": 870.0,
+    "all": 31070.0
+   },
+   "2040": {
+    "24 factories": 100.0,
+    "Steel mill": 0.0,
+    "First line": 3260.0,
+    "Loop": 0.0,
+    "Reactors": 13100.0,
+    "Chip plants": 7000.0,
+    "Older projects": 870.0,
+    "all": 24340.0
+   },
+   "2041": {
+    "24 factories": 0.0,
+    "Steel mill": 0.0,
+    "First line": 0.0,
+    "Loop": 5400.0,
+    "Reactors": 9000.0,
+    "Chip plants": 4900.0,
+    "Older projects": 0.0,
+    "all": 19300.0
+   },
+   "2042": {
+    "24 factories": 0.0,
+    "Steel mill": 1100.0,
+    "First line": 0.0,
+    "Loop": 5570.0,
+    "Reactors": 6680.0,
+    "Chip plants": 2800.0,
+    "Older projects": 0.0,
+    "all": 16150.0
+   },
+   "2043": {
+    "24 factories": 0.0,
+    "Steel mill": 2700.0,
+    "First line": 0.0,
+    "Loop": 5570.0,
+    "Reactors": 4100.0,
+    "Chip plants": 0.0,
+    "Older projects": 0.0,
+    "all": 12370.0
+   },
+   "2044": {
+    "24 factories": 0.0,
+    "Steel mill": 3700.0,
+    "First line": 0.0,
+    "Loop": 5570.0,
+    "Reactors": 0.0,
+    "Chip plants": 0.0,
+    "Older projects": 0.0,
+    "all": 9270.0
+   },
+   "2045": {
+    "24 factories": 0.0,
+    "Steel mill": 2000.0,
+    "First line": 0.0,
+    "Loop": 5570.0,
+    "Reactors": 0.0,
+    "Chip plants": 0.0,
+    "Older projects": 0.0,
+    "all": 7570.0
+   },
+   "2046": {
+    "24 factories": 0.0,
+    "Steel mill": 100.0,
+    "First line": 0.0,
+    "Loop": 5570.0,
+    "Reactors": 0.0,
+    "Chip plants": 0.0,
+    "Older projects": 0.0,
+    "all": 5670.0
+   },
+   "2047": {
+    "24 factories": 0.0,
+    "Steel mill": 0.0,
+    "First line": 0.0,
+    "Loop": 3510.0,
+    "Reactors": 0.0,
+    "Chip plants": 0.0,
+    "Older projects": 0.0,
+    "all": 3510.0
+   }
+  },
+  "peak": {
+   "year": 2038,
+   "people": 32100.0,
+   "share_pct": 11.4
+  },
+  "chain_peak": {
+   "year": 2044,
+   "people": 9300.0,
+   "share_pct": 3.3
+  },
+  "peak_if_the_second_reactor_pair_waits_for_the_first": {
+   "year": 2037,
+   "people": 26600.0,
+   "share_pct": 9.4,
+   "ironworkers": 1760.0
+  },
+  "trades_at_their_peak": {
+   "electricians": {
+    "year": 2038,
+    "need": 6420.0,
+    "ohio_has": 28950,
+    "share_pct": 22
+   },
+   "pipefitters": {
+    "year": 2038,
+    "need": 5170.0,
+    "ohio_has": 16390,
+    "share_pct": 32
+   },
+   "ironworkers": {
+    "year": 2038,
+    "need": 2130.0,
+    "ohio_has": 2290,
+    "share_pct": 93
+   }
+  }
+ },
+ "parts": {
+  "table": {
+   "Molds": {
+    "us_imports_musd": 2361,
+    "china_share": 0.16,
+    "abroad_at_first": 0.7,
+    "abroad_later": 0.4,
+    "must_come": "a mold and tool shop, first park"
+   },
+   "Motors": {
+    "us_imports_musd": 13705,
+    "china_share": 0.11,
+    "abroad_at_first": 0.8,
+    "abroad_later": 0.6,
+    "must_come": ""
+   },
+   "Circuit boards and power supplies": {
+    "us_imports_musd": 21211,
+    "china_share": 0.15,
+    "abroad_at_first": 0.9,
+    "abroad_later": 0.8,
+    "must_come": ""
+   },
+   "Woven and coated fabric": {
+    "us_imports_musd": 1665,
+    "china_share": 0.13,
+    "abroad_at_first": 0.8,
+    "abroad_later": 0.5,
+    "must_come": "a cut-and-sew shop, with the first sofas"
+   },
+   "Hinges, slides and screws": {
+    "us_imports_musd": 14973,
+    "china_share": 0.24,
+    "abroad_at_first": 0.7,
+    "abroad_later": 0.4,
+    "must_come": ""
+   },
+   "Taps and valves": {
+    "us_imports_musd": 18665,
+    "china_share": 0.17,
+    "abroad_at_first": 0.6,
+    "abroad_later": 0.5,
+    "must_come": ""
+   },
+   "Foam": {
+    "us_imports_musd": 318,
+    "china_share": 0.06,
+    "abroad_at_first": 0,
+    "abroad_later": 0,
+    "must_come": "a foam maker, with the first sofas: a truck of foam is mostly air"
+   },
+   "Plastic pellets": {
+    "us_imports_musd": 1877,
+    "china_share": 0.0,
+    "abroad_at_first": 0,
+    "abroad_later": 0,
+    "must_come": ""
+   },
+   "Wood board": {
+    "us_imports_musd": 6918,
+    "china_share": 0.03,
+    "abroad_at_first": 0.15,
+    "abroad_later": 0.1,
+    "must_come": "a board plant within a day's truck ride"
+   },
+   "Boxes and wrap": {
+    "us_imports_musd": null,
+    "china_share": null,
+    "abroad_at_first": 0,
+    "abroad_later": 0,
+    "must_come": "a cardboard box plant, first park"
+   },
+   "Clay, sand, soda ash, paper": {
+    "us_imports_musd": null,
+    "china_share": null,
+    "abroad_at_first": 0.1,
+    "abroad_later": 0.1,
+    "must_come": ""
+   }
+  },
+  "bought_parts_musd_a_year": 5400.0,
+  "abroad_at_first": {
+   "all_24": 0.17,
+   "all_but_the_sofas": 0.09,
+   "proving": 0.09
+  },
+  "abroad_at_first_by_kind": {
+   "wood tables, desks and shelves": 0.26,
+   "sofas and padded chairs": 0.41,
+   "plastic boxes, bottles and bags": 0.0,
+   "vinyl floors": 0.0,
+   "bottles and jars": 0.08,
+   "paper cups and boxes": 0.08,
+   "safety glass": 0.09
+  },
+  "abroad_later": 0.1,
+  "from_china_if_america_keeps_buying_as_now": 0.025,
+  "points_lost_if_parts_cost_20_pct_more": [
+   3.3,
+   6.7
+  ]
+ },
+ "missing_link_costs_points": {
+  "texas_robots": [
+   6.0,
+   9.8
+  ],
+  "our_mill_all_but_the_sofas": [
+   0.0,
+   0.9
+  ],
+  "our_mill_sofas": [
+   3.1,
+   3.1
+  ],
+  "our_line": [
+   0.6,
+   1.1
+  ],
+  "reactors": [
+   -0.1,
+   0.5,
+   1.1
+  ],
+  "parts_makers_near": [
+   3.3,
+   6.7
+  ]
+ },
+ "plan": [
+  {
+   "step": "Two proving factories, half size, in standing buildings in Ashland and Medina Counties: wood tables, desks and shelves; plastic boxes, bottles and bags",
+   "dates": {
+    "proving factories, first goods": {
+     "low": 2028.83,
+     "likely": 2029.38,
+     "high": 2030.07,
+     "words": "mid 2029 (late 2028 to early 2030)"
+    },
+    "proving factories, both running": {
+     "low": 2028.97,
+     "likely": 2029.58,
+     "high": 2030.26,
+     "words": "mid 2029 (late 2028 to early 2030)"
+    }
+   },
+   "cost_busd": [
+    0.2,
+    0.3,
+    0.4
+   ],
+   "gate": "Buyers signed for 70% of three years of goods",
+   "stop": "No buyers by the end of 2028",
+   "runs_on_meanwhile": "Trucks, grid power, bought parts and about 210 of today's robots"
+  },
+  {
+   "step": "First park, Fayette, 4 plants: wood furniture, plastic boxes, paper cups and vinyl floors",
+   "dates": {
+    "gate 1: a year of measured cost": {
+     "low": 2030.26,
+     "likely": 2031.07,
+     "high": 2031.99,
+     "words": "early 2031 (early 2030 to late 2031)"
+    },
+    "first park, first goods": {
+     "low": 2031.91,
+     "likely": 2033.29,
+     "high": 2035.35,
+     "words": "early 2033 (late 2031 to mid 2035)"
+    },
+    "first park, all its plants": {
+     "low": 2032.46,
+     "likely": 2034.15,
+     "high": 2036.16,
+     "words": "early 2034 (mid 2032 to early 2036)"
+    }
+   },
+   "cost_busd": [
+    0.6,
+    1.1,
+    1.7
+   ],
+   "gate": "A year of measured cost, delivered to the buyers: 12 points under China's box with only the older import taxes counted, which leaves room for China's answer, and no dearer than Vietnam's box with today's tax. At 5 to 12 points: wait until robots from Texas pass their trial, for they bring 6 to 10 more",
+   "stop": "Under 5 points",
+   "runs_on_meanwhile": "The same"
+  },
+  {
+   "step": "Robots from Texas at work in numbers",
+   "dates": {
+    "robots from Texas pass their trial": {
+     "low": 2029.2,
+     "likely": 2030.78,
+     "high": 2032.98,
+     "words": "late 2030 (early 2029 to late 2032)"
+    },
+    "robots from Texas at work in numbers": {
+     "low": 2031.08,
+     "likely": 2032.41,
+     "high": 2034.45,
+     "words": "mid 2032 (early 2031 to mid 2034)"
+    }
+   },
+   "cost_busd": null,
+   "gate": "90 days in a proving factory: 60% of a person's pace, $7 an hour or less, one minder for 25 robots",
+   "stop": "Two trials failed: stay with today's robots, about 928 people in a full-size plant, and don't build the sofa plants",
+   "runs_on_meanwhile": "Today's robots"
+  },
+  {
+   "step": "Second wave, Morrow and Ashland and Medina, 11 plants: wood furniture (5), vinyl floors, safety glass, glass bottles and plastic boxes (3)",
+   "dates": {
+    "gate 2: two park plants busy for six months": {
+     "low": 2032.97,
+     "likely": 2034.65,
+     "high": 2036.97,
+     "words": "mid 2034 (late 2032 to late 2036)"
+    },
+    "17 plants open, all but the sofas": {
+     "low": 2036.5,
+     "likely": 2039.2,
+     "high": 2042.75,
+     "words": "early 2039 (mid 2036 to late 2042)"
+    }
+   },
+   "cost_busd": [
+    2.1,
+    3.4,
+    5.2
+   ],
+   "gate": "Two plants in the first park 70% busy for six months at the measured cost, and 70% of the new goods sold",
+   "stop": "The first park under 50% busy after two years",
+   "runs_on_meanwhile": "Trucks, grid power and bought steel"
+  },
+  {
+   "step": "Seven sofa plants, Clinton and Ashland and Medina",
+   "dates": {
+    "gate 3: two years of China's answer": {
+     "low": 2034.21,
+     "likely": 2035.96,
+     "high": 2038.4,
+     "words": "late 2035 (early 2034 to mid 2038)"
+    },
+    "first sofas": {
+     "low": 2036.33,
+     "likely": 2039.0,
+     "high": 2042.68,
+     "words": "early 2039 (early 2036 to late 2042)"
+    },
+    "all 24 plants open": {
+     "low": 2037.41,
+     "likely": 2040.54,
+     "high": 2044.53,
+     "words": "mid 2040 (mid 2037 to mid 2044)"
+    }
+   },
+   "cost_busd": [
+    1.3,
+    2.2,
+    3.3
+   ],
+   "gate": "Two years of China's answer in the stores, robots from Texas at work, and today's import taxes still standing, on Vietnam too",
+   "stop": "The newest taxes are struck down: make something else in them, or nothing",
+   "runs_on_meanwhile": "Trucks, grid power and bought steel"
+  },
+  {
+   "step": "Steel mill, first half of one line, 1.5 million tons a year",
+   "dates": {
+    "gate 4: outside buyers signed for the mill's first half": {
+     "low": 2029.05,
+     "likely": 2030.26,
+     "high": 2031.79,
+     "words": "early 2030 (early 2029 to late 2031)"
+    },
+    "mill, first coil (1.5 million tons)": {
+     "low": 2031.99,
+     "likely": 2033.36,
+     "high": 2035.04,
+     "words": "mid 2033 (late 2031 to early 2035)"
+    }
+   },
+   "cost_busd": [
+    1.7,
+    2.6,
+    3.8
+   ],
+   "gate": "An owner, and outside buyers signed for 1,050,000 tons a year at $1,070 a ton or more for years. Our own plants are not counted. One open price for everyone; power and water signed",
+   "stop": "Long contracts under what a ton costs, or no owner: leave the mill out",
+   "runs_on_meanwhile": "Bought steel"
+  },
+  {
+   "step": "Steel mill to 3 million tons, then 10 million",
+   "dates": {
+    "mill, second half (3 million tons)": {
+     "low": 2035.74,
+     "likely": 2038.24,
+     "high": 2041.19,
+     "words": "early 2038 (late 2035 to early 2041)"
+    },
+    "mill, all three lines (10 million tons)": {
+     "low": 2041.42,
+     "likely": 2046.05,
+     "high": 2051.58,
+     "words": "early 2046 (mid 2041 to mid 2051)"
+    }
+   },
+   "cost_busd": [
+    1.0,
+    1.4,
+    2.0,
+    6.3,
+    9.3,
+    13.6
+   ],
+   "gate": "The last piece 80% busy for a year and 70% of the next one sold to outsiders",
+   "stop": "The last piece under 60% busy",
+   "runs_on_meanwhile": "Bought steel"
+  },
+  {
+   "step": "The line, on its own land beside I-71",
+   "dates": {
+    "line, first test": {
+     "low": 2029.18,
+     "likely": 2029.98,
+     "high": 2030.88,
+     "words": "late 2029 (early 2029 to late 2030)"
+    },
+    "line, digging starts": {
+     "low": 2034.36,
+     "likely": 2035.91,
+     "high": 2037.71,
+     "words": "late 2035 (mid 2034 to late 2037)"
+    },
+    "first line opens": {
+     "low": 2037.61,
+     "likely": 2040.78,
+     "high": 2045.83,
+     "words": "late 2040 (mid 2037 to late 2045)"
+    },
+    "whole line open": {
+     "low": 2042.26,
+     "likely": 2047.63,
+     "high": 2057.33,
+     "words": "mid 2047 (early 2042 to early 2057)"
+    }
+   },
+   "cost_busd": [
+    4.5,
+    6.1,
+    8.4
+   ],
+   "gate": "Tests passed and $81 million a year signed as yearly minimum payments, tied to the siding money and not to the leases. The 24 factories bring about $23 million of it",
+   "stop": "No digging until both are true",
+   "runs_on_meanwhile": "Trucks, $247 more a box"
+  },
+  {
+   "step": "Four reactors at Perry",
+   "dates": {
+    "reactors, gate before concrete": {
+     "low": 2032.54,
+     "likely": 2033.42,
+     "high": 2034.35,
+     "words": "mid 2033 (mid 2032 to mid 2034)"
+    },
+    "first reactor runs": {
+     "low": 2039.81,
+     "likely": 2041.51,
+     "high": 2043.72,
+     "words": "mid 2041 (late 2039 to late 2043)"
+    },
+    "fourth reactor runs": {
+     "low": 2041.52,
+     "likely": 2044.26,
+     "high": 2047.57,
+     "words": "early 2044 (mid 2041 to mid 2047)"
+    }
+   },
+   "cost_busd": [
+    27.7,
+    41.6,
+    51.9
+   ],
+   "gate": "Paperwork from 2028. Before concrete: buyers, mostly the chip plants, signed for the power",
+   "stop": "No signed buyers for one whole reactor",
+   "runs_on_meanwhile": "The grid"
+  }
+ ],
+ "renamed": {
+  "dates": {
+   "13 plants open, none needs the mill": "gone: none of the 24 needs the mill now. Use '17 plants open, all but the sofas'",
+   "19 plants open, the eight sure goods": "17 plants open, all but the sofas",
+   "first park, all five plants": "first park, all its plants",
+   "gate 3: steel buyers signed": "gate 4: outside buyers signed for the mill's first half",
+   "gate 6: two years of China's answer": "gate 3: two years of China's answer",
+   "reactors, gate 8 before concrete": "reactors, gate before concrete"
+  },
+  "parts.abroad_at_first": {
+   "first_13": "all_but_the_sofas"
+  },
+  "factories_and_the_line": {
+   "first_13_pay_musd": "all_but_the_sofas_pay_musd",
+   "first_13_share_pct": "all_24_share_pct"
+  },
+  "counts": {
+   "no_mill": "all_but_the_sofas",
+   "with_steel_goods": "gone"
+  },
+  "missing_link_costs_points": {
+   "our_mill_first_13": "our_mill_all_but_the_sofas",
+   "our_mill_steel_goods": "our_mill_sofas"
+  },
+  "wood_market, share_of_chinas_trade_to_win, park_1_must_win_pct_of_chinas_trade": "share_of_imports_to_win, proving_and_first_park_must_win_pct"
+ },
+ "sources": {
+  "Ohioans out of work, November 2026": "https://api.bls.gov/publicAPI/v1/timeseries/data/LASST390000000000004",
+  "Ohio construction jobs, November 2026": "https://api.bls.gov/publicAPI/v1/timeseries/data/SMS39000002000000001",
+  "Ohio electricians, May 2025": "https://api.bls.gov/publicAPI/v1/timeseries/data/OEUS390000000000047211101",
+  "Ohio plumbers and pipefitters, May 2025": "https://api.bls.gov/publicAPI/v1/timeseries/data/OEUS390000000000047215201",
+  "Ohio structural ironworkers, May 2025 (BLS gives no Ohio count for the workers who tie the steel in concrete)": "https://api.bls.gov/publicAPI/v1/timeseries/data/OEUS390000000000047222101",
+  "Ohio mechatronics technicians, May 2025": "https://api.bls.gov/publicAPI/v1/timeseries/data/OEUS390000000000017302401",
+  "Ohio electronics technicians, May 2025": "https://api.bls.gov/publicAPI/v1/timeseries/data/OEUS390000000000017302301",
+  "Ohio machinery mechanics, May 2025": "https://api.bls.gov/publicAPI/v1/timeseries/data/OEUS390000000000049904101",
+  "Ohio tool and die makers, May 2025": "https://api.bls.gov/publicAPI/v1/timeseries/data/OEUS390000000000051411101",
+  "US imports of hinges and screws, fabric and molds by seller, 2025": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=842&partnerCode=0,156&flowCode=M&cmdCode=8302,7318,5903,5407,8480&motCode=0&customsCode=C00&partner2Code=0",
+  "US imports of wood furniture, sofas and vinyl floors by seller, 2025": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=842&partnerCode=0,156,704&flowCode=M&cmdCode=940330,940360,940161,940171,3918&motCode=0&customsCode=C00&partner2Code=0",
+  "US steel price, December 2026 (the lead's link)": "https://uspeb.com/insights/market-updates/steel-market-update-2026-12-03",
+  "US steel price, September 2024 (the lead's link)": "https://steelmarketupdate.com/2024/09/26/us-hr-prices-up-slightly-vs-imports"
+ }
+}

@@ -1,0 +1,106 @@
+  January 29, 2021, middling day, all on                            52% at mile 110.9 south      52%        0       0    72.8    123     22    8.8
+  January 30, 2019, coldest day, all on                             39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  January 13, 2024, hardest day, all on                             44% at mile 211.0 south      44%        0       0    78.4    134     24    9.6
+  a mild day, for the yearly sums, all on                           53% at mile 167.4 south      53%        0       0    67.4    114     21    8.5
+  hardest day, grid connection at mile 2 out                        44% at mile 211.0 south      44%        0       0    78.4    134     24    9.6
+  hardest day, grid connection at mile 20 out                       44% at mile 211.0 south      44%        0       0    78.4    134     24    9.6
+  hardest day, grid connection at mile 41 out                       44% at mile 211.0 south      44%        0       0    78.4    134     26    9.6
+  hardest day, grid connection at mile 76 out                       44% at mile 211.0 south      44%        0       0    78.4    134     25    9.6
+  hardest day, grid connection at mile 105 out                      44% at mile 211.0 south      44%        0       0    78.4    134     24    9.6
+  hardest day, grid connection at mile 116 out                      44% at mile 211.0 south      44%        0       0    78.4    134     24    9.6
+  hardest day, grid connection at mile 140 out                      44% at mile 211.0 south      44%        0       0    78.4    134     31    9.6
+  hardest day, grid connection at mile 170 out                      44% at mile 211.0 south      44%        0       0    78.4    134     30    9.6
+  hardest day, grid connection at mile 206 out                      44% at mile 211.0 south      44%        0       0    78.4    134     29    9.6
+  hardest day, grid connection at mile 226 out                      44% at mile 211.0 south      44%        0       0    78.4    134     31    9.6
+  hardest day, one cable cut at mile 2, all day                     44% at mile 211.0 south      44%        0       0    78.4    134     24    9.6
+  hardest day, one cable cut at mile 20, all day                    44% at mile 211.0 south      44%        0       0    78.4    134     24    9.6
+  hardest day, one cable cut at mile 41, all day                    44% at mile  38.4 south      44%        0       0    78.4    134     31    9.6
+  hardest day, one cable cut at mile 76, all day                    42% at mile  64.4 south      42%        0       0    78.3    134     26    9.6
+  hardest day, one cable cut at mile 105, all day                   40% at mile 100.4 south      40%        0       0    78.3    134     24    9.6
+  hardest day, one cable cut at mile 116, all day                   44% at mile 211.0 south      44%        0       0    78.4    134     24    9.6
+  hardest day, one cable cut at mile 140, all day                   44% at mile 211.0 south      44%        0       0    78.3    134     34    8.0
+  hardest day, one cable cut at mile 170, all day                   44% at mile 211.0 south      44%        0       0    78.3    134     30    9.7
+  hardest day, one cable cut at mile 206, all day                   39% at mile 210.9 south      39%        0       0    78.4    134     24    9.6
+  coldest day, strip 1 (mile 2) dead all day                        31% at mile   5.0 north      31%        0       4    80.8    142     24    9.5
+  coldest day, strip 2 (mile 6) dead all day                        39% at mile  22.4 south      39%        0       0    80.1    139     24    9.6
+  coldest day, strip 3 (mile 11) dead all day                       30% at mile   7.0 south      30%        0       8    80.1    139     24    9.6
+  coldest day, strip 4 (mile 16) dead all day                       32% at mile  11.9 south      32%        0       8    80.1    138     24    9.6
+  coldest day, strip 5 (mile 22) dead all day                       29% at mile  17.5 south      29%        0      12    80.1    138     24    9.6
+  coldest day, strip 6 (mile 27) dead all day                       28% at mile  22.5 south      28%        0      25    79.9    138     24    9.6
+  coldest day, strip 7 (mile 32) dead all day                       25% at mile  27.9 south      25%        0      20    79.9    137     24    9.6
+  coldest day, strip 8 (mile 38) dead all day                       24% at mile  33.5 south      24%        0      31    79.9    138     24    9.6
+  coldest day, strip 9 (mile 43) dead all day                       24% at mile  38.4 south      24%        0      34    79.9    138     24    9.6
+  coldest day, strip 10 (mile 48) dead all day                      24% at mile  44.0 south      24%        0      20    80.0    137     24    9.6
+  coldest day, strip 11 (mile 53) dead all day                      26% at mile  48.9 south      26%        0      22    80.0    137     24    9.6
+  coldest day, strip 12 (mile 58) dead all day                      26% at mile  54.0 south      26%        0      28    80.0    138     24    9.6
+  coldest day, strip 13 (mile 64) dead all day                      30% at mile  59.5 south      30%        0      17    80.0    138     24    9.6
+  coldest day, strip 14 (mile 68) dead all day                      30% at mile  64.5 south      30%        0      18    80.2    140     24    9.6
+  coldest day, strip 15 (mile 74) dead all day                      26% at mile  69.5 south      26%        0      80    80.6    140     24    9.6
+  coldest day, strip 16 (mile 80) dead all day                      34% at mile  38.5 south      34%        0       9    79.9    138     24    9.5
+  coldest day, strip 17 (mile 84) dead all day                      30% at mile  88.0 north      30%        0     755    80.9    138     24    9.7
+  coldest day, strip 18 (mile 89) dead all day                      39% at mile  22.4 south      39%        0       0    79.7    137     24    9.6
+  coldest day, strip 19 (mile 94) dead all day                      39% at mile  22.4 south      39%        0       0    80.0    137     24    9.7
+  coldest day, strip 20 (mile 100) dead all day                     39% at mile  22.4 south      39%        0       0    79.7    138     24    9.6
+  coldest day, strip 21 (mile 105) dead all day                     39% at mile  22.4 south      39%        0       0    79.9    138     24    9.7
+  coldest day, strip 22 (mile 110) dead all day                     39% at mile  22.4 south      39%        0       0    79.9    139     24    9.6
+  coldest day, strip 23 (mile 116) dead all day                     39% at mile  22.4 south      39%        0       0    79.6    138     24    9.7
+  coldest day, strip 24 (mile 121) dead all day                     39% at mile  22.4 south      39%        0       0    79.6    138     24    9.0
+  coldest day, strip 25 (mile 126) dead all day                     39% at mile  22.4 south      39%        0       0    79.7    138     24    9.2
+  coldest day, strip 26 (mile 132) dead all day                     39% at mile  22.4 south      39%        0       0    79.8    138     24    9.2
+  coldest day, strip 27 (mile 137) dead all day                     39% at mile  22.4 south      39%        0       0    79.9    137     24    9.3
+  coldest day, strip 28 (mile 142) dead all day                     39% at mile  22.4 south      39%        0       0    79.8    137     24    9.4
+  coldest day, strip 29 (mile 148) dead all day                     39% at mile  22.4 south      39%        0       0    79.9    138     24    9.4
+  coldest day, strip 30 (mile 152) dead all day                     39% at mile  22.4 south      39%        0       0    80.1    138     23    9.5
+  coldest day, strip 31 (mile 157) dead all day                     39% at mile  22.4 south      39%        0       0    80.1    138     23    9.5
+  coldest day, strip 32 (mile 162) dead all day                     39% at mile  22.4 south      39%        0       0    79.7    138     23    9.8
+  coldest day, strip 33 (mile 166) dead all day                     35% at mile 163.0 south      35%        0       0    79.9    140     22    9.0
+  coldest day, strip 34 (mile 171) dead all day                     38% at mile 167.4 south      38%        0       0    79.8    140     22    9.9
+  coldest day, strip 35 (mile 176) dead all day                     39% at mile  22.4 south      39%        0       0    80.0    139     23    9.3
+  coldest day, strip 36 (mile 180) dead all day                     33% at mile 176.7 south      33%        0       7    80.3    139     25    9.5
+  coldest day, strip 37 (mile 185) dead all day                     39% at mile  22.4 south      39%        0       0    79.8    139     24    9.2
+  coldest day, strip 38 (mile 190) dead all day                     39% at mile  22.4 south      39%        0       0    80.2    139     24    9.3
+  coldest day, strip 39 (mile 195) dead all day                     38% at mile 185.9 south      38%        0       0    80.3    139     25    9.2
+  coldest day, strip 40 (mile 200) dead all day                     39% at mile  22.4 south      39%        0       0    80.1    138     25    9.2
+  coldest day, strip 41 (mile 205) dead all day                     39% at mile  22.4 south      39%        0       0    79.9    138     25    9.0
+  coldest day, strip 42 (mile 210) dead all day                     39% at mile  22.4 south      39%        0       0    80.2    139     25    9.5
+  coldest day, strip 43 (mile 216) dead all day                     39% at mile  22.4 south      39%        0       0    80.1    138     25    9.6
+  coldest day, strip 44 (mile 222) dead all day                     39% at mile  22.4 south      39%        0       0    80.4    138     25    9.5
+  coldest day, strip 45 (mile 225) dead all day                     31% at mile 223.0 south      31%        0     397    82.7    144     27    8.4
+  coldest day, grid connection at mile 2 out                        39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  coldest day, grid connection at mile 20 out                       39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  coldest day, grid connection at mile 41 out                       39% at mile  22.4 south      39%        0       0    80.6    140     26    9.5
+  coldest day, grid connection at mile 76 out                       39% at mile  22.4 south      39%        0       0    80.6    140     26    9.5
+  coldest day, grid connection at mile 105 out                      39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  coldest day, grid connection at mile 116 out                      39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  coldest day, grid connection at mile 140 out                      39% at mile  22.4 south      39%        0       0    80.6    140     31    9.5
+  coldest day, grid connection at mile 170 out                      39% at mile  22.4 south      39%        0       0    80.6    140     29    9.5
+  coldest day, grid connection at mile 206 out                      39% at mile  22.4 south      39%        0       0    80.6    140     30    9.5
+  coldest day, grid connection at mile 226 out                      39% at mile  22.4 south      39%        0       0    80.6    140     31    9.5
+  coldest day, one cable cut at mile 2, all day                     39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  coldest day, one cable cut at mile 20, all day                    39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  coldest day, one cable cut at mile 41, all day                    39% at mile  22.4 south      39%        0       0    80.6    140     31    9.5
+  coldest day, one cable cut at mile 76, all day                    37% at mile  22.4 south      37%        0       0    80.5    140     26    9.5
+  coldest day, one cable cut at mile 105, all day                   39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  coldest day, one cable cut at mile 116, all day                   39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  coldest day, one cable cut at mile 140, all day                   39% at mile  22.4 south      39%        0       0    80.5    140     34    8.0
+  coldest day, one cable cut at mile 170, all day                   39% at mile  22.4 south      39%        0       0    80.5    140     30    9.6
+  coldest day, one cable cut at mile 206, all day                   39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  hardest day, strip 9 (mile 43) dead all day                       27% at mile  38.4 south      27%        0      23    77.8    132     24    9.7
+  hardest day, strip 10 (mile 48) dead all day                      29% at mile  44.0 south      29%        0      26    77.9    132     24    9.7
+  hardest day, strip 8 (mile 38) dead all day                       29% at mile  33.5 south      29%        0      35    77.8    132     24    9.7
+  hardest day, strip 7 (mile 32) dead all day                       30% at mile  28.0 south      30%        0      11    77.7    132     24    9.7
+  hardest day, strip 11 (mile 53) dead all day                      28% at mile  49.0 south      28%        0      36    77.9    132     24    9.7
+  hardest day, strip 15 (mile 74) dead all day                      27% at mile  69.5 south      27%        0      83    78.5    134     24    9.7
+  hardest day, strip 12 (mile 58) dead all day                      27% at mile  53.9 south      27%        0      39    77.9    132     24    9.7
+  hardest day, strip 6 (mile 27) dead all day                       30% at mile  22.4 south      30%        0       9    77.8    132     24    9.7
+  hardest day, strip 5 (mile 22) dead all day                       35% at mile  17.4 south      35%        0       0    77.9    132     24    9.7
+  hardest day, strip 17 (mile 84) dead all day                      34% at mile  88.0 north      34%        0     228    78.2    132     24    9.7
+  superconducting line, coldest day, all on                         39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+  superconducting line, coldest day, mile 105 out                   39% at mile  22.4 south      39%        0       0    80.6    140     24    9.5
+PROOF  all day, three January days, everything on: True. 3 runs, lowest battery 39%, 0 engine starts
+PROOF  any one grid connection out: True. 20 runs, lowest battery 39%, 0 engine starts
+PROOF  any one strip dead all day: True. 55 runs, lowest battery 24%, 0 engine starts
+PROOF  any stretch of one cable cut all day: True. 18 runs, lowest battery 37%, 0 engine starts
+PROOF  superconducting line, one connection out: True. 2 runs, lowest battery 39%, 0 engine starts
+       cables: 508 A at most, 550 allowed. 9.2% of the volts lost at worst
+       busiest strip 9.9 MW of 10, busiest connection 34.5 MW of 50. All of it: True. 851 seconds

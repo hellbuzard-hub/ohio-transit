@@ -1,0 +1,1011 @@
+{
+ "lg": {
+  "boxes": 17308,
+  "people_hours_a_box": 114,
+  "pay_share": 0.165
+ },
+ "world_busd": 125.53999999999999,
+ "from_china_busd": 42.88,
+ "count": 24,
+ "full_size": 22.5,
+ "rows": [
+  {
+   "goods": "Beds, tables and shelves",
+   "factories": 5,
+   "boxes": 91250,
+   "of_china": 0.2467240120866376,
+   "of_china_us_count": 0.495385450597177,
+   "cheaper": 14.327375145023913,
+   "hard": 4.332439226696949
+  },
+  {
+   "goods": "Plastic housewares and tubs",
+   "factories": 5,
+   "boxes": 91250,
+   "of_china": 0.33310761717827037,
+   "of_china_us_count": 0.3411214953271028,
+   "cheaper": 12.107373837439633,
+   "hard": 5.774078465855398
+  },
+  {
+   "goods": "Chairs and sofas",
+   "factories": 4,
+   "boxes": 73000,
+   "of_china": 0.25750353846900037,
+   "of_china_us_count": 0.3897490656700481,
+   "cheaper": 13.695316651229945,
+   "hard": 4.577351295466448
+  },
+  {
+   "goods": "Toys",
+   "factories": 2,
+   "boxes": 36500,
+   "of_china": 0.24978115065211354,
+   "of_china_us_count": 0.23563589412524208,
+   "cheaper": 10.133733288644237,
+   "hard": 6.0482004694147715
+  },
+  {
+   "goods": "Small kitchen appliances",
+   "factories": 2,
+   "boxes": 36500,
+   "of_china": 0.270221208263409,
+   "of_china_us_count": 0.35402521823472355,
+   "cheaper": 6.541945110962971,
+   "hard": 3.6118566503942295
+  },
+  {
+   "goods": "Fitness and sports gear",
+   "factories": 1,
+   "boxes": 18250,
+   "of_china": 0.13823294516007448,
+   "of_china_us_count": 0.22041062801932368,
+   "cheaper": 8.274511040278664,
+   "hard": 2.2205771007309414
+  },
+  {
+   "goods": "Mattresses and bedding",
+   "factories": 1,
+   "boxes": 18250,
+   "of_china": 0.15674493757332253,
+   "of_china_us_count": 0.3424015009380863,
+   "cheaper": 9.226271411548659,
+   "hard": 2.8332816021836904
+  },
+  {
+   "goods": "Paper goods",
+   "factories": 1,
+   "boxes": 18250,
+   "of_china": 0.2240819454782228,
+   "of_china_us_count": 0.333029197080292,
+   "cheaper": 11.963593836555713,
+   "hard": 3.06316476634515
+  },
+  {
+   "goods": "Toilets and sinks",
+   "factories": 0.5,
+   "boxes": 9125,
+   "of_china": 0.3045374410010855,
+   "of_china_us_count": 0.38995726495726496,
+   "cheaper": 23.534026702681864,
+   "hard": 14.241427993011374
+  },
+  {
+   "goods": "Vinyl floors",
+   "factories": 0.5,
+   "boxes": 9125,
+   "of_china": 0.22992285300874526,
+   "of_china_us_count": 0.4205069124423963,
+   "cheaper": 14.04154816586089,
+   "hard": 6.3541222073687065
+  },
+  {
+   "goods": "Car and safety glass",
+   "factories": 0.5,
+   "boxes": 9125,
+   "of_china": 0.2938711836197329,
+   "of_china_us_count": 0.4905913978494624,
+   "cheaper": 18.229162105672195,
+   "hard": 7.523444824699133
+  }
+ ],
+ "share_of_china": 0.2505223237926069,
+ "share_us_count": 0.3565691212226468,
+ "china_boxes": 1639075.4875,
+ "cost_musd": [
+  3780.5099835116303,
+  5811.276841387171,
+  8151.583674426061
+ ],
+ "share_of_all_imports": 0.12179133278657875,
+ "goods_busd": 12.796223445779818,
+ "people": 8971.893993243877,
+ "people_today_way": 32162.808348005434,
+ "robots": 12224.061648722969,
+ "steel_tons": 856189.4132528631,
+ "days_of_texas": 1.2224061648722968,
+ "parks": {
+  "Clinton County": {
+   "mile": 25.0,
+   "factories": 3.5,
+   "people": 1396
+  },
+  "Fayette County, beside the mill": {
+   "mile": 40.5,
+   "factories": 4,
+   "people": 1595
+  },
+  "Morrow County": {
+   "mile": 146.0,
+   "factories": 7.5,
+   "people": 2991
+  },
+  "Ashland and Medina Counties": {
+   "mile": 188.0,
+   "factories": 7.5,
+   "people": 2991
+  }
+ },
+ "flows": [
+  {
+   "what": "Clinton County: goods to the trains at Rickenbacker",
+   "group": "24 automated factories",
+   "boxes_a_day": 51.40845070422536,
+   "first_miles": 54.8,
+   "a_box": 133.93425481818588,
+   "rides": true,
+   "earns_musd": 2.409873387749753
+  },
+  {
+   "what": "Clinton County: goods to stores and warehouses round Cincinnati",
+   "group": "24 automated factories",
+   "boxes_a_day": 19.278169014084508,
+   "first_miles": 25.0,
+   "a_box": -73.22152714818425,
+   "rides": false,
+   "earns_musd": -0.49405194154122567
+  },
+  {
+   "what": "Clinton County: goods to stores, warehouses and trains round Cleveland",
+   "group": "24 automated factories",
+   "boxes_a_day": 25.70422535211268,
+   "first_miles": 202.0,
+   "a_box": 350.9943404802911,
+   "rides": true,
+   "earns_musd": 3.1577131687575486
+  },
+  {
+   "what": "Clinton County: parts from the trains",
+   "group": "24 automated factories",
+   "boxes_a_day": 38.556338028169016,
+   "first_miles": 54.8,
+   "a_box": 133.93425481818588,
+   "rides": true,
+   "earns_musd": 1.807405040812315
+  },
+  {
+   "what": "Clinton County: steel from the mill",
+   "group": "24 automated factories",
+   "boxes_a_day": 13.031802332615877,
+   "first_miles": 15.5,
+   "a_box": 49.7553728266997,
+   "rides": true,
+   "earns_musd": 0.22694076428210522
+  },
+  {
+   "what": "Fayette County, beside the mill: goods to the trains at Rickenbacker",
+   "group": "24 automated factories",
+   "boxes_a_day": 58.75251509054326,
+   "first_miles": 39.3,
+   "a_box": 96.65847795820206,
+   "rides": true,
+   "earns_musd": 1.9876250397038733
+  },
+  {
+   "what": "Fayette County, beside the mill: goods to stores and warehouses round Cincinnati",
+   "group": "24 automated factories",
+   "boxes_a_day": 22.032193158953724,
+   "first_miles": 40.5,
+   "a_box": -35.67289361506759,
+   "rides": false,
+   "earns_musd": -0.2750832289330917
+  },
+  {
+   "what": "Fayette County, beside the mill: goods to stores, warehouses and trains round Cleveland",
+   "group": "24 automated factories",
+   "boxes_a_day": 29.37625754527163,
+   "first_miles": 186.5,
+   "a_box": 313.8586581493511,
+   "rides": true,
+   "earns_musd": 3.226997471113046
+  },
+  {
+   "what": "Fayette County, beside the mill: parts from the trains",
+   "group": "24 automated factories",
+   "boxes_a_day": 44.06438631790745,
+   "first_miles": 39.3,
+   "a_box": 96.65847795820206,
+   "rides": true,
+   "earns_musd": 1.490718779777905
+  },
+  {
+   "what": "Morrow County: goods to the trains at Rickenbacker",
+   "group": "24 automated factories",
+   "boxes_a_day": 110.16096579476863,
+   "first_miles": 66.2,
+   "a_box": 161.2960759488384,
+   "rides": true,
+   "earns_musd": 6.218986026900636
+  },
+  {
+   "what": "Morrow County: goods to stores and warehouses round Cincinnati",
+   "group": "24 automated factories",
+   "boxes_a_day": 41.31036217303823,
+   "first_miles": 146.0,
+   "a_box": 217.01073083011812,
+   "rides": true,
+   "earns_musd": 3.1376771601097624
+  },
+  {
+   "what": "Morrow County: goods to stores, warehouses and trains round Cleveland",
+   "group": "24 automated factories",
+   "boxes_a_day": 55.080482897384314,
+   "first_miles": 81.0,
+   "a_box": 61.46220298483396,
+   "rides": true,
+   "earns_musd": 1.1848787371195986
+  },
+  {
+   "what": "Morrow County: parts from the trains",
+   "group": "24 automated factories",
+   "boxes_a_day": 82.62072434607646,
+   "first_miles": 66.2,
+   "a_box": 161.2960759488384,
+   "rides": true,
+   "earns_musd": 4.664239520175477
+  },
+  {
+   "what": "Morrow County: steel from the mill",
+   "group": "24 automated factories",
+   "boxes_a_day": 27.9252907127483,
+   "first_miles": 105.5,
+   "a_box": 286.3434933966614,
+   "rides": true,
+   "earns_musd": 2.7986788538819924
+  },
+  {
+   "what": "Ashland and Medina Counties: goods to the trains at Rickenbacker",
+   "group": "24 automated factories",
+   "boxes_a_day": 110.16096579476863,
+   "first_miles": 108.2,
+   "a_box": 261.7776920130426,
+   "rides": true,
+   "earns_musd": 10.093189181488793
+  },
+  {
+   "what": "Ashland and Medina Counties: goods to stores and warehouses round Cincinnati",
+   "group": "24 automated factories",
+   "boxes_a_day": 41.31036217303823,
+   "first_miles": 188.0,
+   "a_box": 317.48971244923393,
+   "rides": true,
+   "earns_musd": 4.590465252622066
+  },
+  {
+   "what": "Ashland and Medina Counties: goods to stores, warehouses and trains round Cleveland",
+   "group": "24 automated factories",
+   "boxes_a_day": 55.080482897384314,
+   "first_miles": 39.0,
+   "a_box": -39.34638295221143,
+   "rides": false,
+   "earns_musd": -0.7585262206456254
+  },
+  {
+   "what": "Ashland and Medina Counties: parts from the trains",
+   "group": "24 automated factories",
+   "boxes_a_day": 82.62072434607646,
+   "first_miles": 108.2,
+   "a_box": 261.7776920130426,
+   "rides": true,
+   "earns_musd": 7.569891886116594
+  },
+  {
+   "what": "Ashland and Medina Counties: steel from the mill",
+   "group": "24 automated factories",
+   "boxes_a_day": 27.9252907127483,
+   "first_miles": 147.5,
+   "a_box": 396.19195647108234,
+   "rides": true,
+   "earns_musd": 3.8723214468776224
+  }
+ ],
+ "boxes_on_line": 840.0091443214928,
+ "earns_musd": [
+  36.284732634623374,
+  57.164994750505,
+  80.84434585180018
+ ],
+ "list_boxes": 3651.0175634040365,
+ "with_list_boxes": 4631.028231779112,
+ "covers all of it": {
+  "list": [
+   0.336,
+   0.546,
+   0.863
+  ],
+  "list_chance": 0.011783333333333333,
+  "both": [
+   0.401,
+   0.659,
+   1.047
+  ],
+  "both_chance": 0.07041666666666667
+ },
+ "covers half": {
+  "list": [
+   0.543,
+   0.881,
+   1.396
+  ],
+  "list_chance": 0.3307,
+  "both": [
+   0.649,
+   1.064,
+   1.694
+  ],
+  "both_chance": 0.5812333333333334
+ },
+ "covers half, payments rise 2%": {
+  "list": [
+   0.677,
+   1.097,
+   1.729
+  ],
+  "list_chance": 0.6210666666666667,
+  "both": [
+   0.809,
+   1.323,
+   2.098
+  ],
+  "both_chance": 0.8232
+ },
+ "upkeep_musd": 120.43391669887536,
+ "covers upkeep": {
+  "factories": [
+   0.271,
+   0.474,
+   0.795
+  ],
+  "both": [
+   1.681,
+   2.763,
+   4.518
+  ],
+  "chance": 0.9995833333333334
+ },
+ "one_factory_earns_musd": 2.540666433355778,
+ "factories to cover Ohio's half": 14.616583753752487,
+ "factories to cover all of it": 90.21389629513502,
+ "factories to cover Ohio's half, payments rise 2%": 0.0,
+ "like these": {
+  "Ohio's half": 15.6,
+  "all of it": 96.2,
+  "Ohio's half, payments rise 2%": 0.0,
+  "5,000 a day": 33.0
+ },
+ "slider": [
+  {
+   "n": 0,
+   "boxes": 0,
+   "total": 3651,
+   "people": 0.0,
+   "robots": 0.0,
+   "busd": 0.0,
+   "earns": 0,
+   "covers": 0.881,
+   "chance": 0.331,
+   "all": 0.546
+  },
+  {
+   "n": 2,
+   "boxes": 82,
+   "total": 3733,
+   "people": 750.0,
+   "robots": 1000.0,
+   "busd": 0.5,
+   "earns": 5,
+   "covers": 0.897,
+   "chance": 0.352,
+   "all": 0.556
+  },
+  {
+   "n": 4,
+   "boxes": 163,
+   "total": 3814,
+   "people": 1500.0,
+   "robots": 2000.0,
+   "busd": 1.0,
+   "earns": 10,
+   "covers": 0.912,
+   "chance": 0.375,
+   "all": 0.565
+  },
+  {
+   "n": 6,
+   "boxes": 245,
+   "total": 3896,
+   "people": 2240.0,
+   "robots": 3100.0,
+   "busd": 1.5,
+   "earns": 14,
+   "covers": 0.927,
+   "chance": 0.398,
+   "all": 0.574
+  },
+  {
+   "n": 8,
+   "boxes": 327,
+   "total": 3978,
+   "people": 2990.0,
+   "robots": 4100.0,
+   "busd": 1.9,
+   "earns": 19,
+   "covers": 0.942,
+   "chance": 0.42,
+   "all": 0.584
+  },
+  {
+   "n": 10,
+   "boxes": 408,
+   "total": 4059,
+   "people": 3740.0,
+   "robots": 5100.0,
+   "busd": 2.4,
+   "earns": 24,
+   "covers": 0.957,
+   "chance": 0.441,
+   "all": 0.593
+  },
+  {
+   "n": 12,
+   "boxes": 490,
+   "total": 4141,
+   "people": 4490.0,
+   "robots": 6100.0,
+   "busd": 2.9,
+   "earns": 29,
+   "covers": 0.973,
+   "chance": 0.464,
+   "all": 0.603
+  },
+  {
+   "n": 14,
+   "boxes": 572,
+   "total": 4223,
+   "people": 5230.0,
+   "robots": 7100.0,
+   "busd": 3.4,
+   "earns": 33,
+   "covers": 0.988,
+   "chance": 0.485,
+   "all": 0.612
+  },
+  {
+   "n": 16,
+   "boxes": 653,
+   "total": 4304,
+   "people": 5980.0,
+   "robots": 8100.0,
+   "busd": 3.9,
+   "earns": 38,
+   "covers": 1.003,
+   "chance": 0.504,
+   "all": 0.622
+  },
+  {
+   "n": 18,
+   "boxes": 735,
+   "total": 4386,
+   "people": 6730.0,
+   "robots": 9200.0,
+   "busd": 4.4,
+   "earns": 43,
+   "covers": 1.018,
+   "chance": 0.524,
+   "all": 0.631
+  },
+  {
+   "n": 20,
+   "boxes": 817,
+   "total": 4468,
+   "people": 7480.0,
+   "robots": 10200.0,
+   "busd": 4.8,
+   "earns": 48,
+   "covers": 1.034,
+   "chance": 0.543,
+   "all": 0.64
+  },
+  {
+   "n": 22,
+   "boxes": 898,
+   "total": 4549,
+   "people": 8220.0,
+   "robots": 11200.0,
+   "busd": 5.3,
+   "earns": 52,
+   "covers": 1.049,
+   "chance": 0.563,
+   "all": 0.65
+  },
+  {
+   "n": 24,
+   "boxes": 980,
+   "total": 4631,
+   "people": 8970.0,
+   "robots": 12200.0,
+   "busd": 5.8,
+   "earns": 57,
+   "covers": 1.064,
+   "chance": 0.581,
+   "all": 0.659
+  },
+  {
+   "n": 26,
+   "boxes": 1062,
+   "total": 4713,
+   "people": 9720.0,
+   "robots": 13200.0,
+   "busd": 6.3,
+   "earns": 62,
+   "covers": 1.079,
+   "chance": 0.599,
+   "all": 0.669
+  },
+  {
+   "n": 28,
+   "boxes": 1143,
+   "total": 4794,
+   "people": 10470.0,
+   "robots": 14300.0,
+   "busd": 6.8,
+   "earns": 67,
+   "covers": 1.094,
+   "chance": 0.616,
+   "all": 0.678
+  },
+  {
+   "n": 30,
+   "boxes": 1225,
+   "total": 4876,
+   "people": 11210.0,
+   "robots": 15300.0,
+   "busd": 7.3,
+   "earns": 71,
+   "covers": 1.11,
+   "chance": 0.633,
+   "all": 0.688
+  },
+  {
+   "n": 32,
+   "boxes": 1307,
+   "total": 4958,
+   "people": 11960.0,
+   "robots": 16300.0,
+   "busd": 7.7,
+   "earns": 76,
+   "covers": 1.125,
+   "chance": 0.65,
+   "all": 0.697
+  },
+  {
+   "n": 34,
+   "boxes": 1388,
+   "total": 5039,
+   "people": 12710.0,
+   "robots": 17300.0,
+   "busd": 8.2,
+   "earns": 81,
+   "covers": 1.14,
+   "chance": 0.667,
+   "all": 0.706
+  },
+  {
+   "n": 36,
+   "boxes": 1470,
+   "total": 5121,
+   "people": 13460.0,
+   "robots": 18300.0,
+   "busd": 8.7,
+   "earns": 86,
+   "covers": 1.155,
+   "chance": 0.682,
+   "all": 0.716
+  },
+  {
+   "n": 38,
+   "boxes": 1552,
+   "total": 5203,
+   "people": 14210.0,
+   "robots": 19400.0,
+   "busd": 9.2,
+   "earns": 91,
+   "covers": 1.171,
+   "chance": 0.697,
+   "all": 0.725
+  },
+  {
+   "n": 40,
+   "boxes": 1633,
+   "total": 5284,
+   "people": 14950.0,
+   "robots": 20400.0,
+   "busd": 9.7,
+   "earns": 95,
+   "covers": 1.186,
+   "chance": 0.711,
+   "all": 0.735
+  },
+  {
+   "n": 42,
+   "boxes": 1715,
+   "total": 5366,
+   "people": 15700.0,
+   "robots": 21400.0,
+   "busd": 10.2,
+   "earns": 100,
+   "covers": 1.201,
+   "chance": 0.725,
+   "all": 0.744
+  },
+  {
+   "n": 44,
+   "boxes": 1797,
+   "total": 5448,
+   "people": 16450.0,
+   "robots": 22400.0,
+   "busd": 10.7,
+   "earns": 105,
+   "covers": 1.216,
+   "chance": 0.738,
+   "all": 0.754
+  },
+  {
+   "n": 46,
+   "boxes": 1878,
+   "total": 5529,
+   "people": 17200.0,
+   "robots": 23400.0,
+   "busd": 11.1,
+   "earns": 110,
+   "covers": 1.232,
+   "chance": 0.751,
+   "all": 0.763
+  },
+  {
+   "n": 48,
+   "boxes": 1960,
+   "total": 5611,
+   "people": 17940.0,
+   "robots": 24400.0,
+   "busd": 11.6,
+   "earns": 114,
+   "covers": 1.247,
+   "chance": 0.763,
+   "all": 0.773
+  },
+  {
+   "n": 50,
+   "boxes": 2042,
+   "total": 5693,
+   "people": 18690.0,
+   "robots": 25500.0,
+   "busd": 12.1,
+   "earns": 119,
+   "covers": 1.262,
+   "chance": 0.774,
+   "all": 0.782
+  },
+  {
+   "n": 52,
+   "boxes": 2123,
+   "total": 5774,
+   "people": 19440.0,
+   "robots": 26500.0,
+   "busd": 12.6,
+   "earns": 124,
+   "covers": 1.277,
+   "chance": 0.786,
+   "all": 0.791
+  },
+  {
+   "n": 54,
+   "boxes": 2205,
+   "total": 5856,
+   "people": 20190.0,
+   "robots": 27500.0,
+   "busd": 13.1,
+   "earns": 129,
+   "covers": 1.293,
+   "chance": 0.797,
+   "all": 0.801
+  },
+  {
+   "n": 56,
+   "boxes": 2287,
+   "total": 5938,
+   "people": 20930.0,
+   "robots": 28500.0,
+   "busd": 13.6,
+   "earns": 133,
+   "covers": 1.308,
+   "chance": 0.807,
+   "all": 0.81
+  },
+  {
+   "n": 58,
+   "boxes": 2368,
+   "total": 6019,
+   "people": 21680.0,
+   "robots": 29500.0,
+   "busd": 14.0,
+   "earns": 138,
+   "covers": 1.323,
+   "chance": 0.816,
+   "all": 0.82
+  },
+  {
+   "n": 60,
+   "boxes": 2450,
+   "total": 6101,
+   "people": 22430.0,
+   "robots": 30600.0,
+   "busd": 14.5,
+   "earns": 143,
+   "covers": 1.338,
+   "chance": 0.826,
+   "all": 0.829
+  },
+  {
+   "n": 62,
+   "boxes": 2532,
+   "total": 6183,
+   "people": 23180.0,
+   "robots": 31600.0,
+   "busd": 15.0,
+   "earns": 148,
+   "covers": 1.353,
+   "chance": 0.836,
+   "all": 0.839
+  },
+  {
+   "n": 64,
+   "boxes": 2613,
+   "total": 6264,
+   "people": 23930.0,
+   "robots": 32600.0,
+   "busd": 15.5,
+   "earns": 152,
+   "covers": 1.369,
+   "chance": 0.845,
+   "all": 0.848
+  },
+  {
+   "n": 66,
+   "boxes": 2695,
+   "total": 6346,
+   "people": 24670.0,
+   "robots": 33600.0,
+   "busd": 16.0,
+   "earns": 157,
+   "covers": 1.384,
+   "chance": 0.853,
+   "all": 0.857
+  },
+  {
+   "n": 68,
+   "boxes": 2777,
+   "total": 6428,
+   "people": 25420.0,
+   "robots": 34600.0,
+   "busd": 16.5,
+   "earns": 162,
+   "covers": 1.399,
+   "chance": 0.862,
+   "all": 0.867
+  },
+  {
+   "n": 70,
+   "boxes": 2858,
+   "total": 6509,
+   "people": 26170.0,
+   "robots": 35700.0,
+   "busd": 16.9,
+   "earns": 167,
+   "covers": 1.414,
+   "chance": 0.869,
+   "all": 0.876
+  },
+  {
+   "n": 72,
+   "boxes": 2940,
+   "total": 6591,
+   "people": 26920.0,
+   "robots": 36700.0,
+   "busd": 17.4,
+   "earns": 171,
+   "covers": 1.43,
+   "chance": 0.877,
+   "all": 0.886
+  },
+  {
+   "n": 74,
+   "boxes": 3022,
+   "total": 6673,
+   "people": 27660.0,
+   "robots": 37700.0,
+   "busd": 17.9,
+   "earns": 176,
+   "covers": 1.445,
+   "chance": 0.883,
+   "all": 0.895
+  },
+  {
+   "n": 76,
+   "boxes": 3103,
+   "total": 6754,
+   "people": 28410.0,
+   "robots": 38700.0,
+   "busd": 18.4,
+   "earns": 181,
+   "covers": 1.46,
+   "chance": 0.889,
+   "all": 0.904
+  },
+  {
+   "n": 78,
+   "boxes": 3185,
+   "total": 6836,
+   "people": 29160.0,
+   "robots": 39700.0,
+   "busd": 18.9,
+   "earns": 186,
+   "covers": 1.475,
+   "chance": 0.896,
+   "all": 0.914
+  },
+  {
+   "n": 80,
+   "boxes": 3267,
+   "total": 6918,
+   "people": 29910.0,
+   "robots": 40700.0,
+   "busd": 19.4,
+   "earns": 191,
+   "covers": 1.491,
+   "chance": 0.901,
+   "all": 0.923
+  },
+  {
+   "n": 82,
+   "boxes": 3348,
+   "total": 6999,
+   "people": 30650.0,
+   "robots": 41800.0,
+   "busd": 19.9,
+   "earns": 195,
+   "covers": 1.506,
+   "chance": 0.907,
+   "all": 0.933
+  },
+  {
+   "n": 84,
+   "boxes": 3430,
+   "total": 7081,
+   "people": 31400.0,
+   "robots": 42800.0,
+   "busd": 20.3,
+   "earns": 200,
+   "covers": 1.521,
+   "chance": 0.912,
+   "all": 0.942
+  },
+  {
+   "n": 86,
+   "boxes": 3512,
+   "total": 7163,
+   "people": 32150.0,
+   "robots": 43800.0,
+   "busd": 20.8,
+   "earns": 205,
+   "covers": 1.536,
+   "chance": 0.917,
+   "all": 0.952
+  },
+  {
+   "n": 88,
+   "boxes": 3593,
+   "total": 7244,
+   "people": 32900.0,
+   "robots": 44800.0,
+   "busd": 21.3,
+   "earns": 210,
+   "covers": 1.552,
+   "chance": 0.921,
+   "all": 0.961
+  },
+  {
+   "n": 90,
+   "boxes": 3675,
+   "total": 7326,
+   "people": 33640.0,
+   "robots": 45800.0,
+   "busd": 21.8,
+   "earns": 214,
+   "covers": 1.567,
+   "chance": 0.925,
+   "all": 0.971
+  },
+  {
+   "n": 92,
+   "boxes": 3757,
+   "total": 7408,
+   "people": 34390.0,
+   "robots": 46900.0,
+   "busd": 22.3,
+   "earns": 219,
+   "covers": 1.582,
+   "chance": 0.929,
+   "all": 0.98
+  },
+  {
+   "n": 94,
+   "boxes": 3838,
+   "total": 7489,
+   "people": 35140.0,
+   "robots": 47900.0,
+   "busd": 22.8,
+   "earns": 224,
+   "covers": 1.597,
+   "chance": 0.933,
+   "all": 0.99
+  },
+  {
+   "n": 96,
+   "boxes": 3920,
+   "total": 7571,
+   "people": 35890.0,
+   "robots": 48900.0,
+   "busd": 23.2,
+   "earns": 229,
+   "covers": 1.613,
+   "chance": 0.937,
+   "all": 0.999
+  },
+  {
+   "n": 98,
+   "boxes": 4002,
+   "total": 7653,
+   "people": 36640.0,
+   "robots": 49900.0,
+   "busd": 23.7,
+   "earns": 233,
+   "covers": 1.628,
+   "chance": 0.941,
+   "all": 1.008
+  },
+  {
+   "n": 100,
+   "boxes": 4083,
+   "total": 7734,
+   "people": 37380.0,
+   "robots": 50900.0,
+   "busd": 24.2,
+   "earns": 238,
+   "covers": 1.643,
+   "chance": 0.944,
+   "all": 1.018
+  }
+ ],
+ "line_adds_points": 0.9
+}

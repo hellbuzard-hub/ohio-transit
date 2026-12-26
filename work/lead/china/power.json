@@ -1,0 +1,96 @@
+{
+ "kwh_per_dollar": {
+  "plastics": 0.257,
+  "furniture": 0.166,
+  "paper": 0.434,
+  "glass_bottles": 0.531,
+  "flat_glass": 0.362
+ },
+ "mw": {
+  "Wood tables, desks and shelves": 36.8,
+  "Sofas and padded chairs": 43.1,
+  "Plastic boxes, bottles and bags": 87.9,
+  "Vinyl floors": 35.2,
+  "Bottles and jars": 25.1,
+  "Paper cups and boxes": 18.7,
+  "Safety glass": 6.7
+ },
+ "gwh": 2221,
+ "robots_gwh": 82,
+ "avg_mw": 263,
+ "peak_mw": 368,
+ "each_avg_mw": 11.7,
+ "each_peak_mw": 16.4,
+ "ten_projects_avg_mw": 251,
+ "ten_projects_peak_mw": 351,
+ "others_mw": {
+  "Whirlpool, the three new quarters": [
+   24.7,
+   37.0,
+   57.5
+  ],
+  "Amazon, five centers and five factories": [
+   30.8,
+   51.4,
+   82.8
+  ],
+  "The two defense plants": [
+   15,
+   30,
+   60
+  ],
+  "Water plant and its pumps": [
+   8.7,
+   11.0,
+   14.8
+  ],
+  "Research center": [
+   4.2,
+   5.5,
+   6.9
+  ],
+  "Second train yard": [
+   1,
+   3,
+   6
+  ]
+ },
+ "others_avg_mw": 138,
+ "others_avg_range_mw": [
+  84,
+  228
+ ],
+ "others_peak_mw": 193,
+ "all_avg_mw": 3204,
+ "all_peak_mw": 4375,
+ "reactors_mw": 4468,
+ "one_down_mw": 3351,
+ "lost_on_the_way": 0.050000000000000044,
+ "sent_avg_mw": 3365,
+ "sent_peak_mw": 4593,
+ "line_avg_mw": 91,
+ "line_peak_mw": 265,
+ "spare_avg_one_down": -14,
+ "short_peak_one_down": 1242,
+ "spare_peak_all_up": -125,
+ "one_reactor_down_share": 0.22,
+ "a_fifth_reactor_busd": 10.4,
+ "gas": {
+  "block_mw": 200,
+  "chip_plants_before_reactors": 6,
+  "their_peak_mw": 1545,
+  "blocks": 8,
+  "spare_blocks": 5,
+  "spare_mw": 1000,
+  "cost_busd": [
+   3.2,
+   4.8,
+   6.4
+  ],
+  "approved_to_running_months": 13.5
+ },
+ "worst_hour_open_mw": 818,
+ "worst_hour_open_mw_mill_low": 900,
+ "share_of_ohio_pct": 1.5,
+ "water_mgd": 2.7
+}

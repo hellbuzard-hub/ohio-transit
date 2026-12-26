@@ -1,0 +1,27 @@
+{
+ "amps_all_on": 10974,
+ "amps_worst_connection_out": 14108,
+ "tapes_each_way_per_cable": 88,
+ "amps_each_cable": 12516,
+ "amps_both_station_out": 17522,
+ "tape_km": 128593,
+ "cooling_stations": 19,
+ "gap_mi": 12.3,
+ "heat_kw": 1279,
+ "cooling_mw": [
+  10.5,
+  19.2,
+  33.0
+ ],
+ "station_kw_normal": 69,
+ "station_kw_neighbor_down": 104,
+ "kelvin": [
+  66.0,
+  72.0,
+  78.0
+ ],
+ "hours_to_warm_10k": 35,
+ "pump_bar": 22,
+ "vented_tonnes": 39,
+ "cooling_station_can_fail": true
+}

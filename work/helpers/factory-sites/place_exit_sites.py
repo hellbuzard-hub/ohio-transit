@@ -21,7 +21,7 @@ node["highway"="motorway_junction"](around:3000,{lat},{lon})->.j;
 way(around.j:900)["highway"~"^(primary|secondary|tertiary|trunk)$"];
 out tags geom; .j out;"""
     req = urllib.request.Request("https://overpass-api.de/api/interpreter", data=urllib.parse.urlencode({"data": q}).encode(),
-                                 headers={"User-Agent": "ohio-freight-study-script"})
+                                 headers={"User-Agent": "python-urllib"})
     d = json.load(urllib.request.urlopen(req, timeout=90))
     nodes = [e for e in d["elements"] if e["type"] == "node"]
     exits = sorted({e["tags"].get("ref", "?") for e in nodes})

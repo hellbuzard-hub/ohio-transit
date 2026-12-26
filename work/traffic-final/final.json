@@ -1,0 +1,1761 @@
+{
+ "own, 10,000, rush 0.7, groups of 20 min in the morning rush and when a track is shut, else 10, shut at 8": {
+  "cars": 3900,
+  "ordinary": 0.9971,
+  "ordinary_worst": 0.991,
+  "min_a_box": 214.2,
+  "string": 5.53,
+  "empty_miles_for_each_full_mile": 0.076,
+  "junction_wait_at_rickenbacker_min": 0.84,
+  "worst_track": "North end > Lodi and Seville",
+  "shut_average": 0.9714,
+  "worst_day": 0.9655,
+  "worst_day_on": "North end > Lodi and Seville",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.694,
+  "longest_wait_before_a_hill_min": 2.8,
+  "longest_wait_at_a_junction_min": 6.0,
+  "stands": 3191,
+  "by_track": {
+   "South end > Wilmington": [
+    0.984,
+    0.9772
+   ],
+   "Wilmington > South end": [
+    0.9872,
+    0.9814
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9874,
+    0.9812
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9859,
+    0.979
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9873,
+    0.9778
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9847,
+    0.9777
+   ],
+   "Columbus South > Columbus North": [
+    0.9766,
+    0.9666
+   ],
+   "Columbus North > Columbus South": [
+    0.9809,
+    0.9729
+   ],
+   "Columbus North > Mansfield": [
+    0.9809,
+    0.9731
+   ],
+   "Mansfield > Columbus North": [
+    0.9828,
+    0.9723
+   ],
+   "Mansfield > Ashland": [
+    0.9828,
+    0.9767
+   ],
+   "Ashland > Mansfield": [
+    0.9806,
+    0.975
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9845,
+    0.9787
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9765,
+    0.9707
+   ],
+   "Lodi and Seville > North end": [
+    0.986,
+    0.9796
+   ],
+   "North end > Lodi and Seville": [
+    0.9714,
+    0.9655
+   ]
+  },
+  "both_tracks_14_5_h": {
+   "worst_place": "Columbus South to Columbus North",
+   "average": 0.6064,
+   "worst_day": 0.5901,
+   "best_place": 0.771,
+   "by_place": {
+    "South end to Wilmington": 0.771,
+    "Wilmington to Jeffersonville": 0.7709,
+    "Jeffersonville to Columbus South": 0.762,
+    "Columbus South to Columbus North": 0.6064,
+    "Columbus North to Mansfield": 0.6386,
+    "Mansfield to Ashland": 0.6447,
+    "Ashland to Lodi and Seville": 0.6448,
+    "Lodi and Seville to North end": 0.644
+   }
+  }
+ },
+ "own, 10,000, rush 0.7, groups of 20 min in the morning rush and when a track is shut, else 10, shut at 9": {
+  "cars": 3900,
+  "ordinary": 0.9971,
+  "ordinary_worst": 0.991,
+  "min_a_box": 214.2,
+  "string": 5.53,
+  "empty_miles_for_each_full_mile": 0.076,
+  "junction_wait_at_rickenbacker_min": 0.84,
+  "worst_track": "Columbus South > Columbus North",
+  "shut_average": 0.9672,
+  "worst_day": 0.9553,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.694,
+  "longest_wait_before_a_hill_min": 2.8,
+  "longest_wait_at_a_junction_min": 6.0,
+  "stands": 3191,
+  "by_track": {
+   "South end > Wilmington": [
+    0.982,
+    0.9759
+   ],
+   "Wilmington > South end": [
+    0.9841,
+    0.9769
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9836,
+    0.9768
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9838,
+    0.977
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9827,
+    0.9755
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9827,
+    0.9755
+   ],
+   "Columbus South > Columbus North": [
+    0.9672,
+    0.9553
+   ],
+   "Columbus North > Columbus South": [
+    0.9761,
+    0.9614
+   ],
+   "Columbus North > Mansfield": [
+    0.9765,
+    0.9661
+   ],
+   "Mansfield > Columbus North": [
+    0.9731,
+    0.9652
+   ],
+   "Mansfield > Ashland": [
+    0.9775,
+    0.9687
+   ],
+   "Ashland > Mansfield": [
+    0.9733,
+    0.9674
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9798,
+    0.972
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9717,
+    0.9652
+   ],
+   "Lodi and Seville > North end": [
+    0.9813,
+    0.9746
+   ],
+   "North end > Lodi and Seville": [
+    0.9703,
+    0.9643
+   ]
+  }
+ },
+ "own, 10,000, rush 0.7, groups of 20 min in the morning rush and when a track is shut, else 10, shut at 10": {
+  "cars": 3900,
+  "ordinary": 0.9971,
+  "ordinary_worst": 0.991,
+  "min_a_box": 214.2,
+  "string": 5.53,
+  "empty_miles_for_each_full_mile": 0.076,
+  "junction_wait_at_rickenbacker_min": 0.84,
+  "worst_track": "Columbus South > Columbus North",
+  "shut_average": 0.9621,
+  "worst_day": 0.9548,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.694,
+  "longest_wait_before_a_hill_min": 2.8,
+  "longest_wait_at_a_junction_min": 6.0,
+  "stands": 3191,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9833,
+    0.9779
+   ],
+   "Wilmington > South end": [
+    0.983,
+    0.9765
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9832,
+    0.9774
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9827,
+    0.9755
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9809,
+    0.9733
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9809,
+    0.9712
+   ],
+   "Columbus South > Columbus North": [
+    0.9621,
+    0.9548
+   ],
+   "Columbus North > Columbus South": [
+    0.9691,
+    0.9569
+   ],
+   "Columbus North > Mansfield": [
+    0.9727,
+    0.9647
+   ],
+   "Mansfield > Columbus North": [
+    0.9673,
+    0.9585
+   ],
+   "Mansfield > Ashland": [
+    0.9727,
+    0.963
+   ],
+   "Ashland > Mansfield": [
+    0.9726,
+    0.9659
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9752,
+    0.9646
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9725,
+    0.9658
+   ],
+   "Lodi and Seville > North end": [
+    0.9756,
+    0.965
+   ],
+   "North end > Lodi and Seville": [
+    0.9738,
+    0.9659
+   ]
+  }
+ },
+ "own, 10,000, rush 0.7, groups of 20 min in the morning rush and when a track is shut, else 10, shut at 11": {
+  "cars": 3900,
+  "ordinary": 0.9971,
+  "ordinary_worst": 0.991,
+  "min_a_box": 214.2,
+  "string": 5.53,
+  "empty_miles_for_each_full_mile": 0.076,
+  "junction_wait_at_rickenbacker_min": 0.84,
+  "worst_track": "Columbus South > Columbus North",
+  "shut_average": 0.9639,
+  "worst_day": 0.9529,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.694,
+  "longest_wait_before_a_hill_min": 2.8,
+  "longest_wait_at_a_junction_min": 6.0,
+  "stands": 3191,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9858,
+    0.9794
+   ],
+   "Wilmington > South end": [
+    0.9813,
+    0.9713
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9864,
+    0.9804
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9806,
+    0.9688
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9825,
+    0.9757
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9781,
+    0.9689
+   ],
+   "Columbus South > Columbus North": [
+    0.9639,
+    0.9529
+   ],
+   "Columbus North > Columbus South": [
+    0.9661,
+    0.9557
+   ],
+   "Columbus North > Mansfield": [
+    0.9709,
+    0.9615
+   ],
+   "Mansfield > Columbus North": [
+    0.9683,
+    0.9613
+   ],
+   "Mansfield > Ashland": [
+    0.9697,
+    0.9622
+   ],
+   "Ashland > Mansfield": [
+    0.9757,
+    0.9684
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9715,
+    0.9629
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9757,
+    0.9689
+   ],
+   "Lodi and Seville > North end": [
+    0.9707,
+    0.9607
+   ],
+   "North end > Lodi and Seville": [
+    0.9777,
+    0.9717
+   ]
+  }
+ },
+ "own, 10,000, rush 0.7, groups of 20 min in the morning rush and when a track is shut, else 10, shut at 12": {
+  "cars": 3900,
+  "ordinary": 0.9971,
+  "ordinary_worst": 0.991,
+  "min_a_box": 214.2,
+  "string": 5.53,
+  "empty_miles_for_each_full_mile": 0.076,
+  "junction_wait_at_rickenbacker_min": 0.84,
+  "worst_track": "Lodi and Seville > North end",
+  "shut_average": 0.9663,
+  "worst_day": 0.9568,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.694,
+  "longest_wait_before_a_hill_min": 2.8,
+  "longest_wait_at_a_junction_min": 6.0,
+  "stands": 3191,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9869,
+    0.9795
+   ],
+   "Wilmington > South end": [
+    0.9773,
+    0.9669
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9881,
+    0.9818
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9778,
+    0.9701
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9855,
+    0.9784
+   ],
+   "Columbus South > Jeffersonville": [
+    0.978,
+    0.9695
+   ],
+   "Columbus South > Columbus North": [
+    0.9672,
+    0.9568
+   ],
+   "Columbus North > Columbus South": [
+    0.9684,
+    0.9587
+   ],
+   "Columbus North > Mansfield": [
+    0.9716,
+    0.9638
+   ],
+   "Mansfield > Columbus North": [
+    0.9724,
+    0.9653
+   ],
+   "Mansfield > Ashland": [
+    0.9682,
+    0.9589
+   ],
+   "Ashland > Mansfield": [
+    0.9785,
+    0.9717
+   ],
+   "Ashland > Lodi and Seville": [
+    0.969,
+    0.9615
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9785,
+    0.9719
+   ],
+   "Lodi and Seville > North end": [
+    0.9663,
+    0.9584
+   ],
+   "North end > Lodi and Seville": [
+    0.9807,
+    0.9743
+   ]
+  }
+ },
+ "own, 10,000, rush 0.7, groups of 20 min in the morning rush and when a track is shut, else 10, shut at 13": {
+  "cars": 3900,
+  "ordinary": 0.9971,
+  "ordinary_worst": 0.991,
+  "min_a_box": 214.2,
+  "string": 5.53,
+  "empty_miles_for_each_full_mile": 0.076,
+  "junction_wait_at_rickenbacker_min": 0.84,
+  "worst_track": "Lodi and Seville > North end",
+  "shut_average": 0.9649,
+  "worst_day": 0.9563,
+  "worst_day_on": "Lodi and Seville > North end",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.694,
+  "longest_wait_before_a_hill_min": 2.8,
+  "longest_wait_at_a_junction_min": 6.0,
+  "stands": 3191,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9881,
+    0.9817
+   ],
+   "Wilmington > South end": [
+    0.9762,
+    0.9674
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9887,
+    0.9824
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9787,
+    0.9715
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9863,
+    0.9796
+   ],
+   "Columbus South > Jeffersonville": [
+    0.979,
+    0.9713
+   ],
+   "Columbus South > Columbus North": [
+    0.969,
+    0.9605
+   ],
+   "Columbus North > Columbus South": [
+    0.9716,
+    0.9629
+   ],
+   "Columbus North > Mansfield": [
+    0.974,
+    0.9664
+   ],
+   "Mansfield > Columbus North": [
+    0.9756,
+    0.9695
+   ],
+   "Mansfield > Ashland": [
+    0.9697,
+    0.9619
+   ],
+   "Ashland > Mansfield": [
+    0.98,
+    0.975
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9697,
+    0.9613
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9794,
+    0.9733
+   ],
+   "Lodi and Seville > North end": [
+    0.9649,
+    0.9563
+   ],
+   "North end > Lodi and Seville": [
+    0.9804,
+    0.9738
+   ]
+  }
+ },
+ "own, 10,000, rush 0.7, wet, groups of 20 min in the morning rush and when a track is shut, else 10, shut at 8": {
+  "cars": 3900,
+  "ordinary": 0.9952,
+  "ordinary_worst": 0.9875,
+  "min_a_box": 221.6,
+  "string": 5.55,
+  "empty_miles_for_each_full_mile": 0.076,
+  "junction_wait_at_rickenbacker_min": 0.8,
+  "worst_track": "North end > Lodi and Seville",
+  "shut_average": 0.9702,
+  "worst_day": 0.9615,
+  "worst_day_on": "North end > Lodi and Seville",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.685,
+  "longest_wait_before_a_hill_min": 2.8,
+  "longest_wait_at_a_junction_min": 5.9,
+  "stands": 3174,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9825,
+    0.9754
+   ],
+   "Wilmington > South end": [
+    0.9848,
+    0.9765
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9842,
+    0.9762
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9839,
+    0.9762
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9871,
+    0.9774
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9833,
+    0.975
+   ],
+   "Columbus South > Columbus North": [
+    0.9744,
+    0.9635
+   ],
+   "Columbus North > Columbus South": [
+    0.9792,
+    0.9692
+   ],
+   "Columbus North > Mansfield": [
+    0.9796,
+    0.9709
+   ],
+   "Mansfield > Columbus North": [
+    0.9821,
+    0.9712
+   ],
+   "Mansfield > Ashland": [
+    0.9814,
+    0.9699
+   ],
+   "Ashland > Mansfield": [
+    0.9768,
+    0.9684
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9836,
+    0.972
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9755,
+    0.9671
+   ],
+   "Lodi and Seville > North end": [
+    0.9848,
+    0.9725
+   ],
+   "North end > Lodi and Seville": [
+    0.9702,
+    0.9615
+   ]
+  }
+ },
+ "own, 10,000, rush 0.7, wet, groups of 20 min in the morning rush and when a track is shut, else 10, shut at 10": {
+  "cars": 3900,
+  "ordinary": 0.9952,
+  "ordinary_worst": 0.9875,
+  "min_a_box": 221.6,
+  "string": 5.55,
+  "empty_miles_for_each_full_mile": 0.076,
+  "junction_wait_at_rickenbacker_min": 0.8,
+  "worst_track": "Columbus South > Columbus North",
+  "shut_average": 0.9607,
+  "worst_day": 0.9516,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.685,
+  "longest_wait_before_a_hill_min": 2.8,
+  "longest_wait_at_a_junction_min": 5.9,
+  "stands": 3174,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9812,
+    0.9719
+   ],
+   "Wilmington > South end": [
+    0.9804,
+    0.9726
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9784,
+    0.9679
+   ],
+   "Jeffersonville > Wilmington": [
+    0.981,
+    0.9737
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9767,
+    0.9688
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9808,
+    0.9707
+   ],
+   "Columbus South > Columbus North": [
+    0.9607,
+    0.9516
+   ],
+   "Columbus North > Columbus South": [
+    0.9689,
+    0.9568
+   ],
+   "Columbus North > Mansfield": [
+    0.9712,
+    0.963
+   ],
+   "Mansfield > Columbus North": [
+    0.9661,
+    0.9535
+   ],
+   "Mansfield > Ashland": [
+    0.9727,
+    0.9627
+   ],
+   "Ashland > Mansfield": [
+    0.9668,
+    0.9574
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9736,
+    0.9651
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9709,
+    0.9603
+   ],
+   "Lodi and Seville > North end": [
+    0.9744,
+    0.9651
+   ],
+   "North end > Lodi and Seville": [
+    0.9718,
+    0.9606
+   ]
+  }
+ },
+ "own, 15,000, rush 0.7": {
+  "cars": 6600,
+  "ordinary": 0.9961,
+  "ordinary_worst": 0.9916,
+  "min_a_box": 218.4,
+  "string": 6.72,
+  "empty_miles_for_each_full_mile": 0.069,
+  "junction_wait_at_rickenbacker_min": 1.32,
+  "worst_track": "North end > Lodi and Seville",
+  "shut_average": 0.9646,
+  "worst_day": 0.9598,
+  "worst_day_on": "North end > Lodi and Seville",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.676,
+  "longest_wait_before_a_hill_min": 3.1,
+  "longest_wait_at_a_junction_min": 7.3,
+  "stands": 4696,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9815,
+    0.977
+   ],
+   "Wilmington > South end": [
+    0.9855,
+    0.9789
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9839,
+    0.9788
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9838,
+    0.9782
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9854,
+    0.9787
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9823,
+    0.976
+   ],
+   "Columbus South > Columbus North": [
+    0.9689,
+    0.9623
+   ],
+   "Columbus North > Columbus South": [
+    0.9772,
+    0.971
+   ],
+   "Columbus North > Mansfield": [
+    0.9752,
+    0.9687
+   ],
+   "Mansfield > Columbus North": [
+    0.9782,
+    0.9714
+   ],
+   "Mansfield > Ashland": [
+    0.9791,
+    0.9722
+   ],
+   "Ashland > Mansfield": [
+    0.9725,
+    0.9679
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9822,
+    0.9754
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9701,
+    0.9641
+   ],
+   "Lodi and Seville > North end": [
+    0.9842,
+    0.9781
+   ],
+   "North end > Lodi and Seville": [
+    0.9646,
+    0.9598
+   ]
+  }
+ },
+ "own, 15,000, rush 0.7, shut at 10": {
+  "cars": 6600,
+  "ordinary": 0.9961,
+  "ordinary_worst": 0.9916,
+  "min_a_box": 218.4,
+  "string": 6.72,
+  "empty_miles_for_each_full_mile": 0.069,
+  "junction_wait_at_rickenbacker_min": 1.32,
+  "worst_track": "Columbus South > Columbus North",
+  "shut_average": 0.9518,
+  "worst_day": 0.9428,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 7,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.676,
+  "longest_wait_before_a_hill_min": 3.1,
+  "longest_wait_at_a_junction_min": 7.3,
+  "stands": 4696,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9814,
+    0.9756
+   ],
+   "Wilmington > South end": [
+    0.9801,
+    0.9749
+   ],
+   "Wilmington > Jeffersonville": [
+    0.979,
+    0.9729
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9798,
+    0.9742
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9772,
+    0.9717
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9764,
+    0.9693
+   ],
+   "Columbus South > Columbus North": [
+    0.9518,
+    0.9428
+   ],
+   "Columbus North > Columbus South": [
+    0.9607,
+    0.9529
+   ],
+   "Columbus North > Mansfield": [
+    0.9627,
+    0.9547
+   ],
+   "Mansfield > Columbus North": [
+    0.9597,
+    0.9546
+   ],
+   "Mansfield > Ashland": [
+    0.963,
+    0.9537
+   ],
+   "Ashland > Mansfield": [
+    0.9649,
+    0.9585
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9668,
+    0.9607
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9675,
+    0.9627
+   ],
+   "Lodi and Seville > North end": [
+    0.9668,
+    0.9594
+   ],
+   "North end > Lodi and Seville": [
+    0.9692,
+    0.9637
+   ]
+  }
+ },
+ "own, 15,000, rush 0.7, shut at 12": {
+  "cars": 6600,
+  "ordinary": 0.9961,
+  "ordinary_worst": 0.9916,
+  "min_a_box": 218.4,
+  "string": 6.72,
+  "empty_miles_for_each_full_mile": 0.069,
+  "junction_wait_at_rickenbacker_min": 1.32,
+  "worst_track": "Lodi and Seville > North end",
+  "shut_average": 0.9558,
+  "worst_day": 0.9466,
+  "worst_day_on": "Lodi and Seville > North end",
+  "days_under_95": 2,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.676,
+  "longest_wait_before_a_hill_min": 3.1,
+  "longest_wait_at_a_junction_min": 7.3,
+  "stands": 4696,
+  "by_track": {
+   "South end > Wilmington": [
+    0.986,
+    0.9816
+   ],
+   "Wilmington > South end": [
+    0.9746,
+    0.9677
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9856,
+    0.9807
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9757,
+    0.9685
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9831,
+    0.9769
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9736,
+    0.9691
+   ],
+   "Columbus South > Columbus North": [
+    0.9611,
+    0.9533
+   ],
+   "Columbus North > Columbus South": [
+    0.9623,
+    0.9565
+   ],
+   "Columbus North > Mansfield": [
+    0.9653,
+    0.9583
+   ],
+   "Mansfield > Columbus North": [
+    0.9679,
+    0.9639
+   ],
+   "Mansfield > Ashland": [
+    0.9609,
+    0.9523
+   ],
+   "Ashland > Mansfield": [
+    0.9755,
+    0.9706
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9617,
+    0.9531
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9759,
+    0.9711
+   ],
+   "Lodi and Seville > North end": [
+    0.9558,
+    0.9466
+   ],
+   "North end > Lodi and Seville": [
+    0.9769,
+    0.9717
+   ]
+  }
+ },
+ "own, 15,000, rush 0.5, shut at 10": {
+  "cars": 6600,
+  "ordinary": 0.9959,
+  "ordinary_worst": 0.9863,
+  "min_a_box": 218.3,
+  "string": 6.6,
+  "empty_miles_for_each_full_mile": 0.068,
+  "junction_wait_at_rickenbacker_min": 1.22,
+  "worst_track": "Columbus South > Columbus North",
+  "shut_average": 0.9597,
+  "worst_day": 0.9486,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 1,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.65,
+  "longest_wait_before_a_hill_min": 2.2,
+  "longest_wait_at_a_junction_min": 6.7,
+  "stands": 4280,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9841,
+    0.972
+   ],
+   "Wilmington > South end": [
+    0.9814,
+    0.9726
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9829,
+    0.9722
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9816,
+    0.9713
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9816,
+    0.9728
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9798,
+    0.9707
+   ],
+   "Columbus South > Columbus North": [
+    0.9597,
+    0.9486
+   ],
+   "Columbus North > Columbus South": [
+    0.9679,
+    0.9595
+   ],
+   "Columbus North > Mansfield": [
+    0.9687,
+    0.9568
+   ],
+   "Mansfield > Columbus North": [
+    0.9675,
+    0.9588
+   ],
+   "Mansfield > Ashland": [
+    0.9686,
+    0.9584
+   ],
+   "Ashland > Mansfield": [
+    0.9719,
+    0.9606
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9716,
+    0.961
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9728,
+    0.9643
+   ],
+   "Lodi and Seville > North end": [
+    0.9711,
+    0.9604
+   ],
+   "North end > Lodi and Seville": [
+    0.9737,
+    0.9636
+   ]
+  }
+ },
+ "own, 10,000, rush 0.9": {
+  "cars": 3900,
+  "ordinary": 0.9944,
+  "ordinary_worst": 0.9848,
+  "min_a_box": 217.7,
+  "string": 6.34,
+  "empty_miles_for_each_full_mile": 0.079,
+  "junction_wait_at_rickenbacker_min": 0.85,
+  "worst_track": "North end > Lodi and Seville",
+  "shut_average": 0.9649,
+  "worst_day": 0.9562,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.568,
+  "longest_wait_before_a_hill_min": 3.4,
+  "longest_wait_at_a_junction_min": 7.0,
+  "stands": 3463,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9799,
+    0.9705
+   ],
+   "Wilmington > South end": [
+    0.9857,
+    0.978
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9807,
+    0.9689
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9835,
+    0.9748
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9846,
+    0.9717
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9823,
+    0.9713
+   ],
+   "Columbus South > Columbus North": [
+    0.9723,
+    0.9562
+   ],
+   "Columbus North > Columbus South": [
+    0.9789,
+    0.9706
+   ],
+   "Columbus North > Mansfield": [
+    0.9759,
+    0.9654
+   ],
+   "Mansfield > Columbus North": [
+    0.9804,
+    0.9722
+   ],
+   "Mansfield > Ashland": [
+    0.9807,
+    0.9702
+   ],
+   "Ashland > Mansfield": [
+    0.975,
+    0.9658
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9835,
+    0.9742
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9716,
+    0.9644
+   ],
+   "Lodi and Seville > North end": [
+    0.9862,
+    0.9779
+   ],
+   "North end > Lodi and Seville": [
+    0.9649,
+    0.9568
+   ]
+  },
+  "both_tracks_14_5_h": {
+   "worst_place": "Columbus South to Columbus North",
+   "average": 0.5856,
+   "worst_day": 0.5624,
+   "best_place": 0.7593,
+   "by_place": {
+    "South end to Wilmington": 0.7593,
+    "Wilmington to Jeffersonville": 0.7549,
+    "Jeffersonville to Columbus South": 0.7522,
+    "Columbus South to Columbus North": 0.5856,
+    "Columbus North to Mansfield": 0.6158,
+    "Mansfield to Ashland": 0.6267,
+    "Ashland to Lodi and Seville": 0.6281,
+    "Lodi and Seville to North end": 0.6282
+   }
+  }
+ },
+ "own, 10,000, rush 0.9, shut at 6": {
+  "cars": 3900,
+  "ordinary": 0.9944,
+  "ordinary_worst": 0.9848,
+  "min_a_box": 217.7,
+  "string": 6.34,
+  "empty_miles_for_each_full_mile": 0.079,
+  "junction_wait_at_rickenbacker_min": 0.85,
+  "worst_track": "Columbus North > Columbus South",
+  "shut_average": 0.9844,
+  "worst_day": 0.9761,
+  "worst_day_on": "Columbus North > Columbus South",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.568,
+  "longest_wait_before_a_hill_min": 3.4,
+  "longest_wait_at_a_junction_min": 7.0,
+  "stands": 3463,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9911,
+    0.9818
+   ],
+   "Wilmington > South end": [
+    0.9917,
+    0.9817
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9921,
+    0.9829
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9905,
+    0.9805
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9919,
+    0.9826
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9898,
+    0.9811
+   ],
+   "Columbus South > Columbus North": [
+    0.9886,
+    0.979
+   ],
+   "Columbus North > Columbus South": [
+    0.9844,
+    0.9761
+   ],
+   "Columbus North > Mansfield": [
+    0.9894,
+    0.9807
+   ],
+   "Mansfield > Columbus North": [
+    0.9905,
+    0.9808
+   ],
+   "Mansfield > Ashland": [
+    0.9903,
+    0.9807
+   ],
+   "Ashland > Mansfield": [
+    0.9909,
+    0.9825
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9911,
+    0.9809
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9896,
+    0.9813
+   ],
+   "Lodi and Seville > North end": [
+    0.9914,
+    0.9814
+   ],
+   "North end > Lodi and Seville": [
+    0.9866,
+    0.9773
+   ]
+  }
+ },
+ "own, 10,000, rush 0.9, shut at 9": {
+  "cars": 3900,
+  "ordinary": 0.9944,
+  "ordinary_worst": 0.9848,
+  "min_a_box": 217.7,
+  "string": 6.34,
+  "empty_miles_for_each_full_mile": 0.079,
+  "junction_wait_at_rickenbacker_min": 0.85,
+  "worst_track": "Columbus South > Columbus North",
+  "shut_average": 0.9578,
+  "worst_day": 0.9358,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 2,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.568,
+  "longest_wait_before_a_hill_min": 3.4,
+  "longest_wait_at_a_junction_min": 7.0,
+  "stands": 3463,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9774,
+    0.9671
+   ],
+   "Wilmington > South end": [
+    0.9818,
+    0.9709
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9758,
+    0.9671
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9807,
+    0.9699
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9781,
+    0.9687
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9793,
+    0.9665
+   ],
+   "Columbus South > Columbus North": [
+    0.9578,
+    0.9358
+   ],
+   "Columbus North > Columbus South": [
+    0.972,
+    0.965
+   ],
+   "Columbus North > Mansfield": [
+    0.9692,
+    0.9587
+   ],
+   "Mansfield > Columbus North": [
+    0.968,
+    0.9611
+   ],
+   "Mansfield > Ashland": [
+    0.9724,
+    0.9599
+   ],
+   "Ashland > Mansfield": [
+    0.9649,
+    0.9548
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9758,
+    0.9656
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9652,
+    0.9521
+   ],
+   "Lodi and Seville > North end": [
+    0.9795,
+    0.9671
+   ],
+   "North end > Lodi and Seville": [
+    0.9637,
+    0.9518
+   ]
+  }
+ },
+ "own, 10,000, rush 0.9, shut at 10": {
+  "cars": 3900,
+  "ordinary": 0.9944,
+  "ordinary_worst": 0.9848,
+  "min_a_box": 217.7,
+  "string": 6.34,
+  "empty_miles_for_each_full_mile": 0.079,
+  "junction_wait_at_rickenbacker_min": 0.85,
+  "worst_track": "Columbus South > Columbus North",
+  "shut_average": 0.9531,
+  "worst_day": 0.9389,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 6,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.568,
+  "longest_wait_before_a_hill_min": 3.4,
+  "longest_wait_at_a_junction_min": 7.0,
+  "stands": 3463,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9796,
+    0.9704
+   ],
+   "Wilmington > South end": [
+    0.9797,
+    0.9696
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9782,
+    0.9686
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9789,
+    0.9691
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9761,
+    0.9652
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9768,
+    0.967
+   ],
+   "Columbus South > Columbus North": [
+    0.9531,
+    0.9389
+   ],
+   "Columbus North > Columbus South": [
+    0.9631,
+    0.9561
+   ],
+   "Columbus North > Mansfield": [
+    0.9629,
+    0.9518
+   ],
+   "Mansfield > Columbus North": [
+    0.9599,
+    0.9482
+   ],
+   "Mansfield > Ashland": [
+    0.9622,
+    0.951
+   ],
+   "Ashland > Mansfield": [
+    0.966,
+    0.9544
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9673,
+    0.9576
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9668,
+    0.9551
+   ],
+   "Lodi and Seville > North end": [
+    0.9703,
+    0.9575
+   ],
+   "North end > Lodi and Seville": [
+    0.9682,
+    0.9565
+   ]
+  }
+ },
+ "own, 10,000, rush 0.9, shut at 11": {
+  "cars": 3900,
+  "ordinary": 0.9944,
+  "ordinary_worst": 0.9848,
+  "min_a_box": 217.7,
+  "string": 6.34,
+  "empty_miles_for_each_full_mile": 0.079,
+  "junction_wait_at_rickenbacker_min": 0.85,
+  "worst_track": "Columbus South > Columbus North",
+  "shut_average": 0.9572,
+  "worst_day": 0.9415,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 8,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.568,
+  "longest_wait_before_a_hill_min": 3.4,
+  "longest_wait_at_a_junction_min": 7.0,
+  "stands": 3463,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9825,
+    0.9741
+   ],
+   "Wilmington > South end": [
+    0.977,
+    0.9674
+   ],
+   "Wilmington > Jeffersonville": [
+    0.983,
+    0.9736
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9769,
+    0.967
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9785,
+    0.968
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9741,
+    0.965
+   ],
+   "Columbus South > Columbus North": [
+    0.9572,
+    0.9415
+   ],
+   "Columbus North > Columbus South": [
+    0.9591,
+    0.948
+   ],
+   "Columbus North > Mansfield": [
+    0.9631,
+    0.9536
+   ],
+   "Mansfield > Columbus North": [
+    0.9622,
+    0.9496
+   ],
+   "Mansfield > Ashland": [
+    0.9594,
+    0.947
+   ],
+   "Ashland > Mansfield": [
+    0.9705,
+    0.9593
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9617,
+    0.9516
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9711,
+    0.9602
+   ],
+   "Lodi and Seville > North end": [
+    0.9601,
+    0.9482
+   ],
+   "North end > Lodi and Seville": [
+    0.9733,
+    0.9648
+   ]
+  }
+ },
+ "own, 10,000, rush 0.9, shut at 12": {
+  "cars": 3900,
+  "ordinary": 0.9944,
+  "ordinary_worst": 0.9848,
+  "min_a_box": 217.7,
+  "string": 6.34,
+  "empty_miles_for_each_full_mile": 0.079,
+  "junction_wait_at_rickenbacker_min": 0.85,
+  "worst_track": "Lodi and Seville > North end",
+  "shut_average": 0.9573,
+  "worst_day": 0.9468,
+  "worst_day_on": "Lodi and Seville > North end",
+  "days_under_95": 5,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.568,
+  "longest_wait_before_a_hill_min": 3.4,
+  "longest_wait_at_a_junction_min": 7.0,
+  "stands": 3463,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9842,
+    0.9748
+   ],
+   "Wilmington > South end": [
+    0.9746,
+    0.9654
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9854,
+    0.9764
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9747,
+    0.9666
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9821,
+    0.9737
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9739,
+    0.9644
+   ],
+   "Columbus South > Columbus North": [
+    0.9636,
+    0.9524
+   ],
+   "Columbus North > Columbus South": [
+    0.962,
+    0.9499
+   ],
+   "Columbus North > Mansfield": [
+    0.9675,
+    0.9562
+   ],
+   "Mansfield > Columbus North": [
+    0.9674,
+    0.9553
+   ],
+   "Mansfield > Ashland": [
+    0.9621,
+    0.9514
+   ],
+   "Ashland > Mansfield": [
+    0.9749,
+    0.9664
+   ],
+   "Ashland > Lodi and Seville": [
+    0.962,
+    0.9522
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9753,
+    0.9654
+   ],
+   "Lodi and Seville > North end": [
+    0.9573,
+    0.9468
+   ],
+   "North end > Lodi and Seville": [
+    0.9767,
+    0.9674
+   ]
+  }
+ },
+ "own, 10,000, rush 0.9, shut at 13": {
+  "cars": 3900,
+  "ordinary": 0.9944,
+  "ordinary_worst": 0.9848,
+  "min_a_box": 217.7,
+  "string": 6.34,
+  "empty_miles_for_each_full_mile": 0.079,
+  "junction_wait_at_rickenbacker_min": 0.85,
+  "worst_track": "Lodi and Seville > North end",
+  "shut_average": 0.9608,
+  "worst_day": 0.9486,
+  "worst_day_on": "Lodi and Seville > North end",
+  "days_under_95": 1,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.568,
+  "longest_wait_before_a_hill_min": 3.4,
+  "longest_wait_at_a_junction_min": 7.0,
+  "stands": 3463,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9853,
+    0.976
+   ],
+   "Wilmington > South end": [
+    0.9736,
+    0.9659
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9862,
+    0.977
+   ],
+   "Jeffersonville > Wilmington": [
+    0.975,
+    0.9661
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9835,
+    0.9741
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9755,
+    0.9667
+   ],
+   "Columbus South > Columbus North": [
+    0.9678,
+    0.9583
+   ],
+   "Columbus North > Columbus South": [
+    0.9675,
+    0.9565
+   ],
+   "Columbus North > Mansfield": [
+    0.9714,
+    0.9621
+   ],
+   "Mansfield > Columbus North": [
+    0.9724,
+    0.9623
+   ],
+   "Mansfield > Ashland": [
+    0.9666,
+    0.9566
+   ],
+   "Ashland > Mansfield": [
+    0.9779,
+    0.9688
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9661,
+    0.9539
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9771,
+    0.9675
+   ],
+   "Lodi and Seville > North end": [
+    0.9608,
+    0.9486
+   ],
+   "North end > Lodi and Seville": [
+    0.977,
+    0.967
+   ]
+  }
+ },
+ "own, 10,000, rush 0.9, shut at 15": {
+  "cars": 3900,
+  "ordinary": 0.9944,
+  "ordinary_worst": 0.9848,
+  "min_a_box": 217.7,
+  "string": 6.34,
+  "empty_miles_for_each_full_mile": 0.079,
+  "junction_wait_at_rickenbacker_min": 0.85,
+  "worst_track": "Columbus South > Columbus North",
+  "shut_average": 0.9681,
+  "worst_day": 0.9588,
+  "worst_day_on": "Columbus South > Columbus North",
+  "days_under_95": 0,
+  "days": 384,
+  "busiest_track": "Lodi and Seville > North end",
+  "room_used_in_its_busiest_hour": 0.568,
+  "longest_wait_before_a_hill_min": 3.4,
+  "longest_wait_at_a_junction_min": 7.0,
+  "stands": 3463,
+  "by_track": {
+   "South end > Wilmington": [
+    0.9842,
+    0.9742
+   ],
+   "Wilmington > South end": [
+    0.977,
+    0.9661
+   ],
+   "Wilmington > Jeffersonville": [
+    0.9857,
+    0.9761
+   ],
+   "Jeffersonville > Wilmington": [
+    0.9781,
+    0.9666
+   ],
+   "Jeffersonville > Columbus South": [
+    0.9843,
+    0.9749
+   ],
+   "Columbus South > Jeffersonville": [
+    0.9782,
+    0.9661
+   ],
+   "Columbus South > Columbus North": [
+    0.9681,
+    0.9588
+   ],
+   "Columbus North > Columbus South": [
+    0.9727,
+    0.9642
+   ],
+   "Columbus North > Mansfield": [
+    0.9734,
+    0.964
+   ],
+   "Mansfield > Columbus North": [
+    0.9748,
+    0.9657
+   ],
+   "Mansfield > Ashland": [
+    0.9715,
+    0.964
+   ],
+   "Ashland > Mansfield": [
+    0.9776,
+    0.967
+   ],
+   "Ashland > Lodi and Seville": [
+    0.9721,
+    0.9649
+   ],
+   "Lodi and Seville > Ashland": [
+    0.9767,
+    0.9653
+   ],
+   "Lodi and Seville > North end": [
+    0.9692,
+    0.9609
+   ],
+   "North end > Lodi and Seville": [
+    0.9759,
+    0.965
+   ]
+  }
+ },
+ "one track shut 14.5 hours": {
+  "where": "Lodi and Seville > North end",
+  "shut_from": 8,
+  "average": 0.7517,
+  "worst": 0.7434,
+  "best_place": 0.9105
+ }
+}

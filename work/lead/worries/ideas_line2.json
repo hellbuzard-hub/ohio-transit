@@ -12,6 +12,8 @@
   "39 down 2%": 721,
   "37 down 3%": 735
  },
+ "backing in, more minutes": 1.0,
+ "a car left on the way in stands so far from the line, ft": 900,
  "spur minutes": {
   "10 miles apart": [
    16.7,
@@ -28,17 +30,17 @@
  },
  "spurs": {
   "every": 8,
-  "own_land": 27,
-  "median": 2,
+  "own_land": 28,
+  "median": 1,
   "musd": [
-   153,
-   192,
-   302
+   152,
+   190,
+   297
   ],
   "more_than_every_10": [
-   31,
-   39,
-   61
+   36,
+   46,
+   71
   ]
  },
  "burning car leads": 0.15,

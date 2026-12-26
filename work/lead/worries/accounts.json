@@ -4,37 +4,37 @@
   "repairs": 40.4,
   "power": 27.4,
   "insurance": 11.2,
-  "line and power upkeep, control room": 82.4,
+  "line and power upkeep, control room": 82.9,
   "ports, running": 10.7,
   "stands": 41.9
  },
- "line upkeep inside the $276": 82.4,
+ "line upkeep inside the $276": 82.9,
  "what a box leaves for the line, upkeep not taken out twice": 330.2,
- "what a box leaves if the full $276 is taken off": 247.5,
+ "what a box leaves if the full $276 is taken off": 247.0,
  "boxes a day, our sum": [
-  3461,
-  5422,
-  9000
+  3028,
+  4755,
+  7809
  ],
  "must earn, $M a year, full price": [
-  394.2,
-  536.2,
-  758.8
+  345.5,
+  476.8,
+  663.5
  ],
  "must earn, $M a year, half": [
-  239.3,
-  328.3,
-  461.2
+  214.9,
+  298.8,
+  414.3
  ],
  "must earn, $M a year, half, rising 2%": [
-  192.0,
-  263.0,
-  366.9
+  174.3,
+  241.5,
+  332.6
  ],
  "must earn, $M a year, no building money at all: upkeep and power stations": [
-  82.1,
-  120.4,
-  166.7
+  82.3,
+  120.9,
+  167.7
  ],
  "the rate, 5/50/95": [
   0.0431,
@@ -42,10 +42,10 @@
   0.0568
  ],
  "once, 5/50/95": [
-  5365,
-  7140,
-  10139
+  4511,
+  6112,
+  8496
  ],
- "first-year payment on half, today's dollars": 153.0,
- "first-year payment on half, in the first year's own dollars": 156.1
+ "first-year payment on half, today's dollars": 131.0,
+ "first-year payment on half, in the first year's own dollars": 133.6
 }

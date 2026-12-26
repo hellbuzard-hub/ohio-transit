@@ -35,4 +35,4 @@ if __name__ == "__main__":
     low = sorted(res.items(), key=lambda q: q[1]["lowest_level"])
     for n, r in low[:6]: print(ps.line(n, r)[:170])
     print(f"{KWH:.0f} kWh, no engine: {len(pairs)} times {ROW} strips in a row dead. Lowest battery {low[0][1]['lowest_level']:.0%} = {low[0][1]['lowest_level'] * KWH:.0f} kWh. All on: {res['coldest day, all on']['lowest_level']:.0%}. {time.time() - t0:.0f} seconds")
-    json.dump({k: {x: r[x] for x in ("lowest_level", "engine_starts", "peak_mw", "mean_mw") if x in r} for k, r in res.items()}, open(os.path.join(ps.OUT, f"no_engine_{KWH:.0f}_row{ROW}.json"), "w"), indent=1)
+    json.dump({k: {x: r[x] for x in ("lowest_level", "engine_starts", "peak_mw", "mean_mw") if x in r} for k, r in sorted(res.items())}, open(os.path.join(ps.OUT, f"no_engine_{KWH:.0f}_row{ROW}.json"), "w"), indent=1)

@@ -1,0 +1,26 @@
+{
+ "0% wait, a track shut at 10": {
+  "worst_track": 0.9489,
+  "worst_day": 0.9347,
+  "under_95": 12,
+  "days": 192,
+  "ordinary": 0.9944
+ },
+ "0% wait, both tracks shut": 0.5702,
+ "5% wait, a track shut at 10": {
+  "worst_track": 0.9561,
+  "worst_day": 0.9465,
+  "under_95": 1,
+  "days": 192,
+  "ordinary": 0.9961
+ },
+ "5% wait, both tracks shut": 0.5944,
+ "9.9% wait, a track shut at 10": {
+  "worst_track": 0.962,
+  "worst_day": 0.955,
+  "under_95": 0,
+  "days": 192,
+  "ordinary": 0.9963
+ },
+ "9.9% wait, both tracks shut": 0.6064
+}

@@ -1,0 +1,52 @@
+{
+ "middle_musd": [
+  4661.0,
+  6518.9,
+  11531.0
+ ],
+ "own_musd": [
+  3826.3,
+  5594.8,
+  9536.0
+ ],
+ "move_musd": [
+  -834.7,
+  -924.1,
+  -1995.1
+ ],
+ "own_miles": 158.5,
+ "farm_miles": 53.3,
+ "middle_miles": 13.4,
+ "river_bridge_miles": 1.9,
+ "drawn_miles": 227.1,
+ "first_piece_share": 0.2069,
+ "acres": 3220,
+ "acres_beside_i71": 2432,
+ "homes": 66,
+ "other_buildings": 41,
+ "homes_farmland": 25,
+ "steepest": 1.99,
+ "long_bridge_ft": 4223,
+ "track_musd": [
+  3239,
+  4074,
+  6680
+ ],
+ "dig_under_7_bridges_musd": [
+  5.6,
+  12.9,
+  24.2
+ ],
+ "built": {
+  "middle": [
+   5365,
+   7140,
+   10139
+  ],
+  "own": [
+   4496,
+   6084,
+   8441
+  ]
+ }
+}

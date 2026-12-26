@@ -52,7 +52,10 @@ say("polysilicon_boxes_year", waf * 12 * .3 * 2.2046 / 58400, "boxes a year of p
 cin = tri(lambda i: F * (2., 6., 15.)[i]); cout = tri(lambda i: F * (1., 3., 8.)[i]); say("chip_in", cin, "boxes a day (2, 6, 15 a fab: guess)"); say("chip_out", cout, "boxes a day (1, 3, 8 a fab: guess)")
 
 print("\n-- NUCLEAR, Perry")
-line_avg, line_pk = 77, 131
+# the line's own part, from the shared sheet and the day-long power run on the drawn route (the ninth audit, December 25: this still held 77 and 131, an older and shorter plan)
+_S = json.load(open(os.path.join(H, "..", "..", "spec", "numbers.json"), encoding="utf8")); _P = json.load(open(os.path.join(H, "..", "lead", "power_own", "numbers.json"), encoding="utf8"))
+line_avg = _S["power_avg_mw"]["value"]; line_pk = _P["january_peak_mw"] * line_avg / 48                       # the first line takes 48 MW on an ordinary day (the sheet) and 139.9 at the worst minute of the coldest day in our weather data; the whole line is scaled the same way
+say("line_mw_peak", line_pk, "MW, the whole line on the coldest day: the first line's 140, scaled from 48 to its whole average")
 avg = tri(lambda i: steel_avg[i] + chip_avg[i] + line_avg); pk = tri(lambda i: steel_pk[i] + chip_pk[i] + line_pk); say("all_mw_avg", avg, "MW"); say("all_mw_peak", pk, "MW, all peaks at once")
 U = 1117; n = 0
 def need(mw):
@@ -103,7 +106,7 @@ b = lambda k, u, why: {"low": round(R[k][0], 1), "value": round(R[k][1], 1), "hi
 N = os.path.join(H, "numbers.json"); d = json.load(open(N, encoding="utf8"))
 d["mega"] = {"about": "Three plans the user asked for on December 25, 2026. Plans, never named shippers: keep apart from the 92.", "boxes": b("mega_boxes", "boxes a day", "coil and scrap at Jeffersonville, supplies at New Albany; nuclear ships none"),
  "steel_mw_avg": b("steel_mw_avg", "MW at Jeffersonville", "average"), "steel_mw_peak": b("steel_mw_peak", "MW at Jeffersonville", "peak"), "chip_mw_avg": b("chip_mw_avg", "MW at New Albany", "average"), "chip_mw_peak": b("chip_mw_peak", "MW at New Albany", "peak"),
- "all_mw_avg": b("all_mw_avg", "MW", "with the line's 77"), "all_mw_peak": b("all_mw_peak", "MW", "with the line's 131, all peaks at once"),
+ "all_mw_avg": b("all_mw_avg", "MW", f"with the line's {line_avg}"), "all_mw_peak": b("all_mw_peak", "MW", f"with the line's {line_pk:.0f}, all peaks at once"),
  "nuclear_mw": {"value": mw, "unit": "MW at Perry", "status": "design", "why": f"{n} AP1000 reactors of 1,117 MW: carries the average with one down", "source": "work/factory-planner/mega.py"}, "nuclear_cost": b("nuclear_cost_busd", "$ billion before interest", "MIT's cost for a new site"), "steel_cost": b("steel_cost_busd", "$ billion", "scaled from Nucor and Hyundai"), "chip_cost": b("chip_cost_busd", "$ billion", "scaled from Intel and TSMC"),
  "steel_acres": b("steel_acres", "acres", "scaled from other mills"), "chip_acres": b("chip_acres", "acres", "scaled from TSMC"), "steel_water": b("steel_water_supply_mgd", "million gallons a day", "water reused on site"), "chip_water": b("chip_water_mgd", "million gallons a day", "scaled from TSMC")}
 json.dump(d, open(N, "w", encoding="utf8"), indent=1)

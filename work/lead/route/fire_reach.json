@@ -1,0 +1,60 @@
+{
+ "own_land_mi_from_i71": {
+  "a_quarter_nearer_than": 0.47,
+  "half_nearer_than": 0.87,
+  "three_quarters_nearer_than": 1.2,
+  "nine_tenths_nearer_than": 1.56
+ },
+ "zone_ft": 1640,
+ "miles_within": {
+  "own land": 24.4,
+  "river bridge": 1.9,
+  "farmland round Columbus": 0,
+  "in the middle, near Cleveland": 13.7
+ },
+ "miles_within_all": 39.9,
+ "route_engineer_counts": 39.8,
+ "line_miles": 227.4,
+ "share_of_the_line": 0.175,
+ "side_tracks": 29,
+ "side_tracks_that_end_clear": 25,
+ "side_tracks_that_end_too_near": [
+  {
+   "mile": 7.4,
+   "kind": "own",
+   "ft_from_i71": 779
+  },
+  {
+   "mile": 173.9,
+   "kind": "own",
+   "ft_from_i71": 637
+  },
+  {
+   "mile": 211.5,
+   "kind": "own",
+   "ft_from_i71": 1110
+  },
+  {
+   "mile": 219.4,
+   "kind": "middle",
+   "ft_from_i71": 45
+  }
+ ],
+ "own_land_too_near": [
+  {
+   "mile": 7.4,
+   "kind": "own",
+   "ft_from_i71": 779
+  },
+  {
+   "mile": 173.9,
+   "kind": "own",
+   "ft_from_i71": 637
+  },
+  {
+   "mile": 211.5,
+   "kind": "own",
+   "ft_from_i71": 1110
+  }
+ ]
+}

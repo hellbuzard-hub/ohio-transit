@@ -50,9 +50,9 @@ for legs, tag in ((False, "a port at both doors"), (True, "swap yards")):
     z = payback("I-71", legs, build_yr=4, rise=.02)[0]; say(f"both at once, {tag}", z); R[f"chance 5,000 pays, both at once, {tag}"] = float((z <= 5000).mean()); print(f"    chance that 5,000 a day is enough: {(z <= 5000).mean():.0%}")
 def first(P, line=60):                                                              # the first piece, 94 miles, 60-mile trips: fixes.py's sum on the draws
     like = P is K; b1 = swarm(6000, P, "I-71", line=line); st = spread([vol(6000)["station"] * k for k in (.35, 1, 2.2)], like) * 1e6 * 94 / 695; c40 = crf(P["rate"], 40)
-    f94 = [v * 94 / 227 for v in g["ONCE71"]]; f94 = [f94[0] / f94[1] * (2326 + fx["fix_i71_musd"][1] * 94 / 227), 2326 + fx["fix_i71_musd"][1] * 94 / 227, f94[2] / f94[1] * (2326 + fx["fix_i71_musd"][1] * 94 / 227)]
+    fix94 = fx["wave3_i71_musd"][1] * 94 / 227; piece = 2326 + fix94 + fx["route_musd"][1] * F.PIECE; f94 = [v / g["ONCE71"][1] * piece for v in g["ONCE71"]]      # the move off the highway touches 28 of these 94 miles, the rest was farmland already
     build = spread(f94, like) * 1e6; var = sum(z for n, z in b1["parts"].items() if "upkeep" not in n) + b1["ports"]; gain = truck(line / 1.11, P)["own"] - var
-    n = (P["track_upkeep"] + P["control_mile"]) * 94 + P["power_upkeep"] * (st + fx["fix_i71_musd"][1] * 1e6 * 94 / 227) + (build + st) * c40; return np.where(gain > 0, n / np.maximum(gain, 1e-9) / 300, np.inf)
+    n = (P["track_upkeep"] + P["control_mile"]) * 94 + P["power_upkeep"] * (st + fix94 * 1e6) + (build + st) * c40; return np.where(gain > 0, n / np.maximum(gain, 1e-9) / 300, np.inf)
 z = first(D); say("the first 94 miles, Jeffersonville to Intel, a port at both doors", [min(v, 1e6) for v in q(z)], like=one(first(K)))
 
 print("THE BIGGEST GUESS: how far trucks run empty. The sheet uses a third (17 to 50%); the national average was about a sixth in 2024")
@@ -65,4 +65,4 @@ time_yr = (1.028 + .40 + .11 + .008) * 1.02 * 86000; dist = 2.50 - (1.028 + .40 
 for e in (.167, .25, .33):
     mi = 121.7 / (1 - e); h = mi / 50 + 3; lo, hi = (mi * dist + h * time_yr / y for y in (2600, 2150)); R[f"by the hour {e:.3f}"] = [lo, hi]; ours = float(np.median(yard))
     print(f"  by the hour, {e:5.1%} empty: {mi:.0f} miles, {h:.1f} hours: ${lo:,.0f} to ${hi:,.0f}; ours is {1 - ours / lo:.0%} to {1 - ours / hi:.0%} cheaper with swap yards")
-json.dump(R, open(os.path.join(H, "money5.json"), "w", encoding="utf-8"), indent=1)
+json.dump(R, open(os.path.join(H, f"money5{F.TAG}.json"), "w", encoding="utf-8"), indent=1)

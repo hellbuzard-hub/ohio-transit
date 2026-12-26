@@ -1,0 +1,443 @@
+{
+"homes": {
+"60": [
+22,
+21
+],
+"85": [
+41,
+33
+],
+"250": [
+406,
+192
+],
+"500": [
+1097,
+439
+],
+"1000": [
+3026,
+978
+],
+"1640": [
+6122,
+1777
+]
+},
+"touches": [
+[
+"town",
+"Lebanon",
+-0.0,
+0.5,
+0.55
+],
+[
+"built-up area",
+"Cincinnati, OH--KY",
+0.3,
+0.5,
+0.26
+],
+[
+"built-up area",
+"Cincinnati, OH--KY",
+1.7,
+2.8,
+1.04
+],
+[
+"town",
+"Lebanon",
+1.7,
+2.8,
+1.03
+],
+[
+"airport",
+"Bethesda Arrow Springs, PRI",
+2.9,
+null,
+0.31
+],
+[
+"town",
+"Lebanon",
+3.2,
+3.5,
+0.24
+],
+[
+"place",
+"Oakland, CLINTON",
+19.9,
+null,
+0.1
+],
+[
+"airport",
+"Hanshells Flying Apple, PRI",
+35.4,
+null,
+0.34
+],
+[
+"place",
+"Luttrell, FAYETTE",
+35.7,
+null,
+0.47
+],
+[
+"place",
+"Yatesville, FAYETTE",
+48.3,
+null,
+0.36
+],
+[
+"airport",
+"Port-O-John, PRI",
+62.9,
+null,
+0.4
+],
+[
+"scenic river",
+"Big Darby Creek",
+65.5,
+null,
+0
+],
+[
+"scenic river",
+"Big Darby Creek",
+65.5,
+null,
+0
+],
+[
+"airport",
+"Millertime Airport, PRI",
+69.0,
+null,
+0.75
+],
+[
+"place",
+"North Condit, DELAWARE",
+127.2,
+null,
+0.31
+],
+[
+"place",
+"Olive Green, DELAWARE",
+131.5,
+null,
+0.47
+],
+[
+"place",
+"East Liberty, DELAWARE",
+132.0,
+null,
+0.22
+],
+[
+"place",
+"Pagetown, MORROW",
+134.3,
+null,
+0.44
+],
+[
+"place",
+"Fargo, MORROW",
+134.4,
+null,
+0.24
+],
+[
+"park",
+"OH DoA Easement (UNKE, STAT) (195 acres)",
+145.0,
+145.1,
+0.01
+],
+[
+"place",
+"Waterford, KNOX",
+152.9,
+null,
+0.06
+],
+[
+"town",
+"Bellville",
+159.8,
+160.1,
+0.28
+],
+[
+"town",
+"Bellville",
+160.1,
+160.1,
+0.01
+],
+[
+"town",
+"Bellville",
+160.8,
+160.9,
+0.01
+],
+[
+"place",
+"Little Washington, RICHLAND",
+165.9,
+null,
+0.42
+],
+[
+"built-up area",
+"Mansfield, OH",
+167.5,
+167.9,
+0.32
+],
+[
+"airport",
+"Rall Field, PRI",
+171.1,
+null,
+0.25
+],
+[
+"built-up area",
+"Mansfield, OH",
+172.7,
+172.8,
+0.14
+],
+[
+"park",
+"Charles Mill Lake (SREC, NGO) (2389 acres)",
+174.0,
+174.4,
+0.34
+],
+[
+"lake",
+"unnamed, swamp (24 acres)",
+174.4,
+174.4,
+0.0
+],
+[
+"place",
+"Pleasant Home, WAYNE",
+190.9,
+null,
+0.41
+],
+[
+"town",
+"Seville",
+205.9,
+206.2,
+0.24
+],
+[
+"place",
+"Poe, MEDINA",
+211.0,
+null,
+0.09
+],
+[
+"place",
+"Poe, MEDINA",
+211.0,
+null,
+0.1
+],
+[
+"park",
+"Hill and Dale Shooting Reserve (PREC, PVT) (337 acres)",
+211.3,
+211.8,
+0.53
+],
+[
+"park",
+"Hill and Dale Shooting Reserve (PREC, PVT) (337 acres)",
+211.9,
+212.0,
+0.11
+],
+[
+"built-up area",
+"Medina, OH",
+212.6,
+213.4,
+0.79
+]
+],
+"homes_farmland": {
+"60": [
+14,
+3
+],
+"85": [
+25,
+8
+],
+"250": [
+198,
+38
+],
+"500": [
+504,
+84
+],
+"1000": [
+1508,
+154
+],
+"1640": [
+3101,
+264
+]
+},
+"touches_farmland": [
+[
+"park",
+"American Electric Power - Pickway Plant (POTH, PVT) (579 acres)",
+74.6,
+74.7,
+0.05
+],
+[
+"park",
+"American Electric Power - Pickway Plant (POTH, PVT) (579 acres)",
+74.8,
+75.7,
+0.87
+],
+[
+"place",
+"Duvall, PICKAWAY",
+78.7,
+null,
+0.22
+],
+[
+"town",
+"Lithopolis",
+87.4,
+87.4,
+0.05
+],
+[
+"place",
+"Jefferson, FAIRFIELD",
+90.1,
+null,
+0.4
+],
+[
+"place",
+"Harley, FAIRFIELD",
+94.8,
+null,
+0.26
+],
+[
+"place",
+"Stoudertown, FAIRFIELD",
+95.6,
+null,
+0.39
+],
+[
+"airport",
+"Lee's Dogpatch, PRI",
+102.2,
+null,
+0.23
+],
+[
+"built-up area",
+"Columbus, OH",
+102.7,
+103.5,
+0.73
+],
+[
+"place",
+"Happy Homes, LICKING",
+105.5,
+null,
+0.43
+],
+[
+"built-up area",
+"Columbus, OH",
+107.0,
+107.5,
+0.52
+],
+[
+"lake",
+"unnamed, swamp (7 acres)",
+107.6,
+107.7,
+0.02
+],
+[
+"place",
+"Ash, LICKING",
+111.0,
+null,
+0.41
+],
+[
+"place",
+"Panhandle Corners, LICKING",
+112.6,
+null,
+0.48
+],
+[
+"town",
+"New Albany",
+114.9,
+116.6,
+1.71
+],
+[
+"park",
+"Ohio to Erie Trail (LREC, LOC) (52 acres)",
+126.5,
+126.5,
+0.0
+],
+[
+"place",
+"Condit, DELAWARE",
+126.8,
+null,
+0.5
+],
+[
+"place",
+"North Condit, DELAWARE",
+127.0,
+null,
+0.23
+]
+]
+}

@@ -1,0 +1,16 @@
+{
+ "towns_without_track": [
+  "Middletown",
+  "Springfield",
+  "Sidney-Anna",
+  "Lima",
+  "Findlay",
+  "Lordstown",
+  "Newark",
+  "Coshocton",
+  "Dennison",
+  "Mingo Junction"
+ ],
+ "share_of_the_old_pattern_that_rides": 0.655,
+ "scaled_up_by": 0.916
+}

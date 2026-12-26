@@ -2,6 +2,8 @@
 // Units: 1 = 1 inch, x across the car, y along it, z up from the top of the rail. Needs three.js r128 and data/models.js.
 {
   const M = window.MODELS, T = window.THREE, box = document.getElementById('stage'), $ = id => document.getElementById(id);
+  const off = () => { box.classList.add('no3d'); $('say').textContent = 'These buttons need 3D, so they are off.'; document.querySelectorAll('[data-act]').forEach(b => { b.disabled = true; }); };
+  if (!T) { off(); throw new Error('three.js did not load'); }
   const LEN = 524, FT = 12, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const V = (x, y, z) => new T.Vector3(x, y, z), rad = d => d * Math.PI / 180;
 
@@ -88,7 +90,7 @@
 
   const api = window.CAR3D = {};
   let gl;
-  try { gl = new T.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'low-power' }); } catch (e) { box.classList.add('no3d'); throw e; }
+  try { gl = new T.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'low-power' }); } catch (e) { off(); throw e; }
   gl.shadowMap.enabled = true; gl.shadowMap.type = T.PCFSoftShadowMap; gl.outputEncoding = T.sRGBEncoding;
   box.prepend(gl.domElement);
   const scene = new T.Scene(), cam = new T.PerspectiveCamera(32, 1, 20, 9000); cam.up.set(0, 0, 1);
@@ -271,5 +273,5 @@
   document.querySelectorAll('[data-act]').forEach(b => b.addEventListener('click', () => api.run(b.dataset.act)));
   new ResizeObserver(size).observe(box);
   new IntersectionObserver(es => { shown = es[0].isIntersecting; if (shown) wake(); }).observe(box);
-  size(); acts.look(); go('look', true);
+  size(); api.run('look'); go('look', true);
 }

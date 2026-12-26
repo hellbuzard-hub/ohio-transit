@@ -1,0 +1,1367 @@
+{
+"states": [
+{
+"name": "Alabama",
+"pop": 5024279,
+"lat": 33.016191,
+"lon": -86.753353,
+"from_ohio": 1304,
+"miles": 612,
+"port": "Savannah",
+"from_china": 6087
+},
+{
+"name": "Arizona",
+"pop": 7151502,
+"lat": 33.371388,
+"lon": -111.882468,
+"from_ohio": 2829,
+"miles": 1938,
+"port": "Los Angeles",
+"from_china": 4790
+},
+{
+"name": "Arkansas",
+"pop": 3011524,
+"lat": 35.199251,
+"lon": -92.713212,
+"from_ohio": 1441,
+"miles": 732,
+"port": "Houston",
+"from_china": 6179
+},
+{
+"name": "California",
+"pop": 39538223,
+"lat": 35.491035,
+"lon": -119.347852,
+"from_ohio": 3287,
+"miles": 2336,
+"port": "Los Angeles",
+"from_china": 4321
+},
+{
+"name": "Colorado",
+"pop": 5773714,
+"lat": 39.534747,
+"lon": -105.185361,
+"from_ohio": 2183,
+"miles": 1376,
+"port": "Los Angeles",
+"from_china": 5408
+},
+{
+"name": "Connecticut",
+"pop": 3605944,
+"lat": 41.492835,
+"lon": -72.878714,
+"from_ohio": 1326,
+"miles": 631,
+"port": "Newark",
+"from_china": 5506
+},
+{
+"name": "Delaware",
+"pop": 989948,
+"lat": 39.333614,
+"lon": -75.547709,
+"from_ohio": 1136,
+"miles": 466,
+"port": "Newark",
+"from_china": 5612
+},
+{
+"name": "District of Columbia",
+"pop": 689545,
+"lat": 38.910168,
+"lon": -77.013993,
+"from_ohio": 1040,
+"miles": 383,
+"port": "Norfolk",
+"from_china": 5690
+},
+{
+"name": "Florida",
+"pop": 21538187,
+"lat": 27.839295,
+"lon": -81.636016,
+"from_ohio": 1732,
+"miles": 984,
+"port": "Savannah",
+"from_china": 6040
+},
+{
+"name": "Georgia",
+"pop": 10711908,
+"lat": 33.410677,
+"lon": -83.891248,
+"from_ohio": 1213,
+"miles": 533,
+"port": "Savannah",
+"from_china": 5815
+},
+{
+"name": "Idaho",
+"pop": 1839106,
+"lat": 44.220476,
+"lon": -115.22461,
+"from_ohio": 2844,
+"miles": 1951,
+"port": "Seattle",
+"from_china": 4852
+},
+{
+"name": "Illinois",
+"pop": 12812508,
+"lat": 41.312077,
+"lon": -88.372974,
+"from_ohio": 1000,
+"miles": 348,
+"port": "Los Angeles",
+"from_china": 6595
+},
+{
+"name": "Indiana",
+"pop": 6785528,
+"lat": 40.144178,
+"lon": -86.251589,
+"from_ohio": 744,
+"miles": 202,
+"port": "Norfolk",
+"from_china": 6421
+},
+{
+"name": "Iowa",
+"pop": 3190369,
+"lat": 41.93663,
+"lon": -93.037218,
+"from_ohio": 1329,
+"miles": 634,
+"port": "Seattle",
+"from_china": 6287
+},
+{
+"name": "Kansas",
+"pop": 2937880,
+"lat": 38.480984,
+"lon": -96.409286,
+"from_ohio": 1575,
+"miles": 848,
+"port": "Los Angeles",
+"from_china": 5990
+},
+{
+"name": "Kentucky",
+"pop": 4505836,
+"lat": 37.838308,
+"lon": -85.261296,
+"from_ohio": 802,
+"miles": 223,
+"port": "Savannah",
+"from_china": 6256
+},
+{
+"name": "Louisiana",
+"pop": 4657757,
+"lat": 30.696198,
+"lon": -91.474266,
+"from_ohio": 1674,
+"miles": 934,
+"port": "Houston",
+"from_china": 5938
+},
+{
+"name": "Maine",
+"pop": 1362359,
+"lat": 44.267404,
+"lon": -69.764596,
+"from_ohio": 1595,
+"miles": 865,
+"port": "Newark",
+"from_china": 6087
+},
+{
+"name": "Maryland",
+"pop": 6177224,
+"lat": 39.136636,
+"lon": -76.802227,
+"from_ohio": 1050,
+"miles": 391,
+"port": "Norfolk",
+"from_china": 5731
+},
+{
+"name": "Massachusetts",
+"pop": 7029917,
+"lat": 42.273659,
+"lon": -71.350366,
+"from_ohio": 1442,
+"miles": 732,
+"port": "Newark",
+"from_china": 5811
+},
+{
+"name": "Michigan",
+"pop": 10077331,
+"lat": 42.864675,
+"lon": -84.213172,
+"from_ohio": 865,
+"miles": 246,
+"port": "Newark",
+"from_china": 6365
+},
+{
+"name": "Minnesota",
+"pop": 5706494,
+"lat": 45.18999,
+"lon": -93.558751,
+"from_ohio": 1471,
+"miles": 757,
+"port": "Seattle",
+"from_china": 6144
+},
+{
+"name": "Mississippi",
+"pop": 2961279,
+"lat": 32.575361,
+"lon": -89.566275,
+"from_ohio": 1445,
+"miles": 734,
+"port": "Houston",
+"from_china": 6147
+},
+{
+"name": "Missouri",
+"pop": 6154913,
+"lat": 38.432921,
+"lon": -92.234929,
+"from_ohio": 1281,
+"miles": 592,
+"port": "Los Angeles",
+"from_china": 6291
+},
+{
+"name": "Montana",
+"pop": 1084225,
+"lat": 46.760509,
+"lon": -111.318567,
+"from_ohio": 2604,
+"miles": 1742,
+"port": "Seattle",
+"from_china": 4996
+},
+{
+"name": "Nebraska",
+"pop": 1961504,
+"lat": 41.167883,
+"lon": -97.222143,
+"from_ohio": 1610,
+"miles": 878,
+"port": "Los Angeles",
+"from_china": 5989
+},
+{
+"name": "Nevada",
+"pop": 3104614,
+"lat": 37.015907,
+"lon": -116.173753,
+"from_ohio": 3016,
+"miles": 2101,
+"port": "Los Angeles",
+"from_china": 4638
+},
+{
+"name": "New Hampshire",
+"pop": 1377529,
+"lat": 43.149147,
+"lon": -71.455608,
+"from_ohio": 1455,
+"miles": 743,
+"port": "Newark",
+"from_china": 5932
+},
+{
+"name": "New Jersey",
+"pop": 9288994,
+"lat": 40.438248,
+"lon": -74.424465,
+"from_ohio": 1210,
+"miles": 530,
+"port": "Newark",
+"from_china": 5302
+},
+{
+"name": "New Mexico",
+"pop": 2117522,
+"lat": 34.607808,
+"lon": -106.332167,
+"from_ohio": 2391,
+"miles": 1557,
+"port": "Los Angeles",
+"from_china": 5216
+},
+{
+"name": "New York",
+"pop": 20201249,
+"lat": 41.471783,
+"lon": -74.590827,
+"from_ohio": 1208,
+"miles": 529,
+"port": "Newark",
+"from_china": 5417
+},
+{
+"name": "North Carolina",
+"pop": 10439388,
+"lat": 35.538715,
+"lon": -79.675021,
+"from_ohio": 1078,
+"miles": 415,
+"port": "Norfolk",
+"from_china": 5899
+},
+{
+"name": "North Dakota",
+"pop": 779094,
+"lat": 47.33954,
+"lon": -99.444952,
+"from_ohio": 1898,
+"miles": 1129,
+"port": "Seattle",
+"from_china": 5730
+},
+{
+"name": "Ohio",
+"pop": 11799448,
+"lat": 40.438553,
+"lon": -82.796902,
+"from_ohio": 301,
+"miles": 40,
+"port": "Norfolk",
+"from_china": 6212
+},
+{
+"name": "Oklahoma",
+"pop": 3959353,
+"lat": 35.606866,
+"lon": -96.854171,
+"from_ohio": 1695,
+"miles": 952,
+"port": "Los Angeles",
+"from_china": 5938
+},
+{
+"name": "Oregon",
+"pop": 4237256,
+"lat": 44.753509,
+"lon": -122.588257,
+"from_ohio": 3329,
+"miles": 2373,
+"port": "Seattle",
+"from_china": 4512
+},
+{
+"name": "Pennsylvania",
+"pop": 13002700,
+"lat": 40.443486,
+"lon": -76.965232,
+"from_ohio": 1030,
+"miles": 374,
+"port": "Newark",
+"from_china": 5706
+},
+{
+"name": "Rhode Island",
+"pop": 1097379,
+"lat": 41.755677,
+"lon": -71.450484,
+"from_ohio": 1428,
+"miles": 720,
+"port": "Newark",
+"from_china": 5737
+},
+{
+"name": "South Carolina",
+"pop": 5118425,
+"lat": 34.022471,
+"lon": -80.996482,
+"from_ohio": 1171,
+"miles": 497,
+"port": "Savannah",
+"from_china": 5649
+},
+{
+"name": "South Dakota",
+"pop": 886667,
+"lat": 43.986511,
+"lon": -98.922285,
+"from_ohio": 1761,
+"miles": 1009,
+"port": "Seattle",
+"from_china": 5844
+},
+{
+"name": "Tennessee",
+"pop": 6910840,
+"lat": 35.821189,
+"lon": -86.332487,
+"from_ohio": 1056,
+"miles": 397,
+"port": "Savannah",
+"from_china": 6166
+},
+{
+"name": "Texas",
+"pop": 29145505,
+"lat": 30.909581,
+"lon": -97.328656,
+"from_ohio": 1971,
+"miles": 1192,
+"port": "Houston",
+"from_china": 5742
+},
+{
+"name": "Utah",
+"pop": 3271616,
+"lat": 40.385835,
+"lon": -111.948021,
+"from_ohio": 2648,
+"miles": 1781,
+"port": "Los Angeles",
+"from_china": 5070
+},
+{
+"name": "Vermont",
+"pop": 643077,
+"lat": 44.101952,
+"lon": -72.82424,
+"from_ohio": 1400,
+"miles": 696,
+"port": "Newark",
+"from_china": 5969
+},
+{
+"name": "Virginia",
+"pop": 8631393,
+"lat": 37.850195,
+"lon": -77.765608,
+"from_ohio": 1026,
+"miles": 370,
+"port": "Norfolk",
+"from_china": 5558
+},
+{
+"name": "Washington",
+"pop": 7705281,
+"lat": 47.329504,
+"lon": -121.63262,
+"from_ohio": 3259,
+"miles": 2312,
+"port": "Seattle",
+"from_china": 4006
+},
+{
+"name": "West Virginia",
+"pop": 1793716,
+"lat": 38.823276,
+"lon": -80.671314,
+"from_ohio": 660,
+"miles": 172,
+"port": "Norfolk",
+"from_china": 6005
+},
+{
+"name": "Wisconsin",
+"pop": 5893718,
+"lat": 43.723662,
+"lon": -89.031445,
+"from_ohio": 1145,
+"miles": 474,
+"port": "Seattle",
+"from_china": 6473
+},
+{
+"name": "Wyoming",
+"pop": 576851,
+"lat": 42.694801,
+"lon": -106.984779,
+"from_ohio": 2288,
+"miles": 1468,
+"port": "Seattle",
+"from_china": 5398
+}
+],
+"goods": {
+"Chairs and sofas": {
+"no import tax": {
+"people": 0.812,
+"states": 44,
+"lost": [
+"Arizona",
+"California",
+"Nevada",
+"Oregon",
+"Washington"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Beds, tables and shelves": {
+"no import tax": {
+"people": 0.812,
+"states": 44,
+"lost": [
+"Arizona",
+"California",
+"Nevada",
+"Oregon",
+"Washington"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Mattresses and bedding": {
+"no import tax": {
+"people": 0.794,
+"states": 41,
+"lost": [
+"Arizona",
+"California",
+"Idaho",
+"Montana",
+"Nevada",
+"Oregon",
+"Utah",
+"Washington"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Plastic housewares and tubs": {
+"no import tax": {
+"people": 0.807,
+"states": 43,
+"lost": [
+"Arizona",
+"California",
+"Idaho",
+"Nevada",
+"Oregon",
+"Washington"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Fridges and freezers": {
+"no import tax": {
+"people": 0.679,
+"states": 37,
+"lost": [
+"Arizona",
+"California",
+"Colorado",
+"Idaho",
+"Montana",
+"Nevada",
+"New Mexico",
+"Oregon",
+"Texas",
+"Utah",
+"Washington",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Washers and dryers": {
+"no import tax": {
+"people": 0.677,
+"states": 36,
+"lost": [
+"Arizona",
+"California",
+"Colorado",
+"Idaho",
+"Montana",
+"Nevada",
+"New Mexico",
+"North Dakota",
+"Oregon",
+"Texas",
+"Utah",
+"Washington",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Stoves and grills": {
+"no import tax": {
+"people": 0.0,
+"states": 0,
+"lost": [
+"Alabama",
+"Arizona",
+"Arkansas",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"District of Columbia",
+"Florida",
+"Georgia",
+"Idaho",
+"Illinois",
+"Indiana",
+"Iowa",
+"Kansas",
+"Kentucky",
+"Louisiana",
+"Maine",
+"Maryland",
+"Massachusetts",
+"Michigan",
+"Minnesota",
+"Mississippi",
+"Missouri",
+"Montana",
+"Nebraska",
+"Nevada",
+"New Hampshire",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Carolina",
+"North Dakota",
+"Ohio",
+"Oklahoma",
+"Oregon",
+"Pennsylvania",
+"Rhode Island",
+"South Carolina",
+"South Dakota",
+"Tennessee",
+"Texas",
+"Utah",
+"Vermont",
+"Virginia",
+"Washington",
+"West Virginia",
+"Wisconsin",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 0.844,
+"states": 46,
+"lost": [
+"California",
+"Oregon",
+"Washington"
+]
+}
+},
+"Small kitchen appliances": {
+"no import tax": {
+"people": 0.844,
+"states": 46,
+"lost": [
+"California",
+"Oregon",
+"Washington"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Air conditioners and fans": {
+"no import tax": {
+"people": 0.0,
+"states": 0,
+"lost": [
+"Alabama",
+"Arizona",
+"Arkansas",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"District of Columbia",
+"Florida",
+"Georgia",
+"Idaho",
+"Illinois",
+"Indiana",
+"Iowa",
+"Kansas",
+"Kentucky",
+"Louisiana",
+"Maine",
+"Maryland",
+"Massachusetts",
+"Michigan",
+"Minnesota",
+"Mississippi",
+"Missouri",
+"Montana",
+"Nebraska",
+"Nevada",
+"New Hampshire",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Carolina",
+"North Dakota",
+"Ohio",
+"Oklahoma",
+"Oregon",
+"Pennsylvania",
+"Rhode Island",
+"South Carolina",
+"South Dakota",
+"Tennessee",
+"Texas",
+"Utah",
+"Vermont",
+"Virginia",
+"Washington",
+"West Virginia",
+"Wisconsin",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Tires": {
+"no import tax": {
+"people": 0.388,
+"states": 19,
+"lost": [
+"Arizona",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"Florida",
+"Idaho",
+"Kansas",
+"Louisiana",
+"Maine",
+"Massachusetts",
+"Montana",
+"Nebraska",
+"Nevada",
+"New Hampshire",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Dakota",
+"Oklahoma",
+"Oregon",
+"Rhode Island",
+"South Carolina",
+"South Dakota",
+"Texas",
+"Utah",
+"Vermont",
+"Virginia",
+"Washington",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Car parts": {
+"no import tax": {
+"people": 0.126,
+"states": 4,
+"lost": [
+"Alabama",
+"Arizona",
+"Arkansas",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"District of Columbia",
+"Florida",
+"Georgia",
+"Idaho",
+"Iowa",
+"Kansas",
+"Kentucky",
+"Louisiana",
+"Maine",
+"Maryland",
+"Massachusetts",
+"Minnesota",
+"Mississippi",
+"Missouri",
+"Montana",
+"Nebraska",
+"Nevada",
+"New Hampshire",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Carolina",
+"North Dakota",
+"Oklahoma",
+"Oregon",
+"Pennsylvania",
+"Rhode Island",
+"South Carolina",
+"South Dakota",
+"Tennessee",
+"Texas",
+"Utah",
+"Vermont",
+"Virginia",
+"Washington",
+"West Virginia",
+"Wisconsin",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Trailers and carts": {
+"no import tax": {
+"people": 0.036,
+"states": 1,
+"lost": [
+"Alabama",
+"Arizona",
+"Arkansas",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"District of Columbia",
+"Florida",
+"Georgia",
+"Idaho",
+"Illinois",
+"Indiana",
+"Iowa",
+"Kansas",
+"Kentucky",
+"Louisiana",
+"Maine",
+"Maryland",
+"Massachusetts",
+"Michigan",
+"Minnesota",
+"Mississippi",
+"Missouri",
+"Montana",
+"Nebraska",
+"Nevada",
+"New Hampshire",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Carolina",
+"North Dakota",
+"Oklahoma",
+"Oregon",
+"Pennsylvania",
+"Rhode Island",
+"South Carolina",
+"South Dakota",
+"Tennessee",
+"Texas",
+"Utah",
+"Vermont",
+"Virginia",
+"Washington",
+"West Virginia",
+"Wisconsin",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 0.834,
+"states": 45,
+"lost": [
+"California",
+"Nevada",
+"Oregon",
+"Washington"
+]
+}
+},
+"Steel racks and hardware": {
+"no import tax": {
+"people": 0.163,
+"states": 7,
+"lost": [
+"Alabama",
+"Arizona",
+"Arkansas",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"District of Columbia",
+"Florida",
+"Georgia",
+"Idaho",
+"Iowa",
+"Kansas",
+"Louisiana",
+"Maine",
+"Maryland",
+"Massachusetts",
+"Minnesota",
+"Mississippi",
+"Missouri",
+"Montana",
+"Nebraska",
+"Nevada",
+"New Hampshire",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Carolina",
+"North Dakota",
+"Oklahoma",
+"Oregon",
+"Pennsylvania",
+"Rhode Island",
+"South Carolina",
+"South Dakota",
+"Tennessee",
+"Texas",
+"Utah",
+"Vermont",
+"Virginia",
+"Washington",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Fitness and sports gear": {
+"no import tax": {
+"people": 0.812,
+"states": 44,
+"lost": [
+"Arizona",
+"California",
+"Nevada",
+"Oregon",
+"Washington"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Vinyl floors": {
+"no import tax": {
+"people": 0.844,
+"states": 46,
+"lost": [
+"California",
+"Oregon",
+"Washington"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Lights": {
+"no import tax": {
+"people": 0.163,
+"states": 7,
+"lost": [
+"Alabama",
+"Arizona",
+"Arkansas",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"District of Columbia",
+"Florida",
+"Georgia",
+"Idaho",
+"Iowa",
+"Kansas",
+"Louisiana",
+"Maine",
+"Maryland",
+"Massachusetts",
+"Minnesota",
+"Mississippi",
+"Missouri",
+"Montana",
+"Nebraska",
+"Nevada",
+"New Hampshire",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Carolina",
+"North Dakota",
+"Oklahoma",
+"Oregon",
+"Pennsylvania",
+"Rhode Island",
+"South Carolina",
+"South Dakota",
+"Tennessee",
+"Texas",
+"Utah",
+"Vermont",
+"Virginia",
+"Washington",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Toys": {
+"no import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Electric motors": {
+"no import tax": {
+"people": 0.163,
+"states": 7,
+"lost": [
+"Alabama",
+"Arizona",
+"Arkansas",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"District of Columbia",
+"Florida",
+"Georgia",
+"Idaho",
+"Iowa",
+"Kansas",
+"Louisiana",
+"Maine",
+"Maryland",
+"Massachusetts",
+"Minnesota",
+"Mississippi",
+"Missouri",
+"Montana",
+"Nebraska",
+"Nevada",
+"New Hampshire",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Carolina",
+"North Dakota",
+"Oklahoma",
+"Oregon",
+"Pennsylvania",
+"Rhode Island",
+"South Carolina",
+"South Dakota",
+"Tennessee",
+"Texas",
+"Utah",
+"Vermont",
+"Virginia",
+"Washington",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Power tools": {
+"no import tax": {
+"people": 0.036,
+"states": 1,
+"lost": [
+"Alabama",
+"Arizona",
+"Arkansas",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"District of Columbia",
+"Florida",
+"Georgia",
+"Idaho",
+"Illinois",
+"Indiana",
+"Iowa",
+"Kansas",
+"Kentucky",
+"Louisiana",
+"Maine",
+"Maryland",
+"Massachusetts",
+"Michigan",
+"Minnesota",
+"Mississippi",
+"Missouri",
+"Montana",
+"Nebraska",
+"Nevada",
+"New Hampshire",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Carolina",
+"North Dakota",
+"Oklahoma",
+"Oregon",
+"Pennsylvania",
+"Rhode Island",
+"South Carolina",
+"South Dakota",
+"Tennessee",
+"Texas",
+"Utah",
+"Vermont",
+"Virginia",
+"Washington",
+"West Virginia",
+"Wisconsin",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Computers": {
+"no import tax": {
+"people": 0.0,
+"states": 0,
+"lost": [
+"Alabama",
+"Arizona",
+"Arkansas",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"District of Columbia",
+"Florida",
+"Georgia",
+"Idaho",
+"Illinois",
+"Indiana",
+"Iowa",
+"Kansas",
+"Kentucky",
+"Louisiana",
+"Maine",
+"Maryland",
+"Massachusetts",
+"Michigan",
+"Minnesota",
+"Mississippi",
+"Missouri",
+"Montana",
+"Nebraska",
+"Nevada",
+"New Hampshire",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Carolina",
+"North Dakota",
+"Ohio",
+"Oklahoma",
+"Oregon",
+"Pennsylvania",
+"Rhode Island",
+"South Carolina",
+"South Dakota",
+"Tennessee",
+"Texas",
+"Utah",
+"Vermont",
+"Virginia",
+"Washington",
+"West Virginia",
+"Wisconsin",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Toilets and sinks": {
+"no import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Car and safety glass": {
+"no import tax": {
+"people": 0.834,
+"states": 45,
+"lost": [
+"California",
+"Nevada",
+"Oregon",
+"Washington"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Paper goods": {
+"no import tax": {
+"people": 0.807,
+"states": 43,
+"lost": [
+"Arizona",
+"California",
+"Idaho",
+"Nevada",
+"Oregon",
+"Washington"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Shoes": {
+"no import tax": {
+"people": 0.834,
+"states": 45,
+"lost": [
+"California",
+"Nevada",
+"Oregon",
+"Washington"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+},
+"Sweaters and shirts": {
+"no import tax": {
+"people": 0.479,
+"states": 28,
+"lost": [
+"Arizona",
+"California",
+"Colorado",
+"Connecticut",
+"Florida",
+"Idaho",
+"Louisiana",
+"Montana",
+"Nevada",
+"New Jersey",
+"New Mexico",
+"New York",
+"North Dakota",
+"Oklahoma",
+"Oregon",
+"Rhode Island",
+"South Dakota",
+"Texas",
+"Utah",
+"Washington",
+"Wyoming"
+]
+},
+"today's lowest import tax": {
+"people": 1.0,
+"states": 49,
+"lost": []
+}
+}
+}
+}

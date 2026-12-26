@@ -1,0 +1,4 @@
+# made again by the scripts: nets/ by rules.py and factories.py, cache.jsonl (every simulated day, 13 MB) by day_runs.py, factories.py and fresh_days.py, 36,256 simulated days, about an hour in all
+nets/
+cache.jsonl
+__pycache__/

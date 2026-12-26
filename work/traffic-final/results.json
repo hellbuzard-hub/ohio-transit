@@ -1,0 +1,2105 @@
+{
+ "read_me": "The final route's heights (work/route-own/profile_own.csv). Rows not run again on them, and so left out of the plan's texts: days, days_the_rules_were_not_picked_on, groups, factories_old_freight, new_freight, same_test_as_before_old_and_new, sheet_if_the_old_rules_stay (early sketch, work/traffic-own).",
+ "sheet": {
+  "hill_slow_mph": {
+   "value": 45,
+   "unit": "mph on every hill: no slow spots",
+   "was": 30,
+   "why": "on its own land the line never falls more than 2%, so a string needs at most 44.8 s there, tail to nose. All six old spots are on that stretch. Nearest to needing one: mile 216.9 going north, near Cleveland, 58.3 s from nose to nose against our own limit of 60. If that dip is 0.2% steeper than measured it is 61.7 and one spot comes back; for a string of ten 53 ft cars it is 60.3 already",
+   "source": "work/traffic-own/rules.py"
+  },
+  "switch_gap_s": {
+   "value": 26.5,
+   "low": 26.5,
+   "high": 52,
+   "unit": "s",
+   "was": 26.5,
+   "why": "on the flat, as before. 45.1 on a long 2% fall, 51.7 at the worst spot of the new line (the 71 was a long 3% fall)",
+   "source": "work/traffic-own/rules.py"
+  },
+  "group_min": {
+   "value": 20,
+   "low": 10,
+   "high": 20,
+   "unit": "minutes between groups leaving a port, but only from 6 to 11 in the morning and from the minute a track is shut until 4 hours after it opens; 10 minutes at all other times",
+   "was": 20,
+   "why": "without the rule 8 of 384 days fall under 95% (worst 92.9%), at 15,000 a day 189 of 384. Kept to those hours it does as well on bad days as all day long, and an average trip is 3.3 minutes shorter",
+   "source": "work/traffic-own/day_runs.py"
+  },
+  "rush_moved": {
+   "value": 0.099,
+   "low": 0.033,
+   "high": 0.165,
+   "unit": "of boxes moved out of the busiest hours",
+   "was": 0.033,
+   "why": "3.3% was enough at 8 am, the one hour tested before (and at 6 am and 3 pm). Shut at 9, 10, 11, noon or 1 pm, 22 of 1,920 days fall under 95% (worst 93.6%), though the average stays over it (95.3% or better). With 6.6% it is 7 days, with one box in ten none. At 15,000 a day not even one in six is quite enough at 10 am (worst 94.8%, 1 of 384)",
+   "source": "work/traffic-own/day_runs.py"
+  },
+  "on_time_normal": {
+   "value": 0.9971,
+   "unit": "of boxes within an hour of plan, 10,000 a day, ordinary day",
+   "was": 0.9944,
+   "why": "new heights and the new rules (rows group_min and rush_moved), 24 days. With the old rules 99.4%, the same as before",
+   "source": "work/traffic-own/day_runs.py"
+  },
+  "on_time_track_shut": {
+   "value": 0.9621,
+   "low": 0.9529,
+   "high": 0.9971,
+   "unit": "of boxes within an hour of plan, 10,000 a day, the worst track shut 2 hours at the worst hour (10 am)",
+   "was": 0.9635,
+   "why": "new rules. Low is the worst of 2,304 days: every first-line track shut in turn at 8, 9, 10, 11, noon and 1. On 1,680 days the rules were not picked on, the worst is 95.3%. The old test shut the track at 8 am only: there the old rules give 96.5%, worst day 95.6%, on the new line (96.4% and 95.5% on the old one), but 95.3% at 10 am",
+   "source": "work/traffic-own/day_runs.py"
+  },
+  "long_block_on_time": {
+   "value": 0.606,
+   "low": 0.59,
+   "high": 0.771,
+   "unit": "of boxes within an hour of plan, both tracks shut 14.5 hours at the worst spot",
+   "was": 0.567,
+   "why": "new rules, shut from 8 am, Columbus South to Columbus North. Low is the worst of 8 days, high the least harmful spot. The new heights alone change nothing: 56.8% against 56.7% with the rush as it is",
+   "source": "work/traffic-own/day_runs.py"
+  },
+  "wet_extra_min": {
+   "value": 10.0,
+   "unit": "minutes more on an average trip, only when the rail is wet",
+   "was": 7.4,
+   "why": "WORSE than in the middle of I-71: more of the line falls 1 to 2%. End to end 16.1 min north, 16.4 south. Still on time: with the new rules the worst of 768 wet days is 95.2%",
+   "source": "work/traffic-own/rules.py"
+  },
+  "cars_owned": {
+   "value": 4333,
+   "unit": "cars",
+   "was": 4333,
+   "why": "no change: with the new rules 3,900 working pass every test at 10,000 a day",
+   "source": "work/traffic-own/day_runs.py"
+  },
+  "factory_cars": {
+   "value": 200,
+   "low": 200,
+   "high": 278,
+   "unit": "cars owned for the factories' own boxes (old freight)",
+   "was": null,
+   "why": "180 working for 840 boxes a day. Part of the fleet, not on top of it, as long as the factories are part of the 10,000. High: no car may carry both goods and parts",
+   "source": "work/traffic-own/factories.py"
+  },
+  "factory_spots_at_parks": {
+   "value": 138,
+   "unit": "loading spots at the four parks (old freight)",
+   "was": null,
+   "why": "2 hours a stay, 85% used, one port for each park; the park beside the mill includes the mill's own spots for steel. Another 112 at Rickenbacker and the two ends of the line. With a port at every door a park needs about 60 to 70% more spots",
+   "source": "work/traffic-own/factories.py"
+  },
+  "own_land_musd_more": {
+   "value": 43,
+   "low": 34,
+   "high": 97,
+   "unit": "$ million more than own_land.py's sum",
+   "was": null,
+   "why": "so that its three pieces meet the old line, no slope is over 2% along the new line itself, and stops lie on 1% or less; the lead's own prices",
+   "source": "work/traffic-own/own_profile.py"
+  },
+  "park_exits_musd": {
+   "value": 20.5,
+   "low": 16.6,
+   "high": 34.9,
+   "unit": "$ million for three new exits, miles 25, 146 and 188",
+   "was": null,
+   "why": "the line engineer's price for an exit on farmland, times three. The factory money charges each park for a mile of side track, not for the exit",
+   "source": "work/traffic-own/factories.py"
+  }
+ },
+ "sheet_if_the_old_rules_stay": {
+  "why": "the same rows if you keep the old rules (3.3% out of the rush, groups every 20 minutes all day) on the new line",
+  "rush_moved": 0.033,
+  "group_min": 20,
+  "on_time_normal": 0.9944,
+  "on_time_track_shut": {
+   "value": 0.953,
+   "low": 0.9358,
+   "high": 0.9944,
+   "note": "worst hour 10 am; at 8 am 96.5%, worst day 95.6%"
+  },
+  "long_block_on_time": {
+   "value": 0.586,
+   "low": 0.562,
+   "high": 0.759
+  }
+ },
+ "same_test_as_before_old_and_new": {
+  "on time, ordinary day": [
+   0.9944,
+   0.9944
+  ],
+  "worst track shut 2 hours at 8 am, average": [
+   0.9635,
+   0.965
+  ],
+  "the same, worst of 384 days": [
+   0.9549,
+   0.9562
+  ],
+  "wet rail, the same, average": [
+   0.9615,
+   0.9631
+  ],
+  "wet rail, the same, worst of 384 days": [
+   0.9501,
+   0.9526
+  ],
+  "both tracks shut 14.5 hours, rush as it is, average": [
+   0.567,
+   0.5681
+  ],
+  "minutes a box, ready to unloaded": [
+   218.2,
+   217.7
+  ]
+ },
+ "height_profile": {
+  "as own_land.py lays it": {
+   "pieces_miss_each_other_ft": [
+    {
+     "mile": 7.7,
+     "miss_ft": 49.4
+    },
+    {
+     "mile": 9.6,
+     "miss_ft": 41.4
+    },
+    {
+     "mile": 68.3,
+     "miss_ft": -4.6
+    },
+    {
+     "mile": 134.8,
+     "miss_ft": 70.0
+    },
+    {
+     "mile": 213.7,
+     "miss_ft": -120.4
+    }
+   ],
+   "slopes_counted_in_I71_miles": {
+    "steepest": 1.99,
+    "miles_over_2": 0.0,
+    "at_mile": 0.0
+   },
+   "slopes_along_the_line_itself": {
+    "steepest": 3.8,
+    "miles_over_2": 28.1,
+    "at_mile": 134.9
+   },
+   "shorter_than_I71_by_miles": 2.5
+  },
+  "price, $ million": {
+   "as_own_land_lays_it": [
+    2128,
+    2689,
+    4462
+   ],
+   "ends tied": {
+    "total": [
+     2109,
+     2662,
+     4407
+    ],
+    "more": [
+     -19,
+     -28,
+     -55
+    ]
+   },
+   "and 2% along the line itself": {
+    "total": [
+     2147,
+     2711,
+     4509
+    ],
+    "more": [
+     20,
+     22,
+     47
+    ]
+   },
+   "and junctions on 1%": {
+    "total": [
+     2162,
+     2732,
+     4559
+    ],
+    "more": [
+     34,
+     43,
+     97
+    ]
+   }
+  },
+  "profile": {
+   "points": 2271,
+   "steepest_by_part": {
+    "own land": {
+     "miles": 145.3,
+     "steepest": 2.0,
+     "miles_over_2": 0.0,
+     "at_mile": 187.0
+    },
+    "river bridge": {
+     "miles": 1.9,
+     "steepest": 2.8,
+     "miles_over_2": 0.6,
+     "at_mile": 8.2
+    },
+    "farmland round Columbus": {
+     "miles": 66.5,
+     "steepest": 2.05,
+     "miles_over_2": 0.5,
+     "at_mile": 76.5
+    },
+    "in the middle, near Cleveland": {
+     "miles": 13.4,
+     "steepest": 2.98,
+     "miles_over_2": 1.4,
+     "at_mile": 217.2
+    }
+   },
+   "steepest_step_into_or_out_of_own_land": 1.77,
+   "slope_within_0_3_miles_of_each_stop": {
+    "South end": 0.98,
+    "Jeffersonville": 0.61,
+    "Columbus South": 0.31,
+    "Columbus North": 0.99,
+    "Mansfield": 0.99,
+    "North end": 2.24,
+    "Wilmington": 0.95,
+    "Ashland": 0.98,
+    "Lodi and Seville": 0.95,
+    "Clinton County": 0.61,
+    "Morrow County": 0.99,
+    "Ashland and Medina Counties": 0.99
+   },
+   "own_land": {
+    "miles": 145.3,
+    "cut_million_cy": 19.3,
+    "fill_million_cy": 10.7,
+    "deepest_cut_ft": 137,
+    "highest_bank_ft": 134,
+    "long_bridge_ft": 2112
+   },
+   "real_length_of_the_line_miles": 226.2,
+   "climbs_ft": {
+    "north": 6081,
+    "south": 5837
+   },
+   "climbs_ft_in_the_middle_of_I71": {
+    "north": 4281,
+    "south": 4069
+   }
+  },
+  "guesses": [
+   "3 miles to move a mile sideways",
+   "the ground on those moves, blended from the two measured lines",
+   "1% or less for 0.3 mile each side of a stop"
+  ]
+ },
+ "stopping_rule": {
+  "spacing": {
+   "old": {
+    "slow_spots_30_mph": {
+     "north": [
+      [
+       150.3,
+       150.8
+      ],
+      [
+       171.0,
+       171.6
+      ],
+      [
+       210.6,
+       211.7
+      ]
+     ],
+     "south": [
+      [
+       176.5,
+       175.7
+      ],
+      [
+       162.0,
+       161.5
+      ],
+      [
+       150.3,
+       150.2
+      ]
+     ]
+    },
+    "at_45": {
+     "South end > Wilmington": {
+      "every_s": 55.1,
+      "gap_s": 48.5,
+      "mph": 45.0,
+      "mile": 7.9
+     },
+     "Wilmington > South end": {
+      "every_s": 54.1,
+      "gap_s": 47.5,
+      "mph": 45.0,
+      "mile": 5.0
+     },
+     "Wilmington > Jeffersonville": {
+      "every_s": 36.9,
+      "gap_s": 30.2,
+      "mph": 45.0,
+      "mile": 37.8
+     },
+     "Jeffersonville > Wilmington": {
+      "every_s": 41.8,
+      "gap_s": 35.2,
+      "mph": 45.0,
+      "mile": 31.2
+     },
+     "Jeffersonville > Columbus South": {
+      "every_s": 50.8,
+      "gap_s": 44.1,
+      "mph": 45.0,
+      "mile": 65.1
+     },
+     "Columbus South > Jeffersonville": {
+      "every_s": 51.1,
+      "gap_s": 44.5,
+      "mph": 45.0,
+      "mile": 67.3
+     },
+     "Columbus South > Columbus North": {
+      "every_s": 51.8,
+      "gap_s": 45.1,
+      "mph": 45.0,
+      "mile": 88.6
+     },
+     "Columbus North > Columbus South": {
+      "every_s": 51.8,
+      "gap_s": 45.1,
+      "mph": 45.0,
+      "mile": 86.9
+     },
+     "Columbus North > Mansfield": {
+      "every_s": 62.1,
+      "gap_s": 55.5,
+      "mph": 45.0,
+      "mile": 150.5
+     },
+     "Mansfield > Columbus North": {
+      "every_s": 66.1,
+      "gap_s": 59.4,
+      "mph": 45.0,
+      "mile": 161.7
+     },
+     "Mansfield > Ashland": {
+      "every_s": 71.8,
+      "gap_s": 65.2,
+      "mph": 45.0,
+      "mile": 171.2
+     },
+     "Ashland > Mansfield": {
+      "every_s": 75.9,
+      "gap_s": 69.3,
+      "mph": 45.0,
+      "mile": 176.1
+     },
+     "Ashland > Lodi and Seville": {
+      "every_s": 59.8,
+      "gap_s": 53.2,
+      "mph": 45.0,
+      "mile": 189.5
+     },
+     "Lodi and Seville > Ashland": {
+      "every_s": 59.5,
+      "gap_s": 52.9,
+      "mph": 45.0,
+      "mile": 185.6
+     },
+     "Lodi and Seville > North end": {
+      "every_s": 72.4,
+      "gap_s": 65.8,
+      "mph": 45.0,
+      "mile": 211.3
+     },
+     "North end > Lodi and Seville": {
+      "every_s": 52.5,
+      "gap_s": 45.9,
+      "mph": 45.0,
+      "mile": 207.0
+     }
+    },
+    "with_slow_spots": {
+     "South end > Wilmington": {
+      "every_s": 55.1,
+      "gap_s": 48.5,
+      "mph": 45.0,
+      "mile": 7.9
+     },
+     "Wilmington > South end": {
+      "every_s": 54.1,
+      "gap_s": 47.5,
+      "mph": 45.0,
+      "mile": 5.0
+     },
+     "Wilmington > Jeffersonville": {
+      "every_s": 36.9,
+      "gap_s": 30.2,
+      "mph": 45.0,
+      "mile": 37.8
+     },
+     "Jeffersonville > Wilmington": {
+      "every_s": 41.8,
+      "gap_s": 35.2,
+      "mph": 45.0,
+      "mile": 31.2
+     },
+     "Jeffersonville > Columbus South": {
+      "every_s": 50.8,
+      "gap_s": 44.1,
+      "mph": 45.0,
+      "mile": 65.1
+     },
+     "Columbus South > Jeffersonville": {
+      "every_s": 51.1,
+      "gap_s": 44.5,
+      "mph": 45.0,
+      "mile": 67.3
+     },
+     "Columbus South > Columbus North": {
+      "every_s": 51.8,
+      "gap_s": 45.1,
+      "mph": 45.0,
+      "mile": 88.6
+     },
+     "Columbus North > Columbus South": {
+      "every_s": 51.8,
+      "gap_s": 45.1,
+      "mph": 45.0,
+      "mile": 86.9
+     },
+     "Columbus North > Mansfield": {
+      "every_s": 58.1,
+      "gap_s": 51.5,
+      "mph": 45.0,
+      "mile": 163.5
+     },
+     "Mansfield > Columbus North": {
+      "every_s": 56.9,
+      "gap_s": 50.3,
+      "mph": 45.0,
+      "mile": 148.2
+     },
+     "Mansfield > Ashland": {
+      "every_s": 58.8,
+      "gap_s": 52.2,
+      "mph": 45.0,
+      "mile": 171.8
+     },
+     "Ashland > Mansfield": {
+      "every_s": 60.9,
+      "gap_s": 51.2,
+      "mph": 30.8,
+      "mile": 176.1
+     },
+     "Ashland > Lodi and Seville": {
+      "every_s": 59.8,
+      "gap_s": 53.2,
+      "mph": 45.0,
+      "mile": 189.5
+     },
+     "Lodi and Seville > Ashland": {
+      "every_s": 59.5,
+      "gap_s": 52.9,
+      "mph": 45.0,
+      "mile": 185.6
+     },
+     "Lodi and Seville > North end": {
+      "every_s": 58.3,
+      "gap_s": 51.7,
+      "mph": 45.0,
+      "mile": 216.9
+     },
+     "North end > Lodi and Seville": {
+      "every_s": 52.5,
+      "gap_s": 45.9,
+      "mph": 45.0,
+      "mile": 207.0
+     }
+    },
+    "slow_spots_cost_min_end_to_end": [
+     1.8,
+     1.3
+    ]
+   },
+   "new": {
+    "slow_spots_30_mph": {
+     "north": [],
+     "south": []
+    },
+    "at_45": {
+     "South end > Wilmington": {
+      "every_s": 55.3,
+      "gap_s": 48.7,
+      "mph": 45.0,
+      "mile": 7.9
+     },
+     "Wilmington > South end": {
+      "every_s": 51.5,
+      "gap_s": 44.9,
+      "mph": 45.0,
+      "mile": 2.7
+     },
+     "Wilmington > Jeffersonville": {
+      "every_s": 40.3,
+      "gap_s": 33.7,
+      "mph": 45.0,
+      "mile": 39.2
+     },
+     "Jeffersonville > Wilmington": {
+      "every_s": 47.2,
+      "gap_s": 40.6,
+      "mph": 45.0,
+      "mile": 31.1
+     },
+     "Jeffersonville > Columbus South": {
+      "every_s": 51.6,
+      "gap_s": 45.0,
+      "mph": 45.0,
+      "mile": 64.9
+     },
+     "Columbus South > Jeffersonville": {
+      "every_s": 51.5,
+      "gap_s": 44.9,
+      "mph": 45.0,
+      "mile": 67.0
+     },
+     "Columbus South > Columbus North": {
+      "every_s": 51.6,
+      "gap_s": 45.0,
+      "mph": 45.0,
+      "mile": 88.7
+     },
+     "Columbus North > Columbus South": {
+      "every_s": 51.6,
+      "gap_s": 45.0,
+      "mph": 45.0,
+      "mile": 87.1
+     },
+     "Columbus North > Mansfield": {
+      "every_s": 51.6,
+      "gap_s": 45.0,
+      "mph": 45.0,
+      "mile": 151.8
+     },
+     "Mansfield > Columbus North": {
+      "every_s": 51.6,
+      "gap_s": 45.0,
+      "mph": 45.0,
+      "mile": 165.0
+     },
+     "Mansfield > Ashland": {
+      "every_s": 51.6,
+      "gap_s": 45.0,
+      "mph": 45.0,
+      "mile": 171.0
+     },
+     "Ashland > Mansfield": {
+      "every_s": 51.6,
+      "gap_s": 45.0,
+      "mph": 45.0,
+      "mile": 175.5
+     },
+     "Ashland > Lodi and Seville": {
+      "every_s": 51.6,
+      "gap_s": 45.0,
+      "mph": 45.0,
+      "mile": 186.3
+     },
+     "Lodi and Seville > Ashland": {
+      "every_s": 51.6,
+      "gap_s": 45.0,
+      "mph": 45.0,
+      "mile": 184.5
+     },
+     "Lodi and Seville > North end": {
+      "every_s": 58.4,
+      "gap_s": 51.8,
+      "mph": 45.0,
+      "mile": 216.9
+     },
+     "North end > Lodi and Seville": {
+      "every_s": 52.0,
+      "gap_s": 45.4,
+      "mph": 45.0,
+      "mile": 214.5
+     }
+    },
+    "worst_by_part": {
+     "own land": {
+      "gap_s": 45.0,
+      "way": "north",
+      "mile": 64.9
+     },
+     "river bridge": {
+      "gap_s": 48.7,
+      "way": "north",
+      "mile": 7.9
+     },
+     "farmland round Columbus": {
+      "gap_s": 45.0,
+      "way": "north",
+      "mile": 88.7
+     },
+     "in the middle, near Cleveland": {
+      "gap_s": 51.8,
+      "way": "north",
+      "mile": 216.9
+     }
+    }
+   }
+  },
+  "gap_s_on_a_steady_slope": {
+   "0% down": 26.5,
+   "1% down": 33.3,
+   "2% down": 45.1,
+   "3% down": 70.8
+  },
+  "worst gap, steps at their real length, s": [
+   51.8,
+   45.4
+  ],
+  "the_dip_near_cleveland": {
+   "limit_s": 60,
+   "0.0% steeper than measured": {
+    "nose_to_nose_s": 58.4,
+    "slow_spots": []
+   },
+   "0.1% steeper than measured": {
+    "nose_to_nose_s": 60.0,
+    "slow_spots": [
+     [
+      216.3,
+      217.1
+     ]
+    ]
+   },
+   "0.2% steeper than measured": {
+    "nose_to_nose_s": 61.7,
+    "slow_spots": [
+     [
+      216.3,
+      217.1
+     ]
+    ]
+   },
+   "0.3% steeper than measured": {
+    "nose_to_nose_s": 63.5,
+    "slow_spots": [
+     [
+      216.4,
+      217.1
+     ]
+    ]
+   },
+   "seconds_more_for_ten_53_ft_cars": 2.0,
+   "nose_to_nose_s_with_ten_53_ft_cars": 60.4
+  },
+  "wet": {
+   "old": {
+    "north": 12.4,
+    "slowest mph, north": 37.3,
+    "south": 12.6,
+    "slowest mph, south": 37.3
+   },
+   "new": {
+    "north": 16.6,
+    "slowest mph, north": 37.3,
+    "south": 17.0,
+    "slowest mph, south": 38.8
+   },
+   "old_avg_trip_min": 7.4,
+   "new_avg_trip_min": 10.0,
+   "old_factor": 1.041,
+   "new_factor": 1.0555
+  },
+  "climbs": {
+   "kw_at_the_wheels": 230.0,
+   "full_car_lb": 98684,
+   "steady_mph": {
+    "1% up": 45,
+    "1.5% up": 45,
+    "2% up": 45,
+    "2.5% up": 40.2,
+    "3% up": 34.8
+   },
+   "old_full": {
+    "minutes_lost_end_to_end": [
+     0.4,
+     0.6
+    ],
+    "slowest_mph": [
+     37,
+     38
+    ],
+    "kwh_a_mile": 1.19
+   },
+   "new_full": {
+    "minutes_lost_end_to_end": [
+     0.0,
+     0.1
+    ],
+    "slowest_mph": [
+     44,
+     42
+    ],
+    "kwh_a_mile": 1.263
+   },
+   "old_empty": {
+    "minutes_lost_end_to_end": [
+     -0.0,
+     -0.0
+    ],
+    "slowest_mph": [
+     45,
+     45
+    ],
+    "kwh_a_mile": 0.831
+   },
+   "new_empty": {
+    "minutes_lost_end_to_end": [
+     -0.0,
+     -0.0
+    ],
+    "slowest_mph": [
+     45,
+     45
+    ],
+    "kwh_a_mile": 0.85
+   }
+  },
+  "factories": {
+   "boxes_a_day": 840.0,
+   "flows": [
+    {
+     "a": "Clinton park",
+     "b": "Columbus South",
+     "boxes": 51.4
+    },
+    {
+     "a": "Clinton park",
+     "b": "North end",
+     "boxes": 25.7
+    },
+    {
+     "a": "Columbus South",
+     "b": "Clinton park",
+     "boxes": 38.6
+    },
+    {
+     "a": "Jeffersonville",
+     "b": "Clinton park",
+     "boxes": 13.0
+    },
+    {
+     "a": "Jeffersonville",
+     "b": "Columbus South",
+     "boxes": 58.8
+    },
+    {
+     "a": "Jeffersonville",
+     "b": "North end",
+     "boxes": 29.4
+    },
+    {
+     "a": "Columbus South",
+     "b": "Jeffersonville",
+     "boxes": 44.1
+    },
+    {
+     "a": "Morrow park",
+     "b": "Columbus South",
+     "boxes": 110.2
+    },
+    {
+     "a": "Morrow park",
+     "b": "South end",
+     "boxes": 41.3
+    },
+    {
+     "a": "Morrow park",
+     "b": "North end",
+     "boxes": 55.1
+    },
+    {
+     "a": "Columbus South",
+     "b": "Morrow park",
+     "boxes": 82.6
+    },
+    {
+     "a": "Jeffersonville",
+     "b": "Morrow park",
+     "boxes": 27.9
+    },
+    {
+     "a": "Ashland-Medina park",
+     "b": "Columbus South",
+     "boxes": 110.2
+    },
+    {
+     "a": "Ashland-Medina park",
+     "b": "South end",
+     "boxes": 41.3
+    },
+    {
+     "a": "Columbus South",
+     "b": "Ashland-Medina park",
+     "boxes": 82.6
+    },
+    {
+     "a": "Jeffersonville",
+     "b": "Ashland-Medina park",
+     "boxes": 27.9
+    }
+   ],
+   "stops": {
+    "South end": 0.0,
+    "Wilmington": 22.5,
+    "Clinton park": 25.0,
+    "Jeffersonville": 40.5,
+    "Columbus South": 79.8,
+    "Columbus North": 114.6,
+    "Morrow park": 146.0,
+    "Mansfield": 168.6,
+    "Ashland": 182.0,
+    "Ashland-Medina park": 188.0,
+    "Lodi and Seville": 203.8,
+    "North end": 227.0
+   },
+   "at_45": {
+    "South end > Wilmington": 48.7,
+    "Wilmington > South end": 44.9,
+    "Wilmington > Clinton park": 33.2,
+    "Clinton park > Wilmington": 38.2,
+    "Clinton park > Jeffersonville": 33.7,
+    "Jeffersonville > Clinton park": 40.6,
+    "Jeffersonville > Columbus South": 45.0,
+    "Columbus South > Jeffersonville": 44.9,
+    "Columbus South > Columbus North": 45.0,
+    "Columbus North > Columbus South": 45.0,
+    "Columbus North > Morrow park": 36.0,
+    "Morrow park > Columbus North": 41.1,
+    "Morrow park > Mansfield": 45.0,
+    "Mansfield > Morrow park": 45.0,
+    "Mansfield > Ashland": 45.0,
+    "Ashland > Mansfield": 45.0,
+    "Ashland > Ashland-Medina park": 45.0,
+    "Ashland-Medina park > Ashland": 45.0,
+    "Ashland-Medina park > Lodi and Seville": 45.0,
+    "Lodi and Seville > Ashland-Medina park": 44.2,
+    "Lodi and Seville > North end": 51.8,
+    "North end > Lodi and Seville": 45.4
+   }
+  }
+ },
+ "days": {
+  "10,000 a day": {
+   "rush as it is": {
+    "old": {
+     "ordinary": 0.9934,
+     "ordinary_worst": 0.9811,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9601,
+     "worst_day": 0.9462,
+     "days_under_95": 1,
+     "days": 384,
+     "min_a_box": 218.4,
+     "cars_in_a_string": 6.47,
+     "both_tracks_14_5_h": {
+      "worst_place": "Columbus South to Columbus North",
+      "average": 0.567,
+      "worst_day": 0.552,
+      "best_place": 0.7523
+     }
+    },
+    "new": {
+     "ordinary": 0.9935,
+     "ordinary_worst": 0.9821,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9619,
+     "worst_day": 0.9482,
+     "days_under_95": 1,
+     "days": 384,
+     "min_a_box": 217.9,
+     "cars_in_a_string": 6.47,
+     "both_tracks_14_5_h": {
+      "worst_place": "Columbus South to Columbus North",
+      "average": 0.5681,
+      "worst_day": 0.5544,
+      "best_place": 0.7529
+     }
+    }
+   },
+   "3.3% of boxes out of the rush": {
+    "old": {
+     "ordinary": 0.9944,
+     "ordinary_worst": 0.9844,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9635,
+     "worst_day": 0.9549,
+     "days_under_95": 0,
+     "days": 384,
+     "min_a_box": 218.2,
+     "cars_in_a_string": 6.34,
+     "both_tracks_14_5_h": {
+      "worst_place": "Columbus South to Columbus North",
+      "average": 0.5848,
+      "worst_day": 0.5609,
+      "best_place": 0.7588
+     }
+    },
+    "new": {
+     "ordinary": 0.9944,
+     "ordinary_worst": 0.9848,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.965,
+     "worst_day": 0.9562,
+     "days_under_95": 0,
+     "days": 384,
+     "min_a_box": 217.7,
+     "cars_in_a_string": 6.34,
+     "both_tracks_14_5_h": {
+      "worst_place": "Columbus South to Columbus North",
+      "average": 0.5856,
+      "worst_day": 0.5625,
+      "best_place": 0.7593
+     }
+    }
+   }
+  },
+  "10,000 a day, wet rail": {
+   "rush as it is": {
+    "old": {
+     "ordinary": 0.9914,
+     "ordinary_worst": 0.9806,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9585,
+     "worst_day": 0.9441,
+     "days_under_95": 3,
+     "days": 384,
+     "min_a_box": 224.3,
+     "cars_in_a_string": 6.48
+    },
+    "new": {
+     "ordinary": 0.9914,
+     "ordinary_worst": 0.9804,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9604,
+     "worst_day": 0.9444,
+     "days_under_95": 2,
+     "days": 384,
+     "min_a_box": 225.0,
+     "cars_in_a_string": 6.48
+    }
+   },
+   "3.3% of boxes out of the rush": {
+    "old": {
+     "ordinary": 0.9919,
+     "ordinary_worst": 0.9828,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9615,
+     "worst_day": 0.9501,
+     "days_under_95": 0,
+     "days": 384,
+     "min_a_box": 224.1,
+     "cars_in_a_string": 6.35
+    },
+    "new": {
+     "ordinary": 0.9919,
+     "ordinary_worst": 0.9829,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9631,
+     "worst_day": 0.9526,
+     "days_under_95": 0,
+     "days": 384,
+     "min_a_box": 224.8,
+     "cars_in_a_string": 6.36
+    }
+   }
+  },
+  "15,000 a day": {
+   "rush as it is": {
+    "old": {
+     "ordinary": 0.9934,
+     "ordinary_worst": 0.9854,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9477,
+     "worst_day": 0.9381,
+     "days_under_95": 27,
+     "days": 384,
+     "min_a_box": 219.7,
+     "cars_in_a_string": 7.01,
+     "both_tracks_14_5_h": {
+      "worst_place": "Columbus South to Columbus North",
+      "average": 0.6081,
+      "worst_day": 0.6014,
+      "best_place": 0.7523
+     }
+    },
+    "new": {
+     "ordinary": 0.9935,
+     "ordinary_worst": 0.9858,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9507,
+     "worst_day": 0.9384,
+     "days_under_95": 14,
+     "days": 384,
+     "min_a_box": 219.2,
+     "cars_in_a_string": 7.01,
+     "both_tracks_14_5_h": {
+      "worst_place": "Columbus South to Columbus North",
+      "average": 0.6087,
+      "worst_day": 0.6014,
+      "best_place": 0.7527
+     }
+    }
+   },
+   "3.3% of boxes out of the rush": {
+    "old": {
+     "ordinary": 0.9942,
+     "ordinary_worst": 0.9891,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9532,
+     "worst_day": 0.9443,
+     "days_under_95": 9,
+     "days": 384,
+     "min_a_box": 219.2,
+     "cars_in_a_string": 6.91,
+     "both_tracks_14_5_h": {
+      "worst_place": "Columbus South to Columbus North",
+      "average": 0.6185,
+      "worst_day": 0.6026,
+      "best_place": 0.7575
+     }
+    },
+    "new": {
+     "ordinary": 0.9942,
+     "ordinary_worst": 0.9888,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9557,
+     "worst_day": 0.9468,
+     "days_under_95": 3,
+     "days": 384,
+     "min_a_box": 218.7,
+     "cars_in_a_string": 6.91,
+     "both_tracks_14_5_h": {
+      "worst_place": "Columbus South to Columbus North",
+      "average": 0.619,
+      "worst_day": 0.6035,
+      "best_place": 0.7582
+     }
+    }
+   },
+   "9.9% of boxes out of the rush": {
+    "old": {
+     "ordinary": 0.996,
+     "ordinary_worst": 0.9916,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9629,
+     "worst_day": 0.9582,
+     "days_under_95": 0,
+     "days": 384,
+     "min_a_box": 218.9,
+     "cars_in_a_string": 6.72
+    },
+    "new": {
+     "ordinary": 0.9961,
+     "ordinary_worst": 0.9916,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9647,
+     "worst_day": 0.96,
+     "days_under_95": 0,
+     "days": 384,
+     "min_a_box": 218.4,
+     "cars_in_a_string": 6.72
+    }
+   }
+  },
+  "15,000 a day, wet rail": {
+   "rush as it is": {
+    "new": {
+     "ordinary": 0.9906,
+     "ordinary_worst": 0.9828,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9489,
+     "worst_day": 0.935,
+     "days_under_95": 17,
+     "days": 384,
+     "min_a_box": 226.2,
+     "cars_in_a_string": 7.02
+    }
+   },
+   "3.3% of boxes out of the rush": {
+    "old": {
+     "ordinary": 0.9911,
+     "ordinary_worst": 0.9848,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9511,
+     "worst_day": 0.9409,
+     "days_under_95": 13,
+     "days": 384,
+     "min_a_box": 225.0,
+     "cars_in_a_string": 6.92
+    },
+    "new": {
+     "ordinary": 0.9912,
+     "ordinary_worst": 0.9849,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.953,
+     "worst_day": 0.9428,
+     "days_under_95": 9,
+     "days": 384,
+     "min_a_box": 225.7,
+     "cars_in_a_string": 6.92
+    }
+   }
+  }
+ },
+ "hour_a_track_shuts": {
+  "THE NEW RULES: 10,000 a day, 9.9% out of the rush, groups every 20 minutes only from 6 to 11 and while a track is shut": {
+   "8 am": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9714,
+    "worst_day": 0.9655,
+    "days_under_95": 0,
+    "days": 384
+   },
+   "9 am": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9672,
+    "worst_day": 0.9553,
+    "days_under_95": 0,
+    "days": 384
+   },
+   "10 am": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9621,
+    "worst_day": 0.9548,
+    "days_under_95": 0,
+    "days": 384
+   },
+   "11 am": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9639,
+    "worst_day": 0.9529,
+    "days_under_95": 0,
+    "days": 384
+   },
+   "12 noon": {
+    "worst_track": "Lodi and Seville > North end",
+    "average": 0.9663,
+    "worst_day": 0.9568,
+    "days_under_95": 0,
+    "days": 384
+   },
+   "1 pm": {
+    "worst_track": "Lodi and Seville > North end",
+    "average": 0.9649,
+    "worst_day": 0.9563,
+    "days_under_95": 0,
+    "days": 384
+   }
+  },
+  "the new rules, wet rail": {
+   "8 am": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9702,
+    "worst_day": 0.9615,
+    "days_under_95": 0,
+    "days": 384
+   },
+   "10 am": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9607,
+    "worst_day": 0.9516,
+    "days_under_95": 0,
+    "days": 384
+   }
+  },
+  "new line, 10,000 a day, 3.3% out of the rush": {
+   "6 am": {
+    "worst_track": "Columbus North > Columbus South",
+    "average": 0.9844,
+    "worst_day": 0.9761,
+    "days_under_95": 0,
+    "days": 384
+   },
+   "8 am": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9649,
+    "worst_day": 0.9562,
+    "days_under_95": 0,
+    "days": 384
+   },
+   "9 am": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9578,
+    "worst_day": 0.9358,
+    "days_under_95": 2,
+    "days": 384
+   },
+   "10 am": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9531,
+    "worst_day": 0.9389,
+    "days_under_95": 6,
+    "days": 384
+   },
+   "11 am": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9572,
+    "worst_day": 0.9415,
+    "days_under_95": 8,
+    "days": 384
+   },
+   "12 noon": {
+    "worst_track": "Lodi and Seville > North end",
+    "average": 0.9573,
+    "worst_day": 0.9468,
+    "days_under_95": 5,
+    "days": 384
+   },
+   "1 pm": {
+    "worst_track": "Lodi and Seville > North end",
+    "average": 0.9608,
+    "worst_day": 0.9486,
+    "days_under_95": 1,
+    "days": 384
+   },
+   "3 pm": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9681,
+    "worst_day": 0.9588,
+    "days_under_95": 0,
+    "days": 384
+   }
+  },
+  "new line, 15,000 a day, 9.9% out of the rush": {
+   "8 am": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9646,
+    "worst_day": 0.9598,
+    "days_under_95": 0,
+    "days": 384
+   },
+   "10 am": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9518,
+    "worst_day": 0.9428,
+    "days_under_95": 7,
+    "days": 384
+   },
+   "12 noon": {
+    "worst_track": "Lodi and Seville > North end",
+    "average": 0.9558,
+    "worst_day": 0.9466,
+    "days_under_95": 2,
+    "days": 384
+   }
+  },
+  "new line, 15,000 a day, 16.5% out of the rush": {
+   "10 am": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9597,
+    "worst_day": 0.9486,
+    "days_under_95": 1,
+    "days": 384
+   }
+  },
+  "old line, 10,000 a day, 3.3% out of the rush": {
+   "8 am": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9635,
+    "worst_day": 0.9549,
+    "days_under_95": 0,
+    "days": 384
+   },
+   "10 am": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9523,
+    "worst_day": 0.9379,
+    "days_under_95": 12,
+    "days": 384
+   }
+  }
+ },
+ "days_the_rules_were_not_picked_on": {
+  "10,000 a day, shut at 9": {
+   "ordinary": 0.9978,
+   "ordinary_worst": 0.9922,
+   "worst_track": "Columbus South > Columbus North",
+   "average": 0.9675,
+   "worst_day": 0.9608,
+   "days_under_95": 0,
+   "days": 384
+  },
+  "10,000 a day, shut at 10": {
+   "ordinary": 0.9978,
+   "ordinary_worst": 0.9922,
+   "worst_track": "Columbus South > Columbus North",
+   "average": 0.9626,
+   "worst_day": 0.9558,
+   "days_under_95": 0,
+   "days": 384
+  },
+  "10,000 a day, shut at 11": {
+   "ordinary": 0.9978,
+   "ordinary_worst": 0.9922,
+   "worst_track": "Columbus South > Columbus North",
+   "average": 0.9642,
+   "worst_day": 0.9592,
+   "days_under_95": 0,
+   "days": 384
+  },
+  "with the new factory freight, shut at 10": {
+   "ordinary": 0.9989,
+   "ordinary_worst": 0.9919,
+   "worst_track": "Columbus South > Columbus North",
+   "average": 0.9648,
+   "worst_day": 0.9531,
+   "days_under_95": 0,
+   "days": 528
+  }
+ },
+ "groups": {
+  "at_10000_a_day": {
+   "every 20 minutes, sorted by turn-off (the rule)": {
+    "rush as it is": {
+     "ordinary": 0.9935,
+     "ordinary_worst": 0.9821,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9619,
+     "worst_day": 0.9482,
+     "days_under_95": 1,
+     "days": 384,
+     "min_a_box": 217.9,
+     "cars_in_a_string": 6.47,
+     "both_tracks_14_5_h": {
+      "worst_place": "Columbus South to Columbus North",
+      "average": 0.5681,
+      "worst_day": 0.5544,
+      "best_place": 0.7529
+     }
+    },
+    "3.3% of boxes out of the rush": {
+     "ordinary": 0.9944,
+     "ordinary_worst": 0.9848,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.965,
+     "worst_day": 0.9562,
+     "days_under_95": 0,
+     "days": 384,
+     "min_a_box": 217.7,
+     "cars_in_a_string": 6.34,
+     "both_tracks_14_5_h": {
+      "worst_place": "Columbus South to Columbus North",
+      "average": 0.5856,
+      "worst_day": 0.5625,
+      "best_place": 0.7593
+     }
+    }
+   },
+   "every 15 minutes, sorted": {
+    "rush as it is": {
+     "ordinary": 0.9944,
+     "ordinary_worst": 0.983,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9607,
+     "worst_day": 0.9463,
+     "days_under_95": 4,
+     "days": 384,
+     "min_a_box": 215.9,
+     "cars_in_a_string": 6.03
+    },
+    "3.3% of boxes out of the rush": {
+     "ordinary": 0.9952,
+     "ordinary_worst": 0.9846,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9647,
+     "worst_day": 0.949,
+     "days_under_95": 1,
+     "days": 384,
+     "min_a_box": 215.6,
+     "cars_in_a_string": 5.9
+    }
+   },
+   "every 10 minutes, sorted": {
+    "rush as it is": {
+     "ordinary": 0.9966,
+     "ordinary_worst": 0.985,
+     "worst_track": "Columbus South > Columbus North",
+     "average": 0.947,
+     "worst_day": 0.9156,
+     "days_under_95": 15,
+     "days": 384,
+     "min_a_box": 212.7,
+     "cars_in_a_string": 5.43
+    },
+    "3.3% of boxes out of the rush": {
+     "ordinary": 0.9975,
+     "ordinary_worst": 0.9894,
+     "worst_track": "Columbus South > Columbus North",
+     "average": 0.9523,
+     "worst_day": 0.929,
+     "days_under_95": 8,
+     "days": 384,
+     "min_a_box": 212.4,
+     "cars_in_a_string": 5.3
+    }
+   },
+   "every 10 minutes, not sorted (no rule)": {
+    "rush as it is": {
+     "ordinary": 0.9965,
+     "ordinary_worst": 0.9849,
+     "worst_track": "Columbus South > Columbus North",
+     "average": 0.9434,
+     "worst_day": 0.9132,
+     "days_under_95": 18,
+     "days": 384,
+     "min_a_box": 212.7,
+     "cars_in_a_string": 5.43
+    }
+   },
+   "every 10 minutes, every 20 only while a track is shut": {
+    "rush as it is": {
+     "ordinary": 0.9966,
+     "ordinary_worst": 0.985,
+     "worst_track": "Columbus South > Columbus North",
+     "average": 0.9623,
+     "worst_day": 0.9345,
+     "days_under_95": 1,
+     "days": 384,
+     "min_a_box": 212.7,
+     "cars_in_a_string": 5.43
+    },
+    "3.3% of boxes out of the rush": {
+     "ordinary": 0.9975,
+     "ordinary_worst": 0.9894,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9653,
+     "worst_day": 0.9445,
+     "days_under_95": 1,
+     "days": 384,
+     "min_a_box": 212.4,
+     "cars_in_a_string": 5.3
+    }
+   },
+   "every 20 minutes from 6 to 11 and while a track is shut, every 10 at all other times": {
+    "rush as it is": {
+     "ordinary": 0.9959,
+     "ordinary_worst": 0.9842,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9636,
+     "worst_day": 0.948,
+     "days_under_95": 1,
+     "days": 384,
+     "min_a_box": 214.7,
+     "cars_in_a_string": 5.96
+    },
+    "3.3% of boxes out of the rush": {
+     "ordinary": 0.9968,
+     "ordinary_worst": 0.9886,
+     "worst_track": "North end > Lodi and Seville",
+     "average": 0.9667,
+     "worst_day": 0.9571,
+     "days_under_95": 0,
+     "days": 384,
+     "min_a_box": 214.4,
+     "cars_in_a_string": 5.82
+    }
+   }
+  },
+  "at_15000_a_day": {
+   "every 20 minutes (the rule), rush as it is": {
+    "ordinary": 0.9935,
+    "ordinary_worst": 0.9858,
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9507,
+    "worst_day": 0.9384,
+    "days_under_95": 14,
+    "days": 384,
+    "min_a_box": 219.2,
+    "cars_in_a_string": 7.01,
+    "both_tracks_14_5_h": {
+     "worst_place": "Columbus South to Columbus North",
+     "average": 0.6087,
+     "worst_day": 0.6014,
+     "best_place": 0.7527
+    }
+   },
+   "every 10 minutes, rush as it is": {
+    "ordinary": 0.9899,
+    "ordinary_worst": 0.9802,
+    "worst_track": "Columbus North > Columbus South",
+    "average": 0.8617,
+    "worst_day": 0.7419,
+    "days_under_95": 189,
+    "days": 384,
+    "min_a_box": 222.6,
+    "cars_in_a_string": 6.03
+   },
+   "every 20 minutes (the rule), 9.9% out of the rush": {
+    "ordinary": 0.9961,
+    "ordinary_worst": 0.9916,
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9647,
+    "worst_day": 0.96,
+    "days_under_95": 0,
+    "days": 384,
+    "min_a_box": 218.4,
+    "cars_in_a_string": 6.72
+   },
+   "every 10 minutes, every 20 only while a track is shut, 9.9% out of the rush": {
+    "ordinary": 0.9969,
+    "ordinary_worst": 0.9915,
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9547,
+    "worst_day": 0.9425,
+    "days_under_95": 5,
+    "days": 384,
+    "min_a_box": 215.7,
+    "cars_in_a_string": 5.66
+   },
+   "every 20 minutes from 6 to 11 and while a track is shut, every 10 at all other times, 9.9% out of the rush": {
+    "ordinary": 0.9977,
+    "ordinary_worst": 0.9942,
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9659,
+    "worst_day": 0.96,
+    "days_under_95": 0,
+    "days": 384,
+    "min_a_box": 215.3,
+    "cars_in_a_string": 6.08
+   }
+  }
+ },
+ "factories_old_freight": {
+  "on_time_at_10000_a_day_factories_part_of_it": {
+   "rush as it is": {
+    "ordinary": 0.9939,
+    "ordinary_worst": 0.9828,
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9654,
+    "worst_day": 0.9509,
+    "days_under_95": 0,
+    "days": 528,
+    "min_a_box": 211.5,
+    "cars_in_a_string": 6.23,
+    "both_tracks_14_5_h": {
+     "worst_place": "Columbus South to Columbus North",
+     "average": 0.5682,
+     "worst_day": 0.5453,
+     "best_place": 0.7647
+    },
+    "factory_boxes_on_time": 1.0,
+    "other_boxes_on_time": 0.9934
+   },
+   "wet rail, rush as it is": {
+    "ordinary": 0.9921,
+    "ordinary_worst": 0.9816,
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9638,
+    "worst_day": 0.9498,
+    "days_under_95": 1,
+    "days": 528,
+    "min_a_box": 218.5,
+    "cars_in_a_string": 6.24,
+    "factory_boxes_on_time": 1.0,
+    "other_boxes_on_time": 0.9913
+   },
+   "3.3% of boxes out of the rush": {
+    "ordinary": 0.9949,
+    "ordinary_worst": 0.9873,
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9686,
+    "worst_day": 0.9554,
+    "days_under_95": 0,
+    "days": 528,
+    "min_a_box": 211.2,
+    "cars_in_a_string": 6.12,
+    "both_tracks_14_5_h": {
+     "worst_place": "Columbus South to Columbus North",
+     "average": 0.5786,
+     "worst_day": 0.5325,
+     "best_place": 0.7714
+    },
+    "factory_boxes_on_time": 1.0,
+    "other_boxes_on_time": 0.9944
+   },
+   "wet rail, 3.3% of boxes out of the rush": {
+    "ordinary": 0.9932,
+    "ordinary_worst": 0.9848,
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9673,
+    "worst_day": 0.9549,
+    "days_under_95": 0,
+    "days": 528,
+    "min_a_box": 218.2,
+    "cars_in_a_string": 6.12,
+    "factory_boxes_on_time": 1.0,
+    "other_boxes_on_time": 0.9926
+   }
+  },
+  "cars": {
+   "the factories alone": {
+    "boxes": 840,
+    "working": 180,
+    "owned": 200,
+    "cars_a_box_a_day": 0.214,
+    "ordinary": 1.0,
+    "worst_track": "Morrow park > Columbus North",
+    "shut_2_h": 0.9799,
+    "empty_miles_for_each_full_mile": 0.29,
+    "hours_from_ready_to_unloaded": 2.3,
+    "most_moving_at_once": 134,
+    "string": 3.4
+   },
+   "the factories alone, no car carries both goods and parts": {
+    "working": 250,
+    "owned": 278
+   },
+   "10,000 a day, old line, rush as it is": {
+    "boxes": 10000,
+    "working": 4200,
+    "owned": 4667,
+    "cars_a_box_a_day": 0.42,
+    "ordinary": 0.9926,
+    "worst_track": "North end > Lodi and Seville",
+    "shut_2_h": 0.9591
+   },
+   "10,000 a day, old line, 3.3% of boxes out of the rush": {
+    "boxes": 10000,
+    "working": 4200,
+    "owned": 4667,
+    "cars_a_box_a_day": 0.42,
+    "ordinary": 0.9937,
+    "worst_track": "North end > Lodi and Seville",
+    "shut_2_h": 0.9628
+   },
+   "10,000 a day, new line, rush as it is": {
+    "boxes": 10000,
+    "working": 4200,
+    "owned": 4667,
+    "cars_a_box_a_day": 0.42,
+    "ordinary": 0.9929,
+    "worst_track": "North end > Lodi and Seville",
+    "shut_2_h": 0.9606
+   },
+   "10,000 a day, new line, 3.3% of boxes out of the rush": {
+    "boxes": 10000,
+    "working": 4200,
+    "owned": 4667,
+    "cars_a_box_a_day": 0.42,
+    "ordinary": 0.9938,
+    "worst_track": "North end > Lodi and Seville",
+    "shut_2_h": 0.9645
+   },
+   "10,000 a day, new line, factories part of it, rush as it is": {
+    "boxes": 10000,
+    "working": 3900,
+    "owned": 4333,
+    "cars_a_box_a_day": 0.39,
+    "ordinary": 0.9944,
+    "worst_track": "North end > Lodi and Seville",
+    "shut_2_h": 0.9655
+   },
+   "10,000 a day, new line, factories part of it, 3.3% of boxes out of the rush": {
+    "boxes": 10000,
+    "working": 3900,
+    "owned": 4333,
+    "cars_a_box_a_day": 0.39,
+    "ordinary": 0.9954,
+    "worst_track": "North end > Lodi and Seville",
+    "shut_2_h": 0.969
+   }
+  },
+  "spots": {
+   "South end": {
+    "spots": 16,
+    "boxes_a_day": 82.6,
+    "busy_on_average": 6.9
+   },
+   "Clinton park": {
+    "spots": 21,
+    "boxes_a_day": 128.7,
+    "busy_on_average": 10.7
+   },
+   "Jeffersonville": {
+    "spots": 32,
+    "boxes_a_day": 201.1,
+    "busy_on_average": 16.8
+   },
+   "Columbus South": {
+    "spots": 77,
+    "boxes_a_day": 578.3,
+    "busy_on_average": 48.2
+   },
+   "Morrow park": {
+    "spots": 45,
+    "boxes_a_day": 317.1,
+    "busy_on_average": 26.4
+   },
+   "Ashland-Medina park": {
+    "spots": 40,
+    "boxes_a_day": 262.0,
+    "busy_on_average": 21.8
+   },
+   "North end": {
+    "spots": 19,
+    "boxes_a_day": 110.2,
+    "busy_on_average": 9.2
+   },
+   "at the four parks": 138,
+   "at the far ends": 112
+  },
+  "doors": {
+   "10,000 a day: one port for the park": {
+    "on_time": 0.9939,
+    "worst_day": 0.9828,
+    "factory_boxes_on_time": 1.0,
+    "other_boxes_on_time": 0.9934,
+    "min_a_box": 211.5,
+    "wait_at_the_parks_junctions_min": 0.1,
+    "longest_wait_there_min": 1.4,
+    "spots": {
+     "Morrow park": 45,
+     "Ashland-Medina park": 39
+    },
+    "spots_at_the_busiest_door": null
+   },
+   "10,000 a day: a port at each door, behind one gate": {
+    "on_time": 0.994,
+    "worst_day": 0.9832,
+    "factory_boxes_on_time": 0.9998,
+    "other_boxes_on_time": 0.9934,
+    "min_a_box": 211.8,
+    "wait_at_the_parks_junctions_min": 0.26,
+    "longest_wait_there_min": 3.6,
+    "spots": {
+     "Morrow park": 72,
+     "Ashland-Medina park": 64
+    },
+    "spots_at_the_busiest_door": 9.8
+   },
+   "10,000 a day: a port at each door, each with its own switch on the main line": {
+    "on_time": 0.9941,
+    "worst_day": 0.9826,
+    "factory_boxes_on_time": 0.9999,
+    "other_boxes_on_time": 0.9936,
+    "min_a_box": 211.6,
+    "wait_at_the_parks_junctions_min": 0.04,
+    "longest_wait_there_min": 1.4,
+    "spots": {
+     "Morrow park": 72,
+     "Ashland-Medina park": 64
+    },
+    "spots_at_the_busiest_door": 9.8
+   },
+   "15,000 a day: one port for the park": {
+    "on_time": 0.995,
+    "worst_day": 0.9905,
+    "factory_boxes_on_time": 1.0,
+    "other_boxes_on_time": 0.9947,
+    "min_a_box": 214.8,
+    "wait_at_the_parks_junctions_min": 0.09,
+    "longest_wait_there_min": 1.3,
+    "spots": {
+     "Morrow park": 45,
+     "Ashland-Medina park": 39
+    },
+    "spots_at_the_busiest_door": null
+   },
+   "15,000 a day: a port at each door, behind one gate": {
+    "on_time": 0.995,
+    "worst_day": 0.9901,
+    "factory_boxes_on_time": 0.9998,
+    "other_boxes_on_time": 0.9947,
+    "min_a_box": 215.3,
+    "wait_at_the_parks_junctions_min": 0.24,
+    "longest_wait_there_min": 3.5,
+    "spots": {
+     "Morrow park": 71,
+     "Ashland-Medina park": 64
+    },
+    "spots_at_the_busiest_door": 10.1
+   },
+   "15,000 a day: a port at each door, each with its own switch on the main line": {
+    "on_time": 0.995,
+    "worst_day": 0.9903,
+    "factory_boxes_on_time": 0.9998,
+    "other_boxes_on_time": 0.9947,
+    "min_a_box": 215.1,
+    "wait_at_the_parks_junctions_min": 0.03,
+    "longest_wait_there_min": 1.6,
+    "spots": {
+     "Morrow park": 70,
+     "Ashland-Medina park": 64
+    },
+    "spots_at_the_busiest_door": 10.1
+   },
+   "10,000 a day: share of the busiest hour the junction at Morrow park is in use": {
+    "hour": 11,
+    "park_strings": 0.073,
+    "passing_strings_both_ways": 0.531
+   },
+   "10,000 a day: share of the busiest hour the junction at Ashland-Medina park is in use": {
+    "hour": 11,
+    "park_strings": 0.045,
+    "passing_strings_both_ways": 0.494
+   },
+   "15,000 a day: share of the busiest hour the junction at Morrow park is in use": {
+    "hour": 11,
+    "park_strings": 0.07,
+    "passing_strings_both_ways": 0.69
+   },
+   "15,000 a day: share of the busiest hour the junction at Ashland-Medina park is in use": {
+    "hour": 10,
+    "park_strings": 0.056,
+    "passing_strings_both_ways": 0.632
+   },
+   "10,000 a day, a track shut 2 hours: one port": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9654,
+    "worst_day": 0.9509,
+    "days_under_95": 0,
+    "days": 528
+   },
+   "10,000 a day, a track shut 2 hours: doors behind a gate": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9645,
+    "worst_day": 0.9479,
+    "days_under_95": 1,
+    "days": 528
+   }
+  },
+  "park_of_eight": {
+   "boxes_out_a_day": 206.6,
+   "boxes_in_a_day": 110.5,
+   "cars_in_an_hour": 8.6,
+   "slides_an_hour": 13.2,
+   "minutes_an_hour_if_strings_stopped_on_the_main_line": 67,
+   "side_track_needed_ft": 2371,
+   "side_track_in_one_exit_ft": 2640,
+   "door_track_miles": 0.9,
+   "cars_held_up_inside_min": 1.5,
+   "park_track_in_use_if_doors_have_no_stub": 0.55,
+   "one_exit_musd": [
+    5.5,
+    6.8,
+    11.6
+   ],
+   "eight_exits_musd": [
+    44.2,
+    54.8,
+    93.1
+   ],
+   "three_new_exits_musd": [
+    16.6,
+    20.5,
+    34.9
+   ],
+   "a_mile_of_side_track_musd": [
+    3.4,
+    4.1,
+    5.6
+   ]
+  },
+  "boxes_a_day": 840.0
+ },
+ "new_freight": {
+  "boxes_a_day_that_move": 767.2,
+  "factories": {
+   "Clinton park": 5.0,
+   "Jeffersonville": 4.0,
+   "Morrow park": 10.0,
+   "Ashland-Medina park": 3.5
+  },
+  "flows": [
+   {
+    "a": "Clinton park",
+    "b": "Columbus South",
+    "boxes": 110.2
+   },
+   {
+    "a": "Columbus South",
+    "b": "Clinton park",
+    "boxes": 55.1
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Clinton park",
+    "boxes": 6.3
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Columbus South",
+    "boxes": 88.2
+   },
+   {
+    "a": "Columbus South",
+    "b": "Jeffersonville",
+    "boxes": 44.1
+   },
+   {
+    "a": "Morrow park",
+    "b": "Columbus South",
+    "boxes": 220.4
+   },
+   {
+    "a": "Columbus South",
+    "b": "Morrow park",
+    "boxes": 110.2
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Morrow park",
+    "boxes": 12.7
+   },
+   {
+    "a": "Ashland-Medina park",
+    "b": "Columbus South",
+    "boxes": 77.1
+   },
+   {
+    "a": "Columbus South",
+    "b": "Ashland-Medina park",
+    "boxes": 38.6
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Ashland-Medina park",
+    "boxes": 4.4
+   }
+  ],
+  "10,000 a day, 3.3% of boxes out of the rush, 3,900 working cars": {
+   "ordinary": 0.9964,
+   "ordinary_worst": 0.9876,
+   "min_a_box": 208.6,
+   "a track shut 2 hours at 8": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9707,
+    "worst_day": 0.9582,
+    "days_under_95": 0,
+    "days": 528
+   },
+   "a track shut 2 hours at 10": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9583,
+    "worst_day": 0.941,
+    "days_under_95": 10,
+    "days": 528
+   }
+  },
+  "Morrow, ten factories: one port with full 2-hour stays": {
+   "on_time": 0.9963,
+   "worst_day": 0.9911,
+   "factory_boxes_on_time": 0.9996,
+   "other_boxes_on_time": 0.996,
+   "min_a_box": 209.0,
+   "wait_at_the_parks_junctions_min": 0.07,
+   "longest_wait_there_min": 1.5,
+   "spots": {
+    "Morrow park": 48
+   },
+   "spots_at_the_busiest_door": null
+  },
+  "Morrow, ten factories: a port at each of the ten doors, behind one gate": {
+   "on_time": 0.9964,
+   "worst_day": 0.9912,
+   "factory_boxes_on_time": 1.0,
+   "other_boxes_on_time": 0.9961,
+   "min_a_box": 209.2,
+   "wait_at_the_parks_junctions_min": 0.24,
+   "longest_wait_there_min": 3.2,
+   "spots": {
+    "Morrow park": 81
+   },
+   "spots_at_the_busiest_door": 8.6
+  },
+  "Morrow, ten factories: each of the ten doors with its own switch on the main line": {
+   "on_time": 0.9962,
+   "worst_day": 0.9908,
+   "factory_boxes_on_time": 0.9996,
+   "other_boxes_on_time": 0.996,
+   "min_a_box": 209.0,
+   "wait_at_the_parks_junctions_min": 0.02,
+   "longest_wait_there_min": 1.6,
+   "spots": {
+    "Morrow park": 81
+   },
+   "spots_at_the_busiest_door": 8.7
+  },
+  "Morrow, ten factories: a swap yard: one port, yard trucks to the ten doors": {
+   "on_time": 0.9963,
+   "worst_day": 0.9911,
+   "factory_boxes_on_time": 0.9996,
+   "other_boxes_on_time": 0.996,
+   "min_a_box": 209.0,
+   "wait_at_the_parks_junctions_min": 0.07,
+   "longest_wait_there_min": 1.5,
+   "spots": {
+    "Morrow park": 18
+   },
+   "spots_at_the_busiest_door": null
+  },
+  "Morrow, ten factories: share of the busiest hour the junction is in use": {
+   "hour": 12,
+   "park_strings": 0.059,
+   "passing_strings_both_ways": 0.504
+  },
+  "Morrow, ten factories: dollars a box": {
+   "boxes_a_day": 343.2,
+   "ports_at_the_doors": {
+    "spots": 81,
+    "a_box": [
+     13.7,
+     26.6,
+     46.8
+    ]
+   },
+   "swap_yard": {
+    "spots": 18,
+    "spots_a_box": [
+     2.7,
+     5.4,
+     9.6
+    ],
+    "yard_truck_a_box": [
+     1.6,
+     62.1,
+     123.1
+    ],
+    "a_box": [
+     4.3,
+     67.5,
+     132.7
+    ]
+   },
+   "doors_win_if_a_yard_truck_trip_costs_more_than": 21.2,
+   "guesses": "half an hour's stay in a swap yard, half a mile inside the park, $60 of waiting at docks a trip (0 to 120)"
+  }
+ },
+ "one_track_14_5_h": {
+  "where": "Lodi and Seville > North end",
+  "shut_from": 8,
+  "average": 0.7517,
+  "worst": 0.7434,
+  "best_place": 0.9105
+ },
+ "cars_in_a_string": 5.53,
+ "worst_hour": "10 am"
+}

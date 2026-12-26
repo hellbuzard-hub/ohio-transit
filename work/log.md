@@ -253,3 +253,84 @@ The owner decided who pays: "Raise the top 10% of earners an extra 6% in tax. Ca
 **Score.** 11 of 12, as before. The tax doesn't change any test.
 
 Refresh order for the tax: `work/lead/tax/megalopolis.py`, `counties.py`, then `worries/sheet.py`, then `web/build_facts.py`.
+
+## Goods that beat China, the line on its own land, and a public research center (December 25, 2026)
+
+The owner: "Do everything needed to make this logically possible. We need Ohio to be this way to outperform Chinese manufacturer goods, a lot of factories automated." Then, while we worked: labor near net zero at the mill, 300,000 robots a month from Texas, 12-hour shifts on the 3-2-2 rotation, more helpers, and last a public research center run by Washington, Ohio and companies. The yes also covered moving the first line out of the middle of I-71.
+
+**Which goods.** We priced 35 kinds, one 40 ft box at a time, made there or here and brought to the same door. With no import tax an ordinary Ohio plant loses on all 35. The rule that works: **make what a ship is worst at.** The trip from China costs about $6,800 a box, 19 to 41% of the price of big, light, cheap goods. Seven kinds pass both our tests: sofas, wood tables, plastic boxes, vinyl floors, bottles, paper cups, safety glass. They come out 5 to 13% cheaper at an Ohio door with no import tax. If China buys the same robots and cuts its price a tenth, they win for most Americans only while today's import taxes last. Vietnam sells America more of these goods than China does, and pays less tax. One tax of 29% on every low-wage country would do for six kinds, 38% for sofas. `work/lead/china/beat.py`, `reach.py`
+
+**A check that went against us.** We guessed that American goods of these kinds cost 1.25 times the Chinese ones. Canada buys both, and in 2025 it really paid 1.31 to 1.93 times as much, 1.55 on average. With that the lead is 1 to 11%, and sofas and plastic boxes just miss our mark. `work/lead/china/canada.py`
+
+**The factories.** 24, in four parks beside the line: 10,180 people on four crews, 12,900 robots (1.3 days of what the owner says Texas will make), $6.9 billion (4.2 to 10.5, guess). They bring the freight list to 4,522 boxes a day. The first two are a test: $276 million, mid 2029. The odds that at least one passes its first try are 63 in 100, both 33. `work/build-planner/factories_first.md`
+
+**The mill.** 689 people for 10 million tons, or 357 with robots from Texas. Pay is about 1% of a ton. Its side income (switching off when the grid is short, selling slag) covers the smaller payroll at even odds at the 2028 grid price, 1 time in 4 at recent prices, never the larger one. Most of it is really money off the mill's own power bill. So "net zero" can happen on the books, but people still work there. A ton costs $995 against $1,415 here and $443 in China. The goods use 3% of its steel, so it starts at 1.5 million tons.
+
+**The new route.** 158.6 miles on its own land beside I-71, 53.3 on farmland round Columbus, a 1.9 mile bridge over the Little Miami, and the last 13 miles before Cleveland in the middle of the highway. The first sketch ran through two towns, a metro park and a lake; the drawn line goes round them. $6.1 billion (4.5 to 8.5) ready for its first car, against $7.1 billion in the middle. Seven old bridges over the track instead of 110, and digging 4 to 5 ft deeper under those seven meets the 21 ft law, so no law has to change. It opens about a year later (2040), because land has to be bought. Nobody has walked it. At Mansfield the track is 22 ft up at the stop itself, so the port belongs just south of it, at route mile 168.7 to 168.9. `work/route-own/`
+
+**Homes nobody had counted.** The first plan's way round Columbus ran within 85 ft of 141 homes, and none of them was in any bill. The line has moved off most of them: 25 are left there and 41 beside I-71, all paid for now. It cuts 545 farms of 15 acres or more in two. `work/lead/route/farms.py`
+
+**Traffic on the new hills.** No hill needs a slow spot now. But our own test had been too kind: it only ever shut a track at 8 am, and the worst hour is 10 am. Now one box in ten has to wait out the rush, not one in thirty. Then the worst of 2,304 days is 95.3% on time. The first runs used an early sketch of the hills; everything the plan uses was run again on the final heights. With both tracks shut for 14.5 hours at the worst spot it is 61%. `work/traffic-own/`, `work/traffic-final/`
+
+**Batteries on the new hills.** With the old 43 power strips, one dead strip near mile 17 took the emptiest car to 8% on the coldest day, under our 10% floor. The strips are now 45, in new places. On the final heights the worst day with one part dead leaves 24% in a car with only half its battery. With the whole battery, two dead strips side by side leave 25% and three leave 13%, and worn packs over three dead strips 16.9%. `work/lead/power_own/`
+
+**The rules for digging changed.** The old one asked for 4,090 signed boxes a day, nearly the whole list. The tax pays to build, so freight only has to pay the upkeep: $81 million a year signed, about 1,110 average boxes a day. The loop to Dayton and Toledo waits until the freight riding and signed pays for running all of it, $249 million a year, two thirds of what the whole list would earn.
+
+**What the second auditor found** (`work/auditor/audit6_whole_plan.md`), all fixed or now said plainly:
+
+- The loop's old starting rule could never be passed. It asked for 3,390 boxes a day on a line that can carry 3,326 before the loop exists.
+- **The loop doesn't pay its own way.** It costs $167 million a year to keep up and brings in $119 million. The first line's surplus carries it: with everything built, the whole line earns 1.5 times its upkeep.
+- "31% cheaper" needs 10,000 boxes a day. With the 4,522 we can count we first said 12% on the whole line. That was too kind: on those boxes' own, shorter trips it is 0%, and 24% on the first line alone (next section).
+- The freight falls $1,207 million a year short of paying back the price of the whole line. We had only ever given the first line's number.
+- The ten new projects' power was never in one sum with the factories'. With all of it, three reactors fall about 700 megawatts short at the worst hour. The mill's switch-off and two spare gas plants close that. The chip plants bring gas plants first, because they open years before the reactors.
+- The train yard the factories need had no date. It is 2036 now, at Rickenbacker.
+- Seven separate yeses are needed. Less than 1 in 100 if they are independent, 1 in 3 at best.
+
+**The research center, last.** Two steps: a rented hall near Columbus in 2028 ($32 million), then a whole center on the line near Jeffersonville in 2033 ($640 million, $86 million a year), only if the first two factories pass. Washington pays half, Ohio and companies a quarter each (our choice). It tests robots, the lock, a burning battery, hacking, the superconducting cable and 900,000 miles of driving before the big money goes in. The hall is worth its price. The whole center doesn't clearly pay for itself. The first superconducting mile now ends at its wall. `work/research-center/`
+
+**ChatGPT's part.** It said the import tax must be settled before the first park, not after, and that we test only two kinds but build four. Both are in the plan.
+
+**Slips.** The first list of goods failed the first audit (toys, mattresses and toilets were in it). A Vietnam sum was too kind to us. Two of our web scripts named this project in their requests; they now give only a plain program name. One script put the old 43 power strips back for the last battery run; it was stopped and run again with 45. The research center's test loop copied the sheet's sharpest curve and grew over ten homes when that number changed; it has its own curve now.
+
+**What stays open.** No buyer, owner, robot price, shipper, agency or land owner has said yes to anything. Nobody has built a lock, burned a battery or run one of these factories.
+
+**Score.** 11 of 12, as before: we can name 92 boxes a day and the target is 1,000. On our own stricter list, 23 of 35 tests are met.
+
+Refresh everything after a number changes: `bash work/lead/refresh.sh` (a few minutes).
+
+## The owner's second PDF, tested, and two branches in place of the loop (December 25, 2026)
+
+The owner sent an 8-page brief built from our own 12 worries: sell the freight service first on hired trucks, give the line, the factories and the mill separate accounts, build the line only when customers book again. It was offered as help, not as an order. We ran its ideas on our own numbers. `work/lead/pilot/`
+
+**Taken.** Trucks go first: 90 days, Columbus to Cleveland and back, about $0.2 million if nobody ships, $0.4 million if 80 loads a day ride and every one loses money. It passes if about 91 loads a day book again. It also measures our biggest guess, how empty trucks run: a third (we are 31% cheaper) or a sixth (16%). Each part now stands alone: the factories don't need the line, the first line pays its upkeep without the mill and the factories in 94 of 100 draws, the mill needs outside buyers. All three shocks at once is an even bet. Trucks can get 37% cheaper before the first line stops paying its upkeep, 20% with no mill and no factories. One decision for each worry, with a mark and a way out. $2 a box for training drivers.
+
+**Not taken.** It would put off the line itself and look at rail again. The owner decided on the line, the tax, the factories and the mill, so they stay.
+
+**The loop, and the closest thing that pays.** The loop can't pay its own upkeep: 7 of 100 draws when it is counted town by town. Two branches can, in 81 of 100: Cleveland to Toledo beside the Turnpike and Jeffersonville to Dayton beside US-35, 164 miles, not 468. Public money $12.8 billion, not $23.2. Open about 2043, not 2047. Five cities are still joined. The catch: Lima, Findlay, Sidney, Springfield, Middletown and Lordstown wait, nothing goes round a blocked branch, Cincinnati to Toledo goes by Cleveland, and about half of what the branches bring in comes from boxes that go well out of their way, much of it steel. Without those the branches fall $21 million a year short too. The loop stays the plan until the owner chooses. `work/lead/legs/`, checked by the second auditor in `work/auditor/audit8_branches.py`
+
+**The auditor's changes to that sum.** Measured road miles in place of guesses, Lorain's iron loaded at Lorain, no use of state track that nobody has paid for, the traffic rule held on the worst day and not the average one, the saving taken on the boxes' own trips.
+
+**A headline that was too kind.** With the boxes we can count, the whole line saves nothing against a truck with swap yards at the city ends (19% with a port at both doors). We had said 12%. The first line alone saves 24% (44%), with the two branches 15% (34%).
+
+**Score.** Still 11 of 12, and 23 of 35.
+
+## Two more helpers: a page tester and a report reader (December 25, 2026)
+
+The owner asked for two more helpers side by side. One used the page as a phone user would, at 320 to 1,280 px, light and dark, with 3D on and off: 30 findings in `work/page-tester/findings.md`. One read the report and the pitch from first word to last and worked 158 printed sums again (129 came out right): 48 findings in `work/auditor/read9_report.md`. Both changed nothing. The lead mended what held up.
+
+**A fire would close I-71 on about 40 miles, not 13.** We had said only the last 13 miles. Our own map says 39.8 of 227: 13.7 in the middle of the highway, 1.9 on the river bridge, and 24.4 where the line on its own land comes nearer than a third of a mile. That is about one fire in six. Four of the 29 side tracks end too near the highway as well. For half of its length on its own land the line lies 0.5 to 1.2 miles off. Nothing was redrawn: the report, the page and the readme now say 40. `work/lead/route/fire_reach.py`
+
+**Power is tighter than we said.** One sum was wrong three ways. The line's own share was a typed 77 megawatts from an older plan (it is 91). The 5% that wires lose was left out. And six parts of the plan had never been counted: Whirlpool's new lines, Amazon's centers, the two defense plants, the water plant, the research center and the train yard, about 138 megawatts together (guesses). Everything needs about 3,204 megawatts on average, so 3,365 must be sent. Three reactors make 3,351. They are about even with it, with nothing to spare; we had said about 300 to spare. At the worst hour they fall 1,242 short. The mill can switch off 342 at least, and five of the chip plants' eight gas plants stay as spares, not two. A fifth reactor would do it without gas for about $10.4 billion (guess). `work/lead/china/power.py`
+
+The lead changed one file in another agent's folder for this: `work/factory-planner/mega.py` now reads the line's power from the number sheet. `work/factory-planner/mega.md` and `work/mega-5000/mega5000.py` still show the older share in their text.
+
+**Old batteries at 45 mph.** "They would run flat" came from the old route. On the new one, worn packs past three dead power strips on the coldest day keep 1.4% from a 75% start and run flat from 60%. At 35 mph they keep 16.9% and 4.4%. So the 35 mph rule is needed and stays. `work/lead/power_own/old_packs_45.py`
+
+**One thing told with two numbers.** Now one each: a box with every cost in it $722 (we also printed $741). The first line alone earns $255 million a year, 3.1 times its upkeep, and $298 million once the loop feeds it. It is paid back at 4,760 boxes a day, not 4,750. Side tracks $190 million. The fixes $255 million on the first line and $654 million on all of it. The loop $16.1 billion with its power stations. The two test factories' goods $483 million a year at China's prices. Upkeep in a box $183.
+
+
+**The page.** The three real faults on a phone are mended: a tap on the map answered off the screen, "Follow a box" left the map out of view, and a rule printed "ohio" with a small letter. So are the numbers that disagreed between sections. Small notes stay, such as steps of 50 on the sliders and a very long page.
+
+**Left alone.** Labels that sit on lines in five figures. `spec/check.py` still prints an old mileage in one line of text; it is the owner's file. The pictures of the page tester were kept outside the project, and the lead took this computer's path out of two of its files.
+
+**Score.** 11 of 12, and 23 of 35 stricter tests, with every proof script run again.

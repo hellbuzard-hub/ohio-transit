@@ -1,0 +1,164 @@
+{
+ "fire, miles of line within 1,640 ft of I-71's drivers": {
+  "before": 161.3,
+  "now": 39.8,
+  "own_land_only": 24.4,
+  "shut_I71_on": "that share of fires"
+ },
+ "homes within 1,640 ft, on the parts that moved": {
+  "before": 8666,
+  "now": 9115,
+  "own_land": 6122,
+  "farmland": 3101
+ },
+ "homes to buy": {
+  "before": 165,
+  "now": 66,
+  "own_land_60_ft": [
+   22,
+   21
+  ],
+  "own_land_85_ft": [
+   41,
+   33
+  ],
+  "own_land_150_ft": [
+   182,
+   88
+  ],
+  "farmland_60_ft": [
+   14,
+   3
+  ],
+  "farmland_85_ft": [
+   25,
+   8
+  ],
+  "farmland_150_ft": [
+   99,
+   23
+  ]
+ },
+ "noise": {
+  "before": "adds 0.2 dB by day and 1.6 at night at a house 150 ft from the middle of I-71",
+  "reach_of_55_dBA_ft": 251,
+  "behind_a_bank_ft": 116,
+  "homes_inside": 607,
+  "on_own_land": 408,
+  "on_farmland": 199,
+  "of_them_already_as_near_to_I71": 6,
+  "homes_inside_if_banked": 177,
+  "old_line_same_reach": 536
+ },
+ "rescue": {
+  "before": "23, one every 10 miles",
+  "now": "29, never more than 8.0 miles apart",
+  "minutes_before": [
+   16.7,
+   18.3
+  ],
+  "minutes_now": [
+   14.0,
+   15.3
+  ],
+  "musd_now": [
+   152,
+   190,
+   297
+  ],
+  "homes_near_all": 61,
+  "spurs_with_no_home_near": 13
+ },
+ "ambulances": {
+  "before": 14,
+  "now": 0,
+  "saved_musd": [
+   4.2,
+   14.0
+  ],
+  "small_roads_closed": 51
+ },
+ "snow": {
+  "before": "thrown into the strip between the tracks inside the walls; it holds 2.4 of the worst days",
+  "now_miles_in_cuts_over_6_ft": 27.8,
+  "miles_on_banks_over_6_ft": 31.2,
+  "miles_near_the_ground": 152.9
+ },
+ "fence": {
+  "before_musd_a_mile_walls_and_screens": [
+   3.86,
+   4.62,
+   7.84
+  ],
+  "now_musd_a_mile_fence": [
+   0.35,
+   0.54,
+   0.78
+  ],
+  "miles_of_fence_two_sides": 317,
+  "saved_musd": [
+   556,
+   648,
+   1120
+  ]
+ },
+ "work inside the highway": {
+  "before_miles": 160.5,
+  "now_miles": 13.4,
+  "night_work_and_traffic_control_adds": [
+   "17%",
+   "21%",
+   "26%"
+  ],
+  "that_share_of_the_old_price_musd": [
+   433,
+   639,
+   1351
+  ]
+ },
+ "trucks landing on the line, one collision in years": {
+  "before": 40,
+  "now": 464,
+  "wall_hits_a_year_before": 848,
+  "wall_hits_now": 73
+ },
+ "power line, miles from the grid stations to the track, all added up": {
+  "before": 15.3,
+  "now": 16.1,
+  "each_before": [
+   1.4,
+   7.4,
+   0.2,
+   0.7,
+   0.7,
+   0.1,
+   2.1,
+   2.2,
+   0.4,
+   0.1
+  ],
+  "each_now": [
+   0.4,
+   6.5,
+   1.1,
+   0.5,
+   0.8,
+   0.4,
+   3.8,
+   2.5,
+   0.0,
+   0.1
+  ]
+ },
+ "land": {
+  "pieces_the_strip_touches": 1807,
+  "pieces_the_middle_line_cuts": 1164,
+  "a_mile": 11.4,
+  "the_law_helper_guessed": "424 to 847",
+  "acres": 2432,
+  "farmland_pieces_touched": 594,
+  "farmland_pieces_cut": 388,
+  "farmland_a_mile": 11.2,
+  "farmland_acres": 789
+ }
+}

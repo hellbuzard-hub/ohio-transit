@@ -1,0 +1,12 @@
+{
+ "towns_without_track": [
+  "Middletown",
+  "Springfield",
+  "Sidney-Anna",
+  "Lima",
+  "Findlay",
+  "Lordstown"
+ ],
+ "share_of_the_old_pattern_that_rides": 0.751,
+ "scaled_up_by": 1.332
+}

@@ -1,11 +1,15 @@
 {
- "crossings already priced on the 145 miles": {
-  "road road over": 120,
-  "road closed": 46,
-  "road line over": 9,
-  "railroad line over": 15,
-  "stream bridge": 57,
-  "stream culvert": 116
+ "crossings already priced on the own-land miles": {
+  "old railroad bed, line over": 13,
+  "path, line over": 2,
+  "railroad, line over": 6,
+  "railroad, line under": 1,
+  "road, closed": 39,
+  "road, flyover over I-71": 1,
+  "road, line over": 42,
+  "road, road over": 89,
+  "stream, bridge": 52,
+  "stream, culvert": 140
  },
  "ChatGPT's extras, $M (guess)": {
   "land_fights": 100,
@@ -14,9 +18,13 @@
   "noise": 45,
   "total": 295,
   "low": 150,
-  "high": 590
+  "high": 590,
+  "cut_off_farmland": [
+   5,
+   12,
+   22
+  ]
  },
- "the missing miles": 1.8,
  "plant tax, $M a year": [
   15,
   27,
@@ -29,126 +37,126 @@
  ],
  "truck miles a year, millions": [
   68,
-  73
+  85
  ],
  "cents a truck mile, 80,000 lb, today": 31.2,
- "worth, $M a year": 26,
+ "worth, $M a year": 27,
  "own land": {
-  "chance": 0.664,
+  "chance": 0.784,
   "covers": [
-   0.7018,
-   1.1329,
-   1.7812
+   0.769,
+   1.2728,
+   2.0259
   ],
-  "gap_90": 64
+  "gap_90": 38
  },
  "own land with ChatGPT's extra costs and a spur every 8 miles": {
-  "chance": 0.621,
+  "chance": 0.748,
   "covers": [
-   0.6775,
-   1.0965,
-   1.7288
+   0.7401,
+   1.2283,
+   1.9593
   ],
-  "gap_90": 75
+  "gap_90": 49
  },
  "  and a share of the new plants' tax": {
-  "chance": 0.735,
+  "chance": 0.835,
   "covers": [
-   0.7567,
-   1.1965,
-   1.8605
-  ],
-  "gap_90": 50
- },
- "  and the state pays for the truck miles at their federal worth": {
-  "chance": 0.831,
-  "covers": [
-   0.8388,
-   1.3001,
-   1.9944
+   0.8229,
+   1.3325,
+   2.0945
   ],
   "gap_90": 25
  },
- "in the middle of I-71": {
-  "chance": 0.549,
+ "  and the state pays for the truck miles at their federal worth": {
+  "chance": 0.905,
   "covers": [
-   0.6387,
-   1.038,
-   1.6308
+   0.9127,
+   1.4437,
+   2.2374
   ],
-  "gap_90": 93
+  "gap_90": -2
+ },
+ "in the middle of I-71": {
+  "chance": 0.641,
+  "covers": [
+   0.6701,
+   1.1192,
+   1.7819
+  ],
+  "gap_90": 80
  },
  "in the middle of I-71, with both": {
-  "chance": 0.773,
+  "chance": 0.829,
   "covers": [
-   0.7899,
-   1.2316,
-   1.8794
+   0.8259,
+   1.3153,
+   2.0342
   ],
-  "gap_90": 43
+  "gap_90": 28
  },
  "own land with extras, level payments": {
-  "chance": 0.331,
+  "chance": 0.489,
   "covers": [
-   0.5431,
-   0.8815,
-   1.3958
+   0.5953,
+   0.9913,
+   1.5883
   ],
-  "gap_90": 152
+  "gap_90": 121
  },
  "own land with extras, level payments, and both": {
-  "chance": 0.565,
+  "chance": 0.702,
   "covers": [
-   0.6718,
-   1.0456,
-   1.6107
+   0.7343,
+   1.1653,
+   1.8134
   ],
-  "gap_90": 101
+  "gap_90": 69
  },
  "gate": {
-  "k": 0.97,
-  "we_dig": 0.87,
+  "k": 1.6,
+  "we_dig": 1.0,
   "then_it_pays": 0.9
  },
  "gate, freight alone": {
-  "k": 0.86,
-  "we_dig": 0.39
+  "k": 0.87,
+  "we_dig": 0.63
  },
  "built, own land with extras, $M": [
-  4799,
-  6521,
-  9101
+  4511,
+  6112,
+  8496
  ],
  "must earn": {
   "full": [
-   362,
-   500,
-   698
+   346,
+   477,
+   664
   ],
   "half": [
-   223,
-   310,
-   431
+   215,
+   299,
+   414
   ],
   "both": [
-   180,
-   250,
-   345
+   174,
+   241,
+   333
   ]
  },
  "washington must give": [
-  0.18,
-  0.5965,
-  0.8716
+  0.0128,
+  0.5072,
+  0.8378
  ],
  "covers half": [
-  0.5431,
-  0.8815,
-  1.3958
+  0.5953,
+  0.9913,
+  1.5883
  ],
  "boxes a day": [
-  3255,
-  5026,
-  7890
+  3107,
+  4792,
+  7506
  ]
 }

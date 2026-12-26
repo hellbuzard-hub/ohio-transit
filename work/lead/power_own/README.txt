@@ -1,0 +1,1 @@
+The same battery and power test as work/lead/power_route, on the first line's new heights (work/traffic-own/own_grade.csv, own land beside I-71). Scripts copied unchanged, except that they use two processor cores, not three. Run: python3 run_all.py 10000 10 50; python3 no_engine.py 120; ROW=3 python3 no_engine.py 120 9

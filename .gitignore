@@ -1,0 +1,20 @@
+# raw downloads and caches: the scripts beside them fetch or make them again
+__pycache__/
+work/lead/power_tmp/
+work/lead/power_own/data/weather_jan.csv
+work/traffic-own/cache.jsonl
+work/route-own/data/map_base*.json
+work/route-own/data/homes.npz
+work/route-own/data/ground.npz
+work/route-own/data/roads*.json
+work/route-own/data/streams*.json
+work/route-own/look/
+work/model3d-china/shots/
+work/model3d-design/shots/
+work/traffic-final/cache.jsonl
+work/traffic-final/running.lock
+work/traffic-final/results.py
+work/auditor/last/
+work/lead/legs/day_cache.jsonl
+work/lead/pilot/day_cache.jsonl
+work/lead/report/report_try.html

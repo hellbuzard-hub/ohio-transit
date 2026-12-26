@@ -1,0 +1,58 @@
+{
+ "Wood tables, desks and shelves": {
+  "China": 791.7,
+  "Vietnam": 2407.4,
+  "Mexico": 462.7,
+  "Canada": 735.9,
+  "World": 6595.1
+ },
+ "Sofas and padded chairs": {
+  "China": 1590.0,
+  "Vietnam": 3583.0,
+  "Mexico": 782.3,
+  "Canada": 342.5,
+  "World": 7780.3
+ },
+ "Plastic boxes, bottles and bags": {
+  "China": 1602.0,
+  "Vietnam": 454.1,
+  "Mexico": 1758.7,
+  "Canada": 2227.8,
+  "World": 9204.8
+ },
+ "Vinyl floors": {
+  "China": 598.0,
+  "Vietnam": 1977.9,
+  "Mexico": 186.5,
+  "Canada": 73.0,
+  "World": 4323.3
+ },
+ "Bottles and jars": {
+  "China": 244.7,
+  "Vietnam": 2.8,
+  "Mexico": 555.2,
+  "Canada": 95.7,
+  "World": 1570.8
+ },
+ "Paper cups and boxes": {
+  "China": 205.9,
+  "Vietnam": 110.5,
+  "Mexico": 210.3,
+  "Canada": 253.0,
+  "World": 1336.9
+ },
+ "Safety glass": {
+  "China": 238.6,
+  "Vietnam": 213.0,
+  "Mexico": 6.9,
+  "Canada": 38.7,
+  "World": 842.3
+ },
+ "all seven": {
+  "China": 5270.9,
+  "Vietnam": 8748.7,
+  "Mexico": 3962.6,
+  "Canada": 3766.6,
+  "World": 31653.5
+ }
+}

@@ -109,15 +109,16 @@
   24.0,
   64.0
  ],
+ "line_mw_peak": 265.2270833333333,
  "all_mw_avg": [
-  1981.574293208977,
-  2538.6091518507724,
-  4602.634411736131
+  1995.574293208977,
+  2552.6091518507724,
+  4616.634411736131
  ],
  "all_mw_peak": [
-  2504.044010492568,
-  3327.974642961236,
-  5992.817740211794
+  2638.271093825901,
+  3462.201726294569,
+  6127.044823545128
  ],
  "reactors_needed_average": [
   3,
@@ -129,13 +130,13 @@
   5,
   7
  ],
- "three_reactors_spare_one_down": -431.5396094433113,
+ "three_reactors_spare_one_down": -446.2396094433111,
  "reactors": 4,
  "nuclear_mw": 4468,
  "nuclear_mw_one_down": 3351,
- "short_at_peak_one_down": 143.37337510929774,
+ "short_at_peak_one_down": 284.3118126092977,
  "short_at_peak_all_up": 0,
- "spare_average_all_up": 1802.4603905566887,
+ "spare_average_all_up": 1787.760390556689,
  "nuclear_acres": 648.0,
  "nuclear_water_mgd": 81.4338,
  "nuclear_cost_busd": [

@@ -1,6 +1,6 @@
 """Packs the map for the web page into web/data/map.js. Run: python3 web/build_map.py
 
-I-71 comes from the line engineer's route. The other lines are the first drawing's, in map/geo.json.
+The first line comes from the line engineer's own-land route. The other lines are the first drawing's, in map/geo.json.
 Legs are numbered as in sim/swarm.c, each drawn from its first town to its second.
 """
 import json, math, os
@@ -15,23 +15,28 @@ HUB["Coshocton"] = (-81.86, 40.27)
 
 flat = lambda pts: [(x * math.cos(math.radians(40.2)), y) for x, y in pts]          # so lengths come out even
 back = lambda line: [(round(x / math.cos(math.radians(40.2)), 4), round(y, 4)) for x, y in line.simplify(0.002).coords]
-parts = sorted((f for f in R if f["properties"].get("layer") == "stretch"), key=lambda f: (f["properties"]["from_i71_mile"], f["properties"]["to_i71_mile"]))
-farm = next(f for f in parts if f["properties"]["cross_section"] == "farmland")
-road = [f for f in parts if f is not farm and not 94.8 <= f["properties"]["from_i71_mile"] < 139.2]
-
-def along(f, m0, m1):
-    """The piece of one stretch between two mile markers."""
-    p, line = f["properties"], LineString(flat(f["geometry"]["coordinates"]))
-    a, b = p["from_i71_mile"], p["to_i71_mile"]
-    lo, hi = max(m0, a), min(m1, b)
-    return list(substring(line, (lo - a) / (b - a) * line.length, (hi - a) / (b - a) * line.length).coords) if hi > lo else []
-def highway(m0, m1): return [q for f in road for q in along(f, m0, m1)]
-fl = LineString(flat(farm["geometry"]["coordinates"]))
-if Point(flat([road[0]["geometry"]["coordinates"][0]])[0]).distance(Point(fl.coords[0])) > Point(flat([road[0]["geometry"]["coordinates"][0]])[0]).distance(Point(fl.coords[-1])): fl = LineString(list(fl.coords)[::-1])
-farmland = lambda a, b: list(substring(fl, a / 66.5 * fl.length, b / 66.5 * fl.length).coords)
-
+# the first line: its own land beside I-71, the farmland round Columbus and the last 13 miles in the middle of I-71 (work/route-own/route_own.geojson, in order from the south end)
+OWN = json.load(open(os.path.join(ROOT, "work", "route-own", "route_own.geojson"), encoding="utf-8"))["features"]
+runs = sorted((f for f in OWN if f["geometry"]["type"] == "LineString"), key=lambda f: f["properties"]["miles_from_south_end"][0]); stop = {f["properties"]["name"]: f["properties"]["miles_from_south_end"] for f in OWN if f["properties"].get("layer") == "point"}
+assert all(abs(x["properties"]["miles_from_south_end"][1] - y["properties"]["miles_from_south_end"][0]) < .11 and Point(x["geometry"]["coordinates"][-1]).distance(Point(y["geometry"]["coordinates"][0])) < .002 for x, y in zip(runs, runs[1:])), "the pieces of the first line don't join"
+def first(m0, m1):
+    """The first line between two miles from its south end."""
+    out = []
+    for f in runs:
+        (a, b), line = f["properties"]["miles_from_south_end"], LineString(flat(f["geometry"]["coordinates"])); lo, hi = max(m0, a), min(m1, b)
+        if hi > lo: out += list(substring(line, (lo - a) / (b - a) * line.length, (hi - a) / (b - a) * line.length).coords)
+    return out
+at = lambda word: next(m for n, m in stop.items() if n.startswith(word)); S = [0, at("Jeffersonville"), at("Rickenbacker"), at("Intel"), at("Mansfield"), runs[-1]["properties"]["miles_from_south_end"][1]]; assert S == sorted(S)
 # south to north, then turned round to match swarm.c, which runs Cleveland to Cincinnati
-i71 = {(5, 6): highway(14.6, 67.0), (4, 5): highway(67.0, 94.8) + farmland(0, 11.5), (3, 4): farmland(11.5, 46.3), (2, 3): farmland(46.3, 66.5) + highway(139.2, 173.0), (0, 2): highway(173.0, 235.8)}
+i71 = {(5, 6): first(S[0], S[1]), (4, 5): first(S[1], S[2]), (3, 4): first(S[2], S[3]), (2, 3): first(S[3], S[4]), (0, 2): first(S[4], S[5])}
+# I-71 itself inside the two cities, where the line stops short: drawn thin, not in the plan
+old = sorted((f for f in R if f["properties"].get("layer") == "stretch" and f["properties"]["cross_section"] != "farmland"), key=lambda f: f["properties"]["from_i71_mile"])
+def highway(m0, m1):
+    out = []
+    for f in old:
+        a, b = f["properties"]["from_i71_mile"], f["properties"]["to_i71_mile"]; line = LineString(flat(f["geometry"]["coordinates"])); lo, hi = max(m0, a), min(m1, b)
+        if hi > lo: out += list(substring(line, (lo - a) / (b - a) * line.length, (hi - a) / (b - a) * line.length).coords)
+    return out
 NAMES = ["Cleveland", "Elyria-Lorain", "Mansfield", "Columbus North", "Columbus South", "Jeffersonville", "Cincinnati", "Middletown", "Dayton", "Springfield", "Sidney-Anna", "Lima", "Findlay", "Toledo", "Sandusky-Norwalk", "Lordstown", "Newark", "Coshocton", "Dennison", "Mingo Junction"]
 LEGS = [(0, 1, 24, "turnpike"), (1, 14, 32, "turnpike"), (14, 13, 55, "turnpike"), (0, 2, 72, "i71"), (2, 3, 55, "i71"), (3, 4, 16, "i71"), (4, 5, 38, "i71"), (5, 6, 62, "i71"), (6, 7, 33, "i75"), (7, 8, 24, "i75"), (8, 10, 38, "i75"), (10, 11, 34, "i75"), (11, 12, 33, "i75"), (12, 13, 45, "i75"), (4, 9, 44, "i70"), (9, 8, 26, "i70"), (0, 15, 55, "lordstown"), (4, 16, 33, "panhandle"), (16, 17, 36, "panhandle"), (17, 18, 33, "panhandle"), (18, 19, 45, "panhandle")]
 ends = {"Cleveland": i71[(0, 2)][-1], "Cincinnati": i71[(5, 6)][0], "Columbus South": i71[(3, 4)][0], "Columbus North": i71[(3, 4)][-1], "Mansfield": i71[(0, 2)][0], "Jeffersonville": i71[(4, 5)][0]}

@@ -1,0 +1,601 @@
+{
+ "core": [
+  "Wood tables, desks and shelves",
+  "Plastic boxes, bottles and bags",
+  "Vinyl floors",
+  "Bottles and jars",
+  "Paper cups and boxes",
+  "Safety glass"
+ ],
+ "late": [
+  "Sofas and padded chairs"
+ ],
+ "core_factories": 15.5,
+ "late_factories": 7,
+ "wins": {
+  "hit": 2,
+  "hit_old": 7,
+  "hit_today": 7,
+  "now": 4,
+  "now_old": 7,
+  "now_today": 7,
+  "half_today": 7,
+  "half_old": 3,
+  "half_none": 0,
+  "half_old_names": [
+   "Wood tables, desks and shelves",
+   "Vinyl floors",
+   "Paper cups and boxes"
+  ]
+ },
+ "tax_range": [
+  23.2,
+  25.0,
+  37.5,
+  42.3
+ ],
+ "tax_needed": [
+  18,
+  34
+ ],
+ "lead": {
+  "plain": [
+   -13,
+   -6
+  ],
+  "robots": [
+   -5,
+   5
+  ],
+  "steel": [
+   -2,
+   5
+  ],
+  "texas": [
+   5,
+   13
+  ],
+  "taxed": [
+   23,
+   29
+  ],
+  "taxed_old": [
+   17,
+   24
+  ],
+  "hit": [
+   -9,
+   2
+  ],
+  "hit_old": [
+   5,
+   14
+  ],
+  "hit_today": [
+   12,
+   18
+  ],
+  "today_taxed": [
+   16,
+   23
+  ],
+  "today_taxed_old": [
+   10,
+   18
+  ],
+  "rival": [
+   0,
+   8
+  ],
+  "rival_answers": [
+   -3,
+   6
+  ],
+  "hard_taxed": [
+   7,
+   17
+  ],
+  "door_still": [
+   -4,
+   6
+  ],
+  "door_none": [
+   -18,
+   -7
+  ],
+  "door_old": [
+   -4,
+   7
+  ],
+  "door_today": [
+   5,
+   12
+  ]
+ },
+ "win_plain": [],
+ "win_texas": [
+  "Sofas and padded chairs",
+  "Wood tables, desks and shelves",
+  "Quilts and pillows",
+  "Household plastics",
+  "Kitchen plastics",
+  "Plastic boxes, bottles and bags",
+  "Office plastics and ornaments",
+  "Bottles and jars",
+  "Drinking glasses and dishes",
+  "Vinyl floors",
+  "Toys",
+  "Safety glass",
+  "Paper cups and boxes",
+  "Diapers and tissue"
+ ],
+ "lose": [
+  "Plain chairs and stools",
+  "Metal tables and shelves",
+  "Freezers and shop coolers",
+  "Home fridges",
+  "Washers and dryers",
+  "Stoves and grills",
+  "Air conditioners and fans",
+  "Tires",
+  "Car parts",
+  "Trailers and carts",
+  "Steel racks and hardware",
+  "Fitness and sports gear",
+  "Lights",
+  "Electric motors",
+  "Power tools",
+  "Computers",
+  "Toilets and sinks",
+  "Shoes",
+  "Sweaters and shirts"
+ ],
+ "win_hit": [
+  "Wood tables, desks and shelves",
+  "Paper cups and boxes"
+ ],
+ "pass_both": [
+  "Sofas and padded chairs",
+  "Wood tables, desks and shelves",
+  "Plastic boxes, bottles and bags",
+  "Bottles and jars",
+  "Vinyl floors",
+  "Safety glass",
+  "Paper cups and boxes"
+ ],
+ "trip_share": [
+  0.19,
+  0.41
+ ],
+ "trip_usd": 6800.0,
+ "people_in_reach": [
+  0.768,
+  0.844
+ ],
+ "people_in_reach_still": [
+  0.14,
+  0.768
+ ],
+ "others": {
+  "china_share": 0.17,
+  "vietnam_share": 0.28,
+  "still_wins": 7,
+  "answers_wins": 0,
+  "needed": [
+   18,
+   38
+  ],
+  "pays": [
+   12.5,
+   22.1
+  ],
+  "still": [
+   2,
+   6
+  ],
+  "answers": [
+   -8,
+   -2
+  ]
+ },
+ "one_tax": [
+  29,
+  38
+ ],
+ "robots": {
+  "need": 12900.0,
+  "texas_days": 1.3,
+  "months_of_today": 3.5,
+  "over_5_years_share_of_today": 0.059
+ },
+ "mill": {
+  "ours_mt": 0.29,
+  "ours_share": 0.029,
+  "others_mt": 9.7,
+  "others_of_us_use": 0.084,
+  "first_step_others_mt": 2.7,
+  "first_step_share": 0.1,
+  "first_step_cost_busd": 4.0,
+  "cost": 995,
+  "at60": 1087,
+  "list_covers_half_first_step": 0.71,
+  "list_covers_half": 0.99,
+  "list_boxes_first_step": 3523
+ },
+ "line": {
+  "boxes": 4522,
+  "room": 10000,
+  "musd": 298,
+  "need": 477,
+  "need_half": 299,
+  "covers_half": 0.99,
+  "chance_half": 0.49,
+  "covers_both": 1.23,
+  "chance_both": 0.75,
+  "upkeep": 81,
+  "gift": 179,
+  "gift_whole": 1208,
+  "loop_short": 49,
+  "upkeep_whole": 249,
+  "whole_earns": 374
+ },
+ "first_two_musd": 571,
+ "first_two_boxes": 18250,
+ "cost_factories_busd": [
+  4.2,
+  6.9,
+  10.5
+ ],
+ "proving": {
+  "boxes": 18250,
+  "musd": [
+   162,
+   276,
+   428
+  ],
+  "sales_musd": 609,
+  "sales_at_china_prices_musd": 483
+ },
+ "years": {
+  "proving factories, first goods": 2029,
+  "gate 1: a year of measured cost": 2031,
+  "first park, first goods": 2033,
+  "robots from Texas at work in numbers": 2032,
+  "mill, first coil (1.5 million tons)": 2033,
+  "17 plants open, all but the sofas": 2039,
+  "all 24 plants open": 2040,
+  "line, digging starts": 2035,
+  "first line opens": 2040,
+  "first reactor runs": 2041
+ },
+ "taxes_sure_2030": {
+  "old": 80,
+  "wood": 50,
+  "july": 35
+ },
+ "old_ok": [
+  "Paper cups and boxes",
+  "Wood tables, desks and shelves",
+  "Vinyl floors"
+ ],
+ "training": {
+  "need": 1051,
+  "busiest_year": 2039,
+  "busiest": 310.0,
+  "quit_share": 0.08,
+  "technicians_today": 350,
+  "finish": 3220
+ },
+ "train_yard": {
+  "room_a_year": 37200.0,
+  "one_factory_sends": 8044,
+  "factories_that_fit": 4.6,
+  "boxes_a_day_needed": 1617,
+  "size": 1600.0,
+  "cost_musd": [
+   286,
+   354,
+   440
+  ],
+  "opens": [
+   2034.5,
+   2036.7,
+   2040.2
+  ]
+ },
+ "seven_yeses": {
+  "all_if_separate": 0.0081,
+  "at_best": 0.35,
+  "last": 0.35
+ },
+ "links": [
+  {
+   "name": "Price",
+   "state": "weak",
+   "say": "With no import tax, an ordinary Ohio plant loses to China on all 35 kinds of goods we priced. With the whole plan running, 14 have at least 3 chances in 4 of costing less from Ohio, still with no tax. We picked the seven that also hold up when China answers: 5 to 13% cheaper.",
+   "fix": "It is still only a sum. Pay plants that stand today to make one real container of each kind with robots, and compare the bills. Each kind then passes or fails alone."
+  },
+  {
+   "name": "China's answer",
+   "state": "weak",
+   "say": "China can buy the same robots and cut its prices a tenth. While today's import taxes stay, all seven kinds still win for more than half of Americans. With only the older taxes, three do. With no tax, none. And the taxes may not last. Our guess is that the older ones have 80 chances in 100 of still standing in 2030, the one on wood furniture 50, and the new one of July 35.",
+   "fix": "Before the first park is built, ask Congress to put the tax on these seven kinds into law for the 15 years it takes to pay the factories off. They need 18 to 34%. Today they pay 37.5%, and sofas 42.3% from January 1, 2027. Build sofas and padded chairs last. If Congress says no, stop at paper cups and boxes, wood tables, desks and shelves and vinyl floors, which hold with the older taxes."
+  },
+  {
+   "name": "Vietnam and the rest",
+   "state": "weak",
+   "say": "China isn't the biggest seller of these goods. Vietnam sells America 28% of what it buys abroad in them, China 17%. Against a country that pays half of China's wages, all seven still win for most Americans with today's taxes. If it copies the robots too, none do (guess: we halved the pay and changed nothing else).",
+   "fix": "Write one tax for every low-wage country, not only China. Goods from Vietnam pay about 12.5% today. They would have to pay 18 to 38%. One tax of 29% on all of them would do for six kinds, and 38% for the sofas."
+  },
+  {
+   "name": "Buyers",
+   "state": "missing",
+   "say": "No store has ordered anything. Even the first two factories, at half size, need someone to take 18,250 containers a year, about $483 million of goods at China's prices. All 24 would need a quarter of everything America buys abroad in these goods. American plants make some of them too, and they aren't in our sums.",
+   "fix": "Get store chains to sign for 70% of three years of goods before a factory is built."
+  },
+  {
+   "name": "Robots",
+   "state": "weak",
+   "say": "The factories need 12,900, about 1.3 days of the 300,000 a month from Texas. But we count on them for 85% of the work, less for sofas (guess). Nobody has shown that.",
+   "fix": "Run two factories for a year with robots anyone can buy today. With today's import taxes all seven kinds win that way too, as long as China stands still."
+  },
+  {
+   "name": "People",
+   "state": "weak",
+   "say": "The 24 factories need about 10,180 people on four crews, or 20,900 with the robots of today. About 1,050 of them need long training, up to 310 new ones in the busiest year, with those who leave replaced (guess). Ohio has about 350 robot technicians today, and all its apprentice programs together finish about 3,200 people a year. In 2038 the building work would take 2,130 ironworkers. Ohio has 2,290.",
+   "fix": "Start the classes in 2028, five years before the first park opens, and train ironworkers in them too."
+  },
+  {
+   "name": "Parts and tools",
+   "state": "weak",
+   "say": "The factories buy about $5.4 billion of parts and materials a year. At first about 17% of that would come from abroad (guess).",
+   "fix": "Leave the sofas for last: the other 17 plants need only about 9% from abroad. Bring a mold shop and a box plant into the first park, and a foam maker with the sofas."
+  },
+  {
+   "name": "Steel",
+   "state": "weak",
+   "say": "The goods that win use little steel, about 290,000 of the mill's 10 million tons a year. So the factories don't have to wait for the mill, and the mill has to live on other buyers. At $995 a ton it would undercut today's price of $1,415. Nobody has been asked.",
+   "fix": "Begin with 1.5 million tons a year, for about $2.6 billion (guess), once buyers sign for 1,050,000 tons a year at $1,070 or more, which is what a ton from that first piece costs. Sell to everyone at one open price, because the law frowns on a special price for our own factories."
+  },
+  {
+   "name": "Power",
+   "state": "weak",
+   "say": "With one reactor down for fuel, the other three make 3,351 megawatts. The whole plan needs about 3,365 sent out on average, so they are about even, with nothing to spare. At the worst hour they fall about 1,240 megawatts short, and the mill can switch off 424. The reactors have no owner, and the first will likely not run before 2041. By then six chip plants would already stand.",
+   "fix": "Until the reactors run, each chip plant brings its own gas power, as Meta does in New Albany. That 200-megawatt plant ran 14 months after the state said yes. Later five of them stay as spares and close the gap. The first factory park needs only about 86 megawatts, from the grid."
+  },
+  {
+   "name": "Water",
+   "state": "weak",
+   "say": "The mill and the chip plants need about 37 million gallons a day and the factories about 3 million more (guess). Columbus has said it could recycle 40 million, so almost nothing is left over.",
+   "fix": "Build the chip plants in steps. They use the most."
+  },
+  {
+   "name": "Land and law",
+   "state": "weak",
+   "say": "Ohio can take farmland for the line, at a price a jury sets. It can't take land for the factory parks, so owners there must want to sell. And a lease that makes a factory ship on our line may break federal law.",
+   "fix": "Tie the promise to ship to the money for each factory's side track, as Ohio's rail agency already does. A lawyer must check all of this."
+  },
+  {
+   "name": "The factories' money",
+   "state": "missing",
+   "say": "The 24 factories cost about $6.9 billion (4.2 to 10.5, guess). That is their owners' money, and no owner has been asked.",
+   "fix": "Start with two at half size in standing buildings, for about $276 million (guess)."
+  },
+  {
+   "name": "The line's money",
+   "state": "weak",
+   "say": "The megalopolis tax pays to build the whole line in about 6.5 years. Freight then has to pay only to run it. With everything in this plan built, the first line alone earns three times its upkeep, and the whole line 1.5 times. But the loop costs $167 million a year to keep up and brings in $119 million, so it leans on the first line. If shippers keep a fifth of the truck's price, the whole line only breaks even. Freight never pays back the price of the line: it falls about $1.2 billion a year short. That is the public's gift, as a highway is.",
+   "fix": "Pass the tax first. Dig once signed freight pays the first line's upkeep, $81 million a year, or about 1,110 average boxes a day. Start the loop only when the boxes riding and signed pay for both, $249 million a year. Or build two short branches in its place, to Toledo and to Dayton: they pay their own upkeep in 81 of 100 of our sums. The loop, counted the same way, does in 7."
+  },
+  {
+   "name": "Train yard",
+   "state": "weak",
+   "say": "Six in ten containers from the factories go to people more than 500 miles away, so they leave by train. The yard at Rickenbacker has room for about 37,200 more a year, there and back. That is four full-size factories, and the plan has 22.5.",
+   "fix": "The first park fits. Start a second yard, for about $350 million, as soon as that park is built. Today's took two years and seven months, so the new one would be ready before the second park. Ask the railroads first: they have to run the trains, and nobody has."
+  },
+  {
+   "name": "Permission",
+   "state": "missing",
+   "say": "The line needs seven yeses, from Ohio's lawmakers to the federal railroad agency. The odds of each are a guess. If they have nothing to do with each other, all seven come through less than 1 time in 100. If they stand or fall together, it is 35 in 100. The last one, freight with nobody aboard, is the hardest.",
+   "fix": "If only that last yes comes late, open with two people on every string, for about $78 a box. The factories don't need any of the seven."
+  },
+  {
+   "name": "Driverless trucks",
+   "state": "weak",
+   "say": "They could be common before the first line opens. If their fee falls to 25 cents a mile (guess), a truck trip costs about what our line does when a truck takes the last miles. That would help the factories and hurt the line.",
+   "fix": "Look at truck prices again before anyone digs. Give each factory its own loading spot, because that is where the line still wins."
+  },
+  {
+   "name": "Time",
+   "state": "weak",
+   "say": "The first two factories could sell goods in 2029, long before the line opens in 2040. Until then trucks carry the containers, at about $90 more each than our cars would cost. But every date here takes each test as passed the first time, and stores would have to sign by the end of 2027.",
+   "fix": "Don't wait for the line, the mill or the reactors. Each starts only when the step before it has worked, so a late step delays itself and not the rest."
+  }
+ ],
+ "order": [
+  {
+   "year": 2027,
+   "low": 2027,
+   "high": 2027,
+   "what": "Sell the ride first, on hired trucks",
+   "say": "For 90 days a small desk sells round trips between Columbus and Cleveland, 5% under a truck's price. It passes if about 91 loads a day book again. It also shows how empty trucks really run. If nobody ships, it costs about $0.2 million. The idea is from your second PDF.",
+   "gate": "",
+   "busd": null
+  },
+  {
+   "year": 2027,
+   "low": 2027,
+   "high": 2028,
+   "what": "Test rigs, votes and paperwork",
+   "say": "The lock and the brakes go on test rigs. Lawmakers vote on the megalopolis tax, and Congress on the import tax. In 2028 the reactors' paperwork and the first robot classes start.",
+   "gate": "",
+   "busd": [
+    0.004,
+    0.009,
+    0.019
+   ]
+  },
+  {
+   "year": 2028,
+   "low": 2028,
+   "high": 2029,
+   "what": "A small public test hall opens near Columbus",
+   "say": "It is rented, and it is the first piece of the public research center. Robots try tables and plastic boxes here first. Later the robots from Texas try them too, and a sofa.",
+   "gate": "Ohio signs a lease and sets the money aside. The law for the whole center can come later.",
+   "busd": [
+    0.02,
+    0.03,
+    0.05
+   ]
+  },
+  {
+   "year": 2029,
+   "low": 2028,
+   "high": 2030,
+   "what": "Two half-size factories in standing buildings",
+   "say": "Wood furniture and plastic boxes, made with robots anyone can buy today. They sell close to home and ship by truck.",
+   "gate": "Stores sign for 70% of three years of goods, and robots do 45% of the work in the test hall.",
+   "busd": [
+    0.2,
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "year": 2031,
+   "low": 2030,
+   "high": 2031,
+   "what": "A year of real costs is on the books",
+   "say": "This is the first big test, and each kind of goods passes or fails alone. By our own sums at least one of the two passes at the first try in 63 of 100 cases, and both in 33. Paper cups, floors and glass get test runs in plants that stand today.",
+   "gate": "",
+   "busd": null
+  },
+  {
+   "year": 2033,
+   "low": 2031,
+   "high": 2035,
+   "what": "The first park sells goods: four factories in Fayette County",
+   "say": "Wood furniture, plastic boxes, paper cups and vinyl floors.",
+   "gate": "Its goods passed that test with room for China to cut its prices, and Congress has put the import tax into law.",
+   "busd": [
+    0.6,
+    1.1,
+    1.7
+   ]
+  },
+  {
+   "year": 2033,
+   "low": 2031,
+   "high": 2035,
+   "what": "The first piece of the steel mill runs, 1.5 million tons a year",
+   "say": "Our own factories need very little steel, so the mill stands on other buyers.",
+   "gate": "Outside buyers sign for 1.05 million tons a year at $1,070 a ton or more.",
+   "busd": [
+    null,
+    2.6,
+    null
+   ]
+  },
+  {
+   "year": 2033,
+   "low": 2032,
+   "high": 2035,
+   "what": "The first of eight chip plants opens",
+   "say": "A new one starts about every 17 months from 2029, and each takes four years (guess). Each brings its own gas power until the reactors come.",
+   "gate": "A chip maker signs up. None has been asked.",
+   "busd": null
+  },
+  {
+   "year": 2033,
+   "low": 2033,
+   "high": 2034,
+   "what": "The whole research center opens at Jeffersonville",
+   "say": "Test cars drive 900,000 miles on its loop without a breakdown before anyone digs. Its robots learn to sew whole sofas.",
+   "gate": "At least one of the first two factories has passed its test.",
+   "busd": [
+    0.54,
+    0.64,
+    0.76
+   ]
+  },
+  {
+   "year": 2035,
+   "low": 2034,
+   "high": 2037,
+   "what": "Digging starts on the line",
+   "say": "The factories ship by truck until it opens.",
+   "gate": "The cars pass their tests, the megalopolis tax is law, and signed freight pays the first line's upkeep: $81 million a year, or about 1,110 average boxes a day with swap yards at the city ends.",
+   "busd": null
+  },
+  {
+   "year": 2036,
+   "low": 2034,
+   "high": 2040,
+   "what": "A second train yard opens at Rickenbacker",
+   "say": "It handles 1,600 containers a day: the factories' own, and the sea boxes our cars take over from trucks.",
+   "gate": "The first park is built, and its goods fill most of the room today's yard has left.",
+   "busd": [
+    0.29,
+    0.35,
+    0.44
+   ]
+  },
+  {
+   "year": 2039,
+   "low": 2036,
+   "high": 2042,
+   "what": "17 factories are open, all but the sofas",
+   "say": "Morrow County's park fills up, and glass joins the list.",
+   "gate": "The first park has been busy for six months at that cost.",
+   "busd": [
+    2.1,
+    3.4,
+    5.2
+   ]
+  },
+  {
+   "year": 2040,
+   "low": 2037,
+   "high": 2045,
+   "what": "The first line opens",
+   "say": "227 miles, Cincinnati to Cleveland.",
+   "gate": "",
+   "busd": [
+    4.5,
+    6.1,
+    8.5
+   ]
+  },
+  {
+   "year": 2040,
+   "low": 2037,
+   "high": 2044,
+   "what": "All 24 factories are open",
+   "say": "The sofas come last. They need the robots from Texas and today's import taxes.",
+   "gate": "Two years have shown how China answers, and robots do 54% of the work on a sofa.",
+   "busd": [
+    1.3,
+    2.2,
+    3.3
+   ]
+  },
+  {
+   "year": 2041,
+   "low": 2039,
+   "high": 2043,
+   "what": "The first of four reactors runs",
+   "say": "Until then the chip plants make their own power from gas, and the rest runs on the grid. The reactors' paperwork has to start in 2028, before any factory has proved itself. The big money waits.",
+   "gate": "Before any concrete, the chip plants sign for the power.",
+   "busd": null
+  },
+  {
+   "year": 2047,
+   "low": 2042,
+   "high": 2057,
+   "what": "The whole line and the whole mill run",
+   "say": "All five cities, 10,000 boxes a day. Ten million tons of steel a year.",
+   "gate": "The boxes riding and signed pay for running both lines, $249 million a year. The mill's first pieces are busy.",
+   "busd": null
+  }
+ ]
+}

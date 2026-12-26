@@ -1,0 +1,355 @@
+{
+"spurs": [
+{
+"mile": 7.4,
+"kind": "own",
+"side": "west",
+"homes": 8,
+"other": 5,
+"end": [
+-84.12565,
+39.41675
+]
+},
+{
+"mile": 15.4,
+"kind": "own",
+"side": "east",
+"homes": 3,
+"other": 6,
+"end": [
+-83.9888,
+39.45297
+]
+},
+{
+"mile": 23.4,
+"kind": "own",
+"side": "east",
+"homes": 0,
+"other": 0,
+"end": [
+-83.85375,
+39.49185
+]
+},
+{
+"mile": 30.3,
+"kind": "own",
+"side": "east",
+"homes": 0,
+"other": 1,
+"end": [
+-83.73885,
+39.53198
+]
+},
+{
+"mile": 38.2,
+"kind": "own",
+"side": "east",
+"homes": 2,
+"other": 0,
+"end": [
+-83.61965,
+39.59644
+]
+},
+{
+"mile": 46.2,
+"kind": "own",
+"side": "east",
+"homes": 0,
+"other": 0,
+"end": [
+-83.49331,
+39.65648
+]
+},
+{
+"mile": 54.2,
+"kind": "own",
+"side": "east",
+"homes": 1,
+"other": 0,
+"end": [
+-83.36846,
+39.7146
+]
+},
+{
+"mile": 62.2,
+"kind": "own",
+"side": "east",
+"homes": 0,
+"other": 6,
+"end": [
+-83.23488,
+39.76692
+]
+},
+{
+"mile": 69.0,
+"kind": "own",
+"side": "east",
+"homes": 0,
+"other": 0,
+"end": [
+-83.12635,
+39.80154
+]
+},
+{
+"mile": 74.9,
+"kind": "farm",
+"side": "east",
+"homes": 0,
+"other": 0,
+"end": [
+-83.01715,
+39.80461
+]
+},
+{
+"mile": 82.9,
+"kind": "farm",
+"side": "east",
+"homes": 4,
+"other": 0,
+"end": [
+-82.88716,
+39.77703
+]
+},
+{
+"mile": 88.9,
+"kind": "farm",
+"side": "west",
+"homes": 0,
+"other": 0,
+"end": [
+-82.78558,
+39.8109
+]
+},
+{
+"mile": 96.8,
+"kind": "farm",
+"side": "west",
+"homes": 0,
+"other": 0,
+"end": [
+-82.68053,
+39.88249
+]
+},
+{
+"mile": 104.621,
+"kind": "farm",
+"side": "west",
+"homes": 1,
+"other": 0,
+"end": [
+-82.63482,
+39.98565
+]
+},
+{
+"mile": 111.921,
+"kind": "farm",
+"side": "east",
+"homes": 0,
+"other": 0,
+"end": [
+-82.68489,
+40.06765
+]
+},
+{
+"mile": 119.521,
+"kind": "farm",
+"side": "west",
+"homes": 3,
+"other": 0,
+"end": [
+-82.73874,
+40.16559
+]
+},
+{
+"mile": 127.521,
+"kind": "farm",
+"side": "west",
+"homes": 10,
+"other": 0,
+"end": [
+-82.79156,
+40.27011
+]
+},
+{
+"mile": 134.921,
+"kind": "own",
+"side": "east",
+"homes": 2,
+"other": 14,
+"end": [
+-82.82317,
+40.36848
+]
+},
+{
+"mile": 142.121,
+"kind": "own",
+"side": "east",
+"homes": 2,
+"other": 4,
+"end": [
+-82.74528,
+40.45132
+]
+},
+{
+"mile": 150.121,
+"kind": "own",
+"side": "east",
+"homes": 1,
+"other": 0,
+"end": [
+-82.64014,
+40.52929
+]
+},
+{
+"mile": 158.121,
+"kind": "own",
+"side": "east",
+"homes": 6,
+"other": 8,
+"end": [
+-82.55297,
+40.61935
+]
+},
+{
+"mile": 166.121,
+"kind": "own",
+"side": "east",
+"homes": 0,
+"other": 4,
+"end": [
+-82.46298,
+40.71106
+]
+},
+{
+"mile": 173.921,
+"kind": "own",
+"side": "east",
+"homes": 0,
+"other": 5,
+"end": [
+-82.37987,
+40.80206
+]
+},
+{
+"mile": 181.921,
+"kind": "own",
+"side": "east",
+"homes": 0,
+"other": 0,
+"end": [
+-82.24545,
+40.8492
+]
+},
+{
+"mile": 189.221,
+"kind": "own",
+"side": "east",
+"homes": 5,
+"other": 4,
+"end": [
+-82.12678,
+40.90107
+]
+},
+{
+"mile": 197.221,
+"kind": "own",
+"side": "east",
+"homes": 3,
+"other": 0,
+"end": [
+-82.02468,
+40.98314
+]
+},
+{
+"mile": 204.721,
+"kind": "own",
+"side": "east",
+"homes": 3,
+"other": 0,
+"end": [
+-81.89299,
+41.01647
+]
+},
+{
+"mile": 211.521,
+"kind": "own",
+"side": "east",
+"homes": 7,
+"other": 0,
+"end": [
+-81.81902,
+41.09746
+]
+},
+{
+"mile": 219.421,
+"kind": "middle",
+"side": "west",
+"homes": 0,
+"other": 12,
+"end": [
+-81.79246,
+41.20127
+]
+}
+],
+"gaps": [
+7.4,
+8.0,
+8.0,
+6.9,
+7.9,
+8.0,
+8.0,
+8.0,
+6.8,
+5.9,
+8.0,
+6.0,
+7.9,
+7.8,
+7.3,
+7.6,
+8.0,
+7.4,
+7.2,
+8.0,
+8.0,
+8.0,
+7.8,
+8.0,
+7.3,
+8.0,
+7.5,
+6.8,
+7.9,
+7.9
+]
+}

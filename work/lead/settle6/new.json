@@ -25,6 +25,12 @@
    "why": "239 containers a day. On the idle Republic Steel land by the lake. It turns ore off the ships into iron for the mill. Trucks bring it the first 25 miles to our line."
   },
   {
+   "name": "24 automated factories, in four parks",
+   "n": 23,
+   "boxes": 870,
+   "why": "870 containers a day. Sofas, wood tables, plastic boxes, vinyl floors, bottles, paper cups and safety glass. Only the containers that beat a truck count."
+  },
+  {
    "name": "Freight that already moves",
    "n": 20,
    "boxes": 402,
@@ -56,23 +62,23 @@
   },
   {
    "name": "Everything on this list",
-   "n": 275,
-   "boxes": 3651,
+   "n": 298,
+   "boxes": 4522,
    "sum": 1,
-   "why": "3,651 containers a day. The first mark is what the line must earn if Washington gives half the building money. The second is the full price."
+   "why": "4,522 containers a day. The first mark is what it costs a year to keep the first line running. The second would pay back its price as well."
   }
  ],
  "need": [
-  328,
-  536
+  81,
+  477
  ],
  "say": {
-  "five": "We looked for real land near the first line and counted what each project would send. Everything together comes to about 3,650 containers a day, not 5,000. The bars show what each one earns the line in a year, in millions of dollars. These are ideas. No owner or company has agreed to any of them, and most counts are guesses.",
-  "fiveafter": "The first line has to earn about $536 million a year to pay itself back, or $328 million if Washington gives half. This list earns about $275 million. That is about half of the full price, or 83% of Ohio’s half.",
-  "fivestop": "Two things would close the gap. Washington could give about 63% instead of half. Or it gives half, and the yearly payments start low and rise 2% a year with prices: then the list just about covers Ohio’s half. Both need every project on the list, a loading spot at both ends of each trip, and shippers who pay what a truck costs now. The steel mill matters most. Without it and the plants that feed it, the list covers about 47% of Ohio’s half.",
+  "five": "We looked for real land near the first line and counted what each project would send on a working day. There are 300 of those a year. Everything together comes to about 4,520 containers a day, not 5,000. The bars show what each one earns the line in a year, in millions of dollars. These are ideas. No owner or company has agreed to any of them, and most counts are guesses.",
+  "fiveafter": "The megalopolis tax pays to build the line, so freight has to pay only to keep it running. For the first line that is about $81 million a year, and this list earns about $298 million there. Once the loop is built too, keeping both running costs about $249 million, and the list earns about $374 million on the whole line.",
+  "fivestop": "To pay back the price of the first line as well, freight would have to earn about $477 million a year. The list gets to 62% of that. All of this takes every project on the list, a loading spot at both ends of each trip, and shippers who pay what a truck costs now. If they keep a fifth of the truck’s price, the whole line only breaks even. The steel mill matters most. Without it and the plants that feed it, the first line earns about $177 million a year.",
   "sea": "The best sea port for this is Port Newark, beside New York. The line would run 530 miles along I-70, the Pennsylvania Turnpike, I-81 and I-78, and take 12 hours.",
   "seapay": "It doesn’t pay yet. It needs about 4,350 containers a day riding end to end to match a truck, and 8,800 to 24,000 to match a train. About 1,330 full trips a day on that route could fit in our boxes now, and we would likely win about 350 of them (guess). Four states would have to say yes.",
-  "hub": "Trains already bring sea containers from New Jersey and Virginia to Rickenbacker, south of Columbus. A truck does the last miles today. When the first line opens, around 2039, our cars can. A box from New Jersey to a factory 60 miles from Columbus would then cost about $1,000 to $1,700, against about $1,900 by truck the whole way. The train does most of that saving, and we found no public price for that exact trip. The yard has room for about 125 more containers a day, in and back out. After that Ohio needs a second yard.",
+  "hub": "Trains already bring sea containers from New Jersey and Virginia to Rickenbacker, south of Columbus. A truck does the last miles today. When the first line opens, around 2040, our cars can. A box from New Jersey to a factory 60 miles from Columbus would then cost about $1,000 to $1,700, against about $1,900 by truck the whole way. The train does most of that saving, and we found no public price for that exact trip. The yard has room for about 125 more containers a day, in and back out. After that Ohio needs a second yard.",
   "ports": "We checked eleven. Only one handles many containers today: Rickenbacker, south of Columbus, where the sea trains stop. The lake and river ports move loose ore, stone, coal and salt. Cleveland’s docks landed about 80 full containers in all of 2025 (guess from its tons)."
  },
  "sea": [
@@ -100,7 +106,7 @@
  "ports": [
   [
    "Rickenbacker, first",
-   "Yard trucks and 24 loading stands, about $10 million. A crane yard for 1,000 containers a day comes later, for about $281 million."
+   "Yard trucks and 24 loading stands, about $10 million. A crane yard for 1,600 containers a day comes later, for about $354 million."
   ],
   [
    "Cleveland, second",

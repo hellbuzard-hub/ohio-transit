@@ -1,0 +1,294 @@
+{
+ "runs": [
+  {
+   "start": 0.6,
+   "kwh": 96.0,
+   "strips": [
+    8,
+    9,
+    10
+   ],
+   "miles": [
+    38,
+    43,
+    48
+   ],
+   "lowest": 0.046,
+   "under_floor": 8
+  },
+  {
+   "start": 0.75,
+   "kwh": 96.0,
+   "strips": [
+    8,
+    9,
+    10
+   ],
+   "miles": [
+    38,
+    43,
+    48
+   ],
+   "lowest": 0.228,
+   "under_floor": 0
+  },
+  {
+   "start": 0.6,
+   "kwh": 96.0,
+   "strips": [
+    7,
+    8,
+    9
+   ],
+   "miles": [
+    32,
+    38,
+    43
+   ],
+   "lowest": 0.048,
+   "under_floor": 8
+  },
+  {
+   "start": 0.75,
+   "kwh": 96.0,
+   "strips": [
+    7,
+    8,
+    9
+   ],
+   "miles": [
+    32,
+    38,
+    43
+   ],
+   "lowest": 0.203,
+   "under_floor": 0
+  },
+  {
+   "start": 0.6,
+   "kwh": 96.0,
+   "strips": [
+    6,
+    7,
+    8
+   ],
+   "miles": [
+    27,
+    32,
+    38
+   ],
+   "lowest": 0.045,
+   "under_floor": 8
+  },
+  {
+   "start": 0.75,
+   "kwh": 96.0,
+   "strips": [
+    6,
+    7,
+    8
+   ],
+   "miles": [
+    27,
+    32,
+    38
+   ],
+   "lowest": 0.169,
+   "under_floor": 0
+  },
+  {
+   "start": 0.6,
+   "kwh": 96.0,
+   "strips": [
+    9,
+    10,
+    11
+   ],
+   "miles": [
+    43,
+    48,
+    53
+   ],
+   "lowest": 0.044,
+   "under_floor": 9
+  },
+  {
+   "start": 0.75,
+   "kwh": 96.0,
+   "strips": [
+    9,
+    10,
+    11
+   ],
+   "miles": [
+    43,
+    48,
+    53
+   ],
+   "lowest": 0.187,
+   "under_floor": 0
+  },
+  {
+   "start": 0.6,
+   "kwh": 96.0,
+   "strips": [
+    10,
+    11,
+    12
+   ],
+   "miles": [
+    48,
+    53,
+    58
+   ],
+   "lowest": 0.045,
+   "under_floor": 14
+  },
+  {
+   "start": 0.75,
+   "kwh": 96.0,
+   "strips": [
+    10,
+    11,
+    12
+   ],
+   "miles": [
+    48,
+    53,
+    58
+   ],
+   "lowest": 0.21,
+   "under_floor": 0
+  },
+  {
+   "start": 0.6,
+   "kwh": 96.0,
+   "strips": [
+    5,
+    6,
+    7
+   ],
+   "miles": [
+    22,
+    27,
+    32
+   ],
+   "lowest": 0.091,
+   "under_floor": 1
+  },
+  {
+   "start": 0.75,
+   "kwh": 96.0,
+   "strips": [
+    5,
+    6,
+    7
+   ],
+   "miles": [
+    22,
+    27,
+    32
+   ],
+   "lowest": 0.223,
+   "under_floor": 0
+  },
+  {
+   "start": 0.6,
+   "kwh": 96.0,
+   "strips": [
+    11,
+    12,
+    13
+   ],
+   "miles": [
+    53,
+    58,
+    64
+   ],
+   "lowest": 0.064,
+   "under_floor": 14
+  },
+  {
+   "start": 0.75,
+   "kwh": 96.0,
+   "strips": [
+    11,
+    12,
+    13
+   ],
+   "miles": [
+    53,
+    58,
+    64
+   ],
+   "lowest": 0.227,
+   "under_floor": 0
+  },
+  {
+   "start": 0.6,
+   "kwh": 96.0,
+   "strips": [
+    12,
+    13,
+    14
+   ],
+   "miles": [
+    58,
+    64,
+    68
+   ],
+   "lowest": 0.1,
+   "under_floor": 0
+  },
+  {
+   "start": 0.75,
+   "kwh": 96.0,
+   "strips": [
+    12,
+    13,
+    14
+   ],
+   "miles": [
+    58,
+    64,
+    68
+   ],
+   "lowest": 0.25,
+   "under_floor": 0
+  },
+  {
+   "start": 0.6,
+   "kwh": 96.0,
+   "strips": [
+    13,
+    14,
+    15
+   ],
+   "miles": [
+    64,
+    68,
+    74
+   ],
+   "lowest": 0.111,
+   "under_floor": 0
+  },
+  {
+   "start": 0.75,
+   "kwh": 96.0,
+   "strips": [
+    13,
+    14,
+    15
+   ],
+   "miles": [
+    64,
+    68,
+    74
+   ],
+   "lowest": 0.261,
+   "under_floor": 0
+  }
+ ],
+ "worst_at_75": 0.169,
+ "worst_at_60": 0.044
+}

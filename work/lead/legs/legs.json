@@ -1,0 +1,2001 @@
+{
+ "miles": {
+  "Turnpike": 111.0,
+  "I-75 south": 57.0,
+  "I-75 north": 150.0,
+  "I-70": 70.0,
+  "Lordstown": 55.0,
+  "state's own line": 147.0,
+  "first line": 243.29999999999998,
+  "US-35": 40.0
+ },
+ "city_ends": {
+  "Cleveland end": 12.5,
+  "Cincinnati end": 12.5
+ },
+ "rows": [
+  {
+   "pieces": [],
+   "miles": 0,
+   "boxes": 3334,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    0,
+    0,
+    0
+   ],
+   "upkeep_musd": [
+    0,
+    0,
+    0
+   ],
+   "left_musd": [
+    0,
+    0,
+    0
+   ],
+   "chance_it_pays_its_way": 1.0,
+   "price_musd": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike"
+   ],
+   "miles": 123.5,
+   "boxes": 3820,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    45,
+    61,
+    80
+   ],
+   "upkeep_musd": [
+    32,
+    44,
+    59
+   ],
+   "left_musd": [
+    -5,
+    17,
+    40
+   ],
+   "chance_it_pays_its_way": 0.898,
+   "price_musd": [
+    3112,
+    4247,
+    6102
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown"
+   ],
+   "miles": 67.5,
+   "boxes": 3434,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    9,
+    12,
+    16
+   ],
+   "upkeep_musd": [
+    17,
+    24,
+    32
+   ],
+   "left_musd": [
+    -21,
+    -12,
+    -4
+   ],
+   "chance_it_pays_its_way": 0.005,
+   "price_musd": [
+    1701,
+    2321,
+    3335
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 south"
+   ],
+   "miles": 69.5,
+   "boxes": 3567,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    6,
+    11,
+    17
+   ],
+   "upkeep_musd": [
+    18,
+    25,
+    33
+   ],
+   "left_musd": [
+    -23,
+    -14,
+    -5
+   ],
+   "chance_it_pays_its_way": 0.004,
+   "price_musd": [
+    1751,
+    2390,
+    3434
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 north"
+   ],
+   "miles": 150.0,
+   "boxes": 3377,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    3,
+    4,
+    5
+   ],
+   "upkeep_musd": [
+    39,
+    54,
+    72
+   ],
+   "left_musd": [
+    -68,
+    -50,
+    -35
+   ],
+   "chance_it_pays_its_way": 0.0,
+   "price_musd": [
+    3780,
+    5159,
+    7412
+   ]
+  },
+  {
+   "pieces": [
+    "I-70"
+   ],
+   "miles": 70.0,
+   "boxes": 3497,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    6,
+    10,
+    14
+   ],
+   "upkeep_musd": [
+    18,
+    25,
+    34
+   ],
+   "left_musd": [
+    -24,
+    -15,
+    -7
+   ],
+   "chance_it_pays_its_way": 0.0,
+   "price_musd": [
+    1764,
+    2407,
+    3459
+   ]
+  },
+  {
+   "pieces": [
+    "US-35"
+   ],
+   "miles": 40.0,
+   "boxes": 3527,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    7,
+    11,
+    15
+   ],
+   "upkeep_musd": [
+    10,
+    14,
+    19
+   ],
+   "left_musd": [
+    -10,
+    -4,
+    2
+   ],
+   "chance_it_pays_its_way": 0.14,
+   "price_musd": [
+    1008,
+    1376,
+    1976
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown"
+   ],
+   "miles": 178.5,
+   "boxes": 3939,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    56,
+    76,
+    98
+   ],
+   "upkeep_musd": [
+    46,
+    64,
+    86
+   ],
+   "left_musd": [
+    -18,
+    12,
+    41
+   ],
+   "chance_it_pays_its_way": 0.748,
+   "price_musd": [
+    4498,
+    6139,
+    8820
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 south"
+   ],
+   "miles": 193.0,
+   "boxes": 4083,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    53,
+    75,
+    100
+   ],
+   "upkeep_musd": [
+    50,
+    69,
+    93
+   ],
+   "left_musd": [
+    -27,
+    6,
+    37
+   ],
+   "chance_it_pays_its_way": 0.612,
+   "price_musd": [
+    4863,
+    6638,
+    9536
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 north"
+   ],
+   "miles": 273.5,
+   "boxes": 3979,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    54,
+    75,
+    98
+   ],
+   "upkeep_musd": [
+    70,
+    98,
+    131
+   ],
+   "left_musd": [
+    -63,
+    -23,
+    13
+   ],
+   "chance_it_pays_its_way": 0.152,
+   "price_musd": [
+    6892,
+    9406,
+    13514
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-70"
+   ],
+   "miles": 193.5,
+   "boxes": 4011,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    53,
+    74,
+    97
+   ],
+   "upkeep_musd": [
+    50,
+    69,
+    93
+   ],
+   "left_musd": [
+    -27,
+    4,
+    35
+   ],
+   "chance_it_pays_its_way": 0.587,
+   "price_musd": [
+    4876,
+    6655,
+    9561
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "US-35"
+   ],
+   "miles": 163.5,
+   "boxes": 4037,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    54,
+    74,
+    97
+   ],
+   "upkeep_musd": [
+    42,
+    59,
+    79
+   ],
+   "left_musd": [
+    -13,
+    15,
+    44
+   ],
+   "chance_it_pays_its_way": 0.811,
+   "price_musd": [
+    4120,
+    5623,
+    8079
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 south"
+   ],
+   "miles": 137.0,
+   "boxes": 3672,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    16,
+    24,
+    34
+   ],
+   "upkeep_musd": [
+    35,
+    49,
+    66
+   ],
+   "left_musd": [
+    -43,
+    -25,
+    -8
+   ],
+   "chance_it_pays_its_way": 0.006,
+   "price_musd": [
+    3452,
+    4712,
+    6769
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 north"
+   ],
+   "miles": 217.5,
+   "boxes": 3477,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    12,
+    16,
+    21
+   ],
+   "upkeep_musd": [
+    56,
+    78,
+    104
+   ],
+   "left_musd": [
+    -89,
+    -62,
+    -39
+   ],
+   "chance_it_pays_its_way": 0.0,
+   "price_musd": [
+    5481,
+    7480,
+    10747
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-70"
+   ],
+   "miles": 137.5,
+   "boxes": 3601,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    16,
+    23,
+    31
+   ],
+   "upkeep_musd": [
+    35,
+    49,
+    66
+   ],
+   "left_musd": [
+    -44,
+    -26,
+    -10
+   ],
+   "chance_it_pays_its_way": 0.002,
+   "price_musd": [
+    3465,
+    4729,
+    6794
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "US-35"
+   ],
+   "miles": 107.5,
+   "boxes": 3630,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    17,
+    24,
+    32
+   ],
+   "upkeep_musd": [
+    28,
+    38,
+    52
+   ],
+   "left_musd": [
+    -30,
+    -15,
+    -1
+   ],
+   "chance_it_pays_its_way": 0.034,
+   "price_musd": [
+    2709,
+    3697,
+    5312
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 south",
+    "I-75 north"
+   ],
+   "miles": 219.5,
+   "boxes": 3924,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    31,
+    47,
+    66
+   ],
+   "upkeep_musd": [
+    56,
+    79,
+    105
+   ],
+   "left_musd": [
+    -63,
+    -32,
+    -3
+   ],
+   "chance_it_pays_its_way": 0.036,
+   "price_musd": [
+    5531,
+    7549,
+    10846
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 south",
+    "I-70"
+   ],
+   "miles": 139.5,
+   "boxes": 3589,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    10,
+    15,
+    21
+   ],
+   "upkeep_musd": [
+    36,
+    50,
+    67
+   ],
+   "left_musd": [
+    -53,
+    -35,
+    -20
+   ],
+   "chance_it_pays_its_way": 0.0,
+   "price_musd": [
+    3515,
+    4798,
+    6893
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 south",
+    "US-35"
+   ],
+   "miles": 109.5,
+   "boxes": 3567,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    10,
+    15,
+    20
+   ],
+   "upkeep_musd": [
+    28,
+    39,
+    53
+   ],
+   "left_musd": [
+    -39,
+    -25,
+    -12
+   ],
+   "chance_it_pays_its_way": 0.0,
+   "price_musd": [
+    2759,
+    3766,
+    5410
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 north",
+    "I-70"
+   ],
+   "miles": 220.0,
+   "boxes": 3877,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    31,
+    46,
+    64
+   ],
+   "upkeep_musd": [
+    57,
+    79,
+    106
+   ],
+   "left_musd": [
+    -63,
+    -33,
+    -4
+   ],
+   "chance_it_pays_its_way": 0.029,
+   "price_musd": [
+    5544,
+    7566,
+    10870
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 north",
+    "US-35"
+   ],
+   "miles": 190.0,
+   "boxes": 3904,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    36,
+    51,
+    69
+   ],
+   "upkeep_musd": [
+    49,
+    68,
+    91
+   ],
+   "left_musd": [
+    -44,
+    -16,
+    10
+   ],
+   "chance_it_pays_its_way": 0.152,
+   "price_musd": [
+    4788,
+    6534,
+    9388
+   ]
+  },
+  {
+   "pieces": [
+    "I-70",
+    "US-35"
+   ],
+   "miles": 110.0,
+   "boxes": 3547,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    8,
+    12,
+    17
+   ],
+   "upkeep_musd": [
+    28,
+    39,
+    53
+   ],
+   "left_musd": [
+    -41,
+    -27,
+    -15
+   ],
+   "chance_it_pays_its_way": 0.0,
+   "price_musd": [
+    2772,
+    3783,
+    5435
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 south"
+   ],
+   "miles": 248.0,
+   "boxes": 4206,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    64,
+    90,
+    119
+   ],
+   "upkeep_musd": [
+    64,
+    89,
+    119
+   ],
+   "left_musd": [
+    -39,
+    1,
+    40
+   ],
+   "chance_it_pays_its_way": 0.515,
+   "price_musd": [
+    6249,
+    8529,
+    12254
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 north"
+   ],
+   "miles": 328.5,
+   "boxes": 4103,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    65,
+    90,
+    118
+   ],
+   "upkeep_musd": [
+    84,
+    118,
+    158
+   ],
+   "left_musd": [
+    -75,
+    -28,
+    16
+   ],
+   "chance_it_pays_its_way": 0.153,
+   "price_musd": [
+    8278,
+    11298,
+    16231
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-70"
+   ],
+   "miles": 248.5,
+   "boxes": 4134,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    65,
+    89,
+    116
+   ],
+   "upkeep_musd": [
+    64,
+    89,
+    119
+   ],
+   "left_musd": [
+    -39,
+    0,
+    37
+   ],
+   "chance_it_pays_its_way": 0.492,
+   "price_musd": [
+    6262,
+    8546,
+    12278
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "US-35"
+   ],
+   "miles": 218.5,
+   "boxes": 4160,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    65,
+    89,
+    117
+   ],
+   "upkeep_musd": [
+    56,
+    78,
+    105
+   ],
+   "left_musd": [
+    -25,
+    11,
+    46
+   ],
+   "chance_it_pays_its_way": 0.687,
+   "price_musd": [
+    5506,
+    7514,
+    10796
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 south",
+    "I-75 north"
+   ],
+   "miles": 343.0,
+   "boxes": 4275,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    67,
+    93,
+    123
+   ],
+   "upkeep_musd": [
+    88,
+    123,
+    165
+   ],
+   "left_musd": [
+    -79,
+    -30,
+    16
+   ],
+   "chance_it_pays_its_way": 0.15,
+   "price_musd": [
+    8643,
+    11796,
+    16948
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 south",
+    "I-70"
+   ],
+   "miles": 263.0,
+   "boxes": 4108,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    57,
+    79,
+    104
+   ],
+   "upkeep_musd": [
+    68,
+    94,
+    126
+   ],
+   "left_musd": [
+    -54,
+    -15,
+    22
+   ],
+   "chance_it_pays_its_way": 0.256,
+   "price_musd": [
+    6627,
+    9045,
+    12995
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 south",
+    "US-35"
+   ],
+   "miles": 233.0,
+   "boxes": 4083,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    57,
+    79,
+    103
+   ],
+   "upkeep_musd": [
+    60,
+    83,
+    112
+   ],
+   "left_musd": [
+    -41,
+    -5,
+    29
+   ],
+   "chance_it_pays_its_way": 0.409,
+   "price_musd": [
+    5871,
+    8013,
+    11513
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 north",
+    "I-70"
+   ],
+   "miles": 343.5,
+   "boxes": 4202,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    66,
+    90,
+    119
+   ],
+   "upkeep_musd": [
+    88,
+    123,
+    165
+   ],
+   "left_musd": [
+    -82,
+    -33,
+    12
+   ],
+   "chance_it_pays_its_way": 0.119,
+   "price_musd": [
+    8656,
+    11813,
+    16972
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 north",
+    "US-35"
+   ],
+   "miles": 313.5,
+   "boxes": 4227,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    71,
+    96,
+    124
+   ],
+   "upkeep_musd": [
+    81,
+    112,
+    151
+   ],
+   "left_musd": [
+    -62,
+    -17,
+    26
+   ],
+   "chance_it_pays_its_way": 0.266,
+   "price_musd": [
+    7900,
+    10782,
+    15490
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 233.5,
+   "boxes": 4061,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    55,
+    76,
+    100
+   ],
+   "upkeep_musd": [
+    60,
+    84,
+    112
+   ],
+   "left_musd": [
+    -43,
+    -8,
+    26
+   ],
+   "chance_it_pays_its_way": 0.355,
+   "price_musd": [
+    5884,
+    8030,
+    11537
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 south",
+    "I-75 north"
+   ],
+   "miles": 287.0,
+   "boxes": 4034,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    41,
+    60,
+    84
+   ],
+   "upkeep_musd": [
+    74,
+    103,
+    138
+   ],
+   "left_musd": [
+    -82,
+    -42,
+    -5
+   ],
+   "chance_it_pays_its_way": 0.029,
+   "price_musd": [
+    7232,
+    9870,
+    14181
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 south",
+    "I-70"
+   ],
+   "miles": 207.0,
+   "boxes": 3694,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    20,
+    28,
+    38
+   ],
+   "upkeep_musd": [
+    53,
+    74,
+    99
+   ],
+   "left_musd": [
+    -73,
+    -46,
+    -23
+   ],
+   "chance_it_pays_its_way": 0.0,
+   "price_musd": [
+    5216,
+    7119,
+    10228
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 south",
+    "US-35"
+   ],
+   "miles": 177.0,
+   "boxes": 3672,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    20,
+    28,
+    37
+   ],
+   "upkeep_musd": [
+    46,
+    63,
+    85
+   ],
+   "left_musd": [
+    -59,
+    -35,
+    -15
+   ],
+   "chance_it_pays_its_way": 0.001,
+   "price_musd": [
+    4460,
+    6087,
+    8746
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 north",
+    "I-70"
+   ],
+   "miles": 287.5,
+   "boxes": 3986,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    41,
+    60,
+    82
+   ],
+   "upkeep_musd": [
+    74,
+    103,
+    138
+   ],
+   "left_musd": [
+    -83,
+    -43,
+    -7
+   ],
+   "chance_it_pays_its_way": 0.025,
+   "price_musd": [
+    7245,
+    9887,
+    14205
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 north",
+    "US-35"
+   ],
+   "miles": 257.5,
+   "boxes": 4013,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    46,
+    65,
+    87
+   ],
+   "upkeep_musd": [
+    66,
+    92,
+    124
+   ],
+   "left_musd": [
+    -64,
+    -27,
+    7
+   ],
+   "chance_it_pays_its_way": 0.097,
+   "price_musd": [
+    6489,
+    8856,
+    12723
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 177.5,
+   "boxes": 3651,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    18,
+    25,
+    34
+   ],
+   "upkeep_musd": [
+    46,
+    64,
+    85
+   ],
+   "left_musd": [
+    -61,
+    -38,
+    -18
+   ],
+   "chance_it_pays_its_way": 0.0,
+   "price_musd": [
+    4473,
+    6104,
+    8770
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 south",
+    "I-75 north",
+    "I-70"
+   ],
+   "miles": 289.5,
+   "boxes": 3972,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    36,
+    53,
+    72
+   ],
+   "upkeep_musd": [
+    74,
+    104,
+    139
+   ],
+   "left_musd": [
+    -90,
+    -51,
+    -16
+   ],
+   "chance_it_pays_its_way": 0.007,
+   "price_musd": [
+    7295,
+    9956,
+    14304
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 south",
+    "I-75 north",
+    "US-35"
+   ],
+   "miles": 259.5,
+   "boxes": 3948,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    40,
+    56,
+    75
+   ],
+   "upkeep_musd": [
+    67,
+    93,
+    125
+   ],
+   "left_musd": [
+    -72,
+    -37,
+    -4
+   ],
+   "chance_it_pays_its_way": 0.03,
+   "price_musd": [
+    6539,
+    8925,
+    12822
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 south",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 179.5,
+   "boxes": 3589,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    11,
+    16,
+    22
+   ],
+   "upkeep_musd": [
+    46,
+    64,
+    86
+   ],
+   "left_musd": [
+    -71,
+    -48,
+    -29
+   ],
+   "chance_it_pays_its_way": 0.0,
+   "price_musd": [
+    4523,
+    6173,
+    8869
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 north",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 260.0,
+   "boxes": 3927,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    38,
+    53,
+    72
+   ],
+   "upkeep_musd": [
+    67,
+    93,
+    125
+   ],
+   "left_musd": [
+    -75,
+    -40,
+    -8
+   ],
+   "chance_it_pays_its_way": 0.019,
+   "price_musd": [
+    6552,
+    8942,
+    12847
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 south",
+    "I-75 north"
+   ],
+   "miles": 398.0,
+   "boxes": 4400,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    79,
+    109,
+    143
+   ],
+   "upkeep_musd": [
+    102,
+    142,
+    191
+   ],
+   "left_musd": [
+    -91,
+    -34,
+    19
+   ],
+   "chance_it_pays_its_way": 0.152,
+   "price_musd": [
+    10029,
+    13688,
+    19665
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 south",
+    "I-70"
+   ],
+   "miles": 318.0,
+   "boxes": 4232,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    69,
+    94,
+    124
+   ],
+   "upkeep_musd": [
+    82,
+    114,
+    153
+   ],
+   "left_musd": [
+    -66,
+    -19,
+    25
+   ],
+   "chance_it_pays_its_way": 0.239,
+   "price_musd": [
+    8013,
+    10936,
+    15712
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 south",
+    "US-35"
+   ],
+   "miles": 288.0,
+   "boxes": 4206,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    69,
+    94,
+    123
+   ],
+   "upkeep_musd": [
+    74,
+    103,
+    138
+   ],
+   "left_musd": [
+    -53,
+    -10,
+    32
+   ],
+   "chance_it_pays_its_way": 0.357,
+   "price_musd": [
+    7257,
+    9905,
+    14230
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 north",
+    "I-70"
+   ],
+   "miles": 398.5,
+   "boxes": 4327,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    77,
+    105,
+    139
+   ],
+   "upkeep_musd": [
+    102,
+    143,
+    191
+   ],
+   "left_musd": [
+    -94,
+    -37,
+    15
+   ],
+   "chance_it_pays_its_way": 0.125,
+   "price_musd": [
+    10042,
+    13705,
+    19690
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 north",
+    "US-35"
+   ],
+   "miles": 368.5,
+   "boxes": 4352,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    83,
+    111,
+    144
+   ],
+   "upkeep_musd": [
+    95,
+    132,
+    177
+   ],
+   "left_musd": [
+    -74,
+    -21,
+    29
+   ],
+   "chance_it_pays_its_way": 0.248,
+   "price_musd": [
+    9286,
+    12673,
+    18208
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 288.5,
+   "boxes": 4184,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    66,
+    91,
+    119
+   ],
+   "upkeep_musd": [
+    74,
+    103,
+    139
+   ],
+   "left_musd": [
+    -56,
+    -13,
+    28
+   ],
+   "chance_it_pays_its_way": 0.313,
+   "price_musd": [
+    7270,
+    9922,
+    14255
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 south",
+    "I-75 north",
+    "I-70"
+   ],
+   "miles": 413.0,
+   "boxes": 4302,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    71,
+    98,
+    128
+   ],
+   "upkeep_musd": [
+    106,
+    148,
+    198
+   ],
+   "left_musd": [
+    -108,
+    -50,
+    1
+   ],
+   "chance_it_pays_its_way": 0.055,
+   "price_musd": [
+    10407,
+    14204,
+    20406
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 south",
+    "I-75 north",
+    "US-35"
+   ],
+   "miles": 383.0,
+   "boxes": 4275,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    76,
+    101,
+    131
+   ],
+   "upkeep_musd": [
+    98,
+    137,
+    184
+   ],
+   "left_musd": [
+    -89,
+    -36,
+    13
+   ],
+   "chance_it_pays_its_way": 0.117,
+   "price_musd": [
+    9651,
+    13172,
+    18924
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 south",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 303.0,
+   "boxes": 4108,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    59,
+    81,
+    106
+   ],
+   "upkeep_musd": [
+    78,
+    108,
+    146
+   ],
+   "left_musd": [
+    -71,
+    -28,
+    12
+   ],
+   "chance_it_pays_its_way": 0.129,
+   "price_musd": [
+    7635,
+    10421,
+    14971
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 north",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 383.5,
+   "boxes": 4253,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    73,
+    97,
+    126
+   ],
+   "upkeep_musd": [
+    99,
+    137,
+    184
+   ],
+   "left_musd": [
+    -93,
+    -40,
+    9
+   ],
+   "chance_it_pays_its_way": 0.091,
+   "price_musd": [
+    9664,
+    13189,
+    18949
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 south",
+    "I-75 north",
+    "I-70"
+   ],
+   "miles": 357.0,
+   "boxes": 4082,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    46,
+    66,
+    91
+   ],
+   "upkeep_musd": [
+    92,
+    128,
+    171
+   ],
+   "left_musd": [
+    -110,
+    -61,
+    -18
+   ],
+   "chance_it_pays_its_way": 0.008,
+   "price_musd": [
+    8996,
+    12278,
+    17639
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 south",
+    "I-75 north",
+    "US-35"
+   ],
+   "miles": 327.0,
+   "boxes": 4058,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    50,
+    70,
+    93
+   ],
+   "upkeep_musd": [
+    84,
+    117,
+    157
+   ],
+   "left_musd": [
+    -92,
+    -47,
+    -7
+   ],
+   "chance_it_pays_its_way": 0.026,
+   "price_musd": [
+    8240,
+    11246,
+    16157
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 south",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 247.0,
+   "boxes": 3694,
+   "joins_all_five": false,
+   "brings_in_musd": [
+    21,
+    30,
+    39
+   ],
+   "upkeep_musd": [
+    64,
+    88,
+    119
+   ],
+   "left_musd": [
+    -90,
+    -59,
+    -32
+   ],
+   "chance_it_pays_its_way": 0.0,
+   "price_musd": [
+    6224,
+    8495,
+    12204
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 north",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 327.5,
+   "boxes": 4037,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    48,
+    67,
+    90
+   ],
+   "upkeep_musd": [
+    84,
+    117,
+    157
+   ],
+   "left_musd": [
+    -94,
+    -50,
+    -10
+   ],
+   "chance_it_pays_its_way": 0.018,
+   "price_musd": [
+    8253,
+    11263,
+    16182
+   ]
+  },
+  {
+   "pieces": [
+    "I-75 south",
+    "I-75 north",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 329.5,
+   "boxes": 3972,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    42,
+    58,
+    78
+   ],
+   "upkeep_musd": [
+    85,
+    118,
+    158
+   ],
+   "left_musd": [
+    -103,
+    -59,
+    -21
+   ],
+   "chance_it_pays_its_way": 0.003,
+   "price_musd": [
+    8303,
+    11332,
+    16281
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 south",
+    "I-75 north",
+    "I-70"
+   ],
+   "miles": 468.0,
+   "boxes": 4427,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    83,
+    113,
+    148
+   ],
+   "upkeep_musd": [
+    120,
+    167,
+    225
+   ],
+   "left_musd": [
+    -119,
+    -54,
+    4
+   ],
+   "chance_it_pays_its_way": 0.066,
+   "price_musd": [
+    11793,
+    16095,
+    23124
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 south",
+    "I-75 north",
+    "US-35"
+   ],
+   "miles": 438.0,
+   "boxes": 4400,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    87,
+    116,
+    151
+   ],
+   "upkeep_musd": [
+    113,
+    157,
+    210
+   ],
+   "left_musd": [
+    -101,
+    -40,
+    16
+   ],
+   "chance_it_pays_its_way": 0.124,
+   "price_musd": [
+    11037,
+    15063,
+    21642
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 south",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 358.0,
+   "boxes": 4232,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    70,
+    96,
+    126
+   ],
+   "upkeep_musd": [
+    92,
+    128,
+    172
+   ],
+   "left_musd": [
+    -83,
+    -32,
+    15
+   ],
+   "chance_it_pays_its_way": 0.133,
+   "price_musd": [
+    9021,
+    12312,
+    17689
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 north",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 438.5,
+   "boxes": 4378,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    84,
+    113,
+    146
+   ],
+   "upkeep_musd": [
+    113,
+    157,
+    211
+   ],
+   "left_musd": [
+    -105,
+    -44,
+    11
+   ],
+   "chance_it_pays_its_way": 0.1,
+   "price_musd": [
+    11050,
+    15081,
+    21666
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "I-75 south",
+    "I-75 north",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 453.0,
+   "boxes": 4302,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    78,
+    103,
+    133
+   ],
+   "upkeep_musd": [
+    116,
+    162,
+    218
+   ],
+   "left_musd": [
+    -120,
+    -59,
+    -4
+   ],
+   "chance_it_pays_its_way": 0.039,
+   "price_musd": [
+    11415,
+    15579,
+    22383
+   ]
+  },
+  {
+   "pieces": [
+    "Lordstown",
+    "I-75 south",
+    "I-75 north",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 397.0,
+   "boxes": 4082,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    52,
+    72,
+    96
+   ],
+   "upkeep_musd": [
+    102,
+    142,
+    191
+   ],
+   "left_musd": [
+    -122,
+    -70,
+    -23
+   ],
+   "chance_it_pays_its_way": 0.004,
+   "price_musd": [
+    10004,
+    13653,
+    19616
+   ]
+  },
+  {
+   "pieces": [
+    "Turnpike",
+    "Lordstown",
+    "I-75 south",
+    "I-75 north",
+    "I-70",
+    "US-35"
+   ],
+   "miles": 508.0,
+   "boxes": 4427,
+   "joins_all_five": true,
+   "brings_in_musd": [
+    89,
+    119,
+    154
+   ],
+   "upkeep_musd": [
+    131,
+    182,
+    244
+   ],
+   "left_musd": [
+    -132,
+    -63,
+    -1
+   ],
+   "chance_it_pays_its_way": 0.048,
+   "price_musd": [
+    12801,
+    17471,
+    25100
+   ]
+  }
+ ]
+}

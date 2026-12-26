@@ -1,0 +1,19 @@
+THE SUPERCONDUCTING CABLE, ALL THE WAY, 1,500 V DC
+  Amps in a January rush hour: 10,974 with everything on, 14,108 beside the worst lost grid connection (mile 105 out)
+  Each of the two cables: 88 tapes out and 88 back, 4.4 mm wide. Carries 12,516 A at 72 K, its warmest normal point
+  Tape for the whole line: 128,593 km. The record order is 10,000 km, so 13 times that
+  Copper instead, same amps, losing 10% of the volts over a 22-mile reach: 44,553 mm2 each way
+KEEPING IT COLD
+  Heat leaking in: 1,279 kW over two pipes and 227 miles
+  Cooling plants: 19, one every 12.3 miles, 69 kW of cooling each in normal running, 104 kW when a neighbor is down
+  Electricity to keep it cold, day and night: 19 MW (low 11, high 33)
+  Nitrogen flow in each pipe: 2.8 kg a second (202 liters a minute). Pressure lost in one gap 4.1 bar, hills up to 9 bar
+A COOLING STATION DIES
+  Valves open and the nitrogen runs 25 miles instead of 12. It arrives at 78 K instead of 72
+  At 78 K the two cables together carry 17,522 A. The rush hour needs 10,974
+  Pump pressure needed: 22 bar (friction 8, hills 11, 3 to stop boiling)
+  If the nitrogen stops moving altogether: 35 hours before the cable warms by 10 K
+A DIGGER CUTS ONE PIPE
+  The other cable alone carries 12,516 A, enough for a normal rush of 10,974
+  With shut-off valves every 2.5 miles (guess), 39 tonnes of liquid nitrogen boil off as 33,891 cubic meters of gas that nobody can breathe
+PROOF  any one cooling station can fail and the line still carries a January rush: True

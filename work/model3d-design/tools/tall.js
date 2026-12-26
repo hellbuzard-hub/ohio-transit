@@ -1,0 +1,4 @@
+// How big is every model on a phone at its own first view, and how big could it be from another side? node work/model3d-design/tools/tall.js [fixed=1] [only=farm,line]
+'use strict';
+process.argv.splice(2, 0, 'x'); const { load, build, camera, O } = require('./look.js'), ctx = load(), list = O.only ? O.only.split(',') : Object.keys(ctx.SCENES), W = 390, H = 557;
+for (const key of list) { const { S, d } = build(ctx, key), C = camera(W, H, d.box, d.corners), at = (y, t) => C.fit(y, t, 1.18).far, e = S.tall || S.view, now = at(...e), got = []; for (const t of [.5, .6, .7, .8, .9, 1]) { let b = [1e9]; for (let y = -3.1; y <= 0; y += .05) { const f = at(y, t); if (f < b[0]) b = [f, y]; } got.push(`${t}: x${(now / b[0]).toFixed(2)} at ${b[1].toFixed(2)}`); } console.log(`${key.padEnd(14)} ${S.tall ? 'tall' : '    '} [${e}] box ${d.box.slice(0, 2).map(Math.round).join('x')}  ${got.join('  ')}`); }

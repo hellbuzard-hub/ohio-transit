@@ -1,0 +1,58 @@
+[
+ {
+  "i71_mile": 220.29,
+  "bridge": "CR-21 GRANGER RD.",
+  "code": "8",
+  "legs_stand_on": "not in the state's short list",
+  "dig_ft": 4.65,
+  "bottom_of_dig_below_lanes_ft": 6.8
+ },
+ {
+  "i71_mile": 222.36,
+  "bridge": "CH-37 Remsen Rd",
+  "code": "4",
+  "legs_stand_on": "concrete pads in the soil, no piles",
+  "dig_ft": 4.75,
+  "bottom_of_dig_below_lanes_ft": 6.9
+ },
+ {
+  "i71_mile": 224.44,
+  "bridge": "CH136 Sleepy Hollw",
+  "code": "4",
+  "legs_stand_on": "concrete pads in the soil, no piles",
+  "dig_ft": 4.42,
+  "bottom_of_dig_below_lanes_ft": 6.6
+ },
+ {
+  "i71_mile": 225.24,
+  "bridge": "TH-138 Laurel Rd",
+  "code": "8",
+  "legs_stand_on": "not in the state's short list",
+  "dig_ft": 4.42,
+  "bottom_of_dig_below_lanes_ft": 6.6
+ },
+ {
+  "i71_mile": 227.67,
+  "bridge": "CH-42 Grafton Rd",
+  "code": "4",
+  "legs_stand_on": "concrete pads in the soil, no piles",
+  "dig_ft": 5.14,
+  "bottom_of_dig_below_lanes_ft": 7.3
+ },
+ {
+  "i71_mile": 228.7,
+  "bridge": "BOSTON RD.",
+  "code": "1",
+  "legs_stand_on": "steel piles",
+  "dig_ft": 4.91,
+  "bottom_of_dig_below_lanes_ft": 7.1
+ },
+ {
+  "i71_mile": 231.28,
+  "bridge": "SR 82 ROYALTON RD",
+  "code": "4",
+  "legs_stand_on": "concrete pads in the soil, no piles",
+  "dig_ft": 4.91,
+  "bottom_of_dig_below_lanes_ft": 7.1
+ }
+]

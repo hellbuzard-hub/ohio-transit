@@ -1,0 +1,146 @@
+{
+ "rows": 2271,
+ "true_miles": 227.34,
+ "steepest_pct": {
+  "own land": [
+   1.99,
+   168.1
+  ],
+  "river bridge": [
+   2.82,
+   8.2
+  ],
+  "farmland round Columbus": [
+   1.99,
+   109.4
+  ],
+  "in the middle, near Cleveland": [
+   2.98,
+   217.2
+  ]
+ },
+ "climb_ft": {
+  "north": 6081,
+  "south": 5837
+ },
+ "stops_pct": {
+  "South end": 0.85,
+  "Clinton": 0.28,
+  "Jeffersonville and Fayette": 0.45,
+  "Morrow": 0.85,
+  "Mansfield": 0.85,
+  "Ashland and Medina": 0.85,
+  "Rickenbacker": 0.7,
+  "Intel": 0.85
+ },
+ "first sketch": {
+  "slow_spots": {
+   "north": [],
+   "south": []
+  },
+  "worst_gap_s": 51.7,
+  "nose_to_nose_s": 58.3,
+  "by_part": {
+   "own land": {
+    "gap_s": 44.8,
+    "way": "north",
+    "mile": 167.3
+   },
+   "river bridge": {
+    "gap_s": 48.5,
+    "way": "north",
+    "mile": 7.9
+   },
+   "farmland round Columbus": {
+    "gap_s": 45.1,
+    "way": "north",
+    "mile": 88.7
+   },
+   "in the middle, near Cleveland": {
+    "gap_s": 51.7,
+    "way": "north",
+    "mile": 216.9
+   }
+  },
+  "wet_minutes": [
+   16.1,
+   16.4
+  ],
+  "kwh_a_mile_full": 1.262,
+  "climb_ft": 5974
+ },
+ "this route": {
+  "slow_spots": {
+   "north": [],
+   "south": []
+  },
+  "worst_gap_s": 51.8,
+  "nose_to_nose_s": 58.4,
+  "by_part": {
+   "own land": {
+    "gap_s": 45.0,
+    "way": "north",
+    "mile": 64.9
+   },
+   "river bridge": {
+    "gap_s": 48.7,
+    "way": "north",
+    "mile": 7.9
+   },
+   "farmland round Columbus": {
+    "gap_s": 45.0,
+    "way": "north",
+    "mile": 88.7
+   },
+   "in the middle, near Cleveland": {
+    "gap_s": 51.8,
+    "way": "north",
+    "mile": 216.9
+   }
+  },
+  "wet_minutes": [
+   16.6,
+   17.0
+  ],
+  "kwh_a_mile_full": 1.263,
+  "climb_ft": 6081
+ },
+ "with the seven dips": {
+  "rows": [
+   [
+    215.89,
+    4.65
+   ],
+   [
+    217.96,
+    4.75
+   ],
+   [
+    220.04,
+    4.42
+   ],
+   [
+    220.84,
+    4.42
+   ],
+   [
+    223.27,
+    5.14
+   ],
+   [
+    224.3,
+    4.91
+   ],
+   [
+    226.88,
+    4.91
+   ]
+  ],
+  "slow_spots": {
+   "north": [],
+   "south": []
+  },
+  "nose_to_nose_s": 58.4,
+  "steepest_step_pct_near_a_dip": 3.2
+ }
+}

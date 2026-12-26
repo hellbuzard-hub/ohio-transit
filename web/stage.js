@@ -16,11 +16,11 @@ window.makeStage = function (host, opt) {
   const add = new T.ShaderMaterial({ vertexShader: vs, fragmentShader: 'varying vec2 u;uniform sampler2D t;uniform float a;void main(){gl_FragColor=texture2D(t,u)*a;}', uniforms: { t: { value: null }, a: { value: 1 } }, depthTest: false, depthWrite: false, transparent: true, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneFactor });
   const show = new T.ShaderMaterial({ vertexShader: vs, fragmentShader: 'varying vec2 u;uniform sampler2D t;uniform float k,a;void main(){vec4 c=texture2D(t,u)*k;float w=clamp(c.a,0.,1.);vec3 q=w>.001?c.rgb/w:vec3(0.);q=mix(q*12.92,1.055*pow(max(q,vec3(.0031308)),vec3(1./2.4))-.055,step(.0031308,q));q=clamp(q,0.,1.);q=mix(q,q*q*(3.-2.*q),.16);gl_FragColor=vec4(q*w,w)*a;}', uniforms: { t: { value: null }, k: { value: 1 }, a: { value: 1 } }, depthTest: false, depthWrite: false, transparent: true, premultipliedAlpha: true });
   let one = null, pile = null, n = 0, soft = !o.flat; const N = o.samples || 96;
-  const target = (w, h, d) => new T.WebGLRenderTarget(w, h, { type: T.HalfFloatType, format: T.RGBAFormat, minFilter: T.NearestFilter, magFilter: T.NearestFilter, depthBuffer: d, stencilBuffer: false });
+  const target = (w, h, d, fine) => { const q = new T.WebGLRenderTarget(w, h, { type: T.HalfFloatType, format: T.RGBAFormat, minFilter: T.NearestFilter, magFilter: T.NearestFilter, depthBuffer: d, stencilBuffer: false }); if (fine) q.depthTexture = new T.DepthTexture(w, h, T.UnsignedIntType); return q; }; // fine: 24 bits of depth, not 16, so that thin layers of a big model don't flicker
   const pass = (m, to) => { quad.material = m; gl.setRenderTarget(to); gl.render(qs, flat); };
 
   // the model on the stage
-  let model = null, moving = null, R = 100, mid = V(0, 0, 0), corners = [], tick = null, clock = 0;
+  let model = null, moving = null, R = 100, mid = V(0, 0, 0), half = [0, 0, 0, 0], corners = [], tick = null, clock = 0;
   const pose = (l, dir) => { // the shadow picture follows the camera, so shade stays sharp close up
     const r = Math.min(R, want.far * 2), c = l.shadow.camera, m = r < R ? want.at : mid; if (c.top !== r * 1.05) { c.left = c.bottom = -r * 1.05; c.right = c.top = r * 1.05; c.updateProjectionMatrix(); l.shadow.bias = -.0004; l.shadow.normalBias = r / 1100; }
     l.position.copy(m).addScaledVector(dir, R * 3); l.target.position.copy(m); l.target.updateMatrixWorld(); l.shadow.needsUpdate = true; };
@@ -29,7 +29,7 @@ window.makeStage = function (host, opt) {
   function put(q) { // q: { root, movers, box: [lx, ly, up, down], tick }
     if (model) { scene.remove(model); drop(model); } if (moving) { scene.remove(moving); drop(moving); }
     model = q.root; moving = q.movers || null; tick = q.tick || null; clock = 0; scene.add(model); if (moving) { moving.traverse(m => m.layers.set(1)); scene.add(moving); }
-    const [a, b, up, down] = q.box; R = Math.hypot(a, b, up + down) / 2; mid.set(0, 0, (up - down) / 2 * .5); corners = [-1, 1].flatMap(x => [-1, 1].flatMap(y => [-down, up].map(z => V(x * a / 2, y * b / 2, z)))); if (q.corners) corners = q.corners; api.corners = corners;
+    const [a, b, up, down] = q.box; half = [a / 2, b / 2, up, down]; R = Math.hypot(a, b, up + down) / 2; mid.set(0, 0, (up - down) / 2 * .5); corners = [-1, 1].flatMap(x => [-1, 1].flatMap(y => [-down, up].map(z => V(x * a / 2, y * b / 2, z)))); if (q.corners) corners = q.corners; api.corners = corners;
     for (const l of [sun, sky]) { const c = l.shadow.camera; c.top = 0; c.near = R * 1.5; c.far = R * 4.6; }
     table.scale.set(R * 7, R * 7, 1); table.position.z = -down - R * .004; reset();
   }
@@ -41,9 +41,10 @@ window.makeStage = function (host, opt) {
   function fit(yaw, tilt, pad = 1.06, pts = corners, low = 0) { // the closest spot from which the whole model shows
     const f = V(Math.cos(tilt) * Math.cos(yaw), Math.cos(tilt) * Math.sin(yaw), Math.sin(tilt)), r = V(-Math.sin(yaw), Math.cos(yaw), 0), u = f.clone().cross(r), ty = Math.tan(cam.fov * Math.PI / 360), tx = ty * cam.aspect; const q = pts.map(p => [p.dot(r), p.dot(u), p.dot(f)]);
     const solve = (i, t) => { let a = -1e9, b = -1e9; for (const p of q) { a = Math.max(a, p[i] + p[2] * t); b = Math.max(b, -p[i] + p[2] * t); } return [(a + b) / 2 / t, (a - b) / 2]; }, X = solve(0, tx / pad), Y = solve(1, ty / pad), far0 = Math.max(X[0], Y[0]);
-    const at = r.clone().multiplyScalar(X[1]).addScaledVector(u, Y[1] - low * ty * far0); return { yaw, tilt, far: far0, at };
+    const m = q.reduce((s, p) => s + p[2], 0) / q.length, at = r.clone().multiplyScalar(X[1]).addScaledVector(u, Y[1] - low * ty * far0).addScaledVector(f, m); return { yaw, tilt, far: far0 - m, at }; // m: turn the model round the middle of what is shown
   }
-  function lens() { const e = eye(view), d = e.distanceTo(mid); cam.near = Math.max(R * .002, d - R * 1.6); cam.far = d + R * 5; cam.position.copy(e); cam.lookAt(view.at); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); }
+  function lens() { const e = eye(view), d = e.distanceTo(mid), gap = Math.hypot(Math.max(0, Math.abs(e.x) - half[0]), Math.max(0, Math.abs(e.y) - half[1]), Math.max(0, e.z - half[2], -half[3] - e.z)); cam.near = Math.max(R * .002, d - R * 1.6, gap * .7); // gap: from the eye to the box round the model
+    cam.far = d + R * 5; cam.position.copy(e); cam.lookAt(view.at); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); }
 
   const halton = (i, b) => { let f = 1, r = 0; while (i > 0) { f /= b; r += f * (i % b); i = Math.floor(i / b); } return r; };
   function sample() {
@@ -76,12 +77,12 @@ window.makeStage = function (host, opt) {
   const wake = () => { if (!frame && shown) frame = requestAnimationFrame(draw); };
   function size() {
     const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; const r = o.ratio || Math.min(devicePixelRatio || 1, 2); gl.setPixelRatio(r); gl.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix();
-    if (one) { one.dispose(); pile.dispose(); } const W = Math.round(w * r), H = Math.round(h * r); one = target(W, H, true); pile = target(W, H, false); gl.setRenderTarget(one); if (ctx.checkFramebufferStatus(ctx.FRAMEBUFFER) !== ctx.FRAMEBUFFER_COMPLETE) soft = false; gl.setRenderTarget(null);
+    if (one) { one.dispose(); pile.dispose(); } const W = Math.round(w * r), H = Math.round(h * r); const whole = () => { gl.setRenderTarget(one); return ctx.checkFramebufferStatus(ctx.FRAMEBUFFER) === ctx.FRAMEBUFFER_COMPLETE; }; one = target(W, H, true, gl.capabilities.isWebGL2); pile = target(W, H, false); if (!whole()) { one.dispose(); one = target(W, H, true); if (!whole()) soft = false; } gl.setRenderTarget(null);
     if (model) reset(); if (o.sized) o.sized(); wake();
   }
   const go = (q, jump) => { Object.assign(want, { yaw: q.yaw, tilt: q.tilt, far: q.far }); want.at.copy(q.at); if (jump || still) { Object.assign(view, { yaw: q.yaw, tilt: q.tilt, far: q.far }); view.at.copy(q.at); n = 0; if (model) reset(); } quiet = 0; wake(); };
 
-  const touch = new Map(); let gap = 0, my = 0, moved = 0; const lim = () => { want.tilt = Math.max(.03, Math.min(1.5, want.tilt)); want.far = Math.max(R * .12, Math.min(R * 9, want.far)); };
+  const touch = new Map(); let gap = 0, my = 0, moved = 0; const lim = () => { want.tilt = Math.max(.03, Math.min(1.5, want.tilt)); want.far = Math.max(Math.min(R * .12, 120), Math.min(R * 9, want.far)); };
   host.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; touch.set(e.pointerId, [e.clientX, e.clientY]); gap = 0; moved = 0; gl.domElement.setPointerCapture(e.pointerId); }); for (const q of ['pointerup', 'pointercancel']) addEventListener(q, e => touch.delete(e.pointerId));
   host.addEventListener('pointermove', e => {
     const p = touch.get(e.pointerId); if (!p) return; const dx = e.clientX - p[0], dy = e.clientY - p[1]; moved += Math.abs(dx);

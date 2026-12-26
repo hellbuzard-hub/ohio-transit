@@ -45,7 +45,8 @@
   }
 
   // things that stand still: factories, new sites, power. Buttons switch them on, a tap reads them out
-  const L = { ...window.FACTS.layers, mega: window.FACTS.mega.flatMap(m => (m.spots || [m]).map(s => ({ ...m, ...s, small: !!m.spots, t: m.spots ? `${m.name}: a center and factories. ${m.what}` : `${m.name}, first pick: ${m.place}. ${m.what}` }))) }, shows = { mega: true, fresh: false, ports: false, plants: false, sites: false, power: false }; let spot = null;
+  const brief = t => { let s = ''; for (const q of t.split(/(?<=\.) /)) { s += (s && ' ') + q; if (s.length > 75) break; } return s; };      // the first words about a project: the rest is in the list below the map
+  const L = { ...window.FACTS.layers, mega: window.FACTS.mega.flatMap(m => (m.spots || [m]).map(s => ({ ...m, ...s, small: !!m.spots, t: m.spots ? `${m.name}: ${m.spot || 'a center and factories'}. ${brief(m.what)}` : `${m.name}, first pick: ${m.place}. ${brief(m.what)}` }))) }, shows = { mega: true, fresh: false, ports: false, plants: false, sites: false, power: false }; let spot = null;
   const ICON = window.MEGA_ICON, where = q => { const p = XY(q.at); return q.off ? [p[0] + q.off[0] * (W < 520 ? .8 : 1), p[1] + q.off[1] * (W < 520 ? .8 : 1)] : p; };
   const write = (q, words, dx, dy, al) => { const p = XY(q.at), small = W < 520; cx.font = `700 ${small ? 12.5 : 15}px Overpass, "Segoe UI", sans-serif`; cx.textAlign = al; cx.lineWidth = 4; cx.strokeStyle = css.field; words.forEach((t, i) => { const x = p[0] + dx * (small ? .8 : 1), y = p[1] + dy + i * (small ? 14 : 17); cx.strokeText(t, x, y); cx.fillStyle = css.ink; cx.fillText(t, x, y); }); };
   // the newest wishes: more projects near the first line, and Ohio's own ports with the two short tracks that would reach them
@@ -61,11 +62,13 @@
   function mega() {
     const quiet = shows.fresh || shows.ports;
     for (const m of L.mega) {
-      const z = (W < 520 ? .6 : .8) * (m.small ? .7 : 1) * (quiet ? .8 : 1);
-      const p = where(m), [body, hot] = ICON[m.kind].map(d => new Path2D(d)), [dx, dy, al] = m.label || [], big = m === spot;
+      const z = (W < 520 ? .6 : .8) * (m.small ? .7 : 1) * (quiet ? .8 : 1), p = where(m), [body, hot] = ICON[m.kind].map(d => new Path2D(d)), big = m === spot;
       cx.save(); if (quiet && !big) cx.globalAlpha = .3; cx.translate(p[0], p[1]); cx.scale(big ? z * 1.2 : z, big ? z * 1.2 : z); cx.lineWidth = 9; cx.strokeStyle = css.field; cx.stroke(body); cx.fillStyle = css.ink; cx.fill(body); cx.fillStyle = css.lone; cx.fill(hot); cx.restore();
-      if (quiet) continue;
-      if (m.label) cx.font = `700 ${W < 520 ? 13.5 : 16}px Overpass, "Segoe UI", sans-serif`; cx.textAlign = al || 'left'; cx.lineWidth = 4; cx.strokeStyle = css.field; const x = p[0] + dx * z * 1.25, y = p[1] + dy; (m.label ? m.tag || [m.name] : []).forEach((t, i) => { const q = y + i * (W < 520 ? 15 : 18); cx.strokeText(t, x, q); cx.fillStyle = css.ink; cx.fillText(t, x, q); });
+    }
+    if (!quiet) for (const m of L.mega) if (m.label) {      // names after all the icons, so no icon covers one, and never past the edge
+      const slim = W < 340, p = where(m), [dx, dy, al] = (W < 520 && m.phone) || m.label, words = (slim && m.slim) || m.tag || [m.name]; cx.font = `700 ${slim ? 12.5 : W < 520 ? 13.5 : 16}px Overpass, "Segoe UI", sans-serif`; cx.textAlign = al; cx.lineWidth = 4; cx.strokeStyle = css.field;
+      const wide = Math.max(...words.map(t => cx.measureText(t).width)), x0 = p[0] + dx * (W < 520 ? .75 : 1), left = x0 - (al === 'center' ? wide / 2 : al === 'right' ? wide : 0), x = x0 + Math.max(0, 3 - left) - Math.max(0, left + wide + 3 - W);
+      words.forEach((t, i) => { const y = p[1] + dy + i * (W < 520 ? 15 : 18); cx.strokeText(t, x, y); cx.fillStyle = css.ink; cx.fillText(t, x, y); });
     }
   }
   let t = 7 * 60, going = !still, pace = 8, follow = null, hub = null, last = 0, shown = false, frame = 0;
@@ -89,15 +92,16 @@
     cx.font = `600 ${W < 520 ? 12.5 : 14}px Overpass, "Segoe UI", sans-serif`; cx.lineWidth = 3.5; cx.strokeStyle = css.field;
     const say = { Cleveland: [-8, -10, 'right'], Toledo: [0, -12, 'center'], Cincinnati: [4, 21, 'left'], Dayton: [-11, 5, 'right'], 'Columbus North': [-10, -3, 'right'], 'Columbus South': [11, 15, 'left'], Mansfield: [11, 5, 'left'], Lima: [-10, 5, 'right'], Lordstown: [2, 19, 'center'], 'Mingo Junction': [4, -11, 'right'], Findlay: [11, 5, 'left'], 'Sidney-Anna': [11, 5, 'left'], Jeffersonville: [-9, -9, 'right'] };
     const moved = { ...(shows.fresh ? { Cleveland: [6, -12, 'left'], Cincinnati: [0, 23, 'center'], Mansfield: null, Lordstown: null, 'Columbus South': null } : {}), ...(shows.ports ? { Toledo: null, Cleveland: null, Cincinnati: null, 'Columbus South': null } : {}) };
-    O.hubs.forEach((h, i) => { const p = XY(h.at), big = i === hub; dot(p, big ? 7 : 4.6, css.bg); dot(p, big ? 5 : 3, css.ink); const n = h.name in moved ? moved[h.name] : say[h.name]; if (!n && !big) return; if (W < 520 && !big && ['Jeffersonville', 'Findlay', 'Sidney-Anna'].includes(h.name)) return; const [dx, dy, al] = n || [10, 5, 'left']; cx.textAlign = al; cx.strokeText(h.name, p[0] + dx, p[1] + dy); cx.fillStyle = css.ink; cx.fillText(h.name, p[0] + dx, p[1] + dy); });
+    O.hubs.forEach((h, i) => { const p = XY(h.at), big = i === hub; dot(p, big ? 7 : 4.6, css.bg); dot(p, big ? 5 : 3, css.ink); const n = h.name in moved ? moved[h.name] : say[h.name]; if (!n && !big) return; if (W < 520 && !big && ['Jeffersonville', 'Findlay', 'Sidney-Anna', ...(W < 400 ? ['Mingo Junction'] : []), ...(W < 340 ? ['Mansfield'] : [])].includes(h.name)) return; const [dx, dy, al] = n || [10, 5, 'left']; cx.textAlign = al; cx.strokeText(h.name, p[0] + dx, p[1] + dy); cx.fillStyle = css.ink; cx.fillText(h.name, p[0] + dx, p[1] + dy); });
     if (shows.mega) mega();
     for (const k of ['fresh', 'ports']) if (shows[k]) extra(k);
+    if (spot) { const p = where(spot); cx.beginPath(); cx.arc(p[0], p[1], spot.kind ? 21 : 13, 0, 7); cx.lineWidth = 2.5; cx.strokeStyle = css.ink; cx.stroke(); }      // a ring round the place you picked
     if (follow) { const c = w.run.find(c => c.b === follow); if (c) { const p = on(c.e, c.s * legs[c.e].len, c.way); cx.beginPath(); cx.arc(p[0], p[1], 11, 0, 7); cx.lineWidth = 2.5; cx.strokeStyle = css.ink; cx.stroke(); } }
 
     const riding = w.run.length - w.wait, set = (id, v) => { if ($(id).textContent !== v) $(id).textContent = v; };
     set('clock', clock(t)); set('n-run', num(riding)); set('n-lock', riding ? Math.round(100 * locked / riding) + '%' : '0%'); set('n-str', num(w.str.size)); set('n-done', num(w.done));
     if ($('n-save')) set('n-save', '$' + num(w.done * (D.saved_per_box || 0)));
-    if (document.activeElement !== $('time')) $('time').value = Math.round(t);
+    if (document.activeElement !== $('time')) $('time').value = Math.round(t); if ($('time').getAttribute('aria-valuetext') !== clock(t)) $('time').setAttribute('aria-valuetext', clock(t));
     let line = B.length ? 'Tap a town to count its boxes, or follow one box.' : 'No boxes yet. The traffic engineer runs the real day in wave 2, and it plays here.';
     if (follow) { const c = w.run.find(c => c.b === follow), who = `${follow.what ? follow.what[0].toUpperCase() + follow.what.slice(1) : 'A box'}, ${follow.from} to ${follow.to}`; const how = c && { loading: 'loading at the factory port', alone: 'riding alone', catching: 'catching up with a string at 50 mph', locked: `locked in a string of ${(w.str.get(c.n + '|' + c.e + '|' + c.way) || [1]).length}`, splitting: 'splitting off at its stop', unloading: 'sliding off at the port' }[c.st]; line = t >= follow.t1 ? `${who}: delivered in ${num(follow.t1 - follow.t0)} minutes.` : t < follow.t0 ? `${who}: leaves at ${clock(follow.t0)}.` : `${who}: ${how}.`; }
     else if (spot) line = spot.t;
@@ -110,12 +114,14 @@
   $('play').addEventListener('click', () => setGoing(!going));
   $('time').max = D.minutes - 1; $('time').addEventListener('input', e => { t = +e.target.value; paint(); });
   $('faster').addEventListener('click', () => { pace = pace === 8 ? 2 : pace === 2 ? 25 : 8; $('faster').textContent = { 2: 'Slow', 8: 'Normal', 25: 'Fast' }[pace] + ' speed'; });
+  const seen = () => { const r = cv.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight - 60) cv.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'center' }); };      // brings the map back when a button below it changes it
   $('follow').addEventListener('click', () => {
+    seen();
     const soon = B.filter(b => b.t0 > t + 1 && b.t0 < t + 40 && b.keys.some(k => k[3] === 'locked') && b.t1 < D.minutes), any = soon.length ? soon : B.filter(b => b.keys.some(k => k[3] === 'locked'));
     follow = any.sort((a, b) => b.keys.length - a.keys.length)[Math.floor(Math.random() * Math.min(12, any.length))]; hub = null; if (!soon.length) t = Math.max(0, follow.t0 - 1); pace = 2; $('faster').textContent = 'Slow speed'; setGoing(true); paint();
   });
-  cv.addEventListener('click', e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = 30, k = null; spot = null; for (const g in shows) if (shows[g]) for (const q of L[g]) { const p = where(q), d = Math.hypot(p[0] - x, p[1] - y) - (g === 'mega' ? 14 : 0); if (d < best) { best = d; spot = q; } } if (!spot) O.hubs.forEach((h, i) => { const p = XY(h.at), d = Math.hypot(p[0] - x, p[1] - y); if (d < best) { best = d; k = i; } }); hub = k; follow = null; paint(); });
-  document.querySelectorAll('[data-show]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.show; shows[k] = !shows[k]; b.setAttribute('aria-pressed', shows[k]); if (!shows[k] && spot && L[k].includes(spot)) spot = null; if (shows[k]) { spot = L[k][0]; hub = follow = null; } paint(); }));
+  cv.addEventListener('click', e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = 30, k = null; spot = null; for (const g in shows) if (shows[g]) for (const q of L[g]) { const p = where(q), d = Math.hypot(p[0] - x, p[1] - y) - (g === 'mega' ? 14 : 0); if (d < best) { best = d; spot = q; } } if (!spot) O.hubs.forEach((h, i) => { const p = XY(h.at), d = Math.hypot(p[0] - x, p[1] - y); if (d < best) { best = d; k = i; } }); hub = k; follow = null; paint(); if ($('mapsay').getBoundingClientRect().bottom > innerHeight) $('mapsay').scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'nearest' }); });
+  document.querySelectorAll('[data-show]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.show; shows[k] = !shows[k]; b.setAttribute('aria-pressed', shows[k]); const twin = { fresh: 'ports', ports: 'fresh' }[k]; if (shows[k] && shows[twin]) { shows[twin] = false; document.querySelector(`[data-show="${twin}"]`).setAttribute('aria-pressed', false); } /* their names would cover each other */ if (!shows[k] && spot && L[k].includes(spot)) spot = null; if (shows[k]) { spot = L[k][0]; hub = follow = null; } paint(); }));
   document.querySelectorAll('[data-map]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.map, t = document.querySelector(`[data-show="${k}"]`); if (!shows[k]) t.click(); $('mapbox').scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' }); }));
   const ro = new ResizeObserver(size); ro.observe(cv.parentElement);
   const io = new IntersectionObserver(es => { shown = es[0].isIntersecting; wake(); }); io.observe(cv);

@@ -1,0 +1,439 @@
+{
+ "cars": {
+  "the factories alone": {
+   "boxes": 840,
+   "working": 180,
+   "owned": 200,
+   "cars_a_box_a_day": 0.214,
+   "ordinary": 1.0,
+   "worst_track": "Morrow park > Columbus North",
+   "shut_2_h": 0.9799,
+   "empty_miles_for_each_full_mile": 0.29,
+   "hours_from_ready_to_unloaded": 2.3,
+   "most_moving_at_once": 134,
+   "string": 3.4
+  },
+  "the factories alone, no car carries both goods and parts": {
+   "working": 250,
+   "owned": 278
+  },
+  "10,000 a day, old line, rush as it is": {
+   "boxes": 10000,
+   "working": 4200,
+   "owned": 4667,
+   "cars_a_box_a_day": 0.42,
+   "ordinary": 0.9926,
+   "worst_track": "North end > Lodi and Seville",
+   "shut_2_h": 0.9591
+  },
+  "10,000 a day, old line, 3.3% of boxes out of the rush": {
+   "boxes": 10000,
+   "working": 4200,
+   "owned": 4667,
+   "cars_a_box_a_day": 0.42,
+   "ordinary": 0.9937,
+   "worst_track": "North end > Lodi and Seville",
+   "shut_2_h": 0.9628
+  },
+  "10,000 a day, new line, rush as it is": {
+   "boxes": 10000,
+   "working": 4200,
+   "owned": 4667,
+   "cars_a_box_a_day": 0.42,
+   "ordinary": 0.9929,
+   "worst_track": "North end > Lodi and Seville",
+   "shut_2_h": 0.9606
+  },
+  "10,000 a day, new line, 3.3% of boxes out of the rush": {
+   "boxes": 10000,
+   "working": 4200,
+   "owned": 4667,
+   "cars_a_box_a_day": 0.42,
+   "ordinary": 0.9938,
+   "worst_track": "North end > Lodi and Seville",
+   "shut_2_h": 0.9645
+  },
+  "10,000 a day, new line, factories part of it, rush as it is": {
+   "boxes": 10000,
+   "working": 3900,
+   "owned": 4333,
+   "cars_a_box_a_day": 0.39,
+   "ordinary": 0.9944,
+   "worst_track": "North end > Lodi and Seville",
+   "shut_2_h": 0.9655
+  },
+  "10,000 a day, new line, factories part of it, 3.3% of boxes out of the rush": {
+   "boxes": 10000,
+   "working": 3900,
+   "owned": 4333,
+   "cars_a_box_a_day": 0.39,
+   "ordinary": 0.9954,
+   "worst_track": "North end > Lodi and Seville",
+   "shut_2_h": 0.969
+  }
+ },
+ "spots": {
+  "South end": {
+   "spots": 16,
+   "boxes_a_day": 82.6,
+   "busy_on_average": 6.9
+  },
+  "Clinton park": {
+   "spots": 21,
+   "boxes_a_day": 128.7,
+   "busy_on_average": 10.7
+  },
+  "Jeffersonville": {
+   "spots": 32,
+   "boxes_a_day": 201.1,
+   "busy_on_average": 16.8
+  },
+  "Columbus South": {
+   "spots": 77,
+   "boxes_a_day": 578.3,
+   "busy_on_average": 48.2
+  },
+  "Morrow park": {
+   "spots": 45,
+   "boxes_a_day": 317.1,
+   "busy_on_average": 26.4
+  },
+  "Ashland-Medina park": {
+   "spots": 40,
+   "boxes_a_day": 262.0,
+   "busy_on_average": 21.8
+  },
+  "North end": {
+   "spots": 19,
+   "boxes_a_day": 110.2,
+   "busy_on_average": 9.2
+  },
+  "at the four parks": 138,
+  "at the far ends": 112
+ },
+ "doors": {
+  "10,000 a day: one port for the park": {
+   "on_time": 0.9939,
+   "worst_day": 0.9828,
+   "factory_boxes_on_time": 1.0,
+   "other_boxes_on_time": 0.9934,
+   "min_a_box": 211.5,
+   "wait_at_the_parks_junctions_min": 0.1,
+   "longest_wait_there_min": 1.4,
+   "spots": {
+    "Morrow park": 45,
+    "Ashland-Medina park": 39
+   },
+   "spots_at_the_busiest_door": null
+  },
+  "10,000 a day: a port at each door, behind one gate": {
+   "on_time": 0.994,
+   "worst_day": 0.9832,
+   "factory_boxes_on_time": 0.9998,
+   "other_boxes_on_time": 0.9934,
+   "min_a_box": 211.8,
+   "wait_at_the_parks_junctions_min": 0.26,
+   "longest_wait_there_min": 3.6,
+   "spots": {
+    "Morrow park": 72,
+    "Ashland-Medina park": 64
+   },
+   "spots_at_the_busiest_door": 9.8
+  },
+  "10,000 a day: a port at each door, each with its own switch on the main line": {
+   "on_time": 0.9941,
+   "worst_day": 0.9826,
+   "factory_boxes_on_time": 0.9999,
+   "other_boxes_on_time": 0.9936,
+   "min_a_box": 211.6,
+   "wait_at_the_parks_junctions_min": 0.04,
+   "longest_wait_there_min": 1.4,
+   "spots": {
+    "Morrow park": 72,
+    "Ashland-Medina park": 64
+   },
+   "spots_at_the_busiest_door": 9.8
+  },
+  "15,000 a day: one port for the park": {
+   "on_time": 0.995,
+   "worst_day": 0.9905,
+   "factory_boxes_on_time": 1.0,
+   "other_boxes_on_time": 0.9947,
+   "min_a_box": 214.8,
+   "wait_at_the_parks_junctions_min": 0.09,
+   "longest_wait_there_min": 1.3,
+   "spots": {
+    "Morrow park": 45,
+    "Ashland-Medina park": 39
+   },
+   "spots_at_the_busiest_door": null
+  },
+  "15,000 a day: a port at each door, behind one gate": {
+   "on_time": 0.995,
+   "worst_day": 0.9901,
+   "factory_boxes_on_time": 0.9998,
+   "other_boxes_on_time": 0.9947,
+   "min_a_box": 215.3,
+   "wait_at_the_parks_junctions_min": 0.24,
+   "longest_wait_there_min": 3.5,
+   "spots": {
+    "Morrow park": 71,
+    "Ashland-Medina park": 64
+   },
+   "spots_at_the_busiest_door": 10.1
+  },
+  "15,000 a day: a port at each door, each with its own switch on the main line": {
+   "on_time": 0.995,
+   "worst_day": 0.9903,
+   "factory_boxes_on_time": 0.9998,
+   "other_boxes_on_time": 0.9947,
+   "min_a_box": 215.1,
+   "wait_at_the_parks_junctions_min": 0.03,
+   "longest_wait_there_min": 1.6,
+   "spots": {
+    "Morrow park": 70,
+    "Ashland-Medina park": 64
+   },
+   "spots_at_the_busiest_door": 10.1
+  },
+  "10,000 a day: share of the busiest hour the junction at Morrow park is in use": {
+   "hour": 11,
+   "park_strings": 0.073,
+   "passing_strings_both_ways": 0.531
+  },
+  "10,000 a day: share of the busiest hour the junction at Ashland-Medina park is in use": {
+   "hour": 11,
+   "park_strings": 0.045,
+   "passing_strings_both_ways": 0.494
+  },
+  "15,000 a day: share of the busiest hour the junction at Morrow park is in use": {
+   "hour": 11,
+   "park_strings": 0.07,
+   "passing_strings_both_ways": 0.69
+  },
+  "15,000 a day: share of the busiest hour the junction at Ashland-Medina park is in use": {
+   "hour": 10,
+   "park_strings": 0.056,
+   "passing_strings_both_ways": 0.632
+  },
+  "10,000 a day, a track shut 2 hours: one port": {
+   "worst_track": "North end > Lodi and Seville",
+   "average": 0.9654,
+   "worst_day": 0.9509,
+   "days_under_95": 0,
+   "days": 528
+  },
+  "10,000 a day, a track shut 2 hours: doors behind a gate": {
+   "worst_track": "North end > Lodi and Seville",
+   "average": 0.9645,
+   "worst_day": 0.9479,
+   "days_under_95": 1,
+   "days": 528
+  }
+ },
+ "park of eight": {
+  "boxes_out_a_day": 206.6,
+  "boxes_in_a_day": 110.5,
+  "cars_in_an_hour": 8.6,
+  "slides_an_hour": 13.2,
+  "minutes_an_hour_if_strings_stopped_on_the_main_line": 67,
+  "side_track_needed_ft": 2371,
+  "side_track_in_one_exit_ft": 2640,
+  "door_track_miles": 0.9,
+  "cars_held_up_inside_min": 1.5,
+  "park_track_in_use_if_doors_have_no_stub": 0.55,
+  "one_exit_musd": [
+   5.5,
+   6.8,
+   11.6
+  ],
+  "eight_exits_musd": [
+   44.2,
+   54.8,
+   93.1
+  ],
+  "three_new_exits_musd": [
+   16.6,
+   20.5,
+   34.9
+  ],
+  "a_mile_of_side_track_musd": [
+   3.4,
+   4.1,
+   5.6
+  ]
+ },
+ "new freight": {
+  "boxes_a_day_that_move": 767.2,
+  "factories": {
+   "Clinton park": 5.0,
+   "Jeffersonville": 4.0,
+   "Morrow park": 10.0,
+   "Ashland-Medina park": 3.5
+  },
+  "flows": [
+   {
+    "a": "Clinton park",
+    "b": "Columbus South",
+    "boxes": 110.2
+   },
+   {
+    "a": "Columbus South",
+    "b": "Clinton park",
+    "boxes": 55.1
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Clinton park",
+    "boxes": 6.3
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Columbus South",
+    "boxes": 88.2
+   },
+   {
+    "a": "Columbus South",
+    "b": "Jeffersonville",
+    "boxes": 44.1
+   },
+   {
+    "a": "Morrow park",
+    "b": "Columbus South",
+    "boxes": 220.4
+   },
+   {
+    "a": "Columbus South",
+    "b": "Morrow park",
+    "boxes": 110.2
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Morrow park",
+    "boxes": 12.7
+   },
+   {
+    "a": "Ashland-Medina park",
+    "b": "Columbus South",
+    "boxes": 77.1
+   },
+   {
+    "a": "Columbus South",
+    "b": "Ashland-Medina park",
+    "boxes": 38.6
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Ashland-Medina park",
+    "boxes": 4.4
+   }
+  ],
+  "10,000 a day, 3.3% of boxes out of the rush, 3,900 working cars": {
+   "ordinary": 0.9964,
+   "ordinary_worst": 0.9876,
+   "min_a_box": 208.6,
+   "a track shut 2 hours at 8": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9707,
+    "worst_day": 0.9582,
+    "days_under_95": 0,
+    "days": 528
+   },
+   "a track shut 2 hours at 10": {
+    "worst_track": "Columbus South > Columbus North",
+    "average": 0.9583,
+    "worst_day": 0.941,
+    "days_under_95": 10,
+    "days": 528
+   }
+  },
+  "Morrow, ten factories: one port with full 2-hour stays": {
+   "on_time": 0.9963,
+   "worst_day": 0.9911,
+   "factory_boxes_on_time": 0.9996,
+   "other_boxes_on_time": 0.996,
+   "min_a_box": 209.0,
+   "wait_at_the_parks_junctions_min": 0.07,
+   "longest_wait_there_min": 1.5,
+   "spots": {
+    "Morrow park": 48
+   },
+   "spots_at_the_busiest_door": null
+  },
+  "Morrow, ten factories: a port at each of the ten doors, behind one gate": {
+   "on_time": 0.9964,
+   "worst_day": 0.9912,
+   "factory_boxes_on_time": 1.0,
+   "other_boxes_on_time": 0.9961,
+   "min_a_box": 209.2,
+   "wait_at_the_parks_junctions_min": 0.24,
+   "longest_wait_there_min": 3.2,
+   "spots": {
+    "Morrow park": 81
+   },
+   "spots_at_the_busiest_door": 8.6
+  },
+  "Morrow, ten factories: each of the ten doors with its own switch on the main line": {
+   "on_time": 0.9962,
+   "worst_day": 0.9908,
+   "factory_boxes_on_time": 0.9996,
+   "other_boxes_on_time": 0.996,
+   "min_a_box": 209.0,
+   "wait_at_the_parks_junctions_min": 0.02,
+   "longest_wait_there_min": 1.6,
+   "spots": {
+    "Morrow park": 81
+   },
+   "spots_at_the_busiest_door": 8.7
+  },
+  "Morrow, ten factories: a swap yard: one port, yard trucks to the ten doors": {
+   "on_time": 0.9963,
+   "worst_day": 0.9911,
+   "factory_boxes_on_time": 0.9996,
+   "other_boxes_on_time": 0.996,
+   "min_a_box": 209.0,
+   "wait_at_the_parks_junctions_min": 0.07,
+   "longest_wait_there_min": 1.5,
+   "spots": {
+    "Morrow park": 18
+   },
+   "spots_at_the_busiest_door": null
+  },
+  "Morrow, ten factories: share of the busiest hour the junction is in use": {
+   "hour": 12,
+   "park_strings": 0.059,
+   "passing_strings_both_ways": 0.504
+  },
+  "Morrow, ten factories: dollars a box": {
+   "boxes_a_day": 343.2,
+   "ports_at_the_doors": {
+    "spots": 81,
+    "a_box": [
+     13.7,
+     26.6,
+     46.8
+    ]
+   },
+   "swap_yard": {
+    "spots": 18,
+    "spots_a_box": [
+     2.7,
+     5.4,
+     9.6
+    ],
+    "yard_truck_a_box": [
+     1.6,
+     62.1,
+     123.1
+    ],
+    "a_box": [
+     4.3,
+     67.5,
+     132.7
+    ]
+   },
+   "doors_win_if_a_yard_truck_trip_costs_more_than": 21.2,
+   "guesses": "half an hour's stay in a swap yard, half a mile inside the park, $60 of waiting at docks a trip (0 to 120)"
+  }
+ }
+}

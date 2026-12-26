@@ -16,7 +16,10 @@
    4,
    "right"
   ],
-  "what": "Four large reactors. With one down for fuel, the other three still cover the average needs of the steel mill, the chip plants and the whole line, with about 810 megawatts to spare. If all of them peaked in the same hour it would fall about 140 short, so the plant stays tied to the grid. The biggest problem is finding an owner to carry the cost.",
+  "slim": [
+   "Nuclear"
+  ],
+  "what": "Four large reactors. One is down for fuel about one month in five (guess). The other three make {three} megawatts (a megawatt is a million watts), and everything in this plan needs about {sent} sent out on average. So three are about even with it, with nothing to spare. If all of it peaked in the same hour they would fall about {short} short. Then the mill switches its furnaces off and {sparegas} spare gas plants help. Those gas plants come first: until the reactors run, each chip plant brings its own. A fifth reactor would do it without gas, for about ${fifth} billion more (guess). The biggest problem is finding an owner to carry the cost.",
   "facts": [
    [
     "Power",
@@ -32,7 +35,7 @@
    ],
    [
     "Power line south",
-    "232 miles, superconducting and buried beside our track. On paper about $4.6 billion or more, but nobody has built one this size. Ordinary buried cable would cost about $13.8 billion, and towers about $3.7 billion"
+    "232 miles, buried beside our track. A superconducting cable, kept so cold that it loses almost no power, would cost about $4.6 billion or more on paper, but nobody has built one this size. Ordinary buried cable would cost about $13.8 billion, and towers about $3.7 billion"
    ]
   ]
  },
@@ -45,15 +48,20 @@
    39.6207
   ],
   "off": [
-   17,
+   15,
    21
   ],
   "label": [
-   20,
-   6,
+   -13,
+   31,
    "left"
   ],
-  "what": "10 million tons a year, made by melting scrap with electricity. The ground is flat, but the land would have to be pieced together from farms, and nobody has asked the owners. The biggest problem is water: about 15 million gallons a day.",
+  "phone": [
+   -13,
+   44,
+   "left"
+  ],
+  "what": "10 million tons a year, made by melting scrap with electricity. It is drawn to run with about {millpeople} people, a third of what the newest big American mill would need at this size. The ground is flat, but the land would have to be pieced together from farms, and nobody has asked the owners. The biggest problem is water: about 15 million gallons a day.",
   "facts": [
    [
     "Land",
@@ -113,6 +121,36 @@
    "Chip",
    "plants"
   ]
+ },
+ {
+  "kind": "robots",
+  "name": "Automated factories",
+  "place": "Four parks right beside the line, in Clinton, Fayette, Morrow, and Ashland and Medina Counties",
+  "tag": [
+   "Factories"
+  ],
+  "what": "{factories} factories that never stop. They make sofas, wood tables, plastic boxes, vinyl floors, bottles, paper cups and safety glass: big, light goods that cost a lot to ship from China. Robots do most of the work, and four crews share 12-hour shifts. The biggest problem is buyers: nobody has ordered any of it, and no company has agreed to build one.",
+  "facts": [
+   [
+    "People",
+    "about {people}"
+   ],
+   [
+    "Robots",
+    "about {robots}"
+   ],
+   [
+    "Cost, a guess",
+    "{fcost}"
+   ],
+   [
+    "Containers on the line, a guess",
+    "about {fboxes} on each of 300 working days a year"
+   ]
+  ],
+  "spot": "a park of automated factories",
+  "spots": "parks",
+  "plan": "factorypark"
  },
  {
   "kind": "washers",
@@ -293,6 +331,48 @@
    [
     "Cost",
     "about $0.9 billion (0.5 to 1.8)"
+   ]
+  ]
+ },
+ {
+  "kind": "lab",
+  "name": "Public research center",
+  "place": "Near Jeffersonville, right beside the line",
+  "at": [
+   -83.5225,
+   39.6379
+  ],
+  "off": [
+   40,
+   20
+  ],
+  "label": [
+   16,
+   6,
+   "left"
+  ],
+  "slim": [
+   "Research",
+   "center"
+  ],
+  "plan": "lab",
+  "what": "The last piece. Washington, Ohio and companies run it together, and anyone may walk in. It tests what this plan can't prove yet, before the big money goes in, and it has to be able to say no. A rented hall near Columbus comes first, in {hallyear}. The whole center follows in {labyear}, only if at least one of the first two factories passes its test.",
+  "facts": [
+   [
+    "Cost, a guess",
+    "{labcost}"
+   ],
+   [
+    "To run",
+    "{labrun} a year"
+   ],
+   [
+    "People",
+    "about {labpeople}"
+   ],
+   [
+    "Land",
+    "519 acres, with a 2.9-mile test track"
    ]
   ]
  }

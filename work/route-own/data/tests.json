@@ -1,0 +1,143 @@
+{
+ "before": 110,
+ "now": 7,
+ "stay": [
+  {
+   "i71_mile": 220.29,
+   "bridge": "CR-21 GRANGER RD.",
+   "height_ft": 16.93,
+   "legs": "likely",
+   "dig_ft": 4.65,
+   "dig_musd": [
+    0.8,
+    1.8,
+    3.4
+   ]
+  },
+  {
+   "i71_mile": 222.36,
+   "bridge": "CH-37 Remsen Rd",
+   "height_ft": 16.83,
+   "legs": "yes",
+   "dig_ft": 4.75,
+   "dig_musd": [
+    0.8,
+    1.8,
+    3.5
+   ]
+  },
+  {
+   "i71_mile": 224.44,
+   "bridge": "CH136 Sleepy Hollw",
+   "height_ft": 17.16,
+   "legs": "yes",
+   "dig_ft": 4.42,
+   "dig_musd": [
+    0.7,
+    1.7,
+    3.3
+   ]
+  },
+  {
+   "i71_mile": 225.24,
+   "bridge": "TH-138 Laurel Rd",
+   "height_ft": 17.16,
+   "legs": "yes",
+   "dig_ft": 4.42,
+   "dig_musd": [
+    0.7,
+    1.7,
+    3.3
+   ]
+  },
+  {
+   "i71_mile": 227.67,
+   "bridge": "CH-42 Grafton Rd",
+   "height_ft": 16.44,
+   "legs": "yes",
+   "dig_ft": 5.14,
+   "dig_musd": [
+    0.9,
+    2.0,
+    3.7
+   ]
+  },
+  {
+   "i71_mile": 228.7,
+   "bridge": "BOSTON RD.",
+   "height_ft": 16.67,
+   "legs": "yes",
+   "dig_ft": 4.91,
+   "dig_musd": [
+    0.8,
+    1.9,
+    3.5
+   ]
+  },
+  {
+   "i71_mile": 231.28,
+   "bridge": "SR 82 ROYALTON RD",
+   "height_ft": 16.67,
+   "legs": "likely",
+   "dig_ft": 4.91,
+   "dig_musd": [
+    0.8,
+    1.9,
+    3.5
+   ]
+  }
+ ],
+ "dig_all_musd": [
+  5.6,
+  12.9,
+  24.2
+ ],
+ "crash_wall_each_musd": [
+  0.08,
+  0.15,
+  0.3
+ ],
+ "rebuild_all_musd": 44.1,
+ "met_before": 20,
+ "met_now": 21,
+ "met_dug": 22,
+ "tests": 31,
+ "changed": [
+  {
+   "test": "Fits under every measured bridge on the route",
+   "before": "pass",
+   "before_says": "needs 14.67 ft; lowest of 109 is 15.16. All I-71: 11 of 235 too low",
+   "now": "pass",
+   "now_says": "needs 14.67 ft; lowest of 7 is 16.44. All I-71: 11 of 235 too low",
+   "dug_down": "pass"
+  },
+  {
+   "test": "Every bridge on the route has been measured",
+   "before": "miss",
+   "before_says": "1 of 110 has no height on record",
+   "now": "pass",
+   "now_says": "0 of 7 has no height on record",
+   "dug_down": "pass"
+  },
+  {
+   "test": "Every bridge on the route gives Ohio's 21 ft above the rail",
+   "before": "miss",
+   "before_says": "108 of 109 do not, with the track dug 0.0 to 0.0 ft deeper under them. Undug, 108 don't",
+   "now": "miss",
+   "now_says": "7 of 7 do not, with the track dug 0.0 to 0.0 ft deeper under them. Undug, 7 don't",
+   "dug_down": "pass"
+  }
+ ],
+ "still_miss": [
+  "Every bridge on the route gives Ohio's 21 ft above the rail",
+  "9 in 10 boxes on time even with both tracks shut 14.5 hours",
+  "The freight we can see today pays for I-71",
+  "25% cheaper even if trucks run only a sixth of their miles empty",
+  "They also win at the average American's door, no tax",
+  "They still do if a court strikes down the newest tax",
+  "They win for most Americans if Vietnam copies them too",
+  "The mill's other income covers everybody's pay",
+  "Somebody in the plan uses the mill's steel",
+  "The freight list pays Ohio's half at even odds or better"
+ ]
+}

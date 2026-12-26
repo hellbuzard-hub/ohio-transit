@@ -1,0 +1,426 @@
+[
+{
+"part": "own",
+"from": 19.5,
+"to": 19.6,
+"west": 4,
+"east": 4,
+"homes_within_500_ft": 8
+},
+{
+"part": "own",
+"from": 40.9,
+"to": 41.1,
+"west": 4,
+"east": 9,
+"homes_within_500_ft": 13
+},
+{
+"part": "own",
+"from": 64.7,
+"to": 65.0,
+"west": 8,
+"east": 9,
+"homes_within_500_ft": 19
+},
+{
+"part": "own",
+"from": 67.9,
+"to": 68.0,
+"west": 4,
+"east": 4,
+"homes_within_500_ft": 8
+},
+{
+"part": "own",
+"from": 72.2,
+"to": 73.3,
+"west": 13,
+"east": 23,
+"homes_within_500_ft": 66
+},
+{
+"part": "farm",
+"from": 80.7,
+"to": 80.7,
+"west": 4,
+"east": 8,
+"homes_within_500_ft": 12
+},
+{
+"part": "farm",
+"from": 90.3,
+"to": 90.5,
+"west": 7,
+"east": 6,
+"homes_within_500_ft": 13
+},
+{
+"part": "farm",
+"from": 95.8,
+"to": 96.0,
+"west": 4,
+"east": 7,
+"homes_within_500_ft": 11
+},
+{
+"part": "farm",
+"from": 98.1,
+"to": 98.2,
+"west": 5,
+"east": 5,
+"homes_within_500_ft": 10
+},
+{
+"part": "farm",
+"from": 98.4,
+"to": 98.8,
+"west": 12,
+"east": 10,
+"homes_within_500_ft": 23
+},
+{
+"part": "farm",
+"from": 103.4,
+"to": 103.7,
+"west": 9,
+"east": 5,
+"homes_within_500_ft": 14
+},
+{
+"part": "farm",
+"from": 106.6,
+"to": 108.4,
+"west": 22,
+"east": 22,
+"homes_within_500_ft": 87
+},
+{
+"part": "farm",
+"from": 110.4,
+"to": 110.7,
+"west": 7,
+"east": 4,
+"homes_within_500_ft": 11
+},
+{
+"part": "farm",
+"from": 112.5,
+"to": 112.8,
+"west": 5,
+"east": 7,
+"homes_within_500_ft": 12
+},
+{
+"part": "farm",
+"from": 114.3,
+"to": 114.8,
+"west": 17,
+"east": 8,
+"homes_within_500_ft": 26
+},
+{
+"part": "farm",
+"from": 117.9,
+"to": 118.2,
+"west": 9,
+"east": 8,
+"homes_within_500_ft": 17
+},
+{
+"part": "farm",
+"from": 119.8,
+"to": 120.0,
+"west": 6,
+"east": 7,
+"homes_within_500_ft": 13
+},
+{
+"part": "farm",
+"from": 120.5,
+"to": 120.9,
+"west": 10,
+"east": 7,
+"homes_within_500_ft": 17
+},
+{
+"part": "farm",
+"from": 122.4,
+"to": 122.6,
+"west": 7,
+"east": 6,
+"homes_within_500_ft": 13
+},
+{
+"part": "farm",
+"from": 124.2,
+"to": 124.5,
+"west": 4,
+"east": 5,
+"homes_within_500_ft": 9
+},
+{
+"part": "farm",
+"from": 126.6,
+"to": 127.0,
+"west": 16,
+"east": 10,
+"homes_within_500_ft": 30
+},
+{
+"part": "own",
+"from": 131.5,
+"to": 131.7,
+"west": 5,
+"east": 6,
+"homes_within_500_ft": 12
+},
+{
+"part": "own",
+"from": 132.5,
+"to": 132.9,
+"west": 12,
+"east": 6,
+"homes_within_500_ft": 19
+},
+{
+"part": "own",
+"from": 134.3,
+"to": 134.6,
+"west": 8,
+"east": 10,
+"homes_within_500_ft": 18
+},
+{
+"part": "own",
+"from": 136.5,
+"to": 136.9,
+"west": 10,
+"east": 13,
+"homes_within_500_ft": 23
+},
+{
+"part": "own",
+"from": 137.6,
+"to": 138.0,
+"west": 4,
+"east": 5,
+"homes_within_500_ft": 9
+},
+{
+"part": "own",
+"from": 139.4,
+"to": 139.7,
+"west": 6,
+"east": 6,
+"homes_within_500_ft": 13
+},
+{
+"part": "own",
+"from": 141.1,
+"to": 141.1,
+"west": 8,
+"east": 7,
+"homes_within_500_ft": 15
+},
+{
+"part": "own",
+"from": 141.6,
+"to": 142.0,
+"west": 8,
+"east": 5,
+"homes_within_500_ft": 15
+},
+{
+"part": "own",
+"from": 147.6,
+"to": 147.9,
+"west": 5,
+"east": 4,
+"homes_within_500_ft": 9
+},
+{
+"part": "own",
+"from": 152.7,
+"to": 153.1,
+"west": 11,
+"east": 6,
+"homes_within_500_ft": 17
+},
+{
+"part": "own",
+"from": 155.7,
+"to": 156.6,
+"west": 11,
+"east": 8,
+"homes_within_500_ft": 28
+},
+{
+"part": "own",
+"from": 163.7,
+"to": 163.8,
+"west": 4,
+"east": 8,
+"homes_within_500_ft": 12
+},
+{
+"part": "own",
+"from": 164.4,
+"to": 164.8,
+"west": 13,
+"east": 13,
+"homes_within_500_ft": 28
+},
+{
+"part": "own",
+"from": 165.3,
+"to": 165.7,
+"west": 6,
+"east": 18,
+"homes_within_500_ft": 24
+},
+{
+"part": "own",
+"from": 166.3,
+"to": 166.5,
+"west": 11,
+"east": 5,
+"homes_within_500_ft": 16
+},
+{
+"part": "own",
+"from": 167.3,
+"to": 167.7,
+"west": 17,
+"east": 6,
+"homes_within_500_ft": 23
+},
+{
+"part": "own",
+"from": 169.8,
+"to": 170.2,
+"west": 6,
+"east": 6,
+"homes_within_500_ft": 15
+},
+{
+"part": "own",
+"from": 171.1,
+"to": 171.5,
+"west": 8,
+"east": 10,
+"homes_within_500_ft": 18
+},
+{
+"part": "own",
+"from": 176.4,
+"to": 177.1,
+"west": 11,
+"east": 16,
+"homes_within_500_ft": 36
+},
+{
+"part": "own",
+"from": 179.9,
+"to": 180.3,
+"west": 9,
+"east": 14,
+"homes_within_500_ft": 25
+},
+{
+"part": "own",
+"from": 181.7,
+"to": 182.0,
+"west": 4,
+"east": 8,
+"homes_within_500_ft": 12
+},
+{
+"part": "own",
+"from": 183.7,
+"to": 184.1,
+"west": 6,
+"east": 7,
+"homes_within_500_ft": 13
+},
+{
+"part": "own",
+"from": 190.4,
+"to": 190.5,
+"west": 10,
+"east": 5,
+"homes_within_500_ft": 15
+},
+{
+"part": "own",
+"from": 193.2,
+"to": 193.5,
+"west": 5,
+"east": 5,
+"homes_within_500_ft": 10
+},
+{
+"part": "own",
+"from": 196.2,
+"to": 196.8,
+"west": 11,
+"east": 11,
+"homes_within_500_ft": 26
+},
+{
+"part": "own",
+"from": 198.8,
+"to": 199.2,
+"west": 4,
+"east": 5,
+"homes_within_500_ft": 9
+},
+{
+"part": "own",
+"from": 203.6,
+"to": 204.0,
+"west": 12,
+"east": 16,
+"homes_within_500_ft": 32
+},
+{
+"part": "own",
+"from": 205.1,
+"to": 205.5,
+"west": 14,
+"east": 7,
+"homes_within_500_ft": 21
+},
+{
+"part": "own",
+"from": 209.8,
+"to": 210.1,
+"west": 10,
+"east": 5,
+"homes_within_500_ft": 15
+},
+{
+"part": "own",
+"from": 210.8,
+"to": 211.1,
+"west": 5,
+"east": 14,
+"homes_within_500_ft": 19
+},
+{
+"part": "own",
+"from": 213.1,
+"to": 213.1,
+"west": 4,
+"east": 23,
+"homes_within_500_ft": 27
+},
+{
+"part": "own",
+"from": 213.3,
+"to": 213.4,
+"west": 6,
+"east": 37,
+"homes_within_500_ft": 53
+}
+]

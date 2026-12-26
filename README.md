@@ -10,21 +10,34 @@
 
 | | Likely | Low to high |
 | --- | --- | --- |
-| The whole line, 10,000 containers a day | $28.0 billion | $20.4 billion to $40.3 billion |
+| The whole line, 10,000 containers a day | $27.0 billion | $19.5 billion to $38.7 billion |
 | One container by truck today | $523 | $441 to $627 |
 | On our line, if the public pays for the line | $276 | $237 to $319 |
-| On our line, if the containers pay for everything | $741 | $591 to $971 |
-| Containers a day for I-71 to pay itself back | 5,420 | 3,460 to 9,000 |
+| On our line, if the containers pay for everything | $722 | $575 to $940 |
+| Containers a day for I-71 to pay itself back | 4,760 | 3,030 to 7,810 |
 
-The design in short: a 31,484 lb car with a motor at each of its four wheels and two batteries, no engine. 45 mph on its own fenced track, mostly down the middle of I-71. Two miles of power strip every few miles fill the batteries on the move. Boxes slide off sideways at the factory wall, no crane.
+The design in short: a 31,484 lb car with a motor at each of its four wheels and two batteries, no engine. 45 mph on its own fenced track, mostly on its own strip of land about a mile from I-71. Two miles of power strip every few miles fill the batteries on the move. Boxes slide off sideways at the factory wall, no crane.
 
-## New: who pays, more freight, a line to the sea, Ohio's ports
+## New: goods Ohio could make for less than China
 
-- **Who pays: the megalopolis tax.** Ohio's top 10% of earners pay 6 cents more on each dollar above about $160,000 a year. We make that about $3.7 billion a year (2.6 to 4.5, partly a guess). It pays for the whole line in about 7 years (4.5 to 10.9) with no loan, then it ends. It doesn't bring freight, and some people may move to miss it. `work/lead/tax/`
-- **Getting to 5,000 a day.** Nine more kinds of projects on real sites, more of the steel mill's freight and a second train yard at Rickenbacker bring the count to about 3,650 containers a day (guess). That earns about half of what the first line must earn to pay itself back, or three times its upkeep if the tax pays for the line. Nobody who owns or lists that land has been asked. `work/mega-5000/`, `work/lead/settle6/`
+- **What wins.** We priced 35 kinds of goods America buys from China. With no import tax, an ordinary Ohio plant wins on none of them. With automated factories that never stop, steel from our own mill at cost, and robots from Texas, Ohio could win on what a ship is worst at: big, light, cheap goods. We picked seven: sofas, wood tables and shelves, plastic boxes and bottles, vinyl floors, glass bottles, paper cups and boxes, and safety glass. They come out 5 to 13% cheaper at an Ohio door, with no import tax counted. These are sums with guesses in them. With what Canada really paid for American and Chinese goods of these kinds in 2025, the lead shrinks to 1 to 11%, and plastic boxes just miss our mark and sofas miss it. `work/lead/china/`
+- **What it takes to stay ahead.** If China buys the same robots and cuts its prices a tenth, the seven still win for most Americans, but only while import taxes last. China's goods pay 37.5% or more today, and part of that is in court. We guess 80 chances in 100 that the older taxes still stand in 2030, and 35 for the newest. Vietnam sells America more of these goods than China does and pays about 12.5%. One tax of about 29% on every low-wage country (38% on sofas) would hold them all off, by our sums.
+- **The factories.** 24 of them in four parks beside the line, about 10,180 people on four crews (12-hour shifts, 3-2-2), about 12,900 robots, about $6.9 billion (4.2 to 10.5, guess). About 746 containers a day ride the line, to and from the trains.
+- **The mill.** 10 million tons a year with about 690 people. Pay comes to about $11 of the $995 a ton costs, or about $6 with robots from Texas. Money from the power grid could cover that smaller payroll, but it is mostly a discount on the mill's own power bill. The goods that win use little steel, about 3% of what the mill makes, so it should start at 1.5 million tons a year.
+- **Power.** Four reactors at Perry would make 4,468 megawatts. With one down for fuel, the other three are only about even with what the whole plan needs sent out on average, about 3,365 megawatts, and about 1,240 short if everything peaked in the same hour. The mill's furnaces and five gas plants kept as spares close that gap. `work/lead/china/power.py`
+- **What's missing.** Buyers, owners' money, and seven yeses from lawmakers, land owners and Washington. Nobody has ordered the goods or the steel. No company has been asked. `work/lead/china/chain.py` goes through the plan link by link.
+
+## Who pays, more freight, a line to the sea, Ohio's ports
+
+- **Who pays: the megalopolis tax.** Ohio's top 10% of earners pay 6 cents more on each dollar above about $160,000 a year. We make that about $3.7 billion a year (2.6 to 4.5, partly a guess). It pays for the whole line in about 6.5 years (4.3 to 10.4) with no loan, then it ends. It doesn't bring freight, and some people may move to miss it. `work/lead/tax/`
+- **Getting to 5,000 a day.** The factories, nine more kinds of projects on real sites, more of the steel mill's freight and a second train yard at Rickenbacker bring the count to about 4,520 containers a day (guess). Before the loop exists, about 3,330 of them can ride the first line. If the tax pays for the line, they earn 3.1 times its upkeep, and about half of what it would take to pay the line back. Once the loop to Dayton and Toledo is built, the same freight earns 1.5 times the upkeep of all of it. The loop alone costs about $49 million a year more to run than it brings in. Nobody who owns or lists that land has been asked. `work/mega-5000/`, `work/lead/settle6/`, `work/lead/ramp/`
+- **A container costs 31% less than by truck** only at 10,000 a day. With the freight we can count, the first line alone saves 24% for the 3,330 or so containers that can ride it, and the whole line saves nothing for its 4,520: fewer containers share the upkeep, and they go shorter trips.
+- **Two branches could do the loop's job.** Cleveland to Toledo and Jeffersonville to Dayton, 164 miles in place of 468. Public money $12.8 billion, not $23.2. They pay their own upkeep in 81 of 100 of our sums; the loop does in 7. But six towns would wait, and about half of what the branches bring in comes from containers that go well out of their way. The loop is still the plan. The owner has yet to choose. `work/lead/legs/`
 - **A line to the sea.** Columbus to Port Newark, 530 miles, about $23.5 billion. Too few containers go that way to pay for it yet. `work/sea-line/`
 - **Ohio's ports.** Rickenbacker first, Cleveland second, Toledo when a container ship promises to come. `work/ohio-ports/`
-- **What worries us, and what could fix it.** We gave our worries to ChatGPT and tested its answers. Moving 3% of containers out of the rush keeps even the worst day 95% on time. Slower speeds on wet rail, brakes freed through the lock and 300,000 test joins are in the plan too. Its biggest idea, building beside I-71 instead of in its middle, would cost about $6.5 billion instead of $7.1. That is still open. `work/lead/worries/`
+- **What worries us, and what could fix it.** We gave our worries to ChatGPT and tested its answers. Moving one container in ten out of the rush keeps even the worst day 95% on time. Slower speeds on wet rail, brakes freed through the lock and 300,000 test joins are in the plan too. Its biggest idea is now the plan: the first line runs on its own land beside I-71, not in its middle. It costs about $6.1 billion instead of $7.1, and on most of it a fire burns away from the traffic. On about 40 of the 227 miles the line still lies within a third of a mile of I-71, and a fire there would close the highway too. Nobody has walked that land yet. `work/lead/worries/`, `work/route-own/`
+- **Trucks first.** The owner's second PDF said to sell the freight service on hired trucks before anyone digs. We ran that with our own numbers. A 90-day trial on one road costs about $0.2 million if nobody ships, and it tests our biggest guess: how far trucks run empty. If the steel mill and the factories never come, the first line still pays its own upkeep in 94 of 100 of our sums, once the tax has built it. `work/lead/pilot/`
+- **Last: a public research center.** Washington, Ohio and companies would run it together, and anyone could walk in. It tests what the plan can't prove yet, before the big money goes in. A rented hall near Columbus in 2028 ($32 million), then a whole center on the line in 2033 ($640 million). The hall earns its price because of the sofas: no early factory tries one, and those plants cost about $2.2 billion. The whole center doesn't clearly pay for itself. `work/research-center/`
 
 ## Try it
 
@@ -43,9 +56,10 @@ Open an issue. Say what is wrong, show the sum or the link, and we will fix it o
 1. **Freight.** Do you ship containers between Ohio plants, or know how many move on a given lane? We can name only 92 a day, all guesses. This is the test we fail.
 2. **Rail people.** Look at the ride, the wheels and the switches: `work/car-engineer/`, `work/line-engineer/`. A two-axle car with 28 ft between axles is unusual. Tell us what we missed.
 3. **Power people.** 1,500 volt power strips, ice, blackouts: `work/power-engineer/`, `work/lead/power_route/`.
-4. **Fire and rescue.** 120 kWh of batteries on each car, between the lanes of I-71. How would you reach a fire? Our best idea is a side track every 8 miles that ends a third of a mile away. How would you attack it?
-5. **Truck drivers and dispatchers.** What do trips really cost, and how many miles run empty?
-6. **Tax people.** How much of a new top rate is lost when people move or shift their income? We count 71 cents of each dollar, a guess.
+4. **Fire and rescue.** 120 kWh of batteries on each car, on a fenced line through farmland, and between the lanes of I-71 for the last 13 miles. How would you reach a fire? We have a side track every 8 miles where a burning car can be left. How would you attack it?
+5. **Factory and robot people.** We count on robots for 85% of the work on a table or a plastic box, and about 64% on a sofa. Is that right? What has really been done? `work/lead/china/beat.py`
+6. **Truck drivers and dispatchers.** What do trips really cost, and how many miles run empty?
+7. **Tax people.** How much of a new top rate is lost when people move or shift their income? We count 71 cents of each dollar, a guess.
 
 Please don't post anything private or secret about a real shipper, plant or shipment.
 
@@ -62,4 +76,4 @@ Please don't post anything private or secret about a real shipper, plant or ship
 
 The work was done with AI agents, checked by scripts and by each other. That is not the same as a licensed engineer's review. **Nothing here is ready to build.**
 
-Map data © OpenStreetMap contributors, under the [ODbL](https://www.openstreetmap.org/copyright). Bridge data: Ohio Department of Transportation and the National Bridge Inventory. Weather: Iowa Environmental Mesonet.
+Map data © OpenStreetMap contributors, under the [ODbL](https://www.openstreetmap.org/copyright). Bridge data: Ohio Department of Transportation and the National Bridge Inventory. Weather: Iowa Environmental Mesonet and Open-Meteo.

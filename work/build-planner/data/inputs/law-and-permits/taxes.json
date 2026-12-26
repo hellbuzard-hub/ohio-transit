@@ -1,0 +1,1656 @@
+{
+ "_status": "Read December 25, 2026 from the official pages linked. Rates are added to the normal duty and to each other as shown. main_added_pct is what the biggest share of the kind's 2025 imports from China pays; average_added_pct is the average over all of them. Shares inside one six-digit group are guesses (see taxes.py). sure_2030_pct is [low, likely, high], my judgment, a guess.",
+ "taxes": {
+  "old25": {
+   "name": "old China tax, 25%",
+   "law": "Section 301, the 2018 lists",
+   "pct": 25,
+   "code": "9903.88.01 to .03",
+   "since": "2018 (at 25% since May 10, 2019)",
+   "link": "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+   "sure_2030_pct": [
+    70,
+    80,
+    90
+   ],
+   "why": "kept by two governments; ends after a four-year period unless an industry that gains from it asks to keep it (19 USC 2417)"
+  },
+  "old75": {
+   "name": "old China tax, 7.5%",
+   "law": "Section 301, list 4A of 2019",
+   "pct": 7.5,
+   "code": "9903.88.15",
+   "since": "2019",
+   "link": "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+   "sure_2030_pct": [
+    65,
+    75,
+    90
+   ],
+   "why": "as above"
+  },
+  "july": {
+   "name": "July 2026 tax, 12.5%",
+   "law": "Section 301, forced labor",
+   "pct": 12.5,
+   "code": "9903.05.31",
+   "since": "July 24, 2026",
+   "link": "https://www.federalregister.gov/documents/2026/07/28/2026-15181/",
+   "sure_2030_pct": [
+    20,
+    35,
+    55
+   ],
+   "why": "importers and states have sued. On September 30, 2026 the trade court sounded mostly skeptical, though it pressed both sides (https://www.mlex.com/mlex/articles/2532203/trade-court-appears-mostly-skeptical-of-ustr-in-forced-labor-tariff-challenge). We found no ruling. Its first four years end July 24, 2030 (19 USC 2417)"
+  },
+  "metal": {
+   "name": "metal goods tax, 25%",
+   "law": "Section 232, steel and aluminum goods, on the whole price",
+   "pct": 25,
+   "code": "9903.82.09",
+   "since": "April 6, 2026 (steel racks June 8, 2026)",
+   "link": "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf",
+   "sure_2030_pct": [
+    45,
+    65,
+    80
+   ],
+   "why": "a steel tax has stood since 2018 in some form, but the rate and the list changed three times in 2026"
+  },
+  "wood": {
+   "name": "wood furniture tax, 25%",
+   "law": "Section 232, upholstered wooden furniture",
+   "pct": 25,
+   "code": "9903.76.02",
+   "since": "October 14, 2025; 30% from January 1, 2027",
+   "link": "https://www.govinfo.gov/content/pkg/FR-2026-01-09/html/2026-00327.htm",
+   "sure_2030_pct": [
+    30,
+    50,
+    70
+   ],
+   "why": "new, and its step up has been put off once"
+  },
+  "car": {
+   "name": "car-parts tax, 25%",
+   "law": "Section 232, parts of cars and light trucks",
+   "pct": 25,
+   "code": "9903.94.05",
+   "since": "May 3, 2025",
+   "link": "https://hts.usitc.gov/reststop/exportList?from=9903.94.01&to=9903.94.07&format=JSON&styles=false",
+   "sure_2030_pct": [
+    45,
+    65,
+    80
+   ],
+   "why": "the rate is on the official page; the list of parts (note 33(g)) was not opened"
+  }
+ },
+ "goods": {
+  "Beds, tables and shelves": {
+   "main_added_pct": 37.5,
+   "lowest_added_pct": 37.5,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 93,
+   "average_added_pct": 38.4,
+   "average_added_pct_if_only_old_taxes_last": 25.0,
+   "imports_from_china_2025_musd": 3980,
+   "parts": [
+    {
+     "what": "most beds, tables, shelves",
+     "codes": "9403",
+     "normal_duty": "free",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 93,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "steel racks, boltless steel shelves and their parts",
+     "codes": "9403.20.0075, .0082, 9403.99.9020, .9040",
+     "normal_duty": "free",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 7,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    }
+   ],
+   "not_checked": "kitchen cabinets and bathroom vanities pay the wood tax in place of July's; anti-dumping duties, from memory, come on top of this: wooden bedroom furniture, steel racks and shelves"
+  },
+  "Chairs and sofas": {
+   "main_added_pct": 37.5,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 73,
+   "average_added_pct": 38.1,
+   "average_added_pct_if_only_old_taxes_last": 23.2,
+   "imports_from_china_2025_musd": 4281,
+   "parts": [
+    {
+     "what": "most chairs, metal or plastic",
+     "codes": "9401",
+     "normal_duty": "free",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 73,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "wood-framed, upholstered",
+     "codes": "9401.61",
+     "normal_duty": "free",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 19,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "wood furniture tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.govinfo.gov/content/pkg/FR-2026-01-09/html/2026-00327.htm"
+     ]
+    },
+    {
+     "what": "children's seats",
+     "codes": "a few lines of 9401.61, .71, .79, .80",
+     "normal_duty": "free",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 7,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Mattresses and bedding": {
+   "main_added_pct": 12.5,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 0,
+   "share_that_pays_main_pct": 59,
+   "average_added_pct": 15.8,
+   "average_added_pct_if_only_old_taxes_last": 3.2,
+   "imports_from_china_2025_musd": 1600,
+   "parts": [
+    {
+     "what": "quilts, comforters, sleeping bags",
+     "codes": "9404.40, .30, .90.81, .90.96",
+     "normal_duty": "4.4 to 12.8%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 59,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "pillows and cushions",
+     "codes": "9404.90.10, .20",
+     "normal_duty": "5.3 to 6%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 40,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "mattresses",
+     "codes": "9404.21, .29",
+     "normal_duty": "3 to 6%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 1,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": "China sent us only $7 million of mattresses in 2025, so its box of bedding is quilts, pillows and cushions; anti-dumping duties, from memory, come on top of this: mattresses"
+  },
+  "Paper goods": {
+   "main_added_pct": 20.0,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 52,
+   "average_added_pct": 26.9,
+   "average_added_pct_if_only_old_taxes_last": 14.4,
+   "imports_from_china_2025_musd": 1371,
+   "parts": [
+    {
+     "what": "paper diapers and pads, sheets, gowns",
+     "codes": "9619.00.11, .15, 4818.90",
+     "normal_duty": "free",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 52,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "toilet paper, tissues, cartons, paper bags",
+     "codes": "4818.10 to .30, 4819",
+     "normal_duty": "free",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 42,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "some cloth pads and diapers",
+     "codes": "9619.00.41 and others",
+     "normal_duty": "5.6 to 16%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 6,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Vinyl floors": {
+   "main_added_pct": 37.5,
+   "lowest_added_pct": 37.5,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 100,
+   "average_added_pct": 37.5,
+   "average_added_pct_if_only_old_taxes_last": 25.0,
+   "imports_from_china_2025_musd": 598,
+   "parts": [
+    {
+     "what": "vinyl floors",
+     "codes": "3918",
+     "normal_duty": "4.2 to 6.5%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 100,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Car and safety glass": {
+   "main_added_pct": 37.5,
+   "lowest_added_pct": 37.5,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 100,
+   "average_added_pct": 37.5,
+   "average_added_pct_if_only_old_taxes_last": 25.0,
+   "imports_from_china_2025_musd": 321,
+   "parts": [
+    {
+     "what": "safety glass",
+     "codes": "7007",
+     "normal_duty": "4.9 to 5.5%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 100,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": "car windshields: a search result says they pay the car-parts tax in place of July's, which would make 50%"
+  },
+  "Plastic housewares and tubs": {
+   "main_added_pct": 20.0,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 43,
+   "average_added_pct": 22.0,
+   "average_added_pct_if_only_old_taxes_last": 9.5,
+   "imports_from_china_2025_musd": 6456,
+   "parts": [
+    {
+     "what": "plates, trays, most bath and household goods",
+     "codes": "3924.10.20, .30, 3924.90.56",
+     "normal_duty": "3.4 to 6.5%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 43,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "other kitchen plastics",
+     "codes": "3924.10.40",
+     "normal_duty": "3.4%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 32,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "tubs, boxes, bags",
+     "codes": "3923",
+     "normal_duty": "free or 3%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 25,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": "anti-dumping duties, from memory, come on top of this: plastic shopping bags"
+  },
+  "Fitness and sports gear": {
+   "main_added_pct": 20.0,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 20.0,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 92,
+   "average_added_pct": 19.6,
+   "average_added_pct_if_only_old_taxes_last": 7.1,
+   "imports_from_china_2025_musd": 3443,
+   "parts": [
+    {
+     "what": "exercise machines, most balls, clubs and other gear",
+     "codes": "9506.91, .99, .31, .62",
+     "normal_duty": "4.6% on exercise machines",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 92,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "table tennis, tennis rackets and a few others",
+     "codes": "9506.40, .51.20",
+     "normal_duty": "",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 5,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Small kitchen appliances": {
+   "main_added_pct": 12.5,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 0,
+   "share_that_pays_main_pct": 77,
+   "average_added_pct": 15.4,
+   "average_added_pct_if_only_old_taxes_last": 1.9,
+   "imports_from_china_2025_musd": 6504,
+   "parts": [
+    {
+     "what": "toasters, blenders, microwaves and most others",
+     "codes": "8516.72, .50, .79, 8509.40, .80.50",
+     "normal_duty": "2 to 5.3%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 77,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "coffee makers",
+     "codes": "8516.71",
+     "normal_duty": "3.7%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 8,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "room heaters",
+     "codes": "8516.29",
+     "normal_duty": "3.7%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 3,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "electric grills and hot plates",
+     "codes": "8516.60.60",
+     "normal_duty": "2.7%",
+     "added_pct": 25,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 5,
+     "made_of": {
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "ovens",
+     "codes": "8516.60.40",
+     "normal_duty": "free",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 2,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Toys": {
+   "main_added_pct": 12.5,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 12.5,
+   "main_added_pct_if_only_old_taxes_last": 0,
+   "share_that_pays_main_pct": 100,
+   "average_added_pct": 12.5,
+   "average_added_pct_if_only_old_taxes_last": 0.0,
+   "imports_from_china_2025_musd": 9147,
+   "parts": [
+    {
+     "what": "toys",
+     "codes": "9503",
+     "normal_duty": "free",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 100,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Toilets and sinks": {
+   "main_added_pct": 12.5,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 20.0,
+   "main_added_pct_if_only_old_taxes_last": 0,
+   "share_that_pays_main_pct": 99,
+   "average_added_pct": 12.6,
+   "average_added_pct_if_only_old_taxes_last": 0.1,
+   "imports_from_china_2025_musd": 575,
+   "parts": [
+    {
+     "what": "porcelain",
+     "codes": "6910.10",
+     "normal_duty": "5.8%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 99,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "other ceramic",
+     "codes": "6910.90",
+     "normal_duty": "5.7%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 1,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Fridges and freezers": {
+   "main_added_pct": 50,
+   "lowest_added_pct": 37.5,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 56,
+   "average_added_pct": 44.5,
+   "average_added_pct_if_only_old_taxes_last": 25.0,
+   "imports_from_china_2025_musd": 2036,
+   "parts": [
+    {
+     "what": "home fridges and freezers",
+     "codes": "8418.10, .21, .29.20, .30, .40",
+     "normal_duty": "free to 1.9%",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 56,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "shop coolers, ice makers, water coolers",
+     "codes": "8418.50, .69",
+     "normal_duty": "free",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 44,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Washers and dryers": {
+   "main_added_pct": 32.5,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 32.5,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 87,
+   "average_added_pct": 30.6,
+   "average_added_pct_if_only_old_taxes_last": 7.2,
+   "imports_from_china_2025_musd": 376,
+   "parts": [
+    {
+     "what": "washing machines",
+     "codes": "8450.11, .20",
+     "normal_duty": "1 to 1.4%",
+     "added_pct": 32.5,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 87,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "parts",
+     "codes": "8450.90",
+     "normal_duty": "2.6%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 9,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "small spin washers",
+     "codes": "8450.12, .19",
+     "normal_duty": "1.8 to 2.6%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 4,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": "dryers, which have another code (8451); anti-dumping duties, from memory, come on top of this: big home washers"
+  },
+  "Stoves and grills": {
+   "main_added_pct": 50,
+   "lowest_added_pct": 25,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 50,
+   "average_added_pct": 38.2,
+   "average_added_pct_if_only_old_taxes_last": 13.2,
+   "imports_from_china_2025_musd": 1355,
+   "parts": [
+    {
+     "what": "gas stoves and gas grills",
+     "codes": "7321.11, .90",
+     "normal_duty": "free to 5.7%",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 50,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "charcoal and wood grills",
+     "codes": "7321.19, .12, .81.10",
+     "normal_duty": "free to 2.9%",
+     "added_pct": 25,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 40,
+     "made_of": {
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "heaters and fire pits",
+     "codes": "7321.81.50, .82.50, .89",
+     "normal_duty": "free",
+     "added_pct": 32.5,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 10,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Air conditioners and fans": {
+   "main_added_pct": 20.0,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 29,
+   "average_added_pct": 27.7,
+   "average_added_pct_if_only_old_taxes_last": 12.4,
+   "imports_from_china_2025_musd": 5456,
+   "parts": [
+    {
+     "what": "air conditioner coils and other parts",
+     "codes": "8415.90.80",
+     "normal_duty": "1.4%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 29,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "room and desk fans",
+     "codes": "8414.51",
+     "normal_duty": "4.7%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 26,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "split air conditioners, other fans and pumps",
+     "codes": "8415.10.60, .90, .81, .82, 8414.59, .80.90",
+     "normal_duty": "free to 3.7%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 22,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "window air conditioners, compressors",
+     "codes": "8415.10.30, .83, 8414.30.40, .80.16",
+     "normal_duty": "free to 1.4%",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 17,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "cabinets for air conditioners",
+     "codes": "8415.90.40",
+     "normal_duty": "1.4%",
+     "added_pct": 32.5,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 5,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    }
+   ],
+   "not_checked": "a trade group says the April metal list named some coils (8415.90.8020); I did not find them on the June list. A very mixed kind: use the average"
+  },
+  "Tires": {
+   "main_added_pct": 37.5,
+   "lowest_added_pct": 37.5,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 100,
+   "average_added_pct": 37.5,
+   "average_added_pct_if_only_old_taxes_last": 25.0,
+   "imports_from_china_2025_musd": 548,
+   "parts": [
+    {
+     "what": "tires",
+     "codes": "4011",
+     "normal_duty": "free to 4%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 100,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "car and light-truck tires, if the car-parts tax covers them: not checked",
+     "codes": "4011.10, .20",
+     "normal_duty": "3.4 to 4%",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 0,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "car-parts tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://hts.usitc.gov/reststop/exportList?from=9903.94.01&to=9903.94.07&format=JSON&styles=false"
+     ]
+    }
+   ],
+   "not_checked": "the car-parts and truck-parts taxes (25%) would take the place of July's 12.5% on the tires they cover; anti-dumping duties, from memory, come on top of this: car, truck and tractor tires"
+  },
+  "Car parts": {
+   "main_added_pct": 37.5,
+   "lowest_added_pct": 37.5,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 83,
+   "average_added_pct": 39.6,
+   "average_added_pct_if_only_old_taxes_last": 25.0,
+   "imports_from_china_2025_musd": 8095,
+   "parts": [
+    {
+     "what": "wheels, brakes, body and other parts, at the least",
+     "codes": "8708",
+     "normal_duty": "free to 2.5%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 83,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "bumpers, mufflers and small parts named on the metal list",
+     "codes": "8708.10, .92.50, .92.75, .99.81",
+     "normal_duty": "2.5%",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 17,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "other parts, if the car-parts tax lists them: not checked",
+     "codes": "8708",
+     "normal_duty": "free to 2.5%",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 0,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "car-parts tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://hts.usitc.gov/reststop/exportList?from=9903.94.01&to=9903.94.07&format=JSON&styles=false"
+     ]
+    }
+   ],
+   "not_checked": "read 37.5% as the least. The car-parts tax (25%) takes the place of July's 12.5% on the parts it lists, and that makes 50%. From memory it lists most of 8708"
+  },
+  "Trailers and carts": {
+   "main_added_pct": 50,
+   "lowest_added_pct": 37.5,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 93,
+   "average_added_pct": 49.1,
+   "average_added_pct_if_only_old_taxes_last": 25.0,
+   "imports_from_china_2025_musd": 768,
+   "parts": [
+    {
+     "what": "trailer parts, hand trucks, carts, box trailers",
+     "codes": "8716.90.30, .50, .80.50, .39",
+     "normal_duty": "free to 5.7%",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 93,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "farm wagons, tank trailers and their parts",
+     "codes": "8716.80.10, .90.10, .20, .31",
+     "normal_duty": "free",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 7,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": "anti-dumping duties, from memory, come on top of this: container chassis and hand trucks"
+  },
+  "Steel racks and hardware": {
+   "main_added_pct": 50,
+   "lowest_added_pct": 20.0,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 39,
+   "average_added_pct": 38.3,
+   "average_added_pct_if_only_old_taxes_last": 16.9,
+   "imports_from_china_2025_musd": 5562,
+   "parts": [
+    {
+     "what": "hinges, brackets, wheels for furniture, plain steel pans",
+     "codes": "8302.10.60, .20, .30.30, .41, .49.60, .50, 7323.99.90",
+     "normal_duty": "free to 5.7%",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 39,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "other steel goods, at the least",
+     "codes": "7326.90.86",
+     "normal_duty": "2.9%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 25,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "stainless pots and kitchen goods",
+     "codes": "7323.93, .99.30 to .70",
+     "normal_duty": "free to 5.3%",
+     "added_pct": 25,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 24,
+     "made_of": {
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "furniture fittings, car hinges",
+     "codes": "8302.42.30, .10.30",
+     "normal_duty": "2 to 3.9%",
+     "added_pct": 32.5,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 8,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "wooden-furniture fittings, iron pans",
+     "codes": "8302.42.60, 7323.92",
+     "normal_duty": "free to 3.4%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 4,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": "other steel goods (7326.90.86) may be on the 50% metal list, which was not opened; that would make 75%"
+  },
+  "Lights": {
+   "main_added_pct": 37.5,
+   "lowest_added_pct": 37.5,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 100,
+   "average_added_pct": 37.5,
+   "average_added_pct_if_only_old_taxes_last": 25.0,
+   "imports_from_china_2025_musd": 2123,
+   "parts": [
+    {
+     "what": "lights and their parts",
+     "codes": "9405",
+     "normal_duty": "free to 12%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 100,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Electric motors": {
+   "main_added_pct": 37.5,
+   "lowest_added_pct": 37.5,
+   "highest_added_pct": 50,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 96,
+   "average_added_pct": 38.0,
+   "average_added_pct_if_only_old_taxes_last": 25.0,
+   "imports_from_china_2025_musd": 1475,
+   "parts": [
+    {
+     "what": "motors up to 75 kW, generators",
+     "codes": "8501.10 to .52, .61, .64",
+     "normal_duty": "free to 6.7%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 96,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "motors over 75 kW",
+     "codes": "8501.53.60, .80",
+     "normal_duty": "2.8 to 4.2%",
+     "added_pct": 50,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 4,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    }
+   ],
+   "not_checked": "motors made for cars may pay the car-parts tax in place of July's, which would make 50%"
+  },
+  "Power tools": {
+   "main_added_pct": 32.5,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 57,
+   "average_added_pct": 27.9,
+   "average_added_pct_if_only_old_taxes_last": 5.2,
+   "imports_from_china_2025_musd": 1877,
+   "parts": [
+    {
+     "what": "grinders, sanders and most others",
+     "codes": "8467.29, .81, .89.50",
+     "normal_duty": "free",
+     "added_pct": 32.5,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 57,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "saws",
+     "codes": "8467.22",
+     "normal_duty": "free",
+     "added_pct": 25,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 25,
+     "made_of": {
+      "metal goods tax, 25%": 25
+     },
+     "links": [
+      "https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf"
+     ]
+    },
+    {
+     "what": "drills",
+     "codes": "8467.21",
+     "normal_duty": "1.7%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 13,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "air tools",
+     "codes": "8467.11, .19.50",
+     "normal_duty": "free to 4.5%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 3,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "parts",
+     "codes": "8467.91, .92",
+     "normal_duty": "free",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 2,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Computers": {
+   "main_added_pct": 0,
+   "lowest_added_pct": 0,
+   "highest_added_pct": 25,
+   "main_added_pct_if_only_old_taxes_last": 0,
+   "share_that_pays_main_pct": 81,
+   "average_added_pct": 3.7,
+   "average_added_pct_if_only_old_taxes_last": 3.7,
+   "imports_from_china_2025_musd": 10839,
+   "parts": [
+    {
+     "what": "laptops and keyboards",
+     "codes": "8471.30, .60.20",
+     "normal_duty": "free",
+     "added_pct": 0,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 81,
+     "made_of": {},
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "server units, drives, mice and parts",
+     "codes": "8471.50, .60.90, .70, .80, .90",
+     "normal_duty": "free",
+     "added_pct": 25,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 13,
+     "made_of": {
+      "old China tax, 25%": 25
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm"
+     ]
+    },
+    {
+     "what": "desktops",
+     "codes": "8471.41, .49",
+     "normal_duty": "free",
+     "added_pct": 7.5,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 6,
+     "made_of": {
+      "old China tax, 7.5%": 7.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf"
+     ]
+    }
+   ],
+   "not_checked": "the July notice's own list of exempt goods names every line of 8471, so computers don't pay that tax. The chip tax (25%, 9903.79.01) hits some advanced chips and boards; which ones was not checked"
+  },
+  "Shoes": {
+   "main_added_pct": 20.0,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 20.0,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 77,
+   "average_added_pct": 18.3,
+   "average_added_pct_if_only_old_taxes_last": 5.8,
+   "imports_from_china_2025_musd": 3443,
+   "parts": [
+    {
+     "what": "leather shoes and more than half of cloth shoes",
+     "codes": "6403, 6404.11.90, .19.39, .19.90 and others",
+     "normal_duty": "5 to 37.5%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 77,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "other cloth shoes",
+     "codes": "6404.11.69, .19.37 and others",
+     "normal_duty": "7.5 to 48%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 23,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": "the normal duty is large here and isn't in these rates"
+  },
+  "Sweaters and shirts": {
+   "main_added_pct": 20.0,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 20.0,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 85,
+   "average_added_pct": 18.9,
+   "average_added_pct_if_only_old_taxes_last": 6.4,
+   "imports_from_china_2025_musd": 1523,
+   "parts": [
+    {
+     "what": "cotton, wool and most man-made",
+     "codes": "6110.11, .20, .30.30",
+     "normal_duty": "5 to 32%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 85,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "all cashmere, and a few others",
+     "codes": "6110.12.10, .30.15, .90.10",
+     "normal_duty": "0.9 to 17%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 15,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": "the normal duty is large here and isn't in these rates: 16.5% on cotton, 32% on man-made"
+  },
+  "Bottles, jars and drinking glasses": {
+   "main_added_pct": 20.0,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 49,
+   "average_added_pct": 22.9,
+   "average_added_pct_if_only_old_taxes_last": 10.4,
+   "imports_from_china_2025_musd": 909,
+   "parts": [
+    {
+     "what": "drinking glasses and most glass dishes",
+     "codes": "7013.28, .37, .49.20, .99.90 and others",
+     "normal_duty": "3 to 28.5%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 49,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "glass bottles and jars",
+     "codes": "7010",
+     "normal_duty": "free to 5.2%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 27,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "other glass dishes and vases",
+     "codes": "7013.42.30, .49.50, .99.40, .99.50 and others",
+     "normal_duty": "11.3 to 38%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 24,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": "the normal duty on cheap glasses is large, up to 38%, and isn't in these rates"
+  },
+  "Paper plates and cups": {
+   "main_added_pct": 37.5,
+   "lowest_added_pct": 37.5,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 25,
+   "share_that_pays_main_pct": 100,
+   "average_added_pct": 37.5,
+   "average_added_pct_if_only_old_taxes_last": 25.0,
+   "imports_from_china_2025_musd": 330,
+   "parts": [
+    {
+     "what": "paper plates, cups, molded trays and other cut paper",
+     "codes": "4823",
+     "normal_duty": "free",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 100,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": "the rates on molded-fiber plates and bowls, which got their own orders on January 27, 2026 (https://www.federalregister.gov/documents/2026/01/27/2026-01604/: title read, not the text)",
+   "also_pays": "Confirmed: paper plates (not cups, bowls or boxes with lids) from China pay an anti-dumping duty of 268% from named makers and 505 to 515% from the rest, plus an anti-subsidy duty of 4.47 to 295.08% (10.61% for makers not named), since March 20, 2025: https://www.federalregister.gov/documents/2025/03/20/2025-04764/ and https://www.federalregister.gov/documents/2025/03/20/2025-04765/. Plates from Vietnam pay both, and plates from Thailand the first"
+  },
+  "Plastic parts for houses": {
+   "main_added_pct": 20.0,
+   "lowest_added_pct": 20.0,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 69,
+   "average_added_pct": 25.4,
+   "average_added_pct_if_only_old_taxes_last": 12.9,
+   "imports_from_china_2025_musd": 645,
+   "parts": [
+    {
+     "what": "doors, windows, shutters, baths, toilet seats",
+     "codes": "3925.20, .30, 3922.10, .20",
+     "normal_duty": "3.3 to 6.3%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 69,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "tanks, panels, fittings, other bathroom plastics",
+     "codes": "3925.10, .90, 3922.90",
+     "normal_duty": "5.3 to 6.3%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 31,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  },
+  "Other plastic goods": {
+   "main_added_pct": 20.0,
+   "lowest_added_pct": 12.5,
+   "highest_added_pct": 37.5,
+   "main_added_pct_if_only_old_taxes_last": 7.5,
+   "share_that_pays_main_pct": 63,
+   "average_added_pct": 19.2,
+   "average_added_pct_if_only_old_taxes_last": 6.7,
+   "imports_from_china_2025_musd": 5171,
+   "parts": [
+    {
+     "what": "most other plastic goods, furniture handles",
+     "codes": "3926.90.99, .30",
+     "normal_duty": "5.3 to 6.5%",
+     "added_pct": 20.0,
+     "added_pct_if_only_old_taxes_last": 7.5,
+     "share_of_2025_imports_pct": 63,
+     "made_of": {
+      "old China tax, 7.5%": 7.5,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "ornaments, office supplies, some gloves, inflatables",
+     "codes": "3926.40, .10, .20.10, .90.75",
+     "normal_duty": "free to 6.5%",
+     "added_pct": 12.5,
+     "added_pct_if_only_old_taxes_last": 0,
+     "share_of_2025_imports_pct": 29,
+     "made_of": {
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    },
+    {
+     "what": "rainwear, belts, gaskets and a few others",
+     "codes": "3926.20.60, .20.90, .90.45, .90.55",
+     "normal_duty": "free to 6.5%",
+     "added_pct": 37.5,
+     "added_pct_if_only_old_taxes_last": 25,
+     "share_of_2025_imports_pct": 8,
+     "made_of": {
+      "old China tax, 25%": 25,
+      "July 2026 tax, 12.5%": 12.5
+     },
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2019-05-09/html/2019-09681.htm",
+      "https://www.federalregister.gov/documents/2026/07/28/2026-15181/"
+     ]
+    }
+   ],
+   "not_checked": ""
+  }
+ },
+ "proposed_not_in_force": {
+  "name": "December 3, 2026 plan",
+  "what": "up to 20% in all on most Chinese goods, counting the July 12.5% toward it, so up to 7.5 points more; up to 10% on one list; none on another",
+  "comments_due": "January 5, 2027",
+  "hearing": "January 25, 2027",
+  "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/",
+  "in_force_2030_pct": [
+   15,
+   30,
+   50
+  ],
+  "note": "both lists are pictures; which of our goods are on them was not checked"
+ },
+ "july_tax_on_rivals_pct": {
+  "Vietnam": 12.5,
+  "India": 10,
+  "Bangladesh": 10,
+  "Mexico": "10, or 0 if the goods meet the North American trade deal",
+  "Canada": "10, or 0 the same way",
+  "link": "https://hts.usitc.gov/reststop/exportList?from=9903.05.20&to=9903.05.99&format=JSON&styles=false"
+ },
+ "official_rates_link": "https://hts.usitc.gov/reststop/exportList?from=9903.88.01&to=9903.88.16&format=JSON&styles=false",
+ "exercise_machines_off_the_metal_list_link": "https://aec.org/new-section-232-proclamation-reshapes-tariff-treatment-aluminum-steel-and-copper-imports",
+ "end_after_four_years_link": "https://www.law.cornell.edu/uscode/text/19/2417",
+ "imports_link": "https://comtradeapi.un.org",
+ "not_checked": [
+  "the 50% metal list, which covers steel, aluminum and copper themselves and some goods made of them",
+  "which parts, tires, motors and glass the car-parts and truck-parts taxes cover, and which boards the chip tax covers",
+  "anti-dumping duties, which come on top",
+  "goods added to the metal list after June 2026",
+  "short-lived exclusions for single products",
+  "which goods the trade office moved between the July 2018 draft list and the final one: read by elimination, because the final list is printed as a picture"
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "i71_line_cost_musd": {
+  "value": 4074,
+  "low": 3239,
+  "high": 6680,
+  "unit": "$ million",
+  "why": "Track, land, banks, bridges, three flyovers and four port exits. 5,403 (4,303 to 9,407) in the middle of I-71, 4,464 in the first sketch, 4,166 before the farmland part moved. Homes, spurs, the dig under the seven old bridges and land fights are not in it",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-own/price_own.py and total.py"
+ },
+ "i71_line_cost_with_dig_musd": {
+  "value": 4087,
+  "low": 3245,
+  "high": 6705,
+  "unit": "$ million",
+  "why": "The same with the track dug down under the seven old bridges",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-own/price_own.py and total.py"
+ },
+ "line_cost_musd_per_mile": {
+  "value": 17.9,
+  "low": 14.2,
+  "high": 29.4,
+  "unit": "$ million a mile",
+  "why": "The line above over its 227.34 true miles. The sheet's 23.8 (19.0 to 41.4) is for the middle of a highway",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-own/price_own.py and total.py"
+ },
+ "own_land_cost_musd_per_mile": {
+  "value": 16.6,
+  "low": 13.3,
+  "high": 27.2,
+  "unit": "$ million a mile",
+  "why": "Beside I-71, every crossing in",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-own/price_own.py and total.py"
+ },
+ "farmland_cost_musd_per_mile": {
+  "value": 16.3,
+  "low": 13.2,
+  "high": 26.4,
+  "unit": "$ million a mile",
+  "why": "Round Columbus, priced the same way. The old way there came to 18.3 with a simpler height line",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-own/price_own.py and total.py"
+ },
+ "dig_under_7_bridges_musd": {
+  "value": 12.9,
+  "low": 5.6,
+  "high": 24.2,
+  "unit": "$ million",
+  "why": "4.4 to 5.1 ft deeper under each, so all give Ohio's 21 ft. Rebuilding all seven instead: $44.1 million",
+  "source": "work/line-engineer/costs.py, dip(). Care for the legs in it is a guess: $0.3 million a bridge, 0.1 to 0.8"
+ },
+ "spurs_all_musd": {
+  "value": 190,
+  "low": 152,
+  "high": 297,
+  "unit": "$ million",
+  "why": "All 29 rescue tracks",
+  "source": "work/lead/worries/ideas_money.json prices"
+ },
+ "port_exits_four_musd": {
+  "value": 27.4,
+  "low": 22.1,
+  "high": 46.6,
+  "unit": "$ million",
+  "why": "Four stops. In the old plan 64.7 (42.8 to 106.5): two of them needed bridges over traffic",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-own/price_own.py and total.py"
+ },
+ "park_exits_musd": {
+  "value": 20.5,
+  "low": 16.6,
+  "high": 34.9,
+  "unit": "$ million",
+  "why": "Three new exits, as on the sheet; the fourth park shares the Jeffersonville exit. From the middle of I-71: 76 (48 to 125)",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-own/price_own.py and total.py"
+ },
+ "first_line_true_mi": {
+  "value": 227.3,
+  "unit": "miles",
+  "why": "The real length. The 227 route-mile scale stays for all other sums, so stops keep their miles",
+  "source": "work/route-own/profile_own.csv, step_ft added up"
+ },
+ "own_land_mi": {
+  "value": 158.6,
+  "unit": "miles of the first line on its own land beside I-71",
+  "why": "145.3 in the first sketch",
+  "source": "work/route-own/route_own.geojson"
+ },
+ "farmland_mi": {
+  "value": 53.3,
+  "unit": "miles of own land round Columbus",
+  "why": "66.5 in the old plan. Moved sideways by 0.52 mile at most",
+  "source": "work/route-own/align_farm.py"
+ },
+ "middle_of_i71_mi": {
+  "value": 13.4,
+  "unit": "miles by the highway's markers (13.6 true)",
+  "why": "160.5 in the old plan",
+  "source": "work/route-own/route_own.geojson"
+ },
+ "own_acres": {
+  "value": 2432,
+  "unit": "acres beside I-71",
+  "why": "120 ft wide, more at cuts and banks; 126 ft on average",
+  "source": "work/route-own/price_own.py"
+ },
+ "farmland_acres": {
+  "value": 789,
+  "unit": "acres round Columbus",
+  "why": "3,220 acres in all",
+  "source": "work/route-own/price_own.py"
+ },
+ "own_homes": {
+  "value": 41,
+  "unit": "homes within 85 ft of the middle of the line, beside I-71",
+  "why": "And 33 other buildings. Within 60 ft: 22 homes",
+  "source": "Oak Ridge and FEMA building map, https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0; work/route-own/review.py"
+ },
+ "farmland_homes": {
+  "value": 25,
+  "unit": "homes within 85 ft of the middle of the line, round Columbus",
+  "why": "And 8 other buildings. Within 60 ft: 14 homes. The old way there had 141 homes and 5 others",
+  "source": "Oak Ridge and FEMA building map, https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0; work/route-own/review.py"
+ },
+ "land_pieces": {
+  "value": 2401,
+  "unit": "pieces of land the strip touches",
+  "why": "1,807 beside I-71 and 594 round Columbus. A piece is not an owner: one owner may hold several, and we looked up no names",
+  "source": "Ohio parcel map, counts only: https://services2.arcgis.com/MlJ0G8iWUyC7jAmu/arcgis/rest/services/OhioStatewidePacels_full_view/FeatureServer/0"
+ },
+ "land_pieces_cut": {
+  "value": 1552,
+  "unit": "pieces of land the middle of the line runs through",
+  "why": "1,164 beside I-71 and 388 round Columbus. The law helper guessed 424 to 847 farms crossed on the 145 miles of the first sketch",
+  "source": "the same map"
+ },
+ "roads_over_line": {
+  "value": 127,
+  "unit": "new road bridges over the line",
+  "why": "89 beside I-71 and 38 round Columbus",
+  "source": "work/route-own/crossings_own.csv: Ohio DOT road inventory and rail map, USGS stream map (links in fetch_map.py and line.py)"
+ },
+ "line_over_roads": {
+  "value": 52,
+  "unit": "roads the line passes over on its own bridge",
+  "why": "42 beside I-71 and 10 round Columbus",
+  "source": "work/route-own/crossings_own.csv: Ohio DOT road inventory and rail map, USGS stream map (links in fetch_map.py and line.py)"
+ },
+ "roads_closed": {
+  "value": 51,
+  "unit": "small roads closed, each joined to the next one",
+  "why": "39 beside I-71 and 12 round Columbus",
+  "source": "work/route-own/crossings_own.csv: Ohio DOT road inventory and rail map, USGS stream map (links in fetch_map.py and line.py)"
+ },
+ "railroads_crossed": {
+  "value": 12,
+  "unit": "working railroads crossed",
+  "why": "7 beside I-71 and 5 round Columbus; the line goes under one of them, the Indiana & Ohio",
+  "source": "work/route-own/crossings_own.csv: Ohio DOT road inventory and rail map, USGS stream map (links in fetch_map.py and line.py)"
+ },
+ "old_railroad_beds": {
+  "value": 17,
+  "unit": "old railroad beds crossed",
+  "why": "13 beside I-71 and 4 round Columbus",
+  "source": "work/route-own/crossings_own.csv: Ohio DOT road inventory and rail map, USGS stream map (links in fetch_map.py and line.py)"
+ },
+ "stream_bridges": {
+  "value": 64,
+  "unit": "bridges over streams with a name",
+  "why": "52 beside I-71 and 12 round Columbus",
+  "source": "work/route-own/crossings_own.csv: Ohio DOT road inventory and rail map, USGS stream map (links in fetch_map.py and line.py)"
+ },
+ "culverts": {
+  "value": 179,
+  "unit": "pipes for small streams",
+  "why": "140 beside I-71 and 39 round Columbus",
+  "source": "work/route-own/crossings_own.csv: Ohio DOT road inventory and rail map, USGS stream map (links in fetch_map.py and line.py)"
+ },
+ "earth_cy_per_mile": {
+  "value": 64100,
+  "unit": "cubic yards a mile beside I-71",
+  "why": "47,100 round Columbus. The first sketch moved 119,500",
+  "source": "work/route-own/price_own.py"
+ },
+ "own_bridges": {
+  "value": 7,
+  "unit": "old bridges the line still passes under",
+  "why": "110 in the old plan. All seven are near Cleveland",
+  "source": "work/route-own/bridges_own.csv, https://tims.dot.state.oh.us/ags/rest/services/Assets/Bridge_Inventory/MapServer/0"
+ },
+ "bridge_clear_ft": {
+  "value": 16.44,
+  "unit": "ft, the lowest old bridge on the route, before any digging",
+  "why": "Grafton Road. 15.16 in the old plan; we need 14.67",
+  "source": "https://tims.dot.state.oh.us/ags/rest/services/Assets/Bridge_Inventory/MapServer/0"
+ },
+ "bridges_on_pads": {
+  "value": 4,
+  "unit": "of the seven old bridges have legs on concrete pads in the soil, no piles",
+  "why": "The dig ends 6.6 to 7.3 ft below the lanes, beside the legs on both sides, so each pad must first be put on new small piles",
+  "source": "work/route-own/legs.py, https://tims.dot.state.oh.us/ags/rest/services/Assets/Bridge_Inventory/MapServer/0/metadata"
+ },
+ "rescue_track_every_mi": {
+  "value": 8,
+  "unit": "miles, the longest gap",
+  "why": "10 in the old plan",
+  "source": "work/route-own/data/spurs.json"
+ },
+ "fire_spurs": {
+  "value": 28,
+  "unit": "side tracks where a burning car can be left, on the first line",
+  "why": "And 1 side track in the middle of I-71. 61 homes stand within 1,640 ft of one, at most 10 at any. The far end of every side track, where the burning car goes, stays more than 1,640 ft from the edge of a factory park and from any port",
+  "source": "work/route-own/spurs.py"
+ },
+ "mansfield_stop_route_mile": {
+  "value": 169.0,
+  "unit": "route mile",
+  "why": "168.6 in the old plan. CORRECTION: I wrote that the track lies on the ground here. It is 22 ft up, between two valleys. It is 2 to 13 ft up at 168.7 to 168.9, so the port belongs at the south end of the exit's half mile of side track",
+  "source": "work/route-own/profile_own.csv"
+ },
+ "ashland_medina_park_route_mile": {
+  "value": 189.0,
+  "unit": "route mile",
+  "why": "188.0 in the old plan, where the track is up to 37 ft above a valley. Here it is within 10 ft of the ground",
+  "source": "work/route-own/profile_own.csv"
+ },
+ "steepest_pct": {
+  "value": {
+   "own land": 1.99,
+   "river bridge": 2.82,
+   "farmland round Columbus": 1.99,
+   "in the middle, near Cleveland": 2.98
+  },
+  "unit": "% slope, by part",
+  "why": "2% at most on our own land, 1% at stops and at the switches of the spurs. The river bridge and the middle keep I-71's slopes",
+  "source": "work/route-own/profile_own.csv"
+ },
+ "sharpest_main_curve_ft": {
+  "value": 3101,
+  "unit": "ft radius",
+  "why": "2,144 on the old way round Columbus. We need 1,350 at 45 mph. Now it is at true mile 151.7, south of Mansfield",
+  "source": "work/route-own/line.py"
+ },
+ "slow_spots": {
+  "value": 0,
+  "unit": "places that need 30 mph",
+  "why": "6 in the old plan. Longest nose to nose 58.4 seconds, the limit is 60; the same with the seven dips dug",
+  "source": "work/traffic-own/rules.py run on profile_own.csv"
+ },
+ "wet_extra_min_end_to_end": {
+  "value": 17.0,
+  "unit": "minutes more from end to end when the rail is wet",
+  "why": "16.6 going north. The first sketch gave 16.4: the new line follows the ground closer, so it climbs 107 ft more",
+  "source": "the same"
+ },
+ "kwh_a_mile_full": {
+  "value": 1.263,
+  "unit": "kWh a mile, a full car",
+  "why": "1.262 on the first sketch",
+  "source": "the same"
+ },
+ "old_height_file_error_ft": {
+  "value": 29.0,
+  "unit": "ft too low",
+  "why": "work/power-engineer/data/i71_grade.csv and its copies, from I-71 mile 10.9 north, but not in the farmland. The slopes are right, except a false 29 ft step at route miles 68.3 and 134.8",
+  "source": "work/power-engineer/profile.py adds up slopes held to 4%; checked against https://elevation.nationalmap.gov at six spots"
+ },
+ "wall_mi_beside_traffic": {
+  "value": 13.4,
+  "unit": "miles of crash wall",
+  "why": "160.5 in the old plan. The scanner that watches the track (wall_alarm_mi) stays on all 227 miles",
+  "source": "work/route-own/route_own.geojson"
+ },
+ "fire_zone_beside_i71_mi": {
+  "value": 39.8,
+  "unit": "miles of line within 1,640 ft of I-71's drivers",
+  "why": "161.3 in the old plan",
+  "source": "work/route-own/compare.py"
+ },
+ "ambulance_crossings": {
+  "value": 0,
+  "unit": "locked crossings for ambulances",
+  "why": "14 in the old plan",
+  "source": "work/route-own/compare.py"
+ },
+ "noise_homes": {
+  "value": 607,
+  "unit": "homes that hear 55 decibels or more",
+  "why": "408 beside I-71 and 199 round Columbus; 177 if an earth bank stands beside the track there",
+  "source": "work/line-engineer/hazards.py, noise()"
+ },
+ "stricter_tests_met": {
+  "value": 22,
+  "unit": "of 31, with the dig",
+  "why": "20 with the old route, 21 now without the dig",
+  "source": "spec/extra_checks.py, work/route-own/tests_own.py"
+ }
+}

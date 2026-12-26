@@ -80,21 +80,21 @@
    "source": "work/factory-planner/mega.py"
   },
   "all_mw_avg": {
-   "low": 1981.6,
-   "value": 2538.6,
-   "high": 4602.6,
+   "low": 1995.6,
+   "value": 2552.6,
+   "high": 4616.6,
    "unit": "MW",
    "status": "guess",
-   "why": "with the line's 77",
+   "why": "with the line's 91",
    "source": "work/factory-planner/mega.py"
   },
   "all_mw_peak": {
-   "low": 2504.0,
-   "value": 3328.0,
-   "high": 5992.8,
+   "low": 2638.3,
+   "value": 3462.2,
+   "high": 6127.0,
    "unit": "MW",
    "status": "guess",
-   "why": "with the line's 131, all peaks at once",
+   "why": "with the line's 265, all peaks at once",
    "source": "work/factory-planner/mega.py"
   },
   "nuclear_mw": {

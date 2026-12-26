@@ -1,0 +1,62 @@
+[
+{
+"name": "Clinton County",
+"route_mile": 25.0,
+"mile": 25.6,
+"side": "west",
+"homes": 0,
+"other": 5,
+"acres": 322,
+"in_town_or_park_acres": 0,
+"other_side_homes": 5,
+"at": [
+-83.82748,
+39.51097
+]
+},
+{
+"name": "Fayette County, beside the spot drawn for the mill",
+"route_mile": 40.5,
+"mile": 41.6,
+"side": "west",
+"homes": 7,
+"other": 0,
+"acres": 312,
+"in_town_or_park_acres": 0,
+"other_side_homes": 42,
+"at": [
+-83.57294,
+39.61863
+]
+},
+{
+"name": "Morrow County",
+"route_mile": 146.0,
+"mile": 145.1,
+"side": "west",
+"homes": 3,
+"other": 21,
+"acres": 314,
+"in_town_or_park_acres": 4,
+"other_side_homes": 33,
+"at": [
+-82.72428,
+40.48672
+]
+},
+{
+"name": "Ashland and Medina Counties",
+"route_mile": 189.0,
+"mile": 188.7,
+"side": "west",
+"homes": 3,
+"other": 0,
+"acres": 280,
+"in_town_or_park_acres": 0,
+"other_side_homes": 7,
+"at": [
+-82.14129,
+40.8948
+]
+}
+]

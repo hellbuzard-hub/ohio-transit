@@ -1,0 +1,142 @@
+{
+ "center_people": {
+  "low": 260,
+  "value": 390,
+  "high": 530,
+  "unit": "people who work there",
+  "note": "Idea only, nobody has agreed. Floor space times 0.67 people per 1,000 square feet (UL's battery lab, https://www.cbsnews.com/amp/detroit/news/state-of-the-art-battery-testing-lab-opens-in-auburn-hills) to 1.82 (Albany, https://ny-creates.org/about-ny-creates/albany-nanotech-complex/); work/research-center/center.py"
+ },
+ "center_floor_sqft": {
+  "low": 280000,
+  "value": 320000,
+  "high": 360000,
+  "unit": "square feet",
+  "note": "Nine rooms, each a guess held against LIFT (100,000), Pittsburgh's new robot center (150,000) and UL (90,000); work/research-center/center.py"
+ },
+ "center_acres": {
+  "low": 519,
+  "value": 519,
+  "high": 650,
+  "unit": "acres",
+  "note": "The outline in site.geojson: a 2.93-mile loop (466 acres), a 45-acre yard, the track between. High is a guess. Ohio's SMARTCenter is 540, https://www.trcpg.com/news-events/new-smartcenter-north-america-s-most-advanced-testing-site-for-automated-and-connected-vehicles-opens-at-transportation-research-center-in-ohio/"
+ },
+ "center_nearest_home_ft": {
+  "low": null,
+  "value": 646,
+  "high": null,
+  "unit": "ft from the fence to the nearest home",
+  "note": "No home or other building inside; 16 homes within 1,000 ft. Public building map, https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0; work/research-center/center.py"
+ },
+ "center_build_musd": {
+  "low": 540,
+  "value": 640,
+  "high": 760,
+  "unit": "$ million",
+  "note": "Rooms at $667 a square foot (https://www.cs.cmu.edu/news/2021/cmu-richard-king-mellon-foundation-announce-partnership-new-robotics-center-hazelwood-green), $1,111 (UL) and $1,981 (https://www.gilbaneco.com/about/whats-new/news/gilbane-and-dps-joint-venture-tops-out-nanofab-reflection-project-in-albany-ny/), machines at LIFT's rate (https://www.iacmi.org/?p=5709), loop and port at our own prices; spreads and spare are guesses. The plan's own tests, $442 million, are not in it; work/research-center/center.py"
+ },
+ "center_year_musd": {
+  "low": 53,
+  "value": 86,
+  "high": 117,
+  "unit": "$ million a year",
+  "note": "Between two real yardsticks: $141,420 a person at Ohio's test center (https://projects.propublica.org/nonprofits/api/v2/organizations/311228202.json) and $364 a square foot at LIFT (https://projects.propublica.org/nonprofits/api/v2/organizations/463793024.json), 2024 filings; work/research-center/center.py"
+ },
+ "center_share_washington_pct": {
+  "low": null,
+  "value": 50,
+  "high": null,
+  "unit": "% of the bill",
+  "note": "Our choice (guess): $320 million to build, $43 million a year. Half or more must come from others: 15 U.S.C. 278s (e)(7), https://www.law.cornell.edu/uscode/text/15/278s"
+ },
+ "center_share_ohio_pct": {
+  "low": null,
+  "value": 25,
+  "high": null,
+  "unit": "% of the bill",
+  "note": "Our choice (guess): $160 million to build, $22 million a year"
+ },
+ "center_share_companies_pct": {
+  "low": null,
+  "value": 25,
+  "high": null,
+  "unit": "% of the bill, in cash",
+  "note": "Our choice (guess); given machines count on top. Germany's Fraunhofer gets 31% from industry, https://www.fraunhofer.de/en/about-fraunhofer/profile-structure/facts-and-figures/finances.html"
+ },
+ "center_first_building_musd": {
+  "low": 21,
+  "value": 32,
+  "high": 46,
+  "unit": "$ million, inside the build price",
+  "note": "50,000 square feet rented (30,000 to 80,000, guess), machines at LIFT's rate, plus a hired fire lab and hired hackers (guess); work/research-center/center.py"
+ },
+ "center_first_building_year_musd": {
+  "low": 8,
+  "value": 14,
+  "high": 22,
+  "unit": "$ million a year",
+  "note": "The same two yardsticks; work/research-center/center.py"
+ },
+ "center_small_version_musd": {
+  "low": 94,
+  "value": 111,
+  "high": 129,
+  "unit": "$ million, if money is short",
+  "note": "The rented hall, plus only the loop, fire cell, port and land; $20 million a year; many parts are guesses; work/research-center/center.py"
+ },
+ "center_first_building_opens": {
+  "low": 2028.0,
+  "value": 2028.5,
+  "high": 2029.0,
+  "unit": "year",
+  "note": "Guess. It must test robots on tables and plastic boxes before the two proving factories open in mid 2029"
+ },
+ "center_opens": {
+  "low": 2033.2,
+  "value": 2033.7,
+  "high": 2034.9,
+  "unit": "year the whole center opens",
+  "note": "Guess: a law names it in 2029 (2028 to 2031), land and permits take 1.5 years, no ground is broken before the first gate in early 2031. Then building: Pittsburgh took 2.1 years, https://www.cmu.edu/news/stories/archives/2026/february/cmus-robotics-innovation-center-fuels-pittsburghs-new-economic-renaissance; work/research-center/center.py"
+ },
+ "center_boxes_a_day": {
+  "low": 3,
+  "value": 6,
+  "high": 10,
+  "unit": "boxes a day, in and out",
+  "note": "Guess; work/research-center/center.py"
+ },
+ "center_mw": {
+  "low": 4.2,
+  "value": 5.5,
+  "high": 6.9,
+  "unit": "megawatts, average",
+  "note": "Guess; peak about 13. The first superconducting mile carries 18 at 1,500 volts (work/power-engineer/first_mile.md), so it could feed the whole center; work/research-center/center.py"
+ },
+ "center_water_mgd": {
+  "low": 0.04,
+  "value": 0.06,
+  "high": 0.08,
+  "unit": "million gallons a day",
+  "note": "Guess: people, and a pilot a thousandth the size of the mill's and chip plants' 37 million; work/research-center/center.py"
+ },
+ "center_builders": {
+  "low": 480,
+  "value": 570,
+  "high": 690,
+  "unit": "builders at the peak",
+  "note": "Albany's 500 to 600 for $614 million, scaled: https://www.governor.ny.gov/news/governor-hochul-announces-10-billion-partnership-bring-next-generation-research-and; work/research-center/center.py"
+ },
+ "center_money_at_risk_musd": {
+  "low": 1860,
+  "value": 3120,
+  "high": 4810,
+  "unit": "$ million in plants that only break even if robots do 60% of the work, not 85%",
+  "note": "Seven sofa plants and four plastic-box plants; work/lead/china/beat.json. How much of it would be lost is a guess (half); work/research-center/center.py"
+ },
+ "center_loop_proof_miles": {
+  "low": null,
+  "value": 300000,
+  "high": null,
+  "unit": "car-miles between failures the loop can prove, 95% sure",
+  "note": "Needs 900,000 clean car-miles, about 5 months with 12 cars (guess on hours). Stage 1's 120,000 can show 40,000 at best; work/research-center/center.py"
+ }
+}

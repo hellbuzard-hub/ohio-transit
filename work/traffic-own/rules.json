@@ -1,0 +1,599 @@
+{
+ "spacing": {
+  "old": {
+   "slow_spots_30_mph": {
+    "north": [
+     [
+      150.3,
+      150.8
+     ],
+     [
+      171.0,
+      171.6
+     ],
+     [
+      210.6,
+      211.7
+     ]
+    ],
+    "south": [
+     [
+      176.5,
+      175.7
+     ],
+     [
+      162.0,
+      161.5
+     ],
+     [
+      150.3,
+      150.2
+     ]
+    ]
+   },
+   "at_45": {
+    "South end > Wilmington": {
+     "every_s": 55.1,
+     "gap_s": 48.5,
+     "mph": 45.0,
+     "mile": 7.9
+    },
+    "Wilmington > South end": {
+     "every_s": 54.1,
+     "gap_s": 47.5,
+     "mph": 45.0,
+     "mile": 5.0
+    },
+    "Wilmington > Jeffersonville": {
+     "every_s": 36.9,
+     "gap_s": 30.2,
+     "mph": 45.0,
+     "mile": 37.8
+    },
+    "Jeffersonville > Wilmington": {
+     "every_s": 41.8,
+     "gap_s": 35.2,
+     "mph": 45.0,
+     "mile": 31.2
+    },
+    "Jeffersonville > Columbus South": {
+     "every_s": 50.8,
+     "gap_s": 44.1,
+     "mph": 45.0,
+     "mile": 65.1
+    },
+    "Columbus South > Jeffersonville": {
+     "every_s": 51.1,
+     "gap_s": 44.5,
+     "mph": 45.0,
+     "mile": 67.3
+    },
+    "Columbus South > Columbus North": {
+     "every_s": 51.8,
+     "gap_s": 45.1,
+     "mph": 45.0,
+     "mile": 88.6
+    },
+    "Columbus North > Columbus South": {
+     "every_s": 51.8,
+     "gap_s": 45.1,
+     "mph": 45.0,
+     "mile": 86.9
+    },
+    "Columbus North > Mansfield": {
+     "every_s": 62.1,
+     "gap_s": 55.5,
+     "mph": 45.0,
+     "mile": 150.5
+    },
+    "Mansfield > Columbus North": {
+     "every_s": 66.1,
+     "gap_s": 59.4,
+     "mph": 45.0,
+     "mile": 161.7
+    },
+    "Mansfield > Ashland": {
+     "every_s": 71.8,
+     "gap_s": 65.2,
+     "mph": 45.0,
+     "mile": 171.2
+    },
+    "Ashland > Mansfield": {
+     "every_s": 75.9,
+     "gap_s": 69.3,
+     "mph": 45.0,
+     "mile": 176.1
+    },
+    "Ashland > Lodi and Seville": {
+     "every_s": 59.8,
+     "gap_s": 53.2,
+     "mph": 45.0,
+     "mile": 189.5
+    },
+    "Lodi and Seville > Ashland": {
+     "every_s": 59.5,
+     "gap_s": 52.9,
+     "mph": 45.0,
+     "mile": 185.6
+    },
+    "Lodi and Seville > North end": {
+     "every_s": 72.4,
+     "gap_s": 65.8,
+     "mph": 45.0,
+     "mile": 211.3
+    },
+    "North end > Lodi and Seville": {
+     "every_s": 52.5,
+     "gap_s": 45.9,
+     "mph": 45.0,
+     "mile": 207.0
+    }
+   },
+   "with_slow_spots": {
+    "South end > Wilmington": {
+     "every_s": 55.1,
+     "gap_s": 48.5,
+     "mph": 45.0,
+     "mile": 7.9
+    },
+    "Wilmington > South end": {
+     "every_s": 54.1,
+     "gap_s": 47.5,
+     "mph": 45.0,
+     "mile": 5.0
+    },
+    "Wilmington > Jeffersonville": {
+     "every_s": 36.9,
+     "gap_s": 30.2,
+     "mph": 45.0,
+     "mile": 37.8
+    },
+    "Jeffersonville > Wilmington": {
+     "every_s": 41.8,
+     "gap_s": 35.2,
+     "mph": 45.0,
+     "mile": 31.2
+    },
+    "Jeffersonville > Columbus South": {
+     "every_s": 50.8,
+     "gap_s": 44.1,
+     "mph": 45.0,
+     "mile": 65.1
+    },
+    "Columbus South > Jeffersonville": {
+     "every_s": 51.1,
+     "gap_s": 44.5,
+     "mph": 45.0,
+     "mile": 67.3
+    },
+    "Columbus South > Columbus North": {
+     "every_s": 51.8,
+     "gap_s": 45.1,
+     "mph": 45.0,
+     "mile": 88.6
+    },
+    "Columbus North > Columbus South": {
+     "every_s": 51.8,
+     "gap_s": 45.1,
+     "mph": 45.0,
+     "mile": 86.9
+    },
+    "Columbus North > Mansfield": {
+     "every_s": 58.1,
+     "gap_s": 51.5,
+     "mph": 45.0,
+     "mile": 163.5
+    },
+    "Mansfield > Columbus North": {
+     "every_s": 56.9,
+     "gap_s": 50.3,
+     "mph": 45.0,
+     "mile": 148.2
+    },
+    "Mansfield > Ashland": {
+     "every_s": 58.8,
+     "gap_s": 52.2,
+     "mph": 45.0,
+     "mile": 171.8
+    },
+    "Ashland > Mansfield": {
+     "every_s": 60.9,
+     "gap_s": 51.2,
+     "mph": 30.8,
+     "mile": 176.1
+    },
+    "Ashland > Lodi and Seville": {
+     "every_s": 59.8,
+     "gap_s": 53.2,
+     "mph": 45.0,
+     "mile": 189.5
+    },
+    "Lodi and Seville > Ashland": {
+     "every_s": 59.5,
+     "gap_s": 52.9,
+     "mph": 45.0,
+     "mile": 185.6
+    },
+    "Lodi and Seville > North end": {
+     "every_s": 58.3,
+     "gap_s": 51.7,
+     "mph": 45.0,
+     "mile": 216.9
+    },
+    "North end > Lodi and Seville": {
+     "every_s": 52.5,
+     "gap_s": 45.9,
+     "mph": 45.0,
+     "mile": 207.0
+    }
+   },
+   "slow_spots_cost_min_end_to_end": [
+    1.8,
+    1.3
+   ]
+  },
+  "new": {
+   "slow_spots_30_mph": {
+    "north": [],
+    "south": []
+   },
+   "at_45": {
+    "South end > Wilmington": {
+     "every_s": 55.1,
+     "gap_s": 48.5,
+     "mph": 45.0,
+     "mile": 7.9
+    },
+    "Wilmington > South end": {
+     "every_s": 51.3,
+     "gap_s": 44.7,
+     "mph": 45.0,
+     "mile": 12.9
+    },
+    "Wilmington > Jeffersonville": {
+     "every_s": 39.7,
+     "gap_s": 33.1,
+     "mph": 45.0,
+     "mile": 32.6
+    },
+    "Jeffersonville > Wilmington": {
+     "every_s": 45.7,
+     "gap_s": 39.1,
+     "mph": 45.0,
+     "mile": 31.0
+    },
+    "Jeffersonville > Columbus South": {
+     "every_s": 51.2,
+     "gap_s": 44.6,
+     "mph": 45.0,
+     "mile": 64.8
+    },
+    "Columbus South > Jeffersonville": {
+     "every_s": 50.8,
+     "gap_s": 44.2,
+     "mph": 45.0,
+     "mile": 67.2
+    },
+    "Columbus South > Columbus North": {
+     "every_s": 51.8,
+     "gap_s": 45.1,
+     "mph": 45.0,
+     "mile": 88.6
+    },
+    "Columbus North > Columbus South": {
+     "every_s": 51.8,
+     "gap_s": 45.1,
+     "mph": 45.0,
+     "mile": 86.9
+    },
+    "Columbus North > Mansfield": {
+     "every_s": 51.5,
+     "gap_s": 44.8,
+     "mph": 45.0,
+     "mile": 167.3
+    },
+    "Mansfield > Columbus North": {
+     "every_s": 50.9,
+     "gap_s": 44.3,
+     "mph": 45.0,
+     "mile": 161.5
+    },
+    "Mansfield > Ashland": {
+     "every_s": 51.3,
+     "gap_s": 44.7,
+     "mph": 45.0,
+     "mile": 172.1
+    },
+    "Ashland > Mansfield": {
+     "every_s": 51.0,
+     "gap_s": 44.4,
+     "mph": 45.0,
+     "mile": 175.5
+    },
+    "Ashland > Lodi and Seville": {
+     "every_s": 51.3,
+     "gap_s": 44.7,
+     "mph": 45.0,
+     "mile": 186.6
+    },
+    "Lodi and Seville > Ashland": {
+     "every_s": 51.1,
+     "gap_s": 44.5,
+     "mph": 45.0,
+     "mile": 192.6
+    },
+    "Lodi and Seville > North end": {
+     "every_s": 58.3,
+     "gap_s": 51.7,
+     "mph": 45.0,
+     "mile": 216.9
+    },
+    "North end > Lodi and Seville": {
+     "every_s": 52.0,
+     "gap_s": 45.4,
+     "mph": 45.0,
+     "mile": 214.5
+    }
+   },
+   "worst_by_part": {
+    "own land": {
+     "gap_s": 44.8,
+     "way": "north",
+     "mile": 167.3
+    },
+    "river bridge": {
+     "gap_s": 48.5,
+     "way": "north",
+     "mile": 7.9
+    },
+    "farmland round Columbus": {
+     "gap_s": 45.1,
+     "way": "north",
+     "mile": 88.7
+    },
+    "in the middle, near Cleveland": {
+     "gap_s": 51.7,
+     "way": "north",
+     "mile": 216.9
+    }
+   }
+  }
+ },
+ "gap_s_on_a_steady_slope": {
+  "0% down": 26.5,
+  "1% down": 33.3,
+  "2% down": 45.1,
+  "3% down": 70.8
+ },
+ "worst gap, steps at their real length, s": [
+  51.7,
+  45.4
+ ],
+ "the_dip_near_cleveland": {
+  "limit_s": 60,
+  "0.0% steeper than measured": {
+   "nose_to_nose_s": 58.3,
+   "slow_spots": []
+  },
+  "0.1% steeper than measured": {
+   "nose_to_nose_s": 59.9,
+   "slow_spots": []
+  },
+  "0.2% steeper than measured": {
+   "nose_to_nose_s": 61.7,
+   "slow_spots": [
+    [
+     216.3,
+     217.1
+    ]
+   ]
+  },
+  "0.3% steeper than measured": {
+   "nose_to_nose_s": 63.4,
+   "slow_spots": [
+    [
+     216.3,
+     217.1
+    ]
+   ]
+  },
+  "seconds_more_for_ten_53_ft_cars": 2.0,
+  "nose_to_nose_s_with_ten_53_ft_cars": 60.3
+ },
+ "wet": {
+  "old": {
+   "north": 12.4,
+   "slowest mph, north": 37.3,
+   "south": 12.6,
+   "slowest mph, south": 37.3
+  },
+  "new": {
+   "north": 16.1,
+   "slowest mph, north": 37.3,
+   "south": 16.4,
+   "slowest mph, south": 38.8
+  },
+  "old_avg_trip_min": 7.4,
+  "new_avg_trip_min": 9.7,
+  "old_factor": 1.041,
+  "new_factor": 1.0537
+ },
+ "climbs": {
+  "kw_at_the_wheels": 230.0,
+  "full_car_lb": 98684,
+  "steady_mph": {
+   "1% up": 45,
+   "1.5% up": 45,
+   "2% up": 45,
+   "2.5% up": 40.2,
+   "3% up": 34.8
+  },
+  "old_full": {
+   "minutes_lost_end_to_end": [
+    0.4,
+    0.6
+   ],
+   "slowest_mph": [
+    37,
+    38
+   ],
+   "kwh_a_mile": 1.19
+  },
+  "new_full": {
+   "minutes_lost_end_to_end": [
+    0.0,
+    0.1
+   ],
+   "slowest_mph": [
+    44,
+    42
+   ],
+   "kwh_a_mile": 1.262
+  },
+  "old_empty": {
+   "minutes_lost_end_to_end": [
+    -0.0,
+    -0.0
+   ],
+   "slowest_mph": [
+    45,
+    45
+   ],
+   "kwh_a_mile": 0.831
+  },
+  "new_empty": {
+   "minutes_lost_end_to_end": [
+    -0.0,
+    -0.0
+   ],
+   "slowest_mph": [
+    45,
+    45
+   ],
+   "kwh_a_mile": 0.85
+  }
+ },
+ "factories": {
+  "boxes_a_day": 840.0,
+  "flows": [
+   {
+    "a": "Clinton park",
+    "b": "Columbus South",
+    "boxes": 51.4
+   },
+   {
+    "a": "Clinton park",
+    "b": "North end",
+    "boxes": 25.7
+   },
+   {
+    "a": "Columbus South",
+    "b": "Clinton park",
+    "boxes": 38.6
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Clinton park",
+    "boxes": 13.0
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Columbus South",
+    "boxes": 58.8
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "North end",
+    "boxes": 29.4
+   },
+   {
+    "a": "Columbus South",
+    "b": "Jeffersonville",
+    "boxes": 44.1
+   },
+   {
+    "a": "Morrow park",
+    "b": "Columbus South",
+    "boxes": 110.2
+   },
+   {
+    "a": "Morrow park",
+    "b": "South end",
+    "boxes": 41.3
+   },
+   {
+    "a": "Morrow park",
+    "b": "North end",
+    "boxes": 55.1
+   },
+   {
+    "a": "Columbus South",
+    "b": "Morrow park",
+    "boxes": 82.6
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Morrow park",
+    "boxes": 27.9
+   },
+   {
+    "a": "Ashland-Medina park",
+    "b": "Columbus South",
+    "boxes": 110.2
+   },
+   {
+    "a": "Ashland-Medina park",
+    "b": "South end",
+    "boxes": 41.3
+   },
+   {
+    "a": "Columbus South",
+    "b": "Ashland-Medina park",
+    "boxes": 82.6
+   },
+   {
+    "a": "Jeffersonville",
+    "b": "Ashland-Medina park",
+    "boxes": 27.9
+   }
+  ],
+  "stops": {
+   "South end": 0.0,
+   "Wilmington": 22.5,
+   "Clinton park": 25.0,
+   "Jeffersonville": 40.5,
+   "Columbus South": 79.8,
+   "Columbus North": 114.6,
+   "Morrow park": 146.0,
+   "Mansfield": 168.6,
+   "Ashland": 182.0,
+   "Ashland-Medina park": 188.0,
+   "Lodi and Seville": 203.8,
+   "North end": 227.0
+  },
+  "at_45": {
+   "South end > Wilmington": 48.5,
+   "Wilmington > South end": 44.7,
+   "Wilmington > Clinton park": 31.4,
+   "Clinton park > Wilmington": 35.1,
+   "Clinton park > Jeffersonville": 33.1,
+   "Jeffersonville > Clinton park": 39.1,
+   "Jeffersonville > Columbus South": 44.6,
+   "Columbus South > Jeffersonville": 44.2,
+   "Columbus South > Columbus North": 45.1,
+   "Columbus North > Columbus South": 45.1,
+   "Columbus North > Morrow park": 35.5,
+   "Morrow park > Columbus North": 40.7,
+   "Morrow park > Mansfield": 44.8,
+   "Mansfield > Morrow park": 44.3,
+   "Mansfield > Ashland": 44.7,
+   "Ashland > Mansfield": 44.4,
+   "Ashland > Ashland-Medina park": 44.7,
+   "Ashland-Medina park > Ashland": 44.4,
+   "Ashland-Medina park > Lodi and Seville": 44.3,
+   "Lodi and Seville > Ashland-Medina park": 44.5,
+   "Lodi and Seville > North end": 51.7,
+   "North end > Lodi and Seville": 45.4
+  }
+ }
+}

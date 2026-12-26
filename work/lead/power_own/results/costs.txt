@@ -1,0 +1,45 @@
+BUILDING IT, million 2026 dollars            how many      low   likely     high
+  Power strips on both tracks                         180.0 track-mile      102      184      445
+  Grid connections, 50 MW each                         10.0 each            115      152      275
+  Buried 138 kV line from I-71 to each grid station    16.1 mile             25       80      252
+  Two buried 34.5 kV cables                           454.0 cable-mile       99      699    1,253
+  Strip stations: transformer, rectifiers, switches,   45.0 each             89      257      829
+  Two superconducting cables in cold pipes            454.0 cable-mile    3,423    6,855   13,711
+  Cooling stations, 104 kW of cooling each             19.0 each            318      635    1,522
+  Rectifiers at the grid connections, 50 MW each       10.0 each            100      250      500
+  Strip switches and breakers                          45.0 each             43      128      413
+  First superconducting mile, tested for two years      1.0 job              40       60       97
+  Empty pipe beside each cable, for later             454.0 mile             23       45       91
+
+SAME JOB, SIDE BY SIDE                   build, $ billion   MW to cool or lost       $ million a year          a box
+  Superconducting all the way         8.3 (4.1 to 17.1)           19.2          560 (256 to 1,336)    187 dollars
+  Ordinary cable                      1.4 (0.4 to 3.1)            0.3           90 (26 to 231)     30 dollars
+  The mix (my pick)                   1.5 (0.5 to 3.2)            0.4           97 (30 to 245)     32 dollars
+  Superconducting costs 6.0 times as much to build. A year = debt at 4% over 40 years, upkeep, and power to cool or lost. Not the cars' own power
+
+DIESEL IT SAVES  914,317 car-miles a day on I-71 at 1.77 kWh a mile, 300 days. 13.5 kWh does the work of a gallon
+  $194M a year of diesel at $5.40 becomes $49M of power at 10 cents. Saves $145M a year at 10,000 boxes a day
+  Superconducting all the way    costs $560M a year. The saving pays 26% of it. Even at about 38,583 boxes a day
+  Ordinary cable                 costs $90M a year. The saving pays 161% of it. Even at about 6,201 boxes a day
+  The mix (my pick)              costs $97M a year. The saving pays 150% of it. Even at about 6,683 boxes a day
+
+THE BATTERY, 60 kWh, 250 kW: 1.18 kWh through it each mile. A car that runs 150,000 miles a year on lines like this makes 2,940 full charges a year
+  iron phosphate, the ordinary cheap kind     2,500 charges,  0.9 years, $7,503, 5.9 cents a mile
+  titanate, the fast-charge kind (my pick)   20,000 charges,  6.8 years, $30,000, 2.9 cents a mile
+
+HOW FAR THE PRICE MUST FALL
+  Without its cable, the superconducting line still costs $1.43B. The whole ordinary line costs $1.37B
+  So to match it, the cold cable would have to cost $-0.13M a mile laid. The one real price is $15.1M a mile
+  The tape alone: 128,593 km at $15 to $30 a meter = $1.9B to $3.9B (www.energy-daily.com)
+
+WHERE SUPERCONDUCTING WINS: dollars a mile for the power one line can carry
+  Overhead 345 kV line, Ohio, December 2026         1,841 MW  $  5.9M a mile = $    3,205 for each MW and mile
+  Buried DC line, the size of a big power plant     1,250 MW  $ 17.7M a mile = $   14,159 for each MW and mile
+  Our two 34.5 kV cables                               66 MW  $  3.1M a mile = $   46,857 for each MW and mile
+  Superconducting, as built in Korea, 1 km             50 MW  $ 31.2M a mile = $  624,054 for each MW and mile
+  Superconducting, on paper, 5,000 MW               5,000 MW  $ 12.2M a mile = $    2,440 for each MW and mile
+  Beats buried DC above  5,659 MW, and overhead wires above  47,363 MW, at the built price, $31.2M a mile
+  Beats buried DC above  2,213 MW, and overhead wires above  18,520 MW, at the lowest paper price, $12.2M
+  The cars on I-71 need 140 MW at the peak of the coldest day
+  At 1,500 volts the two cold cables carry 38 MW in all. A 300 MW battery plant would need 200,000 A, 16 times one cable
+  Room left in the ordinary cables with a grid connection out: 3 MW a stretch, for small factories

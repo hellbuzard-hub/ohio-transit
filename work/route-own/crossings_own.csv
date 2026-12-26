@@ -1,0 +1,506 @@
+route_mile,miles_from_south_end,what,name,lanes,vehicles_a_day,fix,rail_above_ground_ft,angle_degrees,lon,lat,part
+0.15,0.17,path,bike path 80002 MASON SPORTS PARK,2.0,,line over,-4.7,69,-84.25143,39.3773,own land
+0.27,0.30,road,CR 15 COLUMBIA,2.0,979,road over,-6.7,27,-84.25012,39.37898,own land
+0.29,0.32,old railroad bed,"old railroad bed, no owner on record",,,line over,-8.2,54,-84.2499,39.37925,own land
+0.51,0.56,road,TR 74 MILL,2.0,,closed,-0.1,59,-84.24745,39.38208,own land
+0.64,0.71,stream,Turtle Creek,,,bridge,31.4,75,-84.24583,39.38382,own land
+0.66,0.74,road,TR 72 TURTLECREEK,2.0,,closed,19.3,80,-84.24548,39.3842,own land
+1.15,1.33,stream,unnamed,,,culvert,40.0,40,-84.23858,39.39085,own land
+1.29,1.48,stream,unnamed,,,culvert,32.3,18,-84.23643,39.39236,own land
+1.36,1.57,stream,unnamed,,,culvert,27.0,29,-84.23523,39.39311,own land
+1.45,1.65,stream,unnamed,,,culvert,15.3,12,-84.23395,39.39385,own land
+1.64,1.86,stream,unnamed,,,culvert,17.3,15,-84.2307,39.39545,own land
+1.95,2.17,stream,unnamed,,,culvert,-15.3,31,-84.22545,39.39737,own land
+2.27,2.46,road,MR 928 HENKLE,2.0,,closed,-15.9,73,-84.2202,39.39856,own land
+2.48,2.66,stream,unnamed,,,culvert,6.3,57,-84.21654,39.39903,own land
+2.82,2.99,road,SR 48 SR 48,4.0,32867,line over,25.2,79,-84.21034,39.39938,own land
+2.84,3.02,old railroad bed,"old railroad bed, no owner on record",,,line over,24.5,79,-84.20985,39.39941,own land
+2.85,3.02,road,TR 16 LEBANON,2.0,,closed,24.8,79,-84.20981,39.39941,own land
+3.29,3.44,stream,unnamed,,,culvert,56.4,65,-84.20227,39.40074,own land
+3.63,3.77,stream,Bee Run,,,bridge,79.4,73,-84.19676,39.40291,own land
+4.07,4.19,stream,unnamed,,,culvert,7.9,28,-84.18992,39.406,own land
+4.61,4.76,road,CR 35 STUBBS MILL,2.0,3333,road over,-8.8,70,-84.18001,39.40895,own land
+4.93,5.10,road,TR 88 JACK,2.0,,closed,2.8,22,-84.17386,39.41032,own land
+5.12,5.30,road,TR 87 SETTLEMIRE,2.0,,closed,1.1,68,-84.17025,39.4112,own land
+5.51,5.70,stream,unnamed,,,culvert,8.5,74,-84.16305,39.41276,own land
+5.98,6.19,road,SR 123 SR 123,2.0,8478,road over,-9.7,73,-84.15432,39.4147,own land
+6.03,6.24,stream,unnamed,,,culvert,22.1,80,-84.15344,39.4149,own land
+7.14,7.35,road,TR 39 WAYNESVILLE,2.0,1002,road over,-1.2,89,-84.13276,39.41624,own land
+9.94,10.14,road,RA 83025 RAMP FROM CR 7 WILMINGTON RD TO IR 71N,1.0,3200,road over,-8.9,41,-84.08403,39.4279,own land
+9.99,10.19,road,RA 83026 RAMP FROM IR 71N TO CR 7 WILMINGTON RD,1.0,144,road over,-9.6,63,-84.08327,39.42833,own land
+10.09,10.29,stream,Olive Branch,,,bridge,14.6,80,-84.08178,39.42918,own land
+10.17,10.37,road,CR 7 WILMINGTON,2.0,3674,road over,-14.6,46,-84.08058,39.4299,own land
+10.84,11.05,road,CR 217 OLIVE BRANCH,2.0,690,road over,-11.4,42,-84.07104,39.43635,own land
+10.91,11.13,stream,unnamed,,,culvert,13.4,77,-84.06991,39.43711,own land
+12.09,12.34,road,CR 268 JEFFERY,2.0,483,road over,-6.0,66,-84.05124,39.44721,own land
+12.24,12.50,stream,Gum Run,,,bridge,10.6,46,-84.04867,39.44821,own land
+13.03,13.30,stream,unnamed,,,culvert,4.3,78,-84.03425,39.45113,own land
+13.45,13.74,road,CR 37 CLARKSVILLE,2.0,1104,road over,-9.2,88,-84.02591,39.45124,own land
+13.85,14.18,road,IR 71 IR 71,4.0,43806,flyover over I-71,24.0,26,-84.01769,39.45095,own land
+14.18,14.56,stream,Flat Fork,,,bridge,10.2,44,-84.01068,39.45059,own land
+14.28,14.67,stream,unnamed,,,culvert,5.6,25,-84.00867,39.45051,own land
+14.44,14.84,stream,unnamed,,,culvert,4.6,13,-84.00543,39.45051,own land
+14.48,14.89,stream,unnamed,,,culvert,10.8,46,-84.00442,39.45055,own land
+15.06,15.50,road,CR 25 HARVEYSBURG,2.0,682,road over,-1.6,87,-83.99336,39.45246,own land
+15.39,15.85,stream,unnamed,,,culvert,15.0,36,-83.98756,39.45484,own land
+15.86,16.34,stream,unnamed,,,culvert,7.8,75,-83.98024,39.45909,own land
+16.01,16.50,stream,unnamed,,,culvert,3.8,60,-83.97802,39.46055,own land
+16.31,16.81,road,TR 129 DOSTER,2.0,143,road over,-5.6,52,-83.97388,39.46372,own land
+17.71,18.21,road,TR 257 DENNY,2.0,69,line over,24.7,73,-83.95418,39.47668,own land
+17.74,18.25,stream,Little Creek,,,bridge,36.6,66,-83.95354,39.47685,own land
+18.47,19.00,road,SR 380 SR 380,2.0,2816,road over,-9.0,62,-83.9397,39.4785,own land
+18.64,19.17,stream,unnamed,,,culvert,8.2,26,-83.93645,39.47859,own land
+19.61,20.13,stream,unnamed,,,culvert,21.7,85,-83.91906,39.48187,own land
+19.73,20.25,road,SR 73 SR 73,2.0,9679,road over,-10.0,33,-83.91702,39.48267,own land
+20.11,20.64,stream,unnamed,,,culvert,6.7,4,-83.91077,39.48532,own land
+20.25,20.77,road,CR 43 WILLIAMS,2.0,326,closed,15.2,74,-83.9084,39.48619,own land
+20.26,20.78,stream,unnamed,,,culvert,18.0,68,-83.90834,39.48621,own land
+20.29,20.81,stream,unnamed,,,culvert,13.1,27,-83.9078,39.48639,own land
+20.96,21.49,stream,unnamed,,,culvert,21.9,79,-83.89576,39.48956,own land
+21.20,21.73,stream,unnamed,,,culvert,9.8,67,-83.89132,39.49045,own land
+21.30,21.84,road,TR 220 OGLESBEE,2.0,43,closed,-4.5,70,-83.88931,39.49073,own land
+21.55,22.10,stream,unnamed,,,culvert,11.9,66,-83.88447,39.49111,own land
+21.71,22.28,road,CR 16 CENTER,2.0,369,line over,24.2,41,-83.88108,39.49116,own land
+21.73,22.30,stream,Dutch Creek,,,bridge,32.1,48,-83.8808,39.49116,own land
+22.45,23.09,road,CR 66 CURRY,2.0,432,line over,25.1,58,-83.86597,39.49155,own land
+22.69,23.34,stream,unnamed,,,culvert,13.4,53,-83.86123,39.49179,own land
+23.90,24.56,road,US 68 US 68,2.0,11055,road over,-9.1,66,-83.8405,39.49838,own land
+24.08,24.74,road,TR 225 ANTRAM,2.0,257,closed,4.9,27,-83.83774,39.49994,own land
+25.66,26.25,road,SR 134 SR 134,2.0,720,road over,-9.2,47,-83.8145,39.51241,own land
+26.49,27.07,road,TR 188 HILLING,1.0,,road over,-8.9,70,-83.80051,39.51709,own land
+27.52,28.17,road,CR 11 STARBUCK,2.0,530,road over,-10.8,49,-83.78008,39.51883,own land
+28.14,28.85,stream,unnamed,,,culvert,6.4,78,-83.76741,39.51912,own land
+28.92,29.66,stream,Anderson Fork,,,bridge,10.6,80,-83.75335,39.52329,own land
+29.00,29.74,road,CR 5 SABINA,2.0,115,road over,-6.0,81,-83.7521,39.52393,own land
+30.49,31.38,stream,Grassy Run,,,bridge,10.8,89,-83.7297,39.5402,own land
+31.44,32.42,road,SR 72 SR 72,2.0,1636,road over,-8.0,81,-83.71457,39.54973,own land
+32.51,33.55,road,CR 57 ORCHARD GROVE,2.0,,road over,-7.5,86,-83.69694,39.55886,own land
+33.42,34.47,road,TR 30 CHITTY,2.0,,closed,0.4,83,-83.6829,39.56644,own land
+34.05,35.09,road,TR 146 SMITH,2.0,,road over,-7.9,65,-83.67234,39.57039,own land
+34.33,35.39,stream,West Branch Rattlesnake Creek,,,bridge,11.4,77,-83.66694,39.57135,own land
+35.67,36.73,road,CR 13 MARCHANT-LUTTRELL,2.0,163,road over,-5.1,87,-83.64436,39.57923,own land
+35.74,36.80,stream,Grassy Branch,,,bridge,11.3,89,-83.64337,39.57996,own land
+37.68,38.81,road,CR 14 ALLEN,2.0,459,road over,-9.8,32,-83.61565,39.59923,own land
+38.15,39.31,stream,Rattlesnake Creek,,,bridge,10.3,84,-83.60677,39.60136,own land
+38.26,39.43,old railroad bed,"old railroad bed, no owner on record",,,line over,-2.0,42,-83.6046,39.60172,own land
+38.26,39.44,path,bike path 80001 WESTERN COUNTY BIKE,2.0,,line over,2.1,42,-83.60445,39.60175,own land
+39.21,40.40,road,US 35 US 35,4.0,9172,line over,24.8,47,-83.5872,39.60596,own land
+39.71,40.87,road,SR 435 SR 435,2.0,2543,line over,24.1,45,-83.57927,39.60897,own land
+39.72,40.88,stream,Missouri Ditch,,,bridge,24.7,60,-83.57912,39.60905,own land
+40.89,41.96,road,SR 729 SR 729,2.0,1042,road over,-6.2,46,-83.56405,39.61943,own land
+41.52,42.57,stream,unnamed,,,culvert,3.3,66,-83.55492,39.62478,own land
+42.57,43.67,railroad,"Indiana & Ohio Railway, DT&I South Subdivision",,,line over,31.5,89,-83.53796,39.63387,own land
+42.71,43.83,stream,Sugar Creek,,,bridge,37.8,89,-83.53546,39.635,own land
+42.86,43.98,road,SR 41 SR 41,2.0,3165,line over,24.6,78,-83.53283,39.63611,own land
+44.48,45.73,road,SR 734 SR 734,2.0,607,road over,0.6,41,-83.50464,39.64867,own land
+44.50,45.74,stream,Paint Creek,,,bridge,10.2,82,-83.5044,39.64885,own land
+44.72,45.98,road,CR 25 PRAIRIE,2.0,453,closed,-0.2,67,-83.50128,39.6512,own land
+46.80,48.07,road,TR 106 HAIGLER,2.0,,road over,-8.3,66,-83.47484,39.67367,own land
+48.10,49.32,stream,East Fork Paint Creek,,,bridge,11.3,54,-83.45479,39.68249,own land
+48.25,49.48,road,SR 38 SR 38,2.0,1867,road over,-10.5,87,-83.45193,39.68281,own land
+49.68,50.88,stream,Compton Creek,,,bridge,10.0,69,-83.42665,39.68847,own land
+50.83,52.09,road,CR 30 DANVILLE,2.0,266,line over,25.2,69,-83.40558,39.69469,own land
+50.84,52.10,stream,Thompson Creek,,,bridge,29.1,82,-83.40533,39.6948,own land
+51.05,52.32,stream,unnamed,,,culvert,6.1,34,-83.40169,39.69638,own land
+52.66,53.87,stream,North Fork Paint Creek,,,bridge,10.7,82,-83.37956,39.71075,own land
+52.88,54.07,road,CR 9 YANKEETOWN CHENOWETH,2.0,263,road over,-6.9,86,-83.37656,39.71257,own land
+55.08,56.31,road,TR 68 BRAGG,2.0,102,road over,-7.9,69,-83.3371,39.72361,own land
+55.41,56.66,stream,unnamed,,,culvert,6.5,48,-83.33107,39.72572,own land
+55.94,57.23,road,SR 323 SR 323,2.0,579,road over,-9.5,34,-83.32213,39.73012,own land
+58.18,59.52,road,SR 56 SR 56,2.0,2317,road over,-7.6,72,-83.28434,39.74603,own land
+59.41,60.80,stream,Deer Creek,,,bridge,11.3,76,-83.26248,39.75392,own land
+59.91,61.31,road,CR 54 KIOUSVILLE PALESTINE,2.0,411,road over,-7.1,76,-83.25375,39.75666,own land
+60.19,61.58,stream,Opossum Run,,,bridge,10.2,88,-83.24912,39.7585,own land
+62.24,63.66,road,CR 3 LONDON,2.0,933,road over,-10.6,70,-83.22246,39.78029,own land
+63.11,64.61,stream,Greenbrier Creek,,,bridge,11.2,40,-83.21181,39.79124,own land
+63.42,64.92,road,TR 162 CREAMER,2.0,,road over,-8.1,47,-83.20742,39.79413,own land
+64.78,66.31,road,US 62 US 62,2.0,11125,road over,-6.7,44,-83.18327,39.80128,own land
+65.44,67.02,road,CR 26 DARBY CREEK,2.0,1007,line over,37.4,88,-83.17008,39.80182,own land
+65.48,67.06,stream,Big Darby Creek,,,bridge,46.3,83,-83.16936,39.8018,own land
+65.80,67.35,railroad,"Indiana & Ohio Railway, Midland Subdivision",,,line under,-28.4,25,-83.16383,39.80169,own land
+66.63,67.95,old railroad bed,"old railroad bed, no owner on record",,,line over,-2.5,54,-83.15253,39.80174,own land
+67.80,68.65,stream,unnamed,,,culvert,18.2,79,-83.13945,39.8018,own land
+67.81,68.66,road,SR 762 SR 762,2.0,2607,line over,24.1,31,-83.13928,39.8018,own land
+68.98,69.66,road,TR 155 SHARP,2.0,788,road over,-9.9,71,-83.12061,39.80385,own land
+69.93,70.70,road,TR 153 BEAVERS,2.0,,closed,2.1,90,-83.10125,39.80572,own land
+70.49,71.26,road,TR 33 MATVILLE,2.0,,road over,-7.6,48,-83.09074,39.80537,own land
+71.48,72.14,road,CR 262 HOOVER,2.0,2025,road over,-6.8,71,-83.07459,39.80711,own land
+72.26,72.89,road,TR 266 BORROR,2.0,2026,road over,-7.1,83,-83.06041,39.8073,own land
+72.38,73.02,stream,unnamed,,,culvert,-1.4,8,-83.05813,39.80705,own land
+72.43,73.07,stream,unnamed,,,culvert,3.0,14,-83.05718,39.80695,own land
+72.55,73.20,stream,unnamed,,,culvert,1.7,9,-83.05478,39.80677,own land
+72.63,73.28,stream,unnamed,,,culvert,4.5,9,-83.05328,39.8067,own land
+72.75,73.41,stream,unnamed,,,culvert,4.4,23,-83.05081,39.80664,own land
+72.84,73.50,stream,unnamed,,,culvert,2.3,53,-83.04908,39.80665,own land
+73.06,73.74,road,TR 268 HINER,2.0,,road over,-7.7,85,-83.04451,39.80682,own land
+73.16,73.85,stream,unnamed,,,culvert,7.8,23,-83.04244,39.8069,own land
+73.67,74.39,stream,unnamed,,,culvert,0.5,82,-83.03241,39.80699,own land
+73.76,74.48,road,SR 104 JACKSON,2.0,10468,road over,-11.1,74,-83.03067,39.80696,farmland
+74.72,75.44,stream,Scioto River,,,bridge,21.0,39,-83.01293,39.80455,farmland
+75.54,76.29,stream,Big Walnut Creek,,,bridge,10.6,49,-82.99936,39.79826,farmland
+76.42,77.20,stream,unnamed,,,culvert,27.6,26,-82.98921,39.78762,farmland
+76.48,77.26,road,US 23 US 23,4.0,34732,line over,24.9,25,-82.9886,39.78696,farmland
+77.94,78.65,road,SR 762 SR 762,2.0,5763,road over,-10.6,15,-82.97037,39.77265,farmland
+78.08,78.78,road,TR 99 BULEN-PIERCE,2.0,670,road over,-9.5,73,-82.96824,39.7717,farmland
+78.09,78.79,stream,unnamed,,,culvert,-7.6,66,-82.96814,39.77165,farmland
+78.63,79.28,railroad,"CSX Transportation, Inc., Northern Subdivision",,,line over,30.9,77,-82.95948,39.76907,farmland
+78.65,79.30,old railroad bed,"old railroad bed, no owner on record",,,line over,34.0,80,-82.95915,39.76901,farmland
+78.66,79.31,railroad,"Norfolk Southern Railway, Columbus District",,,line over,30.7,80,-82.95895,39.76897,farmland
+79.19,79.82,road,CR 28 ASHVILLE,2.0,4458,road over,-9.6,89,-82.94947,39.768,farmland
+79.71,80.33,road,TR 31 LOCKBOURNE EASTERN,2.0,819,road over,-5.2,83,-82.93986,39.768,farmland
+80.55,81.18,stream,unnamed,,,culvert,10.6,72,-82.92407,39.76861,farmland
+81.23,81.84,road,TR 20 DUVALL,2.0,2789,road over,-10.4,21,-82.91174,39.76994,farmland
+81.46,82.06,stream,Walnut Creek,,,bridge,10.2,54,-82.90778,39.77097,farmland
+81.59,82.20,stream,unnamed,,,culvert,2.2,21,-82.90533,39.77167,farmland
+82.92,83.55,road,CR 85 GOODMAN,2.0,547,road over,-10.1,59,-82.88246,39.78021,farmland
+83.35,83.99,stream,Slate Run,,,bridge,11.1,81,-82.87508,39.78284,farmland
+83.37,84.00,road,TR 93 PERRILL,2.0,177,closed,7.9,27,-82.87483,39.78292,farmland
+84.38,85.02,road,CR 8 WINCHESTER,2.0,1263,road over,-1.3,49,-82.8564,39.7868,farmland
+84.87,85.51,stream,unnamed,,,culvert,3.7,64,-82.84737,39.78821,farmland
+85.15,85.80,stream,unnamed,,,culvert,43.2,48,-82.84211,39.78903,farmland
+86.10,86.74,road,SR 674 SR 674,2.0,4363,line over,24.4,72,-82.82457,39.79148,farmland
+86.23,86.87,stream,Big Run,,,bridge,67.8,83,-82.82235,39.79195,farmland
+87.37,87.93,road,CR 6 CEDAR HILL,2.0,788,road over,-10.7,56,-82.80462,39.79891,farmland
+87.43,87.99,road,CR 39 LITHOPOLIS,2.0,4970,road over,-1.6,86,-82.80356,39.79938,farmland
+87.47,88.02,stream,unnamed,,,culvert,8.4,89,-82.80313,39.79958,farmland
+87.57,88.11,stream,unnamed,,,culvert,22.0,77,-82.80166,39.80024,farmland
+88.30,88.78,road,TR 186 SLOUGH,2.0,497,road over,-8.0,45,-82.79171,39.8061,farmland
+89.13,89.60,stream,unnamed,,,culvert,17.9,73,-82.77891,39.81272,farmland
+89.41,89.88,stream,unnamed,,,culvert,5.7,62,-82.77444,39.81488,farmland
+89.62,90.07,road,CR 23 WINCHESTER,2.0,2022,road over,-4.3,56,-82.77128,39.81635,farmland
+89.65,90.11,stream,unnamed,,,culvert,6.0,72,-82.77065,39.81662,farmland
+90.21,90.66,stream,unnamed,,,culvert,14.3,34,-82.76137,39.8199,farmland
+90.42,90.86,road,TR 107 AMANDA-NORTHERN,2.0,,road over,-5.5,60,-82.75773,39.82075,farmland
+90.44,90.87,old railroad bed,"old railroad bed, no owner on record",,,line over,-3.3,28,-82.75745,39.82081,farmland
+90.68,91.11,stream,unnamed,,,culvert,1.5,74,-82.75312,39.82192,farmland
+91.08,91.50,stream,unnamed,,,culvert,2.1,62,-82.74651,39.82412,farmland
+91.12,91.53,stream,unnamed,,,culvert,3.9,57,-82.7459,39.82434,farmland
+91.16,91.57,stream,Walnut Creek,,,bridge,10.3,69,-82.74524,39.82458,farmland
+91.19,91.60,road,CR 20 PICKERINGTON,2.0,1791,road over,-2.5,71,-82.74474,39.82476,farmland
+92.11,92.47,railroad,"Indiana & Ohio Railway, Logan Subdivison",,,line over,31.0,48,-82.73026,39.83046,farmland
+92.14,92.50,road,US 33 COLUMBUS-LANCASTER,4.0,46747,line over,27.6,49,-82.72975,39.83069,farmland
+92.43,92.77,stream,unnamed,,,culvert,26.5,65,-82.72546,39.8328,farmland
+92.49,92.82,road,TR 227 ALLEN,2.0,1187,line over,24.0,50,-82.72461,39.83327,farmland
+93.24,93.53,road,CR 13 BASIL-WESTERN,2.0,1698,road over,-8.4,52,-82.71483,39.84019,farmland
+93.47,93.76,stream,unnamed,,,culvert,2.1,36,-82.71186,39.84253,farmland
+93.95,94.26,road,CR 36 CARROLL-NORTHERN,2.0,2849,road over,-6.2,51,-82.70445,39.84707,farmland
+94.21,94.53,stream,unnamed,,,culvert,5.6,77,-82.70035,39.84941,farmland
+94.78,95.11,railroad,"Kanawha River Railroad, West Virginia Secondary District",,,line over,31.0,82,-82.6923,39.85513,farmland
+94.87,95.19,road,TR 233 STOUDERTOWN,2.0,,line over,25.5,35,-82.69132,39.85601,farmland
+95.81,96.13,road,SR 256 REYNOLDSBURG-BALTIMORE,2.0,3108,road over,-11.5,82,-82.68346,39.86801,farmland
+96.27,96.63,road,TR 232 BICKEL CHURCH,2.0,194,closed,-0.3,84,-82.68145,39.87513,farmland
+97.30,97.68,road,TR 226 STEMEN,2.0,,road over,-6.3,66,-82.67499,39.88943,farmland
+97.37,97.75,stream,unnamed,,,culvert,18.8,90,-82.67442,39.89025,farmland
+97.89,98.25,stream,Poplar Creek,,,bridge,14.9,55,-82.66896,39.89628,farmland
+97.97,98.34,road,TR 235 POPLAR CREEK,2.0,95,closed,1.1,82,-82.6679,39.89716,farmland
+98.61,98.97,road,SR 204 BLACKLICK-EASTERN,2.0,4540,road over,-4.7,47,-82.65969,39.90383,farmland
+99.49,99.85,stream,unnamed,,,culvert,8.8,53,-82.65047,39.91422,farmland
+99.86,100.22,stream,unnamed,,,culvert,5.5,66,-82.64889,39.91944,farmland
+100.28,100.64,road,CR 83 BLACKLICK,2.0,1823,road over,-5.7,88,-82.6479,39.92547,farmland
+101.31,101.67,road,TR 36 PALMER,2.0,454,closed,2.3,78,-82.64357,39.93994,farmland
+101.82,102.16,road,IR 70 IR 70,4.0,52990,line over,24.6,68,-82.64036,39.94663,farmland
+102.71,103.03,road,US 40 NATIONAL,4.0,9947,line over,40.6,69,-82.63372,39.95825,farmland
+102.72,103.04,old railroad bed,"old railroad bed, no owner on record",,,line over,29.3,69,-82.63368,39.95834,farmland
+102.74,103.07,stream,unnamed,,,culvert,51.5,55,-82.63351,39.95871,farmland
+103.48,103.81,stream,South Fork Licking River,,,bridge,20.1,89,-82.63093,39.96914,farmland
+103.52,103.84,road,TR 30 REFUGEE,2.0,4304,line over,25.4,84,-82.63096,39.96964,farmland
+104.75,105.05,stream,unnamed,,,culvert,33.6,60,-82.63319,39.98699,farmland
+105.23,105.51,stream,unnamed,,,culvert,52.6,55,-82.63142,39.99346,farmland
+105.35,105.63,railroad,"Columbus & Ohio River Railroad, C&N Subdivision",,,line over,31.0,77,-82.63083,39.99515,farmland
+105.64,105.90,road,CR 34 BLACKS,2.0,2037,road over,-2.0,82,-82.6297,39.999,farmland
+106.42,106.64,stream,unnamed,,,culvert,9.9,72,-82.62755,40.00951,farmland
+106.98,107.09,road,TR 138 BEECHER,2.0,411,closed,-9.1,81,-82.62652,40.01595,farmland
+107.01,107.11,road,SR 16 COLUMBUS,2.0,10663,road over,-10.8,32,-82.62643,40.01629,farmland
+107.12,107.20,stream,unnamed,,,culvert,5.4,85,-82.62607,40.0176,farmland
+107.54,107.60,road,TR 706 CARRY BACK,2.0,,closed,-0.2,88,-82.62519,40.02333,farmland
+107.80,107.88,stream,unnamed,,,culvert,3.4,83,-82.62546,40.0274,farmland
+108.13,108.24,stream,unnamed,,,culvert,7.5,80,-82.62705,40.0324,farmland
+108.32,108.44,road,TR 150 HOLLOW,2.0,,road over,-6.7,60,-82.62855,40.03503,farmland
+108.63,108.75,stream,unnamed,,,culvert,8.4,37,-82.63167,40.0389,farmland
+108.75,108.88,stream,unnamed,,,culvert,18.2,77,-82.63313,40.04033,farmland
+109.19,109.30,road,TR 148 WESLEYAN CHURCH,2.0,,closed,7.3,38,-82.63879,40.04464,farmland
+109.23,109.33,stream,unnamed,,,culvert,15.0,46,-82.6393,40.04497,farmland
+109.24,109.35,stream,unnamed,,,culvert,13.3,4,-82.63951,40.04511,farmland
+109.63,109.74,road,TR 42 WATKINS,2.0,,line over,25.3,52,-82.64514,40.04868,farmland
+109.96,110.07,stream,unnamed,,,culvert,6.3,89,-82.6496,40.05216,farmland
+110.17,110.28,stream,unnamed,,,culvert,13.7,60,-82.65235,40.05432,farmland
+110.48,110.61,road,CR 25 MORSE,2.0,507,road over,-9.2,45,-82.65722,40.05719,farmland
+110.94,111.09,stream,unnamed,,,culvert,8.2,85,-82.66518,40.06052,farmland
+111.09,111.25,road,SR 310 HAZELTON-ETNA,2.0,7711,road over,-4.4,74,-82.66797,40.06137,farmland
+112.72,112.95,road,TR 29 PATTERSON,2.0,410,closed,-1.1,81,-82.69633,40.07239,farmland
+113.11,113.37,road,CR 162 WORTHINGTON,2.0,3181,road over,-4.8,57,-82.70121,40.07723,farmland
+113.33,113.60,road,SR 161 SR 161,4.0,45402,line over,24.0,64,-82.70326,40.08022,farmland
+113.69,114.00,road,TR 90 BEAVER,2.0,288,closed,4.7,72,-82.70569,40.08569,farmland
+114.57,114.91,road,CR 41 MINK,2.0,4859,road over,-4.3,46,-82.71106,40.09812,farmland
+115.65,116.00,stream,Duncan Run,,,bridge,10.2,85,-82.72073,40.11213,farmland
+115.86,116.22,road,CR 26 CLOVER VALLEY,2.0,472,road over,-7.8,32,-82.72277,40.1149,farmland
+116.59,116.96,road,TR 63 GREEN CHAPEL,2.0,391,closed,1.3,71,-82.72851,40.12462,farmland
+117.23,117.60,road,US 62 JOHNSTOWN-UTICA,2.0,13478,road over,-8.9,74,-82.73121,40.13366,farmland
+118.08,118.45,road,CR 33 DUNCAN PLAINS,2.0,1542,road over,-8.4,55,-82.73506,40.14557,farmland
+118.73,119.11,road,TR 59 EDWARDS,1.0,638,road over,-6.9,83,-82.7358,40.15516,farmland
+119.79,120.19,road,TR 58 BLAMER,2.0,,road over,-6.6,72,-82.7386,40.17057,farmland
+120.61,120.98,road,SR 37 JOHNSTOWN-ALEXANDRIA,2.0,4540,road over,-10.1,41,-82.74315,40.18141,farmland
+121.99,122.33,stream,unnamed,,,culvert,11.9,63,-82.75107,40.20012,farmland
+122.54,122.89,road,CR 51 COUNTY LINE,2.0,560,road over,-8.4,35,-82.75592,40.20732,farmland
+123.24,123.60,stream,unnamed,,,culvert,3.9,28,-82.76132,40.21665,farmland
+123.74,124.11,stream,East Fork Rattlesnake Creek,,,bridge,11.4,72,-82.76359,40.22377,farmland
+124.37,124.74,road,TR 43 MURPHY,2.0,,road over,-7.3,85,-82.76538,40.23283,farmland
+124.86,125.25,stream,North Fork Rattlesnake Creek,,,bridge,10.2,86,-82.76623,40.2401,farmland
+125.31,125.71,road,CR 44 HARTFORD,2.0,573,road over,-11.0,76,-82.76716,40.24682,farmland
+125.54,125.95,stream,unnamed,,,culvert,6.7,49,-82.76821,40.2502,farmland
+126.11,126.54,stream,unnamed,,,culvert,2.5,47,-82.77307,40.25789,farmland
+126.47,126.92,old railroad bed,"old railroad bed, no owner on record",,,line over,4.4,65,-82.7776,40.2621,farmland
+126.49,126.94,road,CR 46 MEREDITH STATE,2.0,,closed,0.8,44,-82.77785,40.26231,farmland
+126.63,127.09,stream,Perfect Creek,,,bridge,11.0,56,-82.7798,40.2639,farmland
+126.70,127.16,road,US 36 US 36,2.0,6937,road over,-10.0,84,-82.78074,40.26463,farmland
+126.80,127.27,road,CR 24 OLD 3C,2.0,195,closed,1.9,57,-82.78215,40.26568,farmland
+127.15,127.62,road,CR 16 CONDIT,2.0,2161,road over,-2.8,56,-82.78724,40.26902,farmland
+127.75,128.23,stream,unnamed,,,culvert,6.3,81,-82.79697,40.27379,own land
+128.38,128.86,stream,Culver Creek,,,bridge,19.2,60,-82.80653,40.27915,own land
+128.54,129.02,road,CR 48 CENTERBURG,2.0,474,road over,-9.2,89,-82.80847,40.28087,own land
+129.55,130.05,road,TR 50 PATRICK,2.0,,line over,24.4,77,-82.81637,40.29441,own land
+129.61,130.11,stream,Sugar Creek,,,bridge,30.7,78,-82.81656,40.29531,own land
+130.70,131.18,stream,Big Walnut Creek,,,bridge,12.5,77,-82.81985,40.31062,own land
+130.93,131.38,stream,unnamed,,,culvert,11.1,65,-82.82042,40.31348,own land
+131.39,131.75,road,CR 52 OLIVE GREEN,2.0,2083,road over,-11.5,81,-82.82127,40.31883,own land
+131.84,132.13,road,SR 656 SR 656,2.0,2474,road over,-9.0,53,-82.82158,40.3242,own land
+132.86,133.11,road,TR 63 CHAMBERS,2.0,,closed,0.6,81,-82.82126,40.33846,own land
+133.29,133.57,road,CR 64 LOTT,2.0,,road over,-10.5,38,-82.82306,40.34492,own land
+134.22,134.37,stream,unnamed,,,culvert,18.2,71,-82.82656,40.35618,own land
+134.41,134.50,road,CR 15 CR 15,2.0,1243,line over,25.4,83,-82.82678,40.35803,own land
+135.67,135.43,road,TR 256 RD 256,2.0,,road over,-9.4,78,-82.82361,40.37121,own land
+136.74,136.56,road,CR 26 CR 26,2.0,1069,road over,0.5,21,-82.81397,40.38581,own land
+137.24,137.16,road,CR 213 CR 213,2.0,427,closed,6.1,68,-82.80831,40.39333,own land
+137.28,137.21,stream,Big Walnut Creek,,,bridge,10.4,33,-82.80791,40.39397,own land
+137.45,137.39,old railroad bed,"old railroad bed, no owner on record",,,line over,-7.3,72,-82.80645,40.39643,own land
+137.48,137.43,stream,Mill Creek,,,bridge,10.0,41,-82.80614,40.39695,own land
+137.53,137.49,stream,unnamed,,,culvert,8.0,52,-82.80572,40.39765,own land
+137.83,137.81,road,SR 229 MARENGO-MT VERNON,2.0,4484,road over,-11.1,70,-82.80318,40.40187,own land
+138.34,138.29,stream,unnamed,,,culvert,8.8,69,-82.7996,40.40833,own land
+138.58,138.49,road,TR 21 RD 21,2.0,653,line over,25.1,56,-82.79756,40.41076,own land
+138.66,138.56,stream,unnamed,,,culvert,16.6,40,-82.79673,40.41157,own land
+139.63,139.21,road,CR 170 CR 170,2.0,1639,road over,-9.9,60,-82.7872,40.41747,own land
+140.96,139.94,road,TR 191 RD 191,2.0,154,road over,-11.5,50,-82.7759,40.42336,own land
+141.19,140.11,stream,unnamed,,,culvert,5.9,87,-82.77372,40.42523,own land
+141.46,140.35,stream,unnamed,,,culvert,8.5,72,-82.7709,40.42788,own land
+141.75,140.62,stream,Castro Run,,,bridge,22.1,73,-82.76764,40.43097,own land
+141.86,140.74,road,TR 187 RD 187,2.0,111,road over,-9.9,54,-82.76626,40.43227,own land
+142.65,141.54,stream,unnamed,,,culvert,4.7,23,-82.75657,40.44131,own land
+142.67,141.57,stream,unnamed,,,culvert,7.3,24,-82.75623,40.44163,own land
+142.88,141.79,road,TR 179 RD 179,2.0,484,road over,-8.2,40,-82.75364,40.44417,own land
+143.04,141.95,stream,unnamed,,,culvert,6.1,55,-82.75182,40.44605,own land
+143.56,142.51,road,CR 184 CR 184,2.0,281,closed,-2.7,33,-82.74571,40.45271,own land
+143.60,142.55,stream,South Branch Kokosing River,,,bridge,17.1,84,-82.74528,40.45316,own land
+144.05,143.04,road,CR 25 CR 25,2.0,996,road over,-10.4,68,-82.7406,40.45925,own land
+144.56,143.61,stream,unnamed,,,culvert,8.3,87,-82.73632,40.46678,own land
+145.13,144.21,stream,South Branch Kokosing River,,,bridge,20.9,66,-82.73045,40.47423,own land
+145.24,144.32,road,CR 23 CR 23,2.0,211,closed,-7.7,43,-82.72925,40.47557,own land
+145.40,144.48,stream,unnamed,,,culvert,12.8,81,-82.72749,40.47749,own land
+145.82,144.89,road,CR 172 CR 172,2.0,241,road over,-12.1,38,-82.72256,40.48206,own land
+146.11,145.18,stream,Kokosing River,,,bridge,20.8,48,-82.71893,40.48527,own land
+146.65,145.73,stream,unnamed,,,culvert,12.9,45,-82.71241,40.49141,own land
+146.80,145.88,road,SR 95 SR 95,2.0,7776,road over,-5.0,86,-82.71068,40.49317,own land
+147.39,146.50,stream,Sylvester Run,,,bridge,31.5,62,-82.7037,40.50048,own land
+147.69,146.81,road,CR 98 CR 98,2.0,187,line over,24.8,51,-82.70008,40.50393,own land
+148.61,147.75,road,TR 118 RD 118,2.0,27,road over,-3.3,74,-82.68672,40.51285,own land
+148.64,147.78,stream,unnamed,,,culvert,3.7,65,-82.68622,40.51308,own land
+149.10,148.28,stream,unnamed,,,culvert,24.7,66,-82.67769,40.51615,own land
+149.17,148.35,stream,unnamed,,,culvert,27.3,37,-82.67628,40.51657,own land
+149.19,148.38,stream,unnamed,,,culvert,25.3,8,-82.67578,40.51672,own land
+149.21,148.40,stream,unnamed,,,culvert,24.8,43,-82.67549,40.51681,own land
+149.60,148.83,road,SR 314 CHESTERVILLE-SHELBY,2.0,2398,line over,25.3,46,-82.66803,40.51938,own land
+149.61,148.84,stream,unnamed,,,culvert,34.5,82,-82.66788,40.51944,own land
+149.76,149.01,road,CR 14 CR 14,2.0,320,closed,7.9,31,-82.66505,40.52064,own land
+150.11,149.39,stream,unnamed,,,culvert,14.0,61,-82.65877,40.5233,own land
+150.50,149.84,stream,unnamed,,,culvert,9.0,46,-82.6513,40.5264,own land
+150.90,150.29,stream,unnamed,,,culvert,15.1,35,-82.64351,40.52928,own land
+151.03,150.44,stream,unnamed,,,culvert,17.3,47,-82.64089,40.53022,own land
+151.46,150.88,road,TR 373 LANNING,2.0,,line over,24.1,66,-82.63322,40.53284,own land
+152.88,151.97,road,CR 6 WATERFORD,2.0,760,road over,-2.0,74,-82.61808,40.54259,own land
+152.97,152.05,road,CR 49 QUAKER,2.0,158,closed,0.1,45,-82.6175,40.54369,own land
+153.11,152.18,stream,North Branch Kokosing River,,,bridge,14.3,72,-82.61644,40.54535,own land
+153.37,152.41,stream,unnamed,,,culvert,19.1,46,-82.61391,40.54823,own land
+154.02,153.12,stream,Lost Run,,,bridge,42.3,77,-82.60562,40.55619,own land
+154.10,153.21,road,CR 121 DARLINGTON,2.0,171,line over,24.0,59,-82.6044,40.55721,own land
+154.54,153.74,stream,unnamed,,,culvert,14.5,66,-82.59744,40.56266,own land
+154.57,153.79,stream,unnamed,,,culvert,11.5,50,-82.59676,40.56322,own land
+154.70,153.94,stream,unnamed,,,culvert,17.6,18,-82.59487,40.56483,own land
+154.85,154.12,stream,unnamed,,,culvert,6.4,23,-82.59273,40.56691,own land
+154.89,154.18,stream,unnamed,,,culvert,9.3,28,-82.59206,40.56764,own land
+155.23,154.60,stream,unnamed,,,culvert,8.8,56,-82.58833,40.57297,own land
+155.35,154.74,road,TR 124 JAMES,2.0,,road over,-5.4,79,-82.58739,40.57492,own land
+155.69,155.17,stream,unnamed,,,culvert,24.8,55,-82.58521,40.58089,own land
+155.98,155.51,stream,unnamed,,,culvert,22.9,26,-82.58392,40.58571,own land
+156.02,155.56,road,CR 27 DARLINGTON,2.0,,closed,11.4,81,-82.58378,40.58639,own land
+156.51,156.10,road,SR 546 SR 546,2.0,2663,line over,24.1,44,-82.58175,40.59403,own land
+156.56,156.15,stream,unnamed,,,culvert,31.9,79,-82.58148,40.5947,own land
+157.65,157.23,stream,unnamed,,,culvert,14.2,55,-82.57036,40.60772,own land
+157.71,157.28,road,TR 128 COURSEN,2.0,325,closed,-7.6,44,-82.56962,40.60828,own land
+158.17,157.74,road,TR 414 MANN,2.0,,closed,0.9,46,-82.56364,40.61293,own land
+158.32,157.89,stream,unnamed,,,culvert,3.4,44,-82.56168,40.61453,own land
+158.49,158.05,road,TR 414 MANN,2.0,,road over,-7.1,43,-82.55956,40.61626,own land
+159.18,158.77,stream,Cedar Fork,,,bridge,11.0,51,-82.54944,40.62336,own land
+159.20,158.79,road,CR 31 BELLVILLE JOHNSVILLE,2.0,760,road over,5.2,71,-82.54926,40.62351,own land
+159.74,159.38,road,CR 32 MOCK,2.0,333,closed,26.3,73,-82.54186,40.63001,own land
+159.75,159.40,stream,Clear Fork Mohican River,,,bridge,27.6,75,-82.54168,40.63019,own land
+160.05,159.72,road,SR 97 SR 97,2.0,3529,line over,40.1,63,-82.53814,40.63395,own land
+160.05,159.72,old railroad bed,"old railroad bed, no owner on record",,,line over,41.2,63,-82.53809,40.63402,own land
+160.06,159.73,stream,unnamed,,,culvert,50.9,35,-82.53797,40.63417,own land
+160.07,159.75,stream,unnamed,,,culvert,48.9,17,-82.53777,40.63441,own land
+160.24,159.92,road,TR 352 SPAYDE,2.0,1678,line over,58.1,57,-82.53612,40.63655,own land
+161.28,161.03,road,TR 353 ANDREWS,2.0,,closed,6.5,39,-82.52599,40.65058,own land
+161.41,161.17,road,TR 325 KOCHEISER,2.0,723,road over,-26.3,50,-82.52442,40.65216,own land
+162.14,161.92,road,SR 13 SR 13,4.0,9224,line over,24.2,66,-82.51403,40.65973,own land
+162.32,162.11,road,TR 339 GERMAN CHURCH,2.0,,closed,-6.3,50,-82.51132,40.66143,own land
+162.72,162.47,stream,unnamed,,,culvert,8.4,69,-82.5061,40.66491,own land
+163.59,163.09,stream,unnamed,,,culvert,73.0,88,-82.49781,40.67129,own land
+163.62,163.12,stream,Possum Run,,,bridge,65.7,43,-82.49757,40.67165,own land
+163.74,163.20,road,CR 320 POSSUM RUN,2.0,1502,line over,55.5,77,-82.49695,40.67269,own land
+164.57,163.89,stream,unnamed,,,culvert,44.6,54,-82.49222,40.68206,own land
+164.62,163.94,road,TR 327 TOUBY,2.0,136,line over,35.4,22,-82.49188,40.68273,own land
+165.03,164.38,stream,unnamed,,,culvert,10.1,86,-82.48859,40.6885,own land
+165.55,164.97,road,CR 139 HANLEY,2.0,3688,line over,25.2,54,-82.48319,40.69604,own land
+166.22,165.72,road,CR 301 WASHINGTON NORTH,2.0,1576,road over,-26.1,48,-82.47318,40.70378,own land
+166.36,165.88,road,TR 318 KEEFER,2.0,,closed,-21.1,43,-82.47101,40.70538,own land
+167.04,166.54,stream,unnamed,,,culvert,11.7,87,-82.46295,40.71279,own land
+167.50,166.95,road,CR 300 MANSFIELD LUCAS,2.0,2068,road over,-41.1,82,-82.4585,40.71757,own land
+168.39,167.75,road,TR 314 CHEW,2.0,535,line over,47.9,58,-82.44937,40.7268,own land
+168.43,167.79,stream,unnamed,,,culvert,56.9,90,-82.4489,40.72725,own land
+168.45,167.80,railroad,"Norfolk Southern Railway, Fort Wayne Line District",,,line over,52.1,89,-82.44876,40.72738,own land
+168.47,167.82,road,SR 39 SR 39,2.0,3574,line over,47.9,84,-82.44848,40.72767,own land
+168.53,167.88,stream,unnamed,,,culvert,57.5,35,-82.44781,40.72835,own land
+168.76,168.12,road,TR 437 WALLACE,2.0,,closed,0.1,32,-82.44528,40.73116,own land
+169.26,168.66,stream,Rocky Fork,,,bridge,54.1,55,-82.44072,40.73826,own land
+169.37,168.79,road,CR 285 MT ZION,2.0,789,line over,41.0,64,-82.43985,40.74003,own land
+169.85,169.33,road,TR 297 DAY,2.0,,closed,44.9,66,-82.43575,40.74707,own land
+169.93,169.40,stream,unnamed,,,culvert,66.0,78,-82.43509,40.74803,own land
+170.55,170.05,stream,unnamed,,,culvert,28.5,33,-82.42863,40.75611,own land
+170.88,170.40,stream,unnamed,,,culvert,-31.8,19,-82.42507,40.76031,own land
+171.38,170.91,road,SR 430 SR 430,2.0,1956,road over,-45.9,62,-82.41998,40.76657,own land
+171.68,171.22,stream,unnamed,,,culvert,17.5,53,-82.41736,40.77056,own land
+172.13,171.66,stream,unnamed,,,culvert,55.6,54,-82.41295,40.77603,own land
+172.49,172.02,stream,unnamed,,,culvert,50.3,34,-82.40989,40.78073,own land
+172.55,172.08,stream,unnamed,,,culvert,32.7,78,-82.40945,40.78158,own land
+172.61,172.14,stream,unnamed,,,culvert,56.7,35,-82.40904,40.78239,own land
+172.69,172.22,road,RA 70062 RAMP FROM IR 71 TO US 30,4.0,15160,line over,33.7,39,-82.40854,40.78337,own land
+172.71,172.24,road,US 30 US 30,4.0,,line over,24.4,46,-82.40837,40.7837,own land
+172.83,172.36,road,TR 291 KOOGLE,2.0,1156,line over,32.9,45,-82.40742,40.78533,own land
+172.88,172.41,road,CR 92 CRIDER,2.0,217,closed,35.0,61,-82.407,40.78596,own land
+173.10,172.62,stream,unnamed,,,culvert,33.4,86,-82.40484,40.78857,own land
+174.14,173.64,road,CR 92 CRIDER,2.0,217,closed,38.4,33,-82.3905,40.7984,own land
+174.34,173.84,stream,Black Fork Mohican River,,,bridge,65.1,52,-82.38732,40.8,own land
+174.39,173.89,road,SR 603 SR 603,2.0,1436,line over,48.0,78,-82.38654,40.80039,own land
+174.90,174.40,stream,unnamed,,,culvert,45.8,59,-82.37812,40.80408,own land
+175.78,175.28,stream,unnamed,,,culvert,29.3,59,-82.36276,40.80909,own land
+176.44,175.97,road,TR 1153 TR 1153,2.0,1265,road over,-21.3,79,-82.34973,40.81094,own land
+176.93,176.49,road,CR 1095 CR 1095,2.0,1496,road over,-6.4,89,-82.33988,40.81168,own land
+177.11,176.70,stream,unnamed,,,culvert,19.1,54,-82.33601,40.81176,own land
+177.33,176.93,stream,unnamed,,,culvert,8.1,13,-82.33151,40.81196,own land
+177.91,177.53,stream,Newell Run,,,bridge,10.2,71,-82.32042,40.81376,own land
+178.04,177.65,road,CR 995 CR 995,2.0,343,road over,2.5,69,-82.31819,40.81438,own land
+179.11,178.71,road,SR 511 SR 511,2.0,2142,road over,-7.2,72,-82.29911,40.81937,own land
+180.09,179.71,road,SR 60 SR 60,2.0,5816,road over,-8.4,81,-82.28137,40.82457,own land
+180.23,179.86,stream,unnamed,,,culvert,15.2,15,-82.27888,40.82565,own land
+180.51,180.18,road,CR 1775 CR 1775,2.0,716,road over,-6.6,86,-82.27387,40.82832,own land
+181.03,180.78,stream,unnamed,,,culvert,7.4,72,-82.26567,40.83453,own land
+181.39,181.21,road,TR 1524 TR 1524,2.0,229,closed,4.9,48,-82.26024,40.83917,own land
+181.77,181.63,road,CR 1575 CR 1575,2.0,1047,road over,-10.1,87,-82.25458,40.84345,own land
+181.83,181.68,stream,unnamed,,,culvert,2.7,24,-82.25388,40.844,own land
+181.86,181.72,stream,unnamed,,,culvert,5.0,26,-82.2534,40.84438,own land
+182.12,181.98,old railroad bed,"old railroad bed, no owner on record",,,line over,-10.0,77,-82.25006,40.84716,own land
+182.17,182.03,stream,unnamed,,,culvert,6.9,35,-82.24934,40.84775,own land
+182.43,182.28,stream,Jerome Fork,,,bridge,16.4,90,-82.24601,40.85031,own land
+182.58,182.41,stream,unnamed,,,culvert,12.5,60,-82.24414,40.85157,own land
+182.70,182.52,stream,unnamed,,,culvert,3.9,59,-82.24252,40.85254,own land
+182.87,182.66,road,TR 593 TR 593,2.0,,closed,2.0,64,-82.24032,40.85368,own land
+182.90,182.69,stream,unnamed,,,culvert,12.3,76,-82.23981,40.85392,own land
+183.38,183.09,stream,unnamed,,,culvert,26.2,75,-82.23334,40.85694,own land
+183.41,183.13,road,US 250 US 250,2.0,6110,line over,33.3,34,-82.23277,40.85723,own land
+183.84,183.50,road,TR 523 TR 523,2.0,,closed,1.1,68,-82.22657,40.85994,own land
+184.08,183.72,stream,unnamed,,,culvert,6.1,36,-82.2227,40.86093,own land
+184.64,184.29,road,SR 89 SR 89,2.0,1966,road over,-10.9,70,-82.21201,40.86298,own land
+184.80,184.46,stream,unnamed,,,culvert,15.8,83,-82.20895,40.8638,own land
+185.16,184.87,stream,Scott Run,,,bridge,21.5,54,-82.20175,40.86596,own land
+185.97,185.84,road,CR 1302 CR 1302,2.0,1414,road over,-7.8,48,-82.18433,40.87067,own land
+186.47,186.41,road,CR 251 CR 251,2.0,215,closed,-4.3,62,-82.17423,40.87389,own land
+186.73,186.68,stream,unnamed,,,culvert,1.4,15,-82.16979,40.87589,own land
+186.81,186.75,stream,unnamed,,,culvert,1.8,24,-82.16858,40.87651,own land
+186.90,186.84,stream,unnamed,,,culvert,9.3,75,-82.16726,40.87722,own land
+187.30,187.19,stream,unnamed,,,culvert,17.4,52,-82.16223,40.88046,own land
+187.84,187.60,road,CR 175 CR 175,2.0,487,line over,38.1,68,-82.15565,40.88388,own land
+188.05,187.79,stream,unnamed,,,culvert,35.5,69,-82.15241,40.88481,own land
+188.38,188.06,stream,unnamed,,,culvert,17.8,42,-82.14752,40.88637,own land
+188.69,188.36,stream,Redhaw Creek,,,bridge,10.8,71,-82.14267,40.88864,own land
+188.91,188.60,road,SR 302 SR 302,2.0,1641,road over,1.3,73,-82.13908,40.89084,own land
+189.05,188.78,stream,unnamed,,,culvert,10.3,87,-82.13665,40.8926,own land
+189.62,189.49,road,CR 1100 CR 1100,2.0,,road over,-7.1,59,-82.12858,40.90087,own land
+189.97,189.94,stream,unnamed,,,culvert,10.2,79,-82.1244,40.90655,own land
+190.23,190.25,stream,unnamed,,,culvert,8.5,77,-82.1218,40.91049,own land
+190.39,190.42,stream,unnamed,,,culvert,6.8,72,-82.12026,40.91278,own land
+190.57,190.61,road,TR 245 CAMP,2.0,152,closed,-6.7,31,-82.11851,40.91522,own land
+190.58,190.63,road,SR 604 SR 604,2.0,816,road over,-10.9,59,-82.11835,40.91544,own land
+191.41,191.43,road,SR 301 SR 301,2.0,2116,road over,-2.2,45,-82.10904,40.9245,own land
+191.95,191.92,road,TR 175 STAIR,2.0,95,closed,7.6,52,-82.10299,40.92999,own land
+192.30,192.26,stream,unnamed,,,culvert,11.8,26,-82.09865,40.93374,own land
+192.70,192.66,stream,unnamed,,,culvert,5.8,21,-82.09264,40.93712,own land
+192.77,192.72,road,TR 40 KLINE,2.0,151,closed,-0.8,68,-82.09156,40.93758,own land
+193.03,192.99,stream,unnamed,,,culvert,4.6,30,-82.08692,40.9392,own land
+193.29,193.26,road,SR 539 SR 539,2.0,1564,road over,-7.9,72,-82.08195,40.94053,own land
+194.66,194.72,road,CR 102 RUFF,2.0,217,closed,-3.0,46,-82.0591,40.95239,own land
+195.07,195.16,road,CR 36 STRATTON,2.0,305,road over,-6.1,43,-82.05361,40.95703,own land
+195.18,195.27,stream,unnamed,,,culvert,1.4,19,-82.05208,40.9583,own land
+195.34,195.45,stream,unnamed,,,culvert,47.3,51,-82.04983,40.96014,own land
+195.86,195.98,stream,unnamed,,,culvert,7.7,76,-82.04378,40.96634,own land
+195.94,196.06,stream,unnamed,,,culvert,0.0,89,-82.04301,40.96741,own land
+196.47,196.60,road,TR 178 BRITTON,2.0,632,road over,6.0,58,-82.03853,40.97437,own land
+196.51,196.63,stream,unnamed,,,culvert,21.7,43,-82.03817,40.97481,own land
+196.77,196.88,stream,unnamed,,,culvert,34.7,42,-82.03539,40.97761,own land
+196.79,196.90,road,CR 21 FRANCHESTER,2.0,233,closed,33.6,45,-82.03515,40.97781,own land
+197.05,197.14,stream,unnamed,,,culvert,14.6,59,-82.03176,40.9802,own land
+197.50,197.53,old railroad bed,"old railroad bed, no owner on record",,,line over,0.7,61,-82.02592,40.98376,own land
+198.01,197.95,road,CR 70 WEST SALEM,2.0,743,line over,25.2,44,-82.0195,40.98735,own land
+198.06,197.99,stream,Little Killbuck Creek,,,bridge,29.7,46,-82.01884,40.98765,own land
+198.17,198.07,old railroad bed,"old railroad bed, no owner on record",,,line over,8.3,30,-82.01742,40.98825,own land
+198.92,198.74,road,TR 152 CEMETERY,2.0,296,closed,6.0,76,-82.00571,40.99193,own land
+199.44,199.23,road,SR 83 AVON LAKE,2.0,7136,road over,-7.5,72,-81.99634,40.99266,own land
+199.85,199.65,stream,Killbuck Creek,,,bridge,18.6,86,-81.98831,40.99198,own land
+200.06,199.88,old railroad bed,"old railroad bed, no owner on record",,,line over,4.6,9,-81.98407,40.99142,own land
+200.30,200.15,stream,unnamed,,,culvert,0.5,27,-81.9789,40.99089,own land
+200.45,200.30,stream,unnamed,,,culvert,4.4,85,-81.97594,40.99077,own land
+200.52,200.39,old railroad bed,"old railroad bed, no owner on record",,,line over,-0.8,7,-81.97432,40.99079,own land
+201.18,201.13,stream,unnamed,,,culvert,10.2,75,-81.96016,40.99221,own land
+201.28,201.25,road,CR 35 FRIENDSVILLE,2.0,641,line over,24.4,73,-81.95802,40.99264,own land
+201.29,201.25,stream,Killbuck Creek,,,bridge,23.6,35,-81.95797,40.99265,own land
+201.63,201.62,stream,unnamed,,,culvert,27.0,30,-81.95124,40.99431,own land
+201.76,201.77,railroad,"Wheeling & Lake Erie Railway, Brewster Subdivision",,,line over,31.3,30,-81.94859,40.99514,own land
+202.17,202.19,road,CR 15 WESTFIELD,2.0,715,road over,-0.3,67,-81.94116,40.99754,own land
+202.34,202.37,stream,Camel Creek,,,bridge,19.4,64,-81.93804,40.99849,own land
+202.49,202.52,railroad,"CSX Transportation, Inc., New Castle Subdivision",,,line over,31.4,44,-81.93531,40.9993,own land
+203.83,203.88,road,TR 246 DANIELS,2.0,790,line over,24.5,63,-81.91102,41.00618,own land
+204.49,204.56,road,CR 46 SEVILLE,2.0,776,road over,-7.4,43,-81.9005,41.01188,own land
+204.71,204.79,old railroad bed,"old railroad bed, no owner on record",,,line over,3.9,51,-81.89732,41.01431,own land
+205.32,205.50,road,CR 97 GREENWICH,2.0,4074,road over,-5.2,78,-81.88883,41.0223,own land
+205.67,205.92,stream,Chippewa Creek,,,bridge,28.7,59,-81.88464,41.02746,own land
+205.90,206.17,stream,unnamed,,,culvert,38.8,48,-81.88223,41.03065,own land
+205.91,206.19,road,IR 76 IR 76,4.0,31844,line over,24.3,45,-81.88208,41.03087,own land
+205.95,206.24,road,RA 52064 RAMP FROM IR 76N TO IR 71,1.0,2494,line over,24.0,79,-81.88165,41.03148,own land
+206.17,206.48,old railroad bed,"old railroad bed, no owner on record",,,line over,38.5,50,-81.87952,41.03457,own land
+206.18,206.49,railroad,"CSX Transportation, Inc., CL&W Subdivision",,,line over,30.8,50,-81.8794,41.03473,own land
+206.19,206.50,road,CR 40 RYAN,2.0,1752,line over,36.3,50,-81.87927,41.0349,own land
+207.48,207.81,road,SR 3 WOOSTER,2.0,9664,road over,-21.2,39,-81.86437,41.05013,own land
+208.18,208.51,stream,unnamed,,,culvert,16.9,76,-81.85595,41.05806,own land
+208.35,208.68,stream,Hubbard Creek,,,bridge,15.8,71,-81.85387,41.05985,own land
+208.59,208.92,road,TR 120 GOOD,2.0,573,road over,-3.9,49,-81.85086,41.06244,own land
+209.93,210.27,road,TR 121 PARADISE,2.0,889,road over,-5.1,46,-81.83518,41.0781,own land
+210.32,210.67,stream,unnamed,,,culvert,12.6,36,-81.83028,41.08245,own land
+210.84,211.19,stream,unnamed,,,culvert,2.1,83,-81.82528,41.08898,own land
+210.89,211.24,road,SR 57 WADSWORTH,2.0,8814,road over,-21.3,47,-81.82489,41.08963,own land
+211.04,211.39,road,TR 71 POE,2.0,2192,road over,-29.1,65,-81.82373,41.09161,own land
+211.27,211.62,stream,West Branch Rocky River,,,bridge,13.4,76,-81.82189,41.09473,own land
+212.12,212.49,stream,unnamed,,,culvert,89.4,38,-81.81573,41.10627,own land
+212.14,212.51,road,SR 162 SHARON COPLEY,2.0,6603,line over,83.7,59,-81.81549,41.10658,own land
+212.59,212.95,road,CR 49 RIVER STYX,2.0,10078,line over,74.1,61,-81.81104,41.11202,own land
+212.60,212.97,stream,West Branch Rocky River,,,bridge,87.9,75,-81.81086,41.11225,own land
+212.91,213.28,railroad,"Wheeling & Lake Erie Railway, Akron Subdivision",,,line over,31.0,72,-81.80768,41.11604,own land
+213.10,213.46,stream,unnamed,,,culvert,32.1,23,-81.80589,41.11831,own land
+213.34,213.71,road,TR 60 RIDGEWOOD,2.0,2603,line over,24.8,64,-81.8036,41.12138,own land

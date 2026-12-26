@@ -1,0 +1,2225 @@
+Ohio Swarm Line, engineering report
+# Ohio
+Swarm
+Line
+Shipping containers that drive themselves across Ohio
+Engineering report, December 25, 2026
+A hypothetical plan. Nothing has been built, and no company, agency or railroad named here has agreed to any of it.
+[IMG alt=None src=(a full path on the owner's computer)]
+[id=None]
+# Contents
+- 1The short answer4
+- 2How it works5
+- 3The car8
+- 4The lock10
+- 5The loading port12
+- 6The line13
+- 7Power16
+- 8Running it18
+- 9Fire and people20
+- 10Money21
+- 11The freight27
+- 12The big projects28
+- 13Beating China's prices32
+- 14Getting to 5,000 a day40
+- 15A line to the sea, and Ohio's own ports43
+- 16Law and dates47
+- 17What we tried to break49
+- 18Our worries, and ChatGPT's answers50
+- 19Your second PDF, tested53
+- 20The tests56
+- 21The sums, worked59
+- 22What is not proven, and what comes next60
+- 23The last piece: a public research center62
+- Appendix: corrections to the earlier research report65
+- Sources65
+[id=None]
+[id=ch1]
+# 1The short answer
+Reading the numbers
+Money is given as our middle sum: the real figure is as likely to be above it as below. A range in brackets holds nine tries out of ten. A small raised number points to a source at the back. Guess means nobody has measured it. Every other number comes from a script, named beside each chapter.
+Does it work? On paper, yes. In the sums and simulations the car climbs, stops, locks and unloads as it should, and the line keeps moving when any one part fails. The design meets 11 of its 12 targets. Nothing has been built yet.
+What does it cost? The whole line, ready for 10,000 boxes a day, comes to $27.0 billion ($19.5 to $38.7 billion). The first piece runs 227 miles beside I-71, mostly on its own land, from near Cincinnati to near Cleveland. Its track, power line and safety work come to about $6.1 billion, before cars and ports. The boxes pay for the cars and the ports.
+Who pays the rest? The public part is $23.2 billion. You chose the megalopolis tax: the top 10% of Ohio earners pay 6 cents more on each dollar above about $160,000 a year. It brings in about $3.7 billion a year and pays for the whole line in about 6.5 years (4.3 to 10.4), with no loan and nothing from Washington (chapter 10).
+And a line to the sea? Columbus to Port Newark is 530 miles and about $23.5 billion more. Too few boxes go that way to pay for it yet. Until they do, port trains to Rickenbacker and our own cars from there do the job (chapter 15).
+Can Ohio's goods beat China's? On paper, for 7 of the 35 kinds we priced: sofas, wood tables, plastic boxes, vinyl floors, bottles, paper cups and safety glass. They come out 5 to 13% cheaper at a door in Ohio with automated factories, our own steel and robots from Texas. With no import tax, an ordinary Ohio plant loses on every one. If China copies the robots, ours still win for most Americans, but only while today's import taxes last. Nobody has ordered any of it yet (chapter 13).
+What does it save? An average trip costs $523 by truck. With the public paying for the line, it costs $361 on ours, door to door: 31% less. That is at 10,000 boxes a day. With the 4,520 or so we can count, fewer boxes share the upkeep, and most of their trips are shorter. The first line alone then saves 24%. The whole line saves nothing with swap yards, and 19% with a port at both doors. If the boxes had to pay for the line as well, each would cost $741, more than a truck.
+What still worries us?
+- Freight. This is the target we miss. Nothing is signed. We put four named shippers at 92 boxes a day. If every load that could ride did, the big new plants included, we would see about 3,090. A stricter count takes a quarter of today's loads and adds nine more kinds of project on real sites, a second train yard, more of the steel mill's freight and 24 automated factories. It comes to about 4,520 (chapter 14). Every one of those counts is a guess. The first line needs 4,750 a day to pay itself back with a port at both doors, 6,590 with truck trips at the city ends, and that is if shippers pay the full truck price.
+- Buyers. The factories need stores that sign. The mill needs somebody to take almost all of its steel, because our own factories use about 3% of it (chapter 13).
+- Rivals. China or Vietnam can buy the same robots. If one of them does and the import taxes go, none of our goods win for most Americans (chapter 13).
+- The loop. The first line can pay for its own upkeep. The loop costs $167 million a year to keep up and would bring in about $119 million, so the first line has to carry it. Two short branches in its place would probably pay their own way, for $10.4 billion less. That choice is yours (chapter 10).
+- Permission. The line needs seven yeses, and the odds of each are a guess. If each is separate, all seven come through less than 1 time in 100. If they stand or fall together, it is 1 in 3 at best. The last one, freight with nobody aboard, is the hardest (chapter 16).
+- Driverless trucks. They will likely be common in Ohio before the first line opens in 2040 (guess). Against a cheap one, our saving is gone.
+- Fire. On its own land a burning car shuts only our line. On the last 13 miles before Cleveland it would shut I-71 too.
+- The lock. The whole idea hangs on it, and nobody has built one.
+What should happen next? Spend $9 million in 2027 on test rigs for the lock and the brakes, then vote. If they pass, run 12 cars at Conesville, $106 million in all. At the same time, walk the new route beside I-71, and pay plants that stand today to make and price one container of each of the seven goods with robots. That is the cheapest test of the whole idea. Don't dig until the tax is law and signed freight pays for running the first line: $81 million a year, or about 1,110 average boxes a day.
+[SVG chart]
+  svg: 0
+  svg: 1,000
+  svg: 2,000
+  svg: 3,000
+  svg: 4,000
+  svg: 5,000
+  svg: 1,110 average boxes pay its upkeep
+  svg: 4,750 pays it back
+  svg: Shippers we can name
+  svg: four companies
+  svg: 92
+  svg: Freight that could ride today
+  svg: already moves near the line
+  svg: 1,240
+  svg: The big new plants, if built
+  svg: nobody has agreed to one
+  svg: 1,762
+  svg: All of it
+  svg: 3,090
+[/SVG]
+Figure 1. Boxes a day we can see, against what the line needs. The low and high cases for the named shippers are 21 and 257. Sums: work/factory-planner, work/lead/mega2.py, fix3/fixes.py.
+[id=None]
+[id=ch2]
+# 2How it works
+Words we use
+Box: a 40 ft shipping container.
+String: 1 to 10 cars locked together.
+Port: a loading place at a factory wall.
+Stand: four posts that hold a box while people fill it.
+Swap yard: a place at a city's edge where trucks trade boxes with the line.
+The loop: the later part, through Dayton and Toledo.
+- Load. At the factory wall, two low carts lift a full box by its corner holes and set it on a car. A car that drops a box is free after 1.2 minutes.
+- Lock. The car creeps up to the one ahead at 0.6 mph, slower than a walk. The locks catch by themselves in under 3 seconds.
+- Run. The string climbs onto the line when the track ahead is clear and holds 45 mph. Strings average 5.5 cars.
+- Fill up. Every few miles an arm under each car touches a power strip beside the track and fills the batteries on the move.
+- Split. At a stop, the string leaves the main line, drops the cars that end there and picks up others. That takes about 2.6 minutes.
+- Unload. The carts slide the box off. No crane and no driver.
+[IMG alt=None src=(a full path on the owner's computer)]
+Figure 2. The line on its own land beside I-71, a scale model. The highway is really about a mile away.
+## What you decided, and what the design does
+| You decided | What the design does | Kept?
+| One container on each car. A servo motor at each of four wheels, an engine and alternator in the middle | One 40 ft box and four 127 hp motors. The engine is gone: you allowed it, and two batteries do its job (chapter 7) | Yes, without the engine
+| Cars talk, lock together, split off at their stops. Nobody drives | All of that. But they lock and unlock only in a port, at 0.6 mph. At 45 mph, 7 of 19 single failures ended in a hit over 1 mph, the worst at 45.8 (chapter 8) | Yes, not at speed
+| The state builds a line just for them | Two tracks of their own, mostly on their own land beside I-71, walled in, with no road crossings (chapter 6) | Yes
+| It ties the five cities together | The line beside I-71 first, then a loop through Dayton and Toledo. It stops at the edge of Cincinnati, Columbus and Cleveland, where there is no room left. Raising it there costs about $310 million a mile | Yes, to each city's edge
+| Superconducting lines | They work. On our own line they cost 6.0 times as much as ordinary cable. The closest thing that pays: ordinary cable now, one superconducting mile first, and an empty pipe beside the rest | One mile first
+| For Ohio, not for profit | The public pays for the line. The boxes pay for running it, the cars and the ports | Yes
+| Asked for later | Answer
+| 10,000 containers a day or more | Sized for 10,000: 4,333 cars and 3,620 loading stands. Tested at 15,000 too, with one box in ten out of the rush. 95% of boxes are still on time when the worst track shuts, but on 9 of 1,152 days it falls just under
+| Nuclear, steel, chips, Whirlpool, Lockheed Martin and RTX, Amazon, reused water | Sized and placed on the map in chapter 12. All of them are ideas in this plan, not promises by anyone
+| Mega projects that bring 5,000 containers a day | Real sites found for ten more projects. With more of the steel mill's freight and a second train yard at Rickenbacker the count comes to about 4,520 a day, not 5,000. That covers 62% of what the first line must earn. With the megalopolis tax it only has to pay for running the line, and it earns 1.5 times what the whole line costs to keep up (chapter 14)
+| A big line from Columbus to a port city | Columbus to Port Newark, 530 miles, about $23.5 billion more. Too few containers go that way to pay for it yet. Port trains to Rickenbacker, then our cars, work sooner (chapter 15)
+| Connect the ports | Rickenbacker first, Cleveland second, Toledo when a container ship comes. The others move nothing in containers (chapter 15)
+| A megalopolis tax: the top 10% of earners pay an extra 6% | It raises about $3.7 billion a year, and pays the public's $23.2 billion in about 6.5 years without a loan. It doesn't bring freight (chapter 10)
+[left out by the auditor: military freight, finding 1 in read9_report.md]
+| Everyone backs it | The first line could open about 2037, not 2040. If every step also ran at its fastest, 2034 (chapter 16)
+| ChatGPT to solve what worries us | Eight of its answers are in the plan. The best one moved the line out of the middle of I-71 (chapter 18)
+| Ohio to beat Chinese goods, with many automated factories | On paper 7 of 35 kinds of goods come out cheaper from here, and stay ahead if China copies the robots, as long as today's import taxes last. The plan has 24 factories in four parks beside the line (chapter 13)
+| Crews on 12-hour shifts, 3-2-2, so every factory runs all the time | Four crews, about 10,180 people in all. The line carries their boxes round the clock (chapter 13)
+| A steel mill with net zero labor cost | Close to it: about $6 of pay in a ton that costs about $995. That takes robots from Texas. On the books, money from the grid and from slag could cover even that: about 1 chance in 4 at recent grid prices, and even odds at the price set for 2028. People still work there (chapter 13)
+| 300,000 robots a month from Texas | Taken as given. The factories need about 12,900 in all, so the plan holds with far fewer (chapter 13)
+| A public research center, run by Washington, Ohio and companies together | The last piece of the plan. It opens in two steps: a small rented hall in 2028, and the whole center beside our line at Jeffersonville in 2033, $640 million in all. Its job is to test what this plan can't prove yet, before the big money goes in (chapter 23)
+[id=None]
+[id=ch3]
+# 3The car
+Sums
+work/lead/car2/build.py
+car2/checks.txt
+car2/weights.csv
+Each car carries one 40 ft box. It is 43 ft 8 in long over the locks, with four 33 in freight wheels^1 on two axles, 28 ft apart. A 127 hp servo motor^2 drives each wheel through gears of 9.5 to 1. The box floor sits 46 in above the rail, low enough to pass every measured bridge on the route.
+[SVG drawing ]
+  svg: The new car, from the side
+  svg: To scale. Heights are above the top of the rail, with an empty box.
+  svg: 40 ft box
+  svg: 28 ft 0 in between axles
+  svg: 43 ft 8 in over the locks
+  svg: 13 ft 4 in
+  svg: 3 ft 10 in
+  svg: Under the box, front half
+  svg: Near side beam drawn see-through. Dashed: room for the lock.
+  svg: Battery 2
+  svg: Radiator
+  svg: Motor drives
+  svg: Converter
+  svg: Spring
+  svg: Underside 6 5/8 in up
+  svg: Track brake
+  svg: Motor, gears
+  svg: Pickup shoe
+  svg: Under the box, rear half
+  svg: Room for lock
+  svg: Battery 1
+  svg: Fire wall
+  svg: Battery 2
+  svg: Snow plow
+  svg: 33 in wheel
+  svg: Track brake
+  svg: Hangers and rails
+  svg: Cut through the front wheels, seen from behind
+  svg: box floor
+  svg: Side beam
+  svg: Center beam
+  svg: Servo motor
+  svg: Spring
+  svg: Wheel
+  svg: Gear case
+  svg: Brake disc
+  svg: Axle
+  svg: Power strip
+  svg: 8 ft 0 in wide
+  svg: Pickup arm
+  svg: Under a 16 ft bridge
+  svg: bridge
+  svg: 2 ft 1 in
+  svg: 3 ft 10 in
+  svg: Weight, empty
+  svg: 31,484 lb
+  svg: With a full box
+  svg: 98,684 lb
+  svg: Load on a wheel
+  svg: 24,671 lb
+  svg: Wheels
+  svg: 2 ft 9 in
+  svg: Lowest part, the plow
+  svg: 5 1/4 in
+  svg: Pickup reaches
+  svg: 65 in from the middle
+  svg: Track
+  svg: 4 ft 8 1/2 in
+  svg: Drawn from the same part list as the weight and strength sums (car.py).
+[/SVG]
+[SVG drawing ]
+  svg: The new car, from the side
+  svg: To scale. Heights are above the top of the rail, with an empty box.
+  svg: 40 ft box
+  svg: 28 ft 0 in between axles
+  svg: 43 ft 8 in over the locks
+  svg: 13 ft 4 in
+  svg: 3 ft 10 in
+  svg: Under the box, front half
+  svg: Near side beam drawn see-through. Dashed: room for the lock.
+  svg: Battery 2
+  svg: Radiator
+  svg: Motor drives
+  svg: Converter
+  svg: Spring
+  svg: Underside 6 5/8 in up
+  svg: Track brake
+  svg: Motor, gears
+  svg: Pickup shoe
+  svg: Under the box, rear half
+  svg: Room for lock
+  svg: Battery 1
+  svg: Fire wall
+  svg: Battery 2
+  svg: Snow plow
+  svg: 33 in wheel
+  svg: Track brake
+  svg: Hangers and rails
+  svg: Cut through the front wheels, seen from behind
+  svg: box floor
+  svg: Side beam
+  svg: Center beam
+  svg: Servo motor
+  svg: Spring
+  svg: Wheel
+  svg: Gear case
+  svg: Brake disc
+  svg: Axle
+  svg: Power strip
+  svg: 8 ft 0 in wide
+  svg: Pickup arm
+  svg: Under a 16 ft bridge
+  svg: bridge
+  svg: 2 ft 1 in
+  svg: 3 ft 10 in
+  svg: Weight, empty
+  svg: 31,484 lb
+  svg: With a full box
+  svg: 98,684 lb
+  svg: Load on a wheel
+  svg: 24,671 lb
+  svg: Wheels
+  svg: 2 ft 9 in
+  svg: Lowest part, the plow
+  svg: 5 1/4 in
+  svg: Pickup reaches
+  svg: 65 in from the middle
+  svg: Track
+  svg: 4 ft 8 1/2 in
+  svg: Drawn from the same part list as the weight and strength sums (car.py).
+[/SVG]
+[SVG drawing ]
+  svg: The new car, from the side
+  svg: To scale. Heights are above the top of the rail, with an empty box.
+  svg: 40 ft box
+  svg: 28 ft 0 in between axles
+  svg: 43 ft 8 in over the locks
+  svg: 13 ft 4 in
+  svg: 3 ft 10 in
+  svg: Under the box, front half
+  svg: Near side beam drawn see-through. Dashed: room for the lock.
+  svg: Battery 2
+  svg: Radiator
+  svg: Motor drives
+  svg: Converter
+  svg: Spring
+  svg: Underside 6 5/8 in up
+  svg: Track brake
+  svg: Motor, gears
+  svg: Pickup shoe
+  svg: Under the box, rear half
+  svg: Room for lock
+  svg: Battery 1
+  svg: Fire wall
+  svg: Battery 2
+  svg: Snow plow
+  svg: 33 in wheel
+  svg: Track brake
+  svg: Hangers and rails
+  svg: Cut through the front wheels, seen from behind
+  svg: box floor
+  svg: Side beam
+  svg: Center beam
+  svg: Servo motor
+  svg: Spring
+  svg: Wheel
+  svg: Gear case
+  svg: Brake disc
+  svg: Axle
+  svg: Power strip
+  svg: 8 ft 0 in wide
+  svg: Pickup arm
+  svg: Under a 16 ft bridge
+  svg: bridge
+  svg: 2 ft 1 in
+  svg: 3 ft 10 in
+  svg: Weight, empty
+  svg: 31,484 lb
+  svg: With a full box
+  svg: 98,684 lb
+  svg: Load on a wheel
+  svg: 24,671 lb
+  svg: Wheels
+  svg: 2 ft 9 in
+  svg: Lowest part, the plow
+  svg: 5 1/4 in
+  svg: Pickup reaches
+  svg: 65 in from the middle
+  svg: Track
+  svg: 4 ft 8 1/2 in
+  svg: Drawn from the same part list as the weight and strength sums (car.py).
+[/SVG]
+[SVG drawing ]
+  svg: The new car, from the side
+  svg: To scale. Heights are above the top of the rail, with an empty box.
+  svg: 40 ft box
+  svg: 28 ft 0 in between axles
+  svg: 43 ft 8 in over the locks
+  svg: 13 ft 4 in
+  svg: 3 ft 10 in
+  svg: Under the box, front half
+  svg: Near side beam drawn see-through. Dashed: room for the lock.
+  svg: Battery 2
+  svg: Radiator
+  svg: Motor drives
+  svg: Converter
+  svg: Spring
+  svg: Underside 6 5/8 in up
+  svg: Track brake
+  svg: Motor, gears
+  svg: Pickup shoe
+  svg: Under the box, rear half
+  svg: Room for lock
+  svg: Battery 1
+  svg: Fire wall
+  svg: Battery 2
+  svg: Snow plow
+  svg: 33 in wheel
+  svg: Track brake
+  svg: Hangers and rails
+  svg: Cut through the front wheels, seen from behind
+  svg: box floor
+  svg: Side beam
+  svg: Center beam
+  svg: Servo motor
+  svg: Spring
+  svg: Wheel
+  svg: Gear case
+  svg: Brake disc
+  svg: Axle
+  svg: Power strip
+  svg: 8 ft 0 in wide
+  svg: Pickup arm
+  svg: Under a 16 ft bridge
+  svg: bridge
+  svg: 2 ft 1 in
+  svg: 3 ft 10 in
+  svg: Weight, empty
+  svg: 31,484 lb
+  svg: With a full box
+  svg: 98,684 lb
+  svg: Load on a wheel
+  svg: 24,671 lb
+  svg: Wheels
+  svg: 2 ft 9 in
+  svg: Lowest part, the plow
+  svg: 5 1/4 in
+  svg: Pickup reaches
+  svg: 65 in from the middle
+  svg: Track
+  svg: 4 ft 8 1/2 in
+  svg: Drawn from the same part list as the weight and strength sums (car.py).
+[/SVG]
+Figure 3. The car, to scale. Left: from the side, and under the front half. Right: cut through the front wheels, seen from behind, and under the rear half.
+## Where the weight goes
+| Part of the car | lb
+| Frame | 9,701
+| Wheels and axles | 5,114
+| Springs, bearings, arms | 2,040
+| Motors and gears | 2,034
+| Brakes | 2,346
+| Batteries, drives, computers | 5,585
+| Pickup, sensors, plows, locks | 2,332
+| Allowance for wires, welds, paint | 2,332
+| Empty car | 31,484
+## The engine is gone
+With one 60 kWh battery and no engine, up to 54 cars would run flat on the coldest day if two neighboring power strips died. We tested that on the old route. A second battery in the engine's place keeps the lowest car at 25% on the new one. The car also gets lighter, and there is no fuel, oil or exhaust.
+The batteries are the fast-charge kind, called titanate. They hold less for their weight but take about 20,000 charges^3. The first 65 test cars run on track with no power strips, so those keep a small engine.
+Of the 31,484 lb, 19,020 is worked out from the size of each part, 1,459 comes from makers' pages, 5,596 from the lock and power engineers, and 5,409 is a guess. That is why the range runs from 29,909 to 35,262 lb.
+## What it has to do
+| Test | Needed | Result
+| Empty weight | 38,000 lb or less | 31,484 lb
+| Load on one wheel, full box | under 32,875 lb^1 | 24,671 lb, or 28,031 with 60% of the load at one end
+| Climb a 3% hill with a full box | 30 mph | 45 mph on both batteries, 33 on one
+| Start a full box on a 4% hill with one motor dead | 4,648 lb of pull | 9,016 lb
+| Balance point with a full box | 98 in up or lower^4 | 78 in
+| Frame | carry its worst load | 2.5 times stronger than that load, and 2.5 times stronger than a 150,000 lb pull
+| Stop from 45 mph on wet rail, flat | 750 ft or less | 697 ft
+| Side wind on an empty box | stand up to 75 mph | tips at 87 mph parked, 66 at 45 mph in a curve. It slows to 30 mph when gusts pass 65 and stops at 75
+| Steady ride | no sway below 55 mph | none below 66 mph, even on badly worn wheels
+## Stopping
+Wet rail grips at about a tenth of the car's weight^5, so no wheel brake can beat about 700 ft from 45 mph. Track brakes, magnets that drop onto the rail, need no wheel grip and would cut that by a quarter or more. Their grip is a guess until the first test, so the plan doesn't lean on them. On wet rail every car slows down instead: 44 mph on the flat and 37 down a 3% hill (chapter 8).
+[SVG chart]
+  svg: 0 ft
+  svg: 250 ft
+  svg: 500 ft
+  svg: 750 ft
+  svg: 1,000 ft
+  svg: 750 ft, the target
+  svg: Flat
+  svg: 697
+  svg: Flat, one brake 1.5 s slow
+  svg: 776
+  svg: Down a 3% hill
+  svg: 987
+  svg: Down 3%, one brake slow
+  svg: 1,066
+[/SVG]
+Figure 4. Feet to stop a full box from 45 mph on wet rail with wheel brakes only. With track brakes the same four are 510, 589, 642 and 721 ft, if their guessed grip holds. Sums: work/car-engineer/brakes.py.
+## What it doesn't do yet
+- On rough track in a tight 300 ft port curve, the wheel's side push reaches 1.19 of its load. The limit is 1.0. Greasing those curves, adding a guard rail and keeping the track in better shape brings it under.
+- A frozen or wet hill needs lower speeds, as above.
+- The steel frame has been checked against bending, twisting, pulling and a 50 year count of loads. A crash and the welds have not. A licensed engineer has to do those.
+## A longer sister car
+Washers and parcels ship in 53 ft boxes, so there is a second car for them: 56 ft 8 in long and 33,254 lb, with the same motors, batteries and lock. It costs about $14,600 more (guess). It can only lock on curves of 660 ft or gentler and slows when gusts pass 55 mph. One open question can stop it: we found no maker who says a full 53 ft box may be lifted by its end corners.
+[id=None]
+[id=ch4]
+# 4The lock
+Sums
+work/lock-engineer/join.py
+work/lock-engineer/strength.py
+work/lead/prove_lock.py
+work/lead/tow.py
+Every car carries the same lock on both ends, so any end fits any other. It is a proven idea from passenger trains^6: a steel hook plate turns on a pin, and a link drops into the other car's hook. Two servos then turn a block behind the hooks. Pulling on it can't open it, so it holds with the power off.
+[SVG drawing ]
+  svg: The lock, one on each end of every car
+  svg: Same part both ends. Peg on the right, cup on the left, so any two fit.
+  svg: From above, two cars locked, lid off
+  svg: 2 ft 3 in
+  svg: 2 ft 11 in
+  svg: 1 ft 9 1/2 in
+  svg: bolts to car
+  svg: swings here
+  svg: faces meet
+  svg: Red: hook plate, turns on the pin in its middle. Gold: link.
+  svg: Each link sits in the other car's hook. The two arms of a hook
+  svg: plate are equal, so a pull turns nothing. That is why it holds
+  svg: with the power off. Pale blue is the other car.
+  svg: From the side
+  svg: top of rail
+  svg: 2 ft 10 1/2 in
+  svg: empty box
+  svg: (2 ft 8 in full)
+  svg: Servo, gears, heater
+  svg: Power and data
+  svg: Ring spring inside
+  svg: Crumple sleeve
+  svg: Hand lever, both sides
+  svg: From the front
+  svg: The slope takes in a lock
+  svg: 8.1 in high or low
+  svg: and the horn one 6 in to the side.
+  svg: Two cars can differ by up to
+  svg: 7.8 in in height.
+  svg: 1 ft 2 1/4 in face
+  svg: Weighs 533 lb (475 to 600, guess). Works at 50,000 lb of pull.
+  svg: Nothing stays bent under 100,000 lb. A thin place in the neck rod breaks
+  svg: on purpose at 150,000 to 165,000 lb. The frame has to hold 170,000.
+[/SVG]
+[SVG drawing ]
+  svg: The lock, one on each end of every car
+  svg: Same part both ends. Peg on the right, cup on the left, so any two fit.
+  svg: From above, two cars locked, lid off
+  svg: 2 ft 3 in
+  svg: 2 ft 11 in
+  svg: 1 ft 9 1/2 in
+  svg: bolts to car
+  svg: swings here
+  svg: faces meet
+  svg: Red: hook plate, turns on the pin in its middle. Gold: link.
+  svg: Each link sits in the other car's hook. The two arms of a hook
+  svg: plate are equal, so a pull turns nothing. That is why it holds
+  svg: with the power off. Pale blue is the other car.
+  svg: From the side
+  svg: top of rail
+  svg: 2 ft 10 1/2 in
+  svg: empty box
+  svg: (2 ft 8 in full)
+  svg: Servo, gears, heater
+  svg: Power and data
+  svg: Ring spring inside
+  svg: Crumple sleeve
+  svg: Hand lever, both sides
+  svg: From the front
+  svg: The slope takes in a lock
+  svg: 8.1 in high or low
+  svg: and the horn one 6 in to the side.
+  svg: Two cars can differ by up to
+  svg: 7.8 in in height.
+  svg: 1 ft 2 1/4 in face
+  svg: Weighs 533 lb (475 to 600, guess). Works at 50,000 lb of pull.
+  svg: Nothing stays bent under 100,000 lb. A thin place in the neck rod breaks
+  svg: on purpose at 150,000 to 165,000 lb. The frame has to hold 170,000.
+[/SVG]
+[SVG drawing ]
+  svg: The lock, one on each end of every car
+  svg: Same part both ends. Peg on the right, cup on the left, so any two fit.
+  svg: From above, two cars locked, lid off
+  svg: 2 ft 3 in
+  svg: 2 ft 11 in
+  svg: 1 ft 9 1/2 in
+  svg: bolts to car
+  svg: swings here
+  svg: faces meet
+  svg: Red: hook plate, turns on the pin in its middle. Gold: link.
+  svg: Each link sits in the other car's hook. The two arms of a hook
+  svg: plate are equal, so a pull turns nothing. That is why it holds
+  svg: with the power off. Pale blue is the other car.
+  svg: From the side
+  svg: top of rail
+  svg: 2 ft 10 1/2 in
+  svg: empty box
+  svg: (2 ft 8 in full)
+  svg: Servo, gears, heater
+  svg: Power and data
+  svg: Ring spring inside
+  svg: Crumple sleeve
+  svg: Hand lever, both sides
+  svg: From the front
+  svg: The slope takes in a lock
+  svg: 8.1 in high or low
+  svg: and the horn one 6 in to the side.
+  svg: Two cars can differ by up to
+  svg: 7.8 in in height.
+  svg: 1 ft 2 1/4 in face
+  svg: Weighs 533 lb (475 to 600, guess). Works at 50,000 lb of pull.
+  svg: Nothing stays bent under 100,000 lb. A thin place in the neck rod breaks
+  svg: on purpose at 150,000 to 165,000 lb. The frame has to hold 170,000.
+[/SVG]
+Figure 5. The lock from above, from the front and from the side.
+[SVG drawing ]
+  svg: How two cars lock
+  svg: The slow case, simulated: a full car rolls at 1 mph into an empty one
+  svg: where straight track meets a 300 ft curve. Ice on both faces.
+  svg: 1. First touch, 0.00 s
+  svg: The green horn catches the other lock,
+  svg: 5.6 in off to one side.
+  svg: 2. Half in, 0.45 s
+  svg: Horns and lip steer both locks into line.
+  svg: Each swings on its own pivot.
+  svg: 3. Hooked, 0.77 s
+  svg: Each gold link slides past the other's hook
+  svg: tip and a side spring drops it in.
+  svg: 4. Locked and sure, 1.91 s
+  svg: The servos turned blocks behind both
+  svg: hooks, and the cars tugged to prove it.
+  svg: Rescue by an ordinary locomotive
+  svg: An adapter hangs in the locomotive's own coupler. It is fitted in the yard,
+  svg: with nothing in front. Then it rolls up and locks by itself.
+  svg: locomotive
+  svg: adapter, 293 lb
+  svg: dead car
+  svg: A small box on the locomotive keeps the dead car's brakes off through the
+  svg: lock's data pins. Lose the locomotive, the air or the lock, and they clamp.
+  svg: Stuck lock: a hand lever on the side of each car. Nobody goes in between.
+[/SVG]
+First touch. The green horn catches the other lock, 5.6 in off to one side.
+[SVG drawing ]
+  svg: How two cars lock
+  svg: The slow case, simulated: a full car rolls at 1 mph into an empty one
+  svg: where straight track meets a 300 ft curve. Ice on both faces.
+  svg: 1. First touch, 0.00 s
+  svg: The green horn catches the other lock,
+  svg: 5.6 in off to one side.
+  svg: 2. Half in, 0.45 s
+  svg: Horns and lip steer both locks into line.
+  svg: Each swings on its own pivot.
+  svg: 3. Hooked, 0.77 s
+  svg: Each gold link slides past the other's hook
+  svg: tip and a side spring drops it in.
+  svg: 4. Locked and sure, 1.91 s
+  svg: The servos turned blocks behind both
+  svg: hooks, and the cars tugged to prove it.
+  svg: Rescue by an ordinary locomotive
+  svg: An adapter hangs in the locomotive's own coupler. It is fitted in the yard,
+  svg: with nothing in front. Then it rolls up and locks by itself.
+  svg: locomotive
+  svg: adapter, 293 lb
+  svg: dead car
+  svg: A small box on the locomotive keeps the dead car's brakes off through the
+  svg: lock's data pins. Lose the locomotive, the air or the lock, and they clamp.
+  svg: Stuck lock: a hand lever on the side of each car. Nobody goes in between.
+[/SVG]
+Half in, 0.45 s. Horns and lip steer both locks into line. Each swings on its own pivot.
+[SVG drawing ]
+  svg: How two cars lock
+  svg: The slow case, simulated: a full car rolls at 1 mph into an empty one
+  svg: where straight track meets a 300 ft curve. Ice on both faces.
+  svg: 1. First touch, 0.00 s
+  svg: The green horn catches the other lock,
+  svg: 5.6 in off to one side.
+  svg: 2. Half in, 0.45 s
+  svg: Horns and lip steer both locks into line.
+  svg: Each swings on its own pivot.
+  svg: 3. Hooked, 0.77 s
+  svg: Each gold link slides past the other's hook
+  svg: tip and a side spring drops it in.
+  svg: 4. Locked and sure, 1.91 s
+  svg: The servos turned blocks behind both
+  svg: hooks, and the cars tugged to prove it.
+  svg: Rescue by an ordinary locomotive
+  svg: An adapter hangs in the locomotive's own coupler. It is fitted in the yard,
+  svg: with nothing in front. Then it rolls up and locks by itself.
+  svg: locomotive
+  svg: adapter, 293 lb
+  svg: dead car
+  svg: A small box on the locomotive keeps the dead car's brakes off through the
+  svg: lock's data pins. Lose the locomotive, the air or the lock, and they clamp.
+  svg: Stuck lock: a hand lever on the side of each car. Nobody goes in between.
+[/SVG]
+Hooked, 0.77 s. Each gold link slides past the other's hook tip, and a spring drops it in.
+[SVG drawing ]
+  svg: How two cars lock
+  svg: The slow case, simulated: a full car rolls at 1 mph into an empty one
+  svg: where straight track meets a 300 ft curve. Ice on both faces.
+  svg: 1. First touch, 0.00 s
+  svg: The green horn catches the other lock,
+  svg: 5.6 in off to one side.
+  svg: 2. Half in, 0.45 s
+  svg: Horns and lip steer both locks into line.
+  svg: Each swings on its own pivot.
+  svg: 3. Hooked, 0.77 s
+  svg: Each gold link slides past the other's hook
+  svg: tip and a side spring drops it in.
+  svg: 4. Locked and sure, 1.91 s
+  svg: The servos turned blocks behind both
+  svg: hooks, and the cars tugged to prove it.
+  svg: Rescue by an ordinary locomotive
+  svg: An adapter hangs in the locomotive's own coupler. It is fitted in the yard,
+  svg: with nothing in front. Then it rolls up and locks by itself.
+  svg: locomotive
+  svg: adapter, 293 lb
+  svg: dead car
+  svg: A small box on the locomotive keeps the dead car's brakes off through the
+  svg: lock's data pins. Lose the locomotive, the air or the lock, and they clamp.
+  svg: Stuck lock: a hand lever on the side of each car. Nobody goes in between.
+[/SVG]
+Locked, 1.91 s. The servos turned the blocks behind both hooks. The cars tugged to prove it.
+Figure 6. How two cars lock, simulated. This is the slow case: a full car rolls at 1 mph into an empty one, where straight track meets a tight curve, with ice on both faces.
+| Test | Needed | Result
+| Lock at 1 mph | 3 seconds | 2.74 s in the slowest of 21 cases, with a hook frozen. 2.64 s at the 0.6 mph we use
+| Cars out of line | | up to 6 in sideways and 8.1 in of height
+| Track dips | tilt of 7 degrees | 8.5 degrees up or down, with 12 of swing to the side
+| Hold while running | 50,000 lb | nothing stays bent below 112,400 lb. A thin place breaks on purpose at 149,625 to 165,375, before the frame does
+| Weight | | 533 lb each (475 to 600, guess)
+## Towing a dead car
+Healthy cars carry a dead one to its port. To protect the locks, the lead car caps the motors so no lock carries more than 22,000 lb steadily. The hardest jolt over 48 make-ups of string was 31,205 lb, against a limit of 37,000. One case fails: a single full car can't start with three full dead ones on a 3% hill. It waits for the string behind.
+In an emergency stop each car matches its brakes to its load. That keeps the worst lock at 27,599 lb. If every car braked with the same force it would be 45,466.
+## What is not proven
+- It has never been built, iced or frozen. The maker of springs like ours stops promising steady behavior at 4 below zero^7. Ohio sees 20 below.
+- It won't catch on a tight S curve with no straight in it. The line keeps 50 ft of straight there, or no cars lock there.
+- Very cold, off in height and off to the side, all at once, has not been tested even in the computer.
+[id=None]
+[id=ch5]
+# 5The loading port
+Sums
+work/port-engineer/timing.py
+work/port-engineer/dock.py
+work/port-engineer/check_port.py
+Two carts run on rails in an aisle beside the track, one past each end of the box. Each has a sliding arm with two steel pins. The pins go into the box's corner holes, lift it 6.5 in, draw it over the aisle and set it on a stand at the plant wall. People fill or empty it there for about 2 hours (1 to 4, mostly a guess).
+[IMG alt=None src=(a full path on the owner's computer)]
+Figure 7. A port at a factory wall, a scale model.
+[SVG drawing ]
+  svg: Slide port, end view
+  svg: Arms lift the box by its corner holes, pull it over the aisle, then set it on posts
+  svg: car
+  svg: box
+  svg: box on its stand
+  svg: people fill it here
+  svg: arm reaching out
+  svg: cart and arm
+  svg: plant wall
+  svg: 9 ft 2 in
+  svg: 9 ft
+  svg: 46 in
+  svg: 4 ft 5 in
+[/SVG]
+[SVG drawing ]
+  svg: Slide port, seen from above
+  svg: One stand and its two landings. Rows repeat this every 57 ft
+  svg: car and box, stopped
+  svg: stand
+  svg: landing
+  svg: cart
+  svg: door
+  svg: landing
+  svg: cart
+  svg: door
+  svg: aisle: nobody may enter
+  svg: fence
+  svg: 40 ft
+  svg: 14 ft
+  svg: 18 ft 2 in
+[/SVG]
+Figure 8. The port from its end and from above, to scale.
+| Test | Needed | Result
+| Time to move one box | 5 minutes | 1.9 off, 1.1 on. The slowest ordinary case, 20 below with ice and a dented box: 4.4
+| Time the car is held | | 1.2 minutes to drop a box, 4.0 to drop one and take one
+| Where the car stops | within 1 in | worst of 20,000 simulated stops: 0.56 in
+| Pull on the worst corner | 67,400 lb by design | 25,300 lb
+| People | nobody in the way | fences, shutters and scanners. Everything stops in 1.3 seconds. A lifted box can't drop if the power fails
+Boxes waiting cost more than boxes moving. At 10,000 a day Ohio needs 3,620 stands and 452 pairs of carts. A stand costs about $470,000 (260,000 to 760,000) with its share of the carts, slab and doors. An hour less at the stand would save about 1,500 stands.
+Swivel frames, which turn a box between a truck and a railcar without a crane, are a real rival for small stops. One supplier says a single person can do it in about 60 seconds^8. That is a claim we have not tested.
+[id=None]
+[id=ch6]
+# 6The line
+Sums
+work/route-own/
+work/line-engineer/costs.py
+work/lead/route/route.py
+The first line is 227 miles long. For 158 of them it runs on a strip of its own beside I-71, usually 120 ft wide. It lies about a mile out where fields leave room, and close in where houses don't. For 53 miles it crosses farmland round Columbus, past Rickenbacker and Intel. A bridge of 1.9 miles carries it over the Little Miami. The last 13 miles before Cleveland run in the middle of I-71, because towns fill both sides. No road and no railroad crosses the track on the level.
+The two tracks, with their land, banks and bridges, likely cost $4.1 billion ($3.2 to $6.7 billion), or $17.9 million a mile. Homes, side tracks for a burning car and a few smaller things come on top, and are in the whole bill (chapter 10). The loop to Dayton and Toledo adds 443 miles and two city ends. Nobody has drawn its route yet, so it is still priced at what the middle of I-71 would cost, $23.8 million a mile.
+[SVG chart]
+  svg: South end, Mason
+  svg: Jeffersonville
+  svg: Rickenbacker
+  svg: Intel and New Albany
+  svg: Mansfield
+  svg: North end, Strongsville
+  svg: Cleveland
+  svg: Columbus
+  svg: Cincinnati
+  svg: Dayton
+  svg: Toledo
+  svg: The first line, 227 miles
+  svg: beside I-71 and round Columbus
+  svg: The loop, 443 miles, second
+  svg: (roads it would follow)
+  svg: I-71 inside the cities, where the
+  svg: middle is full. Not built
+  svg: Port or end of the line
+  svg: Park of automated factories
+[/SVG]
+Figure 9. The route. Blue is the first line. Dashed red is the loop, drawn on the roads it would follow.
+[SVG drawing ]
+  svg: The line on its own land
+  svg: Cut across, looking north. Drawn to scale.
+  svg: The whole strip, and I-71
+  svg: about
+  svg: 1 mile
+  svg: I-71
+  svg: a string of cars
+  svg: fence
+  svg: ditch
+  svg: ditch
+  svg: two tracks
+  svg: service road
+  svg: fence
+  svg: 120 ft of land
+  svg: Close up: the two tracks
+  svg: 13 ft 4 in
+  svg: 8 ft
+  svg: A car with a 40 ft box,
+  svg: seen from its end.
+  svg: The rest of its string
+  svg: rolls right behind it.
+  svg: Empty track,
+  svg: for the way back
+  svg: power
+  svg: strips
+  svg: 20 ft from track to track
+  svg: ditch
+  svg: The rails lie on crushed stone, 26 in above the fields,
+  svg: so water and snow run off into the ditches.
+  svg: The fence is 10 ft high on both sides, for deer and people.
+  svg: The service road is 12 ft wide. Fire trucks and repair crews
+  svg: use it, and no lane of I-71 ever has to close for them.
+  svg: No road meets the track. Each one goes over it or under it,
+  svg: or is joined to the next road.
+  svg: Where the line cuts through a hill or rides on a bank it needs
+  svg: more land. The average is 126 ft. Only part of I-71 is drawn;
+  svg: its trucks are 13 ft 6 in tall.
+[/SVG]
+[SVG drawing ]
+  svg: In the middle of I-71
+  svg: Two slab tracks in a walled trough 40 ft wide. Looking north. To scale.
+  svg: Where I-71 has three lanes each way: a 60 ft middle
+  svg: 10 ft
+  svg: shoulder
+  svg: 8 ft
+  svg: 10 ft
+  svg: shoulder
+  svg: 8 ft
+  svg: 20 ft
+  svg: car
+  svg: 13 ft 4 in
+  svg: 60 ft between the lane edges
+  svg: Wall: concrete, 57 in tall, 23 in thick, with a 4 ft screen on top. Stops trucks, trash and deer.
+  svg: Rail: 7 in above the lane edge. Power strip (yellow): between the tracks, 10 in above the rail.
+  svg: Pipe: 24 in drain down the middle, let out under the road about every 1,200 ft.
+  svg: Where I-71 has two lanes each way: an 84 ft middle
+  svg: 22 ft
+  svg: room for a
+  svg: third lane
+  svg: 22 ft
+  svg: room for a
+  svg: third lane
+  svg: 40 ft trough
+  svg: 84 ft between the lane edges
+  svg: The state can still add a lane each way here later. In a 60 ft middle it can not.
+  svg: Where the middle is 54 to 56 ft (mile 91 to 95 and 226 to 231) the shoulders shrink to 7 or 8 ft,
+  svg: so the state must sign off on a narrow shoulder there.
+  svg: The trucks beside it are 8 ft 6 in wide and 13 ft 6 in tall, drawn for size.
+[/SVG]
+[SVG drawing ]
+  svg: Under the lowest bridge on the route
+  svg: Mile 151.92, Williamsport-Chesterville Road. Beams 15 ft 2 in above the lanes. To scale.
+  svg: 14.9 in
+  svg: 13 ft 11 in
+  svg: car top
+  svg: 15 ft 2 in
+  svg: 8 ft
+  svg: 8 ft
+  svg: leg
+  svg: 14.9 in, less 2 in of spring bounce and 1 in of track error, leaves 11.9 in. The rule is 6 in.
+  svg: All 109 bridges over the base plan with a height on record pass.
+  svg: One has no height on record: State Route 314, mile 155.06. Someone must measure it.
+  svg: Every bridge has legs in the middle. The tracks pass on either side, so no leg has to move.
+  svg: Each leg gets a crash wall 12 ft above the rail and 4 ft thick over a 3 ft leg (leg width is a guess).
+  svg: 8 ft from the middle of a track to a wall is what Ohio law asks (Revised Code 4963.42).
+  svg: The state's own manual normally wants 18 ft (section 701.3). With legs in the middle, 8 is what fits.
+[/SVG]
+Figure 10. The line cut across, to scale. Left: on its own land. Right: in the middle of I-71 near Cleveland, and under an old bridge there.
+## What each part costs
+| Where it runs | Miles | Likely, $ million a mile | Low to high
+| On its own land beside I-71 | 158.5 | 16.6 | 13 to 27
+| Farmland round Columbus | 53.3 | 16.3 | 13 to 26
+| In the middle of I-71, the last miles before Cleveland | 13.4 | 25.6 | 21 to 45
+| Our own bridge over the Little Miami River | 1.9 | 61.9 | 42 to 100
+| All of it, with the ports' exits and three flyovers | 227 | 17.9 | 14 to 29
+## What stands in its way
+- Roads and railroads. Off the highway, 127 roads go over the track on new bridges, and the track goes over 52. Another 51 small roads end at the fence and are joined to the next one. The line also passes over 11 working railroads and under one.
+- Homes. We counted every building on the map. 66 homes and 41 other buildings stand within 85 ft of the middle of the line, so they would have to be bought. 25 of the homes are round Columbus. Our first way there ran past 141, and nobody had counted them until now, so they were missing from the bill. The line now bends round most of them. Within 250 ft there are 604 homes in all.
+- Rivers. The Little Miami and Big Darby Creek are national scenic rivers and need their own review. The line crosses each of them once.
+- Parks and towns. The first drawing ran through South Lebanon and Seville, a metro park and a lake. This one goes round them. It still crosses open ground inside the limits of Lebanon (1.8 miles), New Albany (1.7, at the Intel stop), Bellville and Seville. It also crosses an old power plant's land, a private shooting club, a corner of a lake park, the edges of two swamps and the edge of one protected farm. The tightest spot is a housing estate east of Pataskala, with 85 homes within 500 ft.
+- Land. About 3,200 acres, wider than 120 ft where the line cuts through a hill or rides on a bank. The strip touches 2,401 pieces of land^9, and one owner may hold several.
+- Farms. It cuts 545 farms of 15 acres or more in two, by the state's map, and leaves 9,200 acres on the far side (chapter 16).
+All of this comes from maps. Nobody has walked the route or asked an owner.
+## Seven old bridges, not 110
+In the middle of I-71 the line ran under 110 old bridges. Now it runs under seven, all in the last 13 miles. The lowest gives 16.4 ft above the road, and our tallest load needs 14.67. That allows for 2 in of bounce, 1 in of track error and 6 to spare.
+Ohio law asks for 21 ft above a railroad track^10, and all seven give less. So the track goes 4.4 to 5.1 ft deeper under each one. That is about $13 million in all ($6 to $24 million), it is in the price, and it needs no new law. The dig ends about 7 ft below the lanes, right beside the bridges' legs. By the state's records four of the seven stand on concrete pads in the soil, one on steel piles, and two records are unclear. Pads usually sit 4 to 6 ft down (guess), so those four first need small piles to hold them. That is in the price too. A pad that can't be saved means a new bridge, about $6.3 million.
+The bridges have legs in the middle, so the tracks pass on either side, behind crash walls. That leaves 8 ft beside each track, which is what Ohio law asks^11. The state's own manual normally wants 18^12.
+## What it still takes from the highway
+[IMG alt=None src=(a full path on the owner's computer)]
+Figure 11. The last 13 miles before Cleveland, in the middle of I-71, a scale model.
+On those last 13 miles there is no room left for a fourth lane, and the gaps police use to turn round close. Near the end the highway's inner shoulders shrink to 7 or 8 ft. Concrete and rail come in at night with one lane shut. The state has to agree to all of it.
+[id=None]
+[id=ch7]
+# 7Power
+Sums
+work/lead/power_own/
+power_sim.py
+no_engine.py
+cable.py
+costs.py
+Power strips lie beside 90 of the 227 miles, in 45 pieces of 2 miles. A car running over one at 45 mph fills its batteries. 10 connections to the grid, 50 megawatts each, feed them through buried cable. On the coldest day on record here, January 30, 2019, the line needs 80.6 megawatts on average and 139.9 at the peak. An ordinary day takes about 48, and the whole line about 91.
+[SVG chart]
+  svg: Mason
+  svg: Clinton
+  svg: Fayette
+  svg: Harrison
+  svg: Kirk
+  svg: Green Chapel
+  svg: Morrow County
+  svg: Mansfield
+  svg: Seville
+  svg: Brunswick
+  svg: South end
+  svg: Jeffersonville
+  svg: Rickenbacker
+  svg: Intel, New Albany
+  svg: Mansfield
+  svg: North end
+  svg: 0
+  svg: 25
+  svg: 50
+  svg: 75
+  svg: 100
+  svg: 125
+  svg: 150
+  svg: 175
+  svg: 200
+  svg: 227 miles
+  svg: Power strip, 2 miles
+  svg: Grid connection, 50 megawatts
+  svg: Port
+[/SVG]
+Figure 12. The first line laid out straight. Any one grid connection, cable or strip can fail and the line keeps running. 99 failure runs passed.
+[SVG chart]
+  svg: 0%
+  svg: 10%
+  svg: 20%
+  svg: 30%
+  svg: 40%
+  svg: 50%
+  svg: 10%, our floor
+  svg: Everything works
+  svg: 46%
+  svg: Two neighbor strips dead
+  svg: worst of 44 pairs
+  svg: 25%
+  svg: Three neighbor strips dead
+  svg: worst of 9, start at 60%
+  svg: 13%
+  svg: Three dead, old batteries
+  svg: start at 75%
+  svg: 16.9%
+[/SVG]
+Figure 13. The lowest any battery falls on the coldest day. Three dead strips broke the floor, so the rule changed: cars leave port with 75% charge or more, not 60%. Everyone also slows to 35 mph past a dead strip. At 45 mph the worst cars with old batteries would run flat.
+In a long blackout a parked car keeps its brakes on, so it can't roll. Old batteries would go flat in deep cold, and in 2003 parts of Ohio were dark for 4 to 8 hours^14. So each strip gets a 100 kW generator^15, $3.8 million in all. Ice is the other enemy: after 4 iced strips in a row, no new cars leave port.
+## Superconducting or ordinary cable
+A superconducting cable carries current with no loss, as long as liquid nitrogen keeps it at about 340 degrees below zero. It works today: trains in Japan have run on one since 2024^16, and two feed a big Paris station^17.
+[SVG drawing ]
+  svg: Two ways to feed the cars, at the same scale
+  svg: Either way there are two of these, one on each side of the tracks, 4 ft down (guess).
+  svg: Superconducting
+  svg: liquid nitrogen,
+  svg: minus 341 F
+  svg: empty jacket, no air,
+  svg: keeps the heat out
+  svg: 88 superconducting
+  svg: tapes out, 88 back,
+  svg: over a copper core
+  svg: 7.9 in outside
+  svg: pipe inside: 5.1 in. Cable: 1.8 in
+  svg: Ordinary
+  svg: three aluminum cables, 2.3 in each
+  svg: 8.6 in plastic pipe
+  svg: Superconducting
+  svg: Ordinary
+  svg: Volts
+  svg: 1,500, one-way current (DC)
+  svg: 34,500, three-phase (AC)
+  svg: Most amps in January
+  svg: 11,970 in the two together
+  svg: 319 in each
+  svg: Goes with it
+  svg: 21 cooling stations, 12 mi apart
+  svg: 47 transformers and rectifiers
+  svg: Power lost, day and night
+  svg: 20.5 MW, to stay cold
+  svg: 0.3 MW, as heat
+  svg: Cable, a mile
+  svg: $15.1M (one real price)
+  svg: $1.5M
+[/SVG]
+Figure 14. The two kinds of cable at the same scale. Either way there are two, one on each side of the tracks.
+| | Superconducting | Ordinary aluminum
+| How it carries power | 1,500 volts, one-way current | 34,500 volts, three-phase
+| Most amps in January | 10,974 in the two cables together | 319 in each
+| What goes with it | 19 cooling stations, 12.3 miles apart | 45 transformer stations
+| Power lost, day and night | 19 megawatts to stay cold (10 to 33) | 0.3 megawatts, as heat
+| Tape or wire | 128,593 km of tape, about 13 times the largest order ever reported^13 | 10,100 tons of aluminum
+| To build, for the first line | $8.3 billion ($4.1 to $17.1 billion) | $1.4 billion ($0.4 to $3.1 billion)
+For our own cars, superconducting costs 6.0 times as much for the same job. Our line is long and its loads are small, and the cold pipe costs the same however little it carries. So the plan is ordinary cable, one superconducting mile at Jeffersonville first ($60 million, $40 to $97 million, guess) and an empty pipe beside the rest: $1.5 billion in all.
+Where it could win is the heavy line from the reactors at Perry to the steel mill and the chip plants, 232 miles. On paper, from a cable maker's 2010 price^18, that is about $4.6 billion or more, against $13.8 billion for ordinary buried cable. But the only one built, 1 km long, would make it $14.4 billion. Towers would cost about $3.7 billion.
+[id=None]
+[id=ch8]
+# 8Running it
+Sums
+work/swarm-control/swarm_sim.py
+work/swarm-control/network.py
+work/traffic-final/run_final.py
+work/break-railroad/junction.py
+No car trusts another with its brakes. Each string keeps room to stop as if there were a wall in front of it. That spacing is 26.5 seconds between strings on the flat and 52 at the steepest place on the line. A computer site every 10 miles hands out track and junctions. Its messages can only make a car more careful. One person in the control room can stop things but can't wave them through.
+## Why cars lock only in port
+Cars that close up at speed looked fine until one part failed at the wrong moment. We ran 19 single failures and 7 of them hit harder than 1 mph:
+| One failure, cars closing up at 45 mph | Hardest hit, mph
+| The front car stops dead | 45.8
+| The front car's motor drives backward | 9.6
+| The front wheel locks and slides | 6.8
+| The front brakes slam on | 4.7
+| The back car thinks it is half its weight | 2.4
+| The back brakes are 1.5 seconds slow | 2.2
+| The back motor runs away | 1.4
+| Locking in port at 0.6 mph, worst of 10,000 | 0.70
+No software fixes the first one. European freight trains that couple by themselves also start by joining at a standstill^19. The model covers one failure at a time. With two at once, 6 of 5,000 joins hit over 1 mph, the hardest at 20.6.
+## Can it carry 10,000 a day?
+| Boxes a day | Moved out of the rush | One track shut 2 hours at the worst hour | Its worst day | Days under 95%
+| 10,000, our first rule | 3.3% | 95.3% | 93.6% | 22 of 3,072
+| 10,000, the plan now | 9.9% | 96.2% | 95.3% | 0 of 2,304
+| 15,000 | 9.9% | 95.2% | 94.3% | 9 of 1,152
+| 15,000 | 16.5% | 96.0% | 94.9% | 1 of 384
+On time means within an hour of plan. On an ordinary day 99.7% of boxes make it, with 4,333 cars owned. Our goal is 95% even on the worst day, with the worst track shut for 2 hours.
+Our own test was too kind. We had only ever shut a track at 8 am. There, moving 3.3% of boxes out of the rush was enough. But the worst hour is 10 am, when the whole morning's boxes are on the line. So one box in ten has to wait for a quieter hour, about 990 a day. No shipper has been asked. With that rule we shut every track of the first line in turn, at six hours of the day, 2,304 days in all, and none fell under 95%. At 15,000 a day even one in six leaves a day just under. One car in ten is counted as in the shop (guess). Nobody has measured the hills on the loop yet, so they are left out.
+The first junction rule, one string at a time, would have needed Columbus South 202% of the day. Now a string locks its path, not the whole junction, as railroads do. The average wait there is 0.8 minutes, and the longest at any junction is 6.0.
+## Gentler hills
+A string going downhill needs more room to stop. In the middle of I-71 the strings had to slow to 30 mph at six spots. On its own land the line never falls more than 2%, so those spots are gone and cars hold 45 mph all the way. One rule stays. From 6 to 11 in the morning, and while a track is shut, ports send cars out every 20 minutes, not every 10, sorted by where they turn off. Strings average 5.5 cars over the day.
+The new land has its price. The line climbs 6,081 ft going north, not 4,281, so a full car uses 6% more power. And one dip near Cleveland is close to our limit. If it is 0.1% steeper than the maps say, one slow spot comes back.
+Wet rail has a rule too. Everyone slows to 44 mph on the flat, and to 42, 39 and 37 down 1, 2 and 3%. Then every car stops in 750 ft even if one brake answers 1.5 seconds late. An average trip takes 10 minutes longer, and the line stays on time.
+## When things go wrong
+| Trouble | What happens
+| One radio mast or one computer site dies | Nothing. Its neighbors cover it
+| Every mast and computer dies | Every string stops within 15 minutes. None touch
+| A car loses power (guess: 7 in 10 breakdowns) | The other cars let its brakes off through the lock and carry it to its port. The line loses about 5 minutes
+| A car's brakes stick (guess: 1 in 4) | The next string locks on, frees them through the lock and pushes the car off. The track is clear in 22 minutes on average, 37 at worst. If a worker has to come it takes 52
+| A wheel won't turn (guess: 1 in 20) | About 5 hours and heavy gear (guess). Strings share the other track
+| One track shut for 2 hours at the worst hour | 96.2% of boxes still arrive within an hour of plan, if it is the worst track to lose
+| One track shut for 14.5 hours, as long as a truck fire once shut I-80 | 75% arrive within an hour of plan, at the worst spot; 91% at the best
+| Both tracks shut for 14.5 hours | 61% at the worst spot, between Rickenbacker and New Albany; 77% at the best. We have not tested sending boxes round the loop
+| Very slick rail, wet leaves on a hill | Wheel brakes alone may not hold a hill. Sand, a grip check by each string, or stop
+All this holds only if a car runs 300,000 miles between failures that stop a string. That is a target (guess), about what good commuter trains reach. At 10,000 boxes a day it still means about 5 dead cars a day.
+[id=None]
+[id=ch9]
+# 9Fire and people
+Sums
+work/break-safety/safety_sums.py
+work/lead/day/long_block.py
+Expect about 5 car fires a year at 10,000 boxes a day (1.7 to 17, guess). Trucks catch fire 31 times in a billion miles^20. Our cars would run 537 million miles a year, and we count 0.3 of the truck rate (guess), because there is no engine and no fuel. For a battery fire the federal guide says to clear a third of a mile, firefighters included^21. That shuts both tracks. On its own land the line runs about a mile from I-71, so the highway stays open. On the last 13 miles before Cleveland it would close too. A truck's battery fire shut I-80 for about 15 hours^22.
+## The rules that came out of it
+- Every car has heat and smoke sensors ($8.7 million for the fleet, guess). The first design had none.
+- A burning car stops clear of bridges. Its neighbors let go without waiting for its answer and move a third of a mile off. The power goes off and the highway signs warn drivers.
+- Full boxes of lithium batteries don't ride until one has been burned in a test.
+- Opening a gate in the wall cuts the power there and lights a lamp that says so.
+- Two people sign every software update, and ten cars run it for a month before the rest get it.
+## People
+At the national rate^23, an unfenced line this busy would kill about 157 people a year (guess). Taking trucks off the road would save about 7. So the wall, the fence and an alarm along all 227 miles have to stop at least 95% of that, and the count should be published every year.
+Jobs cut both ways. The line takes about 1,600 people to run (1,407 to 1,850) and up to 5,571 to build. At 10,000 boxes a day about 6,300 truck driving jobs are at stake. Say that first, and offer those drivers the yard, line and repair jobs.
+Ambulances keep the gaps they use in the middle of I-71. That was one of the reasons to move the line onto its own land.
+[id=None]
+[id=ch10]
+# 10Money
+Sums
+work/lead/money5/money5.py
+work/money-analyst/costs.py
+work/lead/fix3/fixes.py
+work/lead/tax/megalopolis.py
+All prices are in 2026 dollars, for an average trip of 135 miles on the line, or 122 by road. Loans are at 5%, close to what top-rated state bonds pay today^24.
+[SVG chart]
+  svg: $0
+  svg: $250
+  svg: $500
+  svg: $750
+  svg: $1,000
+  svg: By truck today
+  svg: what it costs the trucker
+  svg: $523
+  svg: Our line, a port at both doors
+  svg: public pays for the line
+  svg: $276
+  svg: Our line, swap yards at the ends
+  svg: public pays for the line
+  svg: $361
+  svg: Our line, boxes pay for it all
+  svg: $741
+[/SVG]
+Figure 15. What one box costs. The bar is the middle of thousands of draws, and the thin line under it holds nine in ten of them.
+The 31% has conditions. It holds with the public paying for the line, 10,000 boxes a day, and swap yards at the city ends that trucks can turn round in under 2 hours. When every guess moves at once, nine tries in ten land between 15 and 45%. With a port at both doors the saving is 47%. With an ordinary truck leg on every box there is none.
+The 31% also needs all 10,000 boxes. $83 of each box's price is upkeep of the line. With the 4,520 or so a day we can count it would be about $187. Those boxes also go shorter trips, 104 road miles on average, not 122. On their own trips the whole line saves nothing with swap yards (-26 to 21%), and 19% with a port at both doors. The first line alone saves 24%, or 44% with ports. To save a quarter on an average trip, the whole line needs about 7,280 boxes a day.
+One guess carries most of it. We say trucks run a third of their miles empty on trips this short. All U.S. trucks ran 16.7% empty in 2024^25. If short Ohio trips are no worse, a truck costs $432 and our saving is 16%, not 31. A second sum, by the hour, comes out higher: $444 to $508, because a short trip spends more of its day at the dock. Ask Ohio truckers before anything else.
+Driverless trucks shrink it. At the fee one company charges today, 85 cents a mile^26, a truck trip costs about $471 and we still win. If the fee falls to 25 cents (guess) the trip costs $358, and with swap yards that is a tie.
+| Where the money for one box goes | $
+| Cars, paid off over 15 years | 57
+| Repairs | 40
+| Electricity | 27
+| Insurance | 11
+| Upkeep of the line, control room | 83
+| Running the ports | 11
+| Ports, paid off over 25 years | 42
+| One box, a port at both doors | 276
+| Trucks at the city ends, averaged over all trips | 85
+| One box, door to door | 361
+## Does it pay?
+Each box saves $162 against a truck. The public part of the line costs $444 a box, so the saving covers 36% of it. With a port at both doors it is $247 and 56%.
+So this is a public work, like a highway or a canal. It pays Ohio in jobs, wear on the roads and factories that come because of it, if they come. It doesn't pay as cheaper freight alone.
+Once it is built, the first line can stay open. Its upkeep needs only about 1,110 boxes a day. The loop is harder (below).
+[SVG chart]
+  svg: $0B
+  svg: $10B
+  svg: $20B
+  svg: $30B
+  svg: $40B
+  svg: $50B
+  svg: The line itself
+  svg: track, bridges, cable, fixes
+  svg: $20.8 billion
+  svg: Cars, stands, power stations
+  svg: bought as freight comes
+  svg: $5.9 billion
+  svg: Everything, tests included
+  svg: $27.0 billion
+[/SVG]
+Figure 16. What it costs to build and equip, in 2026 dollars. With every price at its most likely guess the bill is $24.5 billion. If the line then runs 45% over, as 58 rail projects did on average^27, it is $33.9 billion. If it doubles, as a Dutch freight line did^28, it is $46.2 billion.
+## Who pays
+Boxes pay for the cars and ports. That leaves $23.2 billion ($17.0 to $33.6 billion) for the public. You chose who pays it: the top 10% of earners, through the megalopolis tax below. It takes about 6.5 years, with no loan and nothing from Washington. If Washington pays half, it takes half as long.
+Without the tax, Ohio would have to borrow. If Washington pays half, the bonds cost $756 million a year for 30 years. Ohio's constitution caps debt payments at 5% of its main budget^29. They take 2.23% now^30, and our half would use about 59% of the room that is left. With no federal help it wouldn't fit. The Brent Spence Bridge got $1.6 billion^31; this would need about 12.
+## The megalopolis tax
+You set who pays for the line: the top 10% of Ohio earners pay an extra 6%. We read that as 6 cents on each dollar above the income where the top 10% starts. In 2023 that was $160,389 on a tax return^32. 530,638 of Ohio's 5.3 million returns were over it. Half of those would pay under $3,842 a year. The other nine in ten pay nothing.
+| Income on the tax return | Ohio tax now | Megalopolis tax
+| $160,389 or less | as now | nothing
+| $200,000 | $5,116 | $2,377
+| $300,000 | $7,866 | $8,377
+| $500,000 | $13,366 | $20,377
+| $1,000,000 | $27,116 | $50,377
+What it raises. On the state's own table of returns^33 it comes to $5.2 billion a year on paper. People react, so less arrives. The best studies^34 would take off 3 to 9%. California raised its top rates in 2012 and lost 45% of the new money in a year, 61% within two^35. Massachusetts put 4% on income over $1 million. Its tax office expected $1.2 billion a year, and in the 2026 budget year $3.38 billion came in^36. We count on about 71 cents of each dollar (guess): $3.7 billion a year (2.6 to 4.5).
+When it starts and stops. It starts in January 2035, the year digging starts, and only if the tests have passed and the first freight is signed. It stops when the line is paid for, about 2042 (2039 to 2046). Building is slower than the tax, so the fund would hold up to $14.9 billion at its fullest. In 93 of 100 tries ten years are enough. So the law should ask for a new vote after ten.
+[SVG chart]
+  svg: 0
+  svg: 2
+  svg: 4
+  svg: 6
+  svg: 8
+  svg: 10
+  svg: 12
+  svg: The first line
+  svg: nothing from Washington
+  svg: 1.7 years
+  svg: The whole line
+  svg: Washington gives half
+  svg: 3.3 years
+  svg: The whole line
+  svg: nothing from Washington
+  svg: 6.5 years
+[/SVG]
+Figure 17. Years the tax must run to pay the public part in cash, with no loan. The thin line under each bar holds nine in ten.
+What it saves. A loan at 5% would take $45.3 billion in payments over 30 years. Cash avoids $22.1 billion of interest, though part of that only makes up for rising prices. And freight no longer has to pay for the line. The first line must earn its upkeep, $81 million a year. Our freight list earns $298 million at full truck prices, or $161 million if shippers keep a quarter off.
+Can Ohio do it? Yes, by an ordinary law. The constitution lets income tax rates rise with income^37. Cities can't do it, because theirs must be one flat rate^38. At least half of all state income tax must go back to where it came from^39, and the state checks that county by county^40. ChatGPT warned that this could take half of our money. We ran all 88 counties on the state's own books^41. By our count, schools, medical help and local aid already cover it in 87 of them. Delaware County would be owed about $15 million a year, under 1% of the tax.
+What the law has to say
+- The line moves with incomes. At 3% a year (guess), $160,389 becomes about $229,000 by 2035. Frozen, it would slowly reach people who aren't in the top 10%.
+- Wages earned in Ohio count, wherever the earner lives. Ohio has deals with all five neighbors that let their people off its tax^42. Kentucky takes 3.5%^43. Living there costs a Cincinnati family with $300,000 in wages about $2,600 more tax a year today. With the new tax it would save them $5,700.
+- The money has its own fund. A tax may pay only for what its law names^44, but lawmakers can set money aside for two years at most^45. Only a change to the constitution, by the voters, can lock the fund for good.
+- If the project stops, so does the tax. What is left goes back to the people who paid it.
+- Business owners. Ohio lets the first $250,000 of business income go untaxed, and we left that in. Counted like wages, it would raise 14% more and end the tax about 10 months sooner.
+What it can't fix. It moves the bill to other people. It doesn't make the bill smaller, and it doesn't bring freight. The top 1% would pay 62% of it. If a quarter of their income left Ohio, about $800 million a year would go with it. Ohio's top rate would go from 2.75%^46 to 8.75%, while its neighbors charge 2.95 to 4.58%^43,47. That makes it harder to bring in the best-paid chip and nuclear engineers (our judgment).
+Two other ways to read “an extra 6%”. On every dollar these people earn, it is $9.4 billion a year on paper. But then one dollar over the line costs $9,623. Or 6% more on the state tax they pay now: about $250 million a year. That is about what a loan on Ohio's half of the first line costs, $178 million. Tell us if you meant one of those.
+## Can it pay to keep running?
+Once the tax has paid for the line, freight has to pay only for its upkeep. This is what a year looks like if every project in this plan is built, each door has a port, and shippers pay what a truck costs:
+| | Boxes a day | Earns, $ million a year | Upkeep | Chance it pays
+| The first line when it opens, the steel mill at 3 million tons | 2,570 | 180 (120 to 250) | 81 | 99%
+| The first line, everything built | 3,326 | 255 (172 to 353) | 81 | 100%
+| The whole line, the mill at 3 million tons | 3,523 | 273 (187 to 374) | 249 | 63%
+| The whole line, everything built | 4,522 | 374 (257 to 512) | 249 | 92%
+The loop loses money every year. It costs $167 million to keep up and brings in about $119 million, counting the extra boxes it sends down the first line. It pays its own way in about 10% of our draws. The first line's surplus covers the gap. So Dayton and Toledo are joined because you want all five cities, not because it pays.
+There isn't much room for discounts. If shippers keep a fifth of the truck's price, the whole line only breaks even. On the first line alone they could keep a fifth and it would still earn 2.0 times its upkeep.
+Freight never pays back the price of the line. It falls about $180 million a year short on the first line, and $1.2 billion a year on all of it. That is the public's gift, as a highway is.
+## Two branches could do the loop's job
+The loop can't pay its own upkeep. So we tried every mix of its pieces, and one new piece, to find the closest thing that can. The best one that still joins all five cities is two short branches: Cleveland to Toledo beside the Turnpike, and Jeffersonville to Dayton beside US-35. The second auditor went through this sum and made it stricter. Both sides below are counted the same way, town by town, with measured road miles.
+[SVG chart]
+  svg: Lima
+  svg: Findlay
+  svg: Sidney
+  svg: Middletown
+  svg: Cleveland
+  svg: Columbus
+  svg: Cincinnati
+  svg: Dayton
+  svg: Toledo
+  svg: The first line, 227 miles
+  svg: The two branches, 164 miles
+  svg: with a city end at Cleveland
+  svg: The rest of the loop,
+  svg: which would wait
+[/SVG]
+Figure 18. The first line, the two branches, and the part of the loop that would wait. Nobody has drawn the 40 miles beside US-35 yet (guess).
+| With every project in this plan built | The loop | Two branches
+| New line after the first line | 468 miles | 164 miles
+| Public money, the first line counted | $23.2 billion ($17.0 to $33.6 billion) | $12.8 billion ($9.3 to $18.5 billion)
+| Years of the megalopolis tax | 6.5 (4.3 to 10.4) | 3.6 (2.4 to 5.8)
+| Boxes a day | 4,427 | 4,037
+| Upkeep of all of it, $ million a year | 249 (179 to 334) | 140 (100 to 188)
+| What the boxes bring in, $ million a year | 369 (257 to 502) | 330 (228 to 450)
+| The new part alone: what it leaves after its own upkeep, $ million a year | −54 (−119 to 4) | 15 (−13 to 44)
+| Chance the new part pays its own upkeep | 7% | 81%
+| Cheaper than a truck on those boxes' own trips, swap yards | 0% (−26 to 21) | 15% (−5 to 32)
+| The same, a port at both doors | 19% (−4 to 37) | 34% (17 to 48)
+| 10,000 boxes a day, a track shut for two hours: on time on the worst test day | 95.3% | 95.0%
+| Both tracks shut for 14.5 hours at the worst spot: on time | 61% | 46%
+| All five cities joined | 2047 | 2043
+What you would give up. Lima, Findlay, Sidney, Springfield, Middletown and Lordstown would wait. The loop carries about 390 boxes a day that the branches don't. Cincinnati to Toledo would be 354 miles by way of Cleveland, not 207. Cincinnati would keep its truck trips from Mason. And a branch has no other way round when it is blocked.
+What could go wrong. About half of what the branches bring in comes from boxes that go well out of their way, much of it steel. Jeffersonville to Toledo takes 6.7 hours on our line, against about 3.3 by truck (guess). If no box will go more than one and a half times the road's miles, the branches fall about $21 million a year short too.
+The branches also need the whole steel mill. While it makes 3 of its 10 million tons they fall about $13 million a year short. The full mill comes about 2046. If digging had to wait for it, they would open about 2049. If a tenth of the boxes to the other towns never come, they still pay in 68% of our draws, and if a fifth don't, in 50%. Lorain's iron must be loaded at Lorain. If it still goes by truck to our north end, they pay in 48%.
+The Dayton branch doesn't pay by itself. It costs about $1.4 billion for about 217 boxes a day. It is there because you want all five cities. One track with passing places would save about $990 million on the two branches, but then one stuck car stops the branch.
+What we would do: build the two branches first. The Toledo branch is a piece of the loop anyway, so that wastes nothing. Add the rest of the loop when its boxes are signed. You asked for the loop, so it stays the plan until you choose.
+## How many boxes pay it back
+What “paid back” means here: all the boxes together save as much over trucks as the line costs in a year, over 40 years at 5%. That saving can only be spent once. If shippers keep a quarter off the truck price, the first line needs about 8,930 boxes a day with a port at both doors, not 4,750, and about 15,500 with swap yards.
+| Boxes a day needed | Middle | Nine in ten
+| The first line, upkeep only, once it is built, a port at both doors | 820 | 530 to 1,260
+| Stage 2: 53 cars on borrowed track | 241 | 108 to 863
+| The first line, all paid back, a port at both doors | 4,750 | 3,030 to 7,810
+| The first line, all paid back, swap yards at the city ends | 6,590 | 3,870 to 12,520
+| The whole line, all paid back, a port at both doors | 16,930 | 10,490 to 29,680
+[id=None]
+[id=ch11]
+# 11The freight
+Sums
+work/factory-planner/make_demand.py
+demand.csv
+not_counted.csv
+This is the part that can stop the project. We could name four shippers with freight between places on the line. Company pages say what a plant makes. They don't say how much it ships or where, so every count below is a guess, and none is proven.
+| From and to | Who and what | Line miles | Boxes a day, guess
+| Cleveland to Columbus South | Cleveland-Cliffs, cold-rolled steel coil^48 | 143 | 27 (7 to 59)
+| Middletown to Columbus South | Cleveland-Cliffs, cold-rolled steel coil | 94 | 27 (7 to 59)
+| Lima to Dayton | Procter & Gamble, bottled laundry soap and softener^49 | 72 | 24 (2 to 110)
+| Columbus North to Cleveland | Anheuser-Busch, beer^50 | 127 | 8 (2 to 15)
+| Columbus South to Sidney-Anna | Rumpke, baled paper and cardboard^51 | 108 | 6 (2 to 13)
+| Columbus South to Dayton | Rumpke, baled steel and aluminum cans | 70 | 1 (0 to 2)
+| All we can name | | | 92 (21 to 257)
+About 1,240 boxes a day (340 to 4,200, guess) already move inside Ohio, go far enough, fit a box and pass near the line. The big new plants in chapter 12 would add about 1,762. That makes about 3,090, against 4,750 to pay back the first line and 10,000 you asked us to plan for.
+Why is it so thin? Most Ohio freight goes a short way. The average ton that stays in the state travelled 46 miles in the newest survey we could open, from 2002^52. A trip on our line only beats a truck after about 55 miles. To reach 10,000 a day, the line would have to win about one in five of the trucks on I-71^53.
+## What would change it
+- Signed contracts in which the shipper pays even if it sends nothing. Ask for these before each stage.
+- The longer car for 53 ft boxes. The light goods most warehouses ship need it.
+- Handoff ports at each end of I-71, where trucks that only cross Ohio trade boxes and turn for home. About 1,100 loads a day could do that. If a fifth did, that is 217 boxes a day, and it is only 6% cheaper than trucking on (guesses).
+- New factories beside the ports. Thirteen of the twenty new sites we found lie within a mile of the line.
+[id=None]
+[id=ch12]
+# 12The big projects
+Sums
+work/factory-planner/mega.md
+work/factory-planner/mega.py
+work/lead/mega2.py
+work/lead/water.py
+You asked for a plan that makes Ohio a leading place to build things, with these projects on the map. They are ideas in this plan. No company has agreed to any of them, and none of their freight counts toward the 92 boxes we can name.
+[IMG alt=None src=(a full path on the owner's computer)]
+Figure 19. The whole plan on a scale model of Ohio. The plants are drawn far larger than life so they can be seen.
+[IMG alt=None src=(a full path on the owner's computer)]
+### Four reactors
+Perry, on Lake Erie
+With one down for fuel, the other three still cover the average needs of everything in this plan, with about 300 megawatts to spare. If all of it peaked in the same hour they would be about 700 short, so the plant stays tied to the grid. The hard part is finding an owner.
+| Power | 4,468 megawatts
+| Cost | $42 billion ($28 to $52)^54
+| Time | about 14 years (guess)
+[IMG alt=None src=(a full path on the owner's computer)]
+### Steel mill
+Jeffersonville, beside the line
+Ten million tons a year, made by melting scrap. That is about a tenth of all the steel the country uses^55. It is drawn to run with about 690 people (chapter 13). The ground is flat, but would have to be pieced together from farms, and nobody has asked the owners.
+| Power | 711 megawatts
+| Cost, guess | $13 billion ($9 to $19)
+| Boxes a day, guess | 456 out, 99 in
+[IMG alt=None src=(a full path on the owner's computer)]
+### Chip plants
+New Albany, beside Intel
+Eight factories, four times what Intel is building there now^56, and a plant that slices the silicon. The hard part is customers for that many chips. Very little of it needs a box.
+| Power | 1,751 megawatts
+| Cost, guess | $160 billion ($112 to $212)
+| Boxes a day, guess | 84
+[IMG alt=None src=(a full path on the owner's computer)]
+### Whirlpool, four times bigger
+Clyde, 4 miles from the loop
+Washers, other consumer goods and electric motors, the motors in our cars among them. Clyde makes about 4 million washers a year today^57. Sixteen million is more than all of America buys, so many would go abroad.
+| Jobs | about 12,000
+| Cost, guess | $2.7 billion ($2 to $5)
+| Boxes a day, guess | 556, or 423 of 53 ft
+[IMG alt=None src=(a full path on the owner's computer)]
+### Lockheed Martin and RTX
+In or near Toledo
+Two large plants making military goods. Parts and metal come in by the line like any other freight.
+[left out by the auditor: military freight, finding 1 in read9_report.md]
+[left out by the auditor: military freight, finding 1 in read9_report.md]
+[IMG alt=None src=(a full path on the owner's computer)]
+### Amazon
+Toledo, Cleveland, Columbus, Dayton, Cincinnati
+A very large center in each city, with factories next door for its own brands: paper goods, soap, mattresses, pet food. It ships in 53 ft boxes, so it needs our longer car.
+| Centers | five, about 3 million sq ft each
+| Factory sites | five, about 1 million sq ft each
+| Boxes a day, guess | 400 (150 to 850)
+[IMG alt=None src=(a full path on the owner's computer)]
+### Water plant and pipes
+Columbus, with pipes beside the track
+It cleans water the city has already used and sends it to the mill and the chip plants. Columbus treats 179 million gallons a day^58 and has said it could recycle 40 million^59. The two plants need about 37 million.
+| Pipe | 74 miles, 30 and 36 in across
+| Cost, guess | $0.9 billion ($0.5 to $1.8)
+[IMG alt=None src=(a full path on the owner's computer)]
+### A second train yard
+Rickenbacker, south of Columbus
+Sea trains stop here today. A second yard would move their boxes straight onto our cars. The automated factories send their far-off goods out by train too, so it has to be ready before their second park (chapter 13).
+| Cranes, yard | $354 million ($286 to $440)
+| Boxes a day, guess | 1,617, more than half of them from the factories
+## Power and water
+The steel mill, the chip plants, the line, the automated factories and the ten projects of chapter 14 need about 3,053 megawatts on average. Four reactors make 4,468, and 3,351 with one down for fuel. At the worst hour, with every load at its peak together, three reactors fall about 700 short. The mill can switch off 424 at such an hour, and two spare gas plants of 200 each close the rest.
+Those gas plants come first. The first reactor can't run before 2041, and by then six chip plants would already stand. So each brings its own gas power, as Meta does beside its data center in New Albany. The state approved that 200-megawatt plant in June 2025^60, and it ran in late July 2026^61. Ours would take eight of that size, about $4.8 billion ($3.2 to $6.4 billion, guess), paid by the chip makers. When the reactors run, two stay as spares.
+You said the lakes could be given up for water. They don't need to be. Lake Erie's water can't legally go to Jeffersonville or New Albany, which lie outside its basin^62, and reused city water covers both. Projects on the lake side can still use the lake.
+[left out by the auditor: military freight, finding 1 in read9_report.md]
+[left out by the auditor: military freight, finding 1 in read9_report.md]
+[left out by the auditor: military freight, finding 1 in read9_report.md]
+[id=None]
+[id=ch13]
+# 13Beating China's prices
+Sums
+work/lead/china/beat.py
+china/reach.py
+china/mill.py
+china/factories.py
+china/power.py
+china/chain.py
+You asked for Ohio to beat Chinese goods, with many automated factories. We priced 35 kinds of goods that America buys from China^67. Each time we took one 40 ft box, made there or here, and brought it to the same door. We started from what Chinese factories charge at their own port and from the cost tables their makers print. Then we changed only what differs here: pay, robots, steel, parts, the building, and no ocean trip. Two kinds borrow a cost table: plastic boxes from a maker of plastic tableware, and safety glass from a maker of car glass whose books count its Ohio plant too.
+With no import tax, an ordinary Ohio plant loses on all 35. With the whole plan running, Ohio could win, but only on some goods. (Today's import taxes already put an ordinary plant ahead on 17 of them, as long as China stands still. If China answers, on 7.) The rule is simple: make what a ship is worst at. The trip from China costs about $6,800 a box. That is 19% to 41% of the price of big, light, cheap goods like tables, tubs and bottles. For computers it is 4%, so no robot can make up the difference.
+Seven kinds pass two tests. First, with no import tax at all, Ohio is cheaper at its own door. Second, China buys the same robots and cuts its prices a tenth, today's import taxes stay, and Ohio is still cheaper for more than half of Americans. We ask for a win in 3 tries out of 4 each time.
+[SVG chart]
+  svg: An ordinary Ohio plant
+  svg: The whole plan, no import tax
+  svg: China copies it, older taxes only, average U.S. door
+  svg: 15% dearer
+  svg: 10% dearer
+  svg: 5% dearer
+  svg: same price
+  svg: 5% cheaper
+  svg: 10% cheaper
+  svg: 15% cheaper
+  svg: Paper cups and boxes
+  svg: 9%
+  svg: Wood tables, desks and shelves
+  svg: 9%
+  svg: Vinyl floors
+  svg: 9%
+  svg: Bottles and jars
+  svg: 13%
+  svg: Safety glass
+  svg: 10%
+  svg: Plastic boxes, bottles and bags
+  svg: 5%
+  svg: Sofas and padded chairs
+  svg: 5%
+[/SVG]
+Figure 20. The seven kinds we would make. The line under each name runs from an ordinary Ohio plant to the whole plan, both at a door in Ohio. The open dot is the hard case: China copies the robots, courts strike down the newest import tax, and the goods go to the average American's door.
+| Goods, the surest first | Factories | Ohio door, no import tax | China answers, today's taxes | China answers, older taxes only | Import tax it needs | It pays today
+| Paper cups and boxes | 1 | +9% (+2% to +16%) | +12% | +7% | 18% | 37.5%
+| Wood tables, desks and shelves | 6.5 | +9% (+2% to +16%) | +10% | +5% | 19% | 37.5%
+| Vinyl floors | 2 | +9% (+2% to +15%) | +9% | +4% | 24% | 37.5%
+| Bottles and jars | 1 | +13% (+1% to +22%) | +8% | +2% | 28% | 37.5%
+| Safety glass | half a one | +10% (−1% to +18%) | +7% | +2% | 27% | 37.5%
+| Plastic boxes, bottles and bags | 4.5 | +5% (−3% to +12%) | +7% | +2% | 28% | 37.5%
+| Sofas and padded chairs | 7 | +5% (−2% to +12%) | +5% | −4% | 34% | 42.3%
+The rate on sofas counts the rise in the tax on wood furniture that starts on January 1, 2027^68.
+The two middle columns are for the average American's door. Without any import tax and with China standing still, the seven run from −4% to +6% there. If China answers and there is no tax, none of them wins. Against China alone, this plan needs an import tax of about 28% on six of them and 34% on sofas. Today they pay 37.5% or more: an older tax from 2018^66 and a new one from July 2026^65, which importers and states are fighting in court.
+Those taxes may not last. We guess that the older one has 80 chances in 100 of still standing in 2030, the one on wood furniture^68 50, and July's 35. So the plan asks Congress for one lasting tax before the first park is built. If Congress says no, it should stop at paper cups and boxes, wood tables, desks and shelves and vinyl floors. Those three still win for most Americans with the older tax alone.
+## Where the lead comes from
+| What Ohio has | Against China, over the seven kinds
+| An ordinary plant, as American plants run today | −13% to −6%
+| Robots anyone can buy now, running day and night | −5% to +5%
+| Our own mill's steel at cost | −2% to +5%
+| Robots from Texas as well: the whole plan | +5% to +13%
+| The same, and today's import taxes on China's goods^65,66 | +23% to +29%
+| The same, but China buys the robots too and cuts its prices a tenth | +12% to +18%
+| Robots from Texas never come, today's taxes stay | +16% to +23%
+All of these are at a door in Ohio. Robots and no ocean trip make the lead. Our line adds 1 point at most. Its real job is to link the parks, the mill and the trains. It needs the factories more than they need it: they can open on trucks, years before the line does.
+## If our guesses are too kind
+These are sums. The chances we print only show how far our own guesses spread, not how likely it is to come true. So we made the hard guesses harder, with no import tax:
+| If | The seven kinds, at a door in Ohio | Still pass
+| Our own guesses, as above | +5% to +13% | 7 of 7
+| American goods cost what Canada really paid for them^67 | +1% to +11% | 5 of 7
+| Robots do 60% of the work, not 85% | even to +8% | 4 of 7
+| Parts and materials cost a fifth more here | −2% to +9% | 2 of 7
+| The trip from China gets a third cheaper, and ours dearer | −4% to +6% | 2 of 7
+| The last three at once | −15% to −3% | 0 of 7
+| The last three at once, with today's import taxes | +7% to +17% | 7 of 7
+One real check went against us. We guessed that goods from an American plant sell for about 1.25 times what the same goods from China do. Canada buys from both. In 2025 it paid 1.3 to 1.9 times as much for the American ones, over five of these goods. It is a rough test, because they aren't quite the same goods. With Canada's prices two kinds miss our bar of 3 chances in 4: plastic boxes, bottles and bags (74 in 100) and sofas and padded chairs (61 in 100). Only a real container, made here and priced, can settle it. That is the first step below.
+## China isn't the only rival
+In these seven kinds Vietnam sells America 28% of what it buys abroad, and China 17%^67. Take a country that pays half of China's wages. With today's taxes all seven kinds still beat it for most Americans, by 2 to 6%. If it copies the robots too, none do. Its goods pay about 12.5% today, and would have to pay 18 to 38%. So the tax has to cover every low-wage country, not only China. One tax of 29% on all of them would do for six kinds, and 38% for the sofas. (Guess: we halved the pay and changed nothing else.)
+It isn't quite the same trade, though. A padded seat with a wood frame costs America about $130 from Vietnam and $44 from China. So Vietnam mostly sells dearer kinds, and our sofas are mostly padded chairs.
+## Robots, and crews that never stop
+Every factory runs day and night on four crews. They work 12-hour shifts on the 3-2-2 pattern^69, 42 hours a week on average. The 24 factories need about 10,180 people. Run the way plants are today, the same goods would take about 34,800. The robots have to come from Texas for that. With the ones anyone can buy now it is about 20,900 people.
+They need about 12,900 robots. You told us Texas will build 300,000 a month, so that is 1.3 days of its work. It is a very big number: the whole world installed about 600,000 factory robots in 2025^70. Our plan doesn't lean on it, since North America already orders about 3,700 a month^71. For each hour of a person it replaces, a robot costs about $6.32 with today's machines and $6.78 with the Texas ones. A factory worker costs $48.92 an hour here^72 and about $7 in China^73.
+What nobody has shown is how much of the work they can do. We say 85%, and less for sofas (guess).
+## A steel mill with almost no labor cost
+| In a ton of steel coil | $
+| Scrap and iron | 491
+| The mill itself, paid back over 15 years | 206
+| Gas, lime, alloys, rolls, spare parts | 169
+| Standing still a fifth of the time | 50
+| Power | 47
+| Office, selling, insurance | 18
+| People | 11
+| Robots | 3
+| Paid by the grid and by slag buyers | −5
+| A ton, all in | 995
+You asked for net zero labor. The average U.S. mill puts $134 of pay into a ton^74. Texas's newest big one, scaled to our size, would need about 2,000 people, or $28 a ton^75,76. Ours is drawn for 690 people and $11, and with robots from Texas for 360 and about $6 (guesses).
+So labor falls to about 1% of the cost of a ton. That is close to zero, but not zero. On the books, only robots from Texas could bring it to zero. The grid pays a mill that switches its furnaces off when power is short^77, and slag sells. At full size that covers the smaller payroll in about 23 cases in 100 at the grid prices of the last few years, and 57 at the price set for 2028. With 690 people it never does.
+Most of that income is really money off our own power bill: the same grid price costs the mill about $84 million a year. And an hour sold to the grid can't also cover this plan's own worst hour (chapter 12). The lines in the table are each the middle of their own draws, so they add up to $990, not $995.
+Our ton costs about $995. Steel sells for $1,415 here today^78 and $443 in China^79. So we beat America's price, not China's. If the import tax on steel went and the price fell back to its 2024 level of $695^80, the mill would lose about $300 on every ton. And our factories need only 0.3 of its 10 million tons a year, because the goods that win are made of wood, plastic, glass and paper. The rest needs other buyers. The way round it is to build it in steps, 1.5 million tons first.
+## Which factories, and where
+[IMG alt=None src=(a full path on the owner's computer)]
+[IMG alt=None src=(a full path on the owner's computer)]
+Figure 21. Two scale models of what we have in mind. Left: a park of six factories, with the line running through it. Right: inside one of them.
+| Park | Miles from the south end | Full-size factories | People
+| Clinton County | 26 | 5 | 2,260
+| Fayette County, beside the mill | 42 | 4 | 1,810
+| Morrow County | 145 | 10 | 4,520
+| Ashland and Medina Counties | 189 | 3.5 | 1,580
+A full-size factory ships 18,250 boxes a year, about what LG's washer plant in Tennessee ships^81 (guess from its machines). All 24 would make goods worth $9.4 billion a year at China's prices, a quarter of what America buys abroad in these kinds. They cost about $6.9 billion ($4.2 to $10.5 billion, guess). That is owners' money, not the public's.
+Goods for people more than 500 miles away leave by train. They ride our longer cars to Rickenbacker in 53 ft boxes, and parts come back the same way: 746 boxes a day. The train yard there has room for only four of the 22.5 full-size factories, so a second yard has to open first (chapter 15). The rest leave by truck from the factories' own docks. That is why most factories stand in Morrow County, far from every train yard. This freight earns the line only $23 million a year, because it goes a short way. It brings the freight list to 4,522 boxes a working day. All of the list together earns 1.5 times what the whole line costs to run (chapter 10).
+## Where Ohio's goods win
+[SVG chart]
+  svg: ME
+  svg: VT
+  svg: NH
+  svg: WA
+  svg: ID
+  svg: MT
+  svg: ND
+  svg: MN
+  svg: IL
+  svg: WI
+  svg: MI
+  svg: NY
+  svg: RI
+  svg: MA
+  svg: OR
+  svg: NV
+  svg: WY
+  svg: SD
+  svg: IA
+  svg: IN
+  svg: OH
+  svg: PA
+  svg: NJ
+  svg: CT
+  svg: CA
+  svg: UT
+  svg: CO
+  svg: NE
+  svg: MO
+  svg: KY
+  svg: WV
+  svg: VA
+  svg: MD
+  svg: DE
+  svg: AZ
+  svg: NM
+  svg: KS
+  svg: AR
+  svg: TN
+  svg: NC
+  svg: SC
+  svg: DC
+  svg: OK
+  svg: LA
+  svg: MS
+  svg: AL
+  svg: GA
+  svg: TX
+  svg: FL
+[/SVG]
+This map is for the second test: China copies the robots, and today's import taxes stay. The darker the state, the more of our seven kinds are cheaper there from Ohio. Each kind wins where 77% or more of Americans live^82.
+China keeps the West Coast, where its ships land. A box from Los Angeles to a store there hardly travels. Ours would cross the country.
+## The chain, link by link
+All of this works only if every link holds. Of 17 links, 14 hold with a condition and three are missing. No sum can make the missing ones: they are people who have to say yes.
+| Link | Where it stands | The cheapest way to mend it
+| Price
+Holds with a condition | With no import tax, an ordinary Ohio plant loses to China on all 35 kinds of goods we priced. With the whole plan running, 14 have at least 3 chances in 4 of costing less from Ohio, still with no tax. We picked the seven that also hold up when China answers: 5 to 13% cheaper. | It is still only a sum. Pay plants that stand today to make one real container of each kind with robots, and compare the bills. Each kind then passes or fails alone.
+| China's answer
+Holds with a condition | China can buy the same robots and cut its prices a tenth. While today's import taxes stay, all seven kinds still win for more than half of Americans. With only the older taxes, three do. With no tax, none. And the taxes may not last. Our guess is that the older ones have 80 chances in 100 of still standing in 2030, the one on wood furniture 50, and the new one of July 35. | Before the first park is built, ask Congress to put the tax on these seven kinds into law for the 15 years it takes to pay the factories off. They need 18 to 34%. Today they pay 37.5%, and sofas 42.3% from January 1, 2027. Build sofas and padded chairs last. If Congress says no, stop at paper cups and boxes, wood tables, desks and shelves and vinyl floors, which hold with the older taxes.
+| Vietnam and the rest
+Holds with a condition | China isn't the biggest seller of these goods. Vietnam sells America 28% of what it buys abroad in them, China 17%. Against a country that pays half of China's wages, all seven still win for most Americans with today's taxes. If it copies the robots too, none do (guess: we halved the pay and changed nothing else). | Write one tax for every low-wage country, not only China. Goods from Vietnam pay about 12.5% today. They would have to pay 18 to 38%. One tax of 29% on all of them would do for six kinds, and 38% for the sofas.
+| Buyers
+Missing | No store has ordered anything. Even the first two factories, at half size, need someone to take 18,250 containers a year, about $609 million of goods. All 24 would need a quarter of everything America buys abroad in these goods. American plants make some of them too, and they aren't in our sums. | Get store chains to sign for 70% of three years of goods before a factory is built.
+| Robots
+Holds with a condition | The factories need 12,900, about 1.3 days of the 300,000 a month from Texas. But we count on them for 85% of the work, less for sofas (guess). Nobody has shown that. | Run two factories for a year with robots anyone can buy today. With today's import taxes all seven kinds win that way too, as long as China stands still.
+| People
+Holds with a condition | The 24 factories need about 10,180 people on four crews, or 20,900 with the robots of today. About 1,050 of them need long training, up to 310 new ones in the busiest year, with those who leave replaced (guess). Ohio has about 350 robot technicians today, and all its apprentice programs together finish about 3,200 people a year. In 2038 the building work would take 2,130 ironworkers. Ohio has 2,290. | Start the classes in 2028, five years before the first park opens, and train ironworkers in them too.
+| Parts and tools
+Holds with a condition | The factories buy about $5.4 billion of parts and materials a year. At first about 17% of that would come from abroad (guess). | Leave the sofas for last: the other 17 plants need only about 9% from abroad. Bring a mold shop and a box plant into the first park, and a foam maker with the sofas.
+| Steel
+Holds with a condition | The goods that win use little steel, about 290,000 of the mill's 10 million tons a year. So the factories don't have to wait for the mill, and the mill has to live on other buyers. At $995 a ton it would undercut today's price of $1,415. Nobody has been asked. | Begin with 1.5 million tons a year, for about $2.6 billion (guess), once buyers sign for 1,050,000 tons a year at $1,070 or more, which is what a ton from that first piece costs. Sell to everyone at one open price, because the law frowns on a special price for our own factories.
+| Power
+Holds with a condition | With one reactor down, the other three cover what the whole plan uses on average. At the worst hour they fall about 700 megawatts short, and the mill can switch off 424. The reactors have no owner, and the first can't run before 2041. By then six chip plants would already stand. | Until the reactors run, each chip plant brings its own gas power, as Meta does in New Albany. That 200-megawatt plant ran 14 months after the state said yes. Later two of them stay as spares and close the gap. The first factory park needs only about 86 megawatts, from the grid.
+| Water
+Holds with a condition | The mill and the chip plants need about 37 million gallons a day and the factories about 3 million more (guess). Columbus has said it could recycle 40 million, so almost nothing is left over. | Build the chip plants in steps. They use the most.
+| Land and law
+Holds with a condition | Ohio can take farmland for the line, at a price a jury sets. It can't take land for the factory parks, so owners there must want to sell. And a lease that makes a factory ship on our line may break federal law. | Tie the promise to ship to the money for each factory's siding, as Ohio's rail agency already does. A lawyer must check all of this.
+| The factories' money
+Missing | The 24 factories cost about $6.9 billion (4.2 to 10.5, guess). That is their owners' money, and no owner has been asked. | Start with two at half size in standing buildings, for about $276 million (guess).
+| The line's money
+Holds with a condition | The megalopolis tax pays to build the whole line in about 6.5 years. Freight then has to pay only to run it. With everything in this plan built, the first line alone earns three times its upkeep, and the whole line 1.5 times. But the loop costs $167 million a year to keep up and brings in $119 million, so it leans on the first line. If shippers keep a fifth of the truck's price, the whole line only breaks even. Freight never pays back the price of the line: it falls about $1.2 billion a year short. That is the public's gift, as a highway is. | Pass the tax first. Dig once signed freight pays the first line's upkeep, $81 million a year, or about 1,110 average boxes a day. Start the loop only when the boxes riding and signed pay for both, $249 million a year. Or build two short branches in its place, to Toledo and to Dayton: they pay their own upkeep in 81 of 100 of our sums, the loop in 7.
+| Train yard
+Holds with a condition | Six in ten containers from the factories go to people more than 500 miles away, so they leave by train. The yard at Rickenbacker has room for about 37,200 more a year, there and back. That is four full-size factories, and the plan has 22.5. | The first park fits. Start a second yard, for about $350 million, as soon as that park is built. Today's took two years and seven months, so the new one would be ready before the second park. Ask the railroads first: they have to run the trains, and nobody has.
+| Permission
+Missing | The line needs seven yeses, from Ohio's lawmakers to the federal railroad agency. The odds of each are a guess. If they have nothing to do with each other, all seven come through less than 1 time in 100. If they stand or fall together, it is 35 in 100. The last one, freight with nobody aboard, is the hardest. | If only that last yes comes late, open with two people on every string, for about $78 a box. The factories don't need any of the seven.
+| Driverless trucks
+Holds with a condition | They could be common before the first line opens. If their fee falls to 25 cents a mile (guess), a truck trip costs about what our line does with swap yards. That would help the factories and hurt the line. | Look at truck prices again before anyone digs. Give each factory its own loading port, because that is where the line still wins.
+| Time
+Holds with a condition | The first two factories could sell goods in 2029, long before the line opens in 2040. Until then trucks carry the containers, at about $90 more each than our cars would cost. But every date here takes each test as passed the first time, and stores would have to sign by the end of 2027. | Don't wait for the line, the mill or the reactors. Each starts only when the step before it has worked, so a late step delays itself and not the rest.
+## What comes first
+No step gets its money until its test is passed. The years and the money are guesses (work/build-planner/factories_first.py). Each year has its range beside it: nine tries in ten fall inside.
+| Likely year | Step | $ billion | Only if
+| 2027
+2027 to 2027 | Sell the ride first, on hired trucks. For 90 days a small desk sells round trips between Columbus and Cleveland, 5% under a truck's price. It passes if about 91 loads a day book again. It also shows how empty trucks really run. If nobody ships, it costs about $0.2 million. The idea is from your second PDF. | |
+| 2027
+2027 to 2028 | Test rigs, votes and paperwork. The lock and the brakes go on test rigs. Lawmakers vote on the megalopolis tax, and Congress on the import tax. In 2028 the reactors' paperwork and the first robot classes start. | 0.009 (0.004 to 0.02) |
+| 2028
+2028 to 2029 | A small public test hall opens near Columbus. It is rented, and it is the first piece of the public research center. Robots try tables and plastic boxes here first. Later the robots from Texas try them too, and a sofa. | 0.03 (0.02 to 0.05) | Ohio signs a lease and sets the money aside. The law for the whole center can come later.
+| 2029
+2028 to 2030 | Two half-size factories in standing buildings. Wood furniture and plastic boxes, made with robots anyone can buy today. They sell close to home and ship by truck. | 0.3 (0.2 to 0.4) | Stores sign for 70% of three years of goods, and robots do 45% of the work in the test hall.
+| 2031
+2030 to 2031 | A year of real costs is on the books. This is the first big test, and each kind of goods passes or fails alone. By our own sums at least one of the two passes at the first try in 63 of 100 cases, and both in 33. Paper cups, floors and glass get test runs in plants that stand today. | |
+| 2033
+2031 to 2035 | The first park sells goods: four factories in Fayette County. Wood furniture, plastic boxes, paper cups and vinyl floors. | 1.1 (0.6 to 1.7) | Its goods passed that test with room for China to cut its prices, and Congress has put the import tax into law.
+| 2033
+2031 to 2035 | The first piece of the steel mill runs, 1.5 million tons a year. Our own factories need very little steel, so the mill stands on other buyers. | 2.6 | Outside buyers sign for 1.05 million tons a year at $1,070 a ton or more.
+| 2033
+2032 to 2035 | The first of eight chip plants opens. A new one starts about every 17 months from 2029, and each takes four years (guess). Each brings its own gas power until the reactors come. | | A chip maker signs up. None has been asked.
+| 2033
+2033 to 2034 | The whole research center opens at Jeffersonville. Test cars drive 900,000 miles on its loop without a breakdown before anyone digs. Its robots learn to sew whole sofas. | 0.64 (0.54 to 0.76) | At least one of the first two factories has passed its test.
+| 2035
+2034 to 2037 | Digging starts on the line. The factories ship by truck until it opens. | | The cars pass their tests, the megalopolis tax is law, and signed freight pays the first line's upkeep: $81 million a year, or about 1,110 average boxes a day.
+| 2036
+2034 to 2040 | A second train yard opens at Rickenbacker. It handles 1,600 containers a day: the factories' own, and the sea boxes our cars take over from trucks. | 0.35 (0.29 to 0.44) | The first park is built, and its goods fill most of the room today's yard has left.
+| 2039
+2036 to 2042 | 17 factories are open, all but the sofas. Morrow County's park fills up, and glass joins the list. | 3.4 (2.1 to 5.2) | The first park has been busy for six months at that cost.
+| 2040
+2037 to 2045 | The first line opens. 227 miles, Cincinnati to Cleveland. | 6.1 (4.5 to 8.5) |
+| 2040
+2037 to 2044 | All 24 factories are open. The sofas come last. They need the robots from Texas and today's import taxes. | 2.2 (1.3 to 3.3) | Two years have shown how China answers, and robots do 54% of the work on a sofa.
+| 2041
+2039 to 2043 | The first of four reactors runs. Until then the chip plants make their own power from gas, and the rest runs on the grid. The reactors' paperwork has to start in 2028, before any factory has proved itself. The big money waits. | | Before any concrete, the chip plants sign for the power.
+| 2047
+2042 to 2057 | The whole line and the whole mill run. All five cities, 10,000 boxes a day. Ten million tons of steel a year. | | The loop starts only when the boxes riding and signed pay for running both lines, $249 million a year. The mill's first pieces are busy.
+The first big test could go either way. Each of the two small factories must beat China by 12 points with only the older import taxes counted, because that is about what China can win back by copying the robots and cutting its price. It must also be level with Vietnam. By our own sums at least one of the two passes at the first try in 63 of 100 cases, and both in 33. Finding out costs about $276 million, before the first park takes $1.1 billion.
+ChatGPT attacked this whole chain for us, and seven of its points held. We had let digging start only once nine in ten of all the boxes on our list were signed. We had the import tax settled after the first park, not before it. We tested two kinds and built four. Those are mended above. One can only be said plainly: the freight never pays back the price of the line. With every project built, the whole line falls about $1.2 billion a year short (chapter 10). That part is the public's gift, as a highway is.
+[id=None]
+[id=ch14]
+# 14Getting to 5,000 a day
+Sums
+work/mega-5000/mega5000.py
+work/lead/settle6/flows.py
+work/lead/settle6/total.py
+You asked where Ohio could put enough big projects to bring 5,000 boxes a day and pay for the line. We looked at land that is for sale near the first line and counted what each project would send, one trip at a time. Then we added the automated factories you asked for (chapter 13). A trip counts only if it beats a truck and both its ends touch the line. Everything together comes to about 4,520 boxes a day, not 5,000. No owner or company has agreed to any of it, and most of the counts are guesses.
+[SVG chart]
+  svg: The steel mill at Jeffersonville
+  svg: most of its freight by box
+  svg: $80M1,084 a day
+  svg: A second train yard at Rickenbacker
+  svg: Columbus
+  svg: $61M749 a day
+  svg: Amazon
+  svg: Whirlpool and the chip plants
+  svg: $41M754 a day
+  svg: An iron plant at Lorain
+  svg: $27M239 a day
+  svg: 24 automated factories
+  svg: in four parks
+  svg: $23M870 a day
+  svg: Freight that already moves
+  svg: $20M402 a day
+  svg: A food and drinks campus at Wilmington
+  svg: $19M154 a day
+  svg: A park for steel users at Lodi
+  svg: $13M103 a day
+  svg: A car plant at Wilmington
+  svg: its parts makers at Seville
+  svg: $10M88 a day
+  svg: Paper mill at Mansfield
+  svg: server racks
+  svg: $4M77 a day
+  svg: Everything on this list
+  svg: 4,522 boxes a day
+  svg: $298M
+  svg: $81M keeps it running
+  svg: $477M pays back its price too
+[/SVG]
+Figure 22. What each source of boxes would earn the first line in a year, in 2026 dollars, and how many boxes a day it sends. The first dashed line is what it costs to keep the first line running. The second would pay back its price as well.
+Boxes alone don't tell you if it pays. A box of steel takes the place of a little more than one truck: our car carries 29 tons, an open trailer about 24, and Ohio lets a coil truck weigh 120,000 pounds^85. A long trip saves more than a short one. So we added up dollars. The megalopolis tax pays to build, so the first line has to earn only its upkeep, $81 million a year. The list earns about $298 million there. To pay back the price of the line too, it would have to earn $477 million, and the list gets to 62% of that. Without the tax, and with half of the money from Washington, it would cover 99% of what Ohio's half costs, at a chance of 49%. Without the automated factories the list is 3,650 boxes a day and covers 92% of it.
+## What would make it surer
+- The megalopolis tax, your choice since. It pays for the line in cash (chapter 10). Then the first line has to earn only its upkeep, $81 million a year, and the list earns 3.7 times that. Once the loop is built both lines have to be kept up, and the list earns 1.5 times what that costs.
+- Without the tax, Washington's share. The list pays back the rest if Washington gives about 51%. One time in twenty it takes more than 84%. The law lets it pay 90% of most work on Interstate highways^86. Our line isn't a normal road, so Congress would have to say it counts (our reading).
+- Payments that rise with prices. If Washington gives half, and the yearly payments start low and rise 2% a year, the list earns 123% of what Ohio needs in the first year. That works out in about 75% of our draws.
+- More of today's loads. We count a quarter of the 1,240 loads a day that could ride (guess). If all of them did, the list would reach about 5,450 a day and cover 116% of Ohio's half.
+Shippers would have to pay the full truck price in the last three.
+This count is stricter than the 3,090 in chapter 11, which takes every load that could ride. Most Whirlpool washers leave Ohio by road, so only the few with both ends near the line are in it.
+We had this too high at first. The first sum said 4,680 boxes and $402 million a year. Our own audit found that it let every load ride that could, set steel against the wrong truck, and left out the track to Lorain. Side tracks and the train yard's cranes are now paid for too.
+| Project | Where^87,88,89 | Land | Boxes a day, guess | What could stop it
+| Iron plant, by the lake | Republic Steel's idle mill, Lorain | 435 acres, 8 miles off | 239 | Trains. The iron would fill one a day
+| Food and drinks campus | Tolliver Fields, Wilmington | 281 acres, 6.3 miles off | 154 | Water is bottled close to the people who drink it
+| Tube mills and rack makers | Commerce Park 71, Lodi | 165 acres, 0.5 miles off | 103 | The steel mill has to come first
+| Warehouses for goods from the sea | North Royalton | 118 acres, 2.3 miles off | 91 | Cleveland and Cincinnati have train yards of their own
+| Car plant, 300,000 cars a year | North Nelson Avenue, Wilmington | 501 acres, 3.7 miles off | 89 | No car maker has said it would come
+| Scrap yards | 350 Center Street, Seville | 96 acres, 1.1 miles off | 61 | Other mills want the same scrap
+| Recycled paper mill | Ontario Commerce Park, Mansfield | 175 acres, 7.2 miles off | 57 | Pratt's mill at Wapakoneta^83 already wants Ohio's old boxes
+| Farm goods, loaded into empty boxes | Ashland | 59 acres, 0.2 miles off | 27 | River barges and grain trains are cheap
+| Furniture and other bulky goods | 220 Tappan Drive North, Mansfield | 110 acres, 6.8 miles off | 24 | Most of what they sell leaves Ohio
+| Server racks | SoftBank's plant, Lordstown | in use | 20 | They may ship to other states
+The steel mill carries the list, on our high guess. Chapter 12 sends 40% of its steel by box. Here it is 70%, with all its iron and a third of its scrap. At 40% the list is 4,050 boxes a day and covers 86% of Ohio's half. Without the mill, and the plants that only exist because of it, the count falls to 3,100 a day and covers 37% of the full price, or 59% of Ohio's half. Before the loop opens, the first line would carry about 3,330 of these boxes a day and cover 85% of Ohio's half. The track has room: we ran a longer list, 4,621 boxes a day, over the hills in the middle of I-71. 100% came in on time on an ordinary day, and 94.9% with the worst track shut for two hours, just under our 95%. We haven't run it again on the new route.
+The ten projects need about 251 megawatts, 8 million gallons of water a day, 14,910 workers and $8.0 billion of other people's money. The water is there, and chapter 12 counts their power. Workers were the tight part. Run the way plants run today, everything in the plan took 45,000 people, about one in five of the Ohioans now out of work^84. With the same robots everywhere it takes about 34,500 (32,300 to 40,100, guess), the 24 automated factories included. That is one in 6.
+Both ends need a loading spot. If an ordinary truck has to do one end of each trip, 140 of the 840 new boxes a day cost more than trucking all the way, and the whole list covers only 18% of Ohio's half. Lorain is the one place where trucks do the first 25 miles, about $270 a box (guess). Building that piece of the loop early would cost about $750 million, more than the iron earns.
+One of the ten, the makers of furniture and other bulky goods, can't pay for its own side track, so it isn't in the count. The 24 automated factories make those goods on a far larger scale. Some import, food and paper boxes may be today's loads again. We count only a quarter of those, so the overlap is small (guess). We also asked ChatGPT what big freight we had missed. It named five flows, 83 boxes a day in all, and two were already counted.
+[id=None]
+[id=ch15]
+# 15A line to the sea, and Ohio's own ports
+Sums
+work/sea-line/sea.py
+work/lead/settle6/sea_money.py
+work/ohio-ports/ports.py
+You asked for a big line from Columbus to a big port city. The best one is Newark and Elizabeth, beside New York. The line would be 530 miles long and cost about $23.5 billion ($17.5 to $33.1 billion), on top of the bill for Ohio. A box would take 12 hours. It doesn't pay yet, so we would not build it first.
+[SVG chart]
+  svg: Zanesville
+  svg: Wheeling
+  svg: Pittsburgh side
+  svg: Harrisburg
+  svg: Lehigh Valley
+  svg: Columbus
+  svg: Port Newark
+  svg: Baltimore
+  svg: Philadelphia
+  svg: Norfolk
+  svg: The line to the sea
+  svg: The first line in Ohio (dashed: the loop, later)
+  svg: Port trains to Columbus today, drawn straight
+  svg: Tunnel
+[/SVG]
+Figure 23. The line to the sea, and the ports we compared. The dotted lines are trains that bring sea boxes to Columbus today.
+| Port | 20 ft units in 2025 | Miles | Steepest 3 miles of road | Line and power, likeliest guess | Boxes a day to match a truck
+| Newark and Elizabeth, New Jersey | 8.9 million^90 | 530 | 3.4% | $21.5 billion | 3,860
+| Baltimore | 1.1 million^91 | 418 | 3.9% | $18.0 billion | 4,108
+| Philadelphia | 0.9 million^92 | 476 | 3.4% | $20.7 billion | 4,121
+| Norfolk, Virginia | 3.2 million^93 | 561 | 6.6% | $26.5 billion | 4,426
+Newark has the most trade and needs the fewest boxes. These four are compared on the likeliest guess for every price; the money above and below uses the middle of the draws, like the rest of this report.
+## Over the mountains
+[SVG chart]
+  svg: 0
+  svg: 1,000
+  svg: 2,000
+  svg: 3,000
+  svg: feet
+  svg: 0
+  svg: 100
+  svg: 200
+  svg: 300
+  svg: 400
+  svg: 530 miles
+  svg: Columbus
+  svg: Ohio River
+  svg: Highest point, 2,590 ft
+  svg: Allegheny tunnel
+  svg: Three more tunnels
+  svg: Susquehanna River
+  svg: Delaware River
+  svg: Port Newark
+[/SVG]
+Figure 24. The ground and our track, Columbus to Port Newark. Height is drawn about 60 times taller than length. Black arches are tunnels; the small marks are the five big river bridges.
+The track never climbs more than 3%, the same limit the first Turnpike was built to in 1940^94. That takes four new tunnels, 2.75 miles in all, beside the Turnpike's own, and five river bridges. A tunnel is priced at $290 million a mile, from a rail tunnel being built in Austria^95; the Turnpike's own price for a new road tunnel, $546 million a mile^96, is the high case. The mountain miles come to about $24 million a mile, tunnels included (guess). The Turnpike's own new road past the Allegheny tunnel, six lanes wide, is put at $105 to 132 million a mile^97. Each $10 million a mile more would add about $1.5 billion. The car we have can do it: it holds 45 mph on every climb with both batteries and never drops below 36% charge.
+| Stretch | Miles | What it follows | Line, $ million
+| Rickenbacker to I-70, by I-270 | 12 | farmland, then the middle of I-270 | 261 (206 to 447)
+| I-70 across Ohio | 110 | the middle of I-70 | 2,946 (2,351 to 5,233)
+| Down to the Ohio River and up past Wheeling | 20 | beside I-470 | 854 (627 to 1,491)
+| I-70 through western Pennsylvania | 58 | beside I-70 | 1,305 (992 to 2,082)
+| Over the mountains | 152 | beside the Pennsylvania Turnpike | 3,586 (2,735 to 6,089)
+| Past Harrisburg | 40 | I-76 and the middle of I-81 | 1,113 (877 to 1,931)
+| I-78 across eastern Pennsylvania | 76 | beside and in the middle of I-78 | 1,608 (1,271 to 2,735)
+| I-78 across New Jersey | 48 | the middle of I-78 | 1,493 (1,158 to 2,604)
+| Into the port | 15 | raised over the city to Port Newark and Elizabeth | 4,575 (3,323 to 6,935)
+## Does it pay?
+By truck, a box from Columbus to Port Newark costs about $1,710. Ours costs about $520 to run. To pay for the line as well, it needs 4,350 boxes a day riding end to end (3,080 to 6,310). Federal freight figures^98,99 suggest about 1,330 full trips a day on that route could fit our boxes, and we would likely win about 350 (guess). Four years of interest while it is built would raise the 4,350 to about 4,750. At 5,000 a day a box would cost $1,560, line and all.
+Joining it to our line takes care. With 5,000 sea boxes a day coming in at Rickenbacker, the junction there would jam and only 51% of all boxes would be on time. With bigger groups and slow spots on the hills it held, at 99% (run on the old route). Sea boxes should come in at night, which a 12-hour run allows. Then even a shut track leaves 95% on time, not 89%.
+A train is harder to beat than a truck. Norfolk Southern takes in about $742 for each box it moves^100. We found no public price for this route. To match a train we would need somewhere from 8,800 to 24,000 boxes a day.
+## What works sooner
+Use the trains that already run. They bring sea boxes from Newark in 59 hours^101 and from Norfolk, to the train yard at Rickenbacker, south of Columbus. A truck does the last miles today. When the first line opens, around 2040, our cars can. For a factory 60 miles from Columbus, train and car together would cost about $1,000 to $1,700, against about $1,900 by truck all the way. The train does most of that saving.
+The yard lifted 335,607 boxes on and off trains in 2025 and will have room for about 410,000 lifts^102. That leaves about 125 more boxes a day, in and back out. It is enough for one of two things: the first four full-size factories, or the import warehouses in chapter 14. The plan has 22.5 full-size factories, and about 60% of their boxes leave by train. So Ohio needs a second yard. A yard for 1,600 boxes a day would cost about $354 million ($286 to $440, guess). Today's took two years and seven months to build^103.
+## Ohio's own ports
+We checked eleven ports. Only Rickenbacker handles many boxes today. The lake and river ports move loose ore, stone, coal and salt, and Cleveland's docks landed about 80 full boxes in all of 2025, worked back from its tons^104,105. So a link has to pay for itself through the city behind it, not the docks.
+Ships through the lakes can't bring 5,000 a day. The Seaway's locks stop any ship over 740 by 78 feet^106, which holds about 500 of our boxes, and they shut 69 days a year. One ship a week is about 140 boxes a day. Reaching 5,000 takes five ships every open day.
+| Port | What we would do, and the price
+| Rickenbacker | Now: yard trucks and 24 stands, $10 million (6 to 17). Later: a crane yard for 1,600 boxes a day, $354 million (286 to 440)
+| Cleveland | 16.7 miles: the middle of I-71, a short cut west, then 13 miles of CSX track that sees two trains a day or fewer. $445 million (348 to 558). Pays at about 980 boxes a day (630 to 1,470). We count about 410 now and 760 with everything in chapter 14
+| Toledo | A spur of 11.7 miles, $165 million (133 to 207). Pays at about 380 a day. Hold the land and wait
+| Cincinnati | A truck from Mason, about $170 a box. Old track would cost $1.8 billion, a raised line $8.4 billion
+| Seven others | No boxes, no track
+## Who has to say yes
+Ohio, West Virginia, Pennsylvania and New Jersey; the Turnpike Commission; the port authority; the federal highway, rail and river-bridge agencies; and every railroad we cross. Allow 8 to 12 years before anyone digs (guess). The mountains' side slopes are not in the price yet.
+[id=None]
+[id=ch16]
+# 16Law and dates
+Sums
+work/law-and-permits/permits.py
+work/build-planner/build.py
+work/lead/fix3/fixes.py
+We found no law that flatly forbids the line. It counts as a railroad for safety because it runs on rails^111, so Washington sets the pace. The state's Rail Development Commission can already own a railroad and borrow for one^112. Ohio's gas tax can't pay for it; that money may go only to highways^113. A lawyer has to check all of this.
+| Who has to agree | To what | Years, likely | Odds, guess
+| Ohio lawmakers | One law: names the line and its owner, sets the megalopolis tax, settles who is liable and, for the loop, how high an old bridge must be | 1 (0.5 to 2) | 45%
+| Surface Transportation Board^107 | Leave to build a railroad, with the environmental study | 3.5 (2.3 to 6) | 55%
+| Everyone who owns land on the way, or a county court^108 | 212 miles of strip, once the study is done. It touches 2,401 pieces of land^9. We looked up no names, so we don't know how many owners that is | 2.5 (1.5 to 6) | 80%
+| Federal Highway Administration^109 | The last 13 miles, in the middle of I-71, and the interstates we cross | 0.75 (0.3 to 1.5) | 45%
+| The railroad that leases the state's track to 2062^110 | Tests on its track | 1 (0.5 to 3) | 40%
+| Federal Railroad Administration | Tests with nobody aboard | 1.4 (0.75 to 2.5) | 65%
+| Federal Railroad Administration | Paying freight with nobody aboard, after the tests start | 4 (2 to 8) | 35%
+All seven have to come through. If each is separate, that happens less than 1 time in 100. If they stand or fall together, it is 35 in 100. The truth is somewhere between, because lawmakers who vote for the tax would push for the rest. Any one no can end the project or change it. If only the last yes comes late, the line can open with two people on every string, for about $78 a box.
+On the old route a no to the middle of I-71 could have ended it too. Now that would only move the last 13 miles. The price of the new route is time: buying 212 miles of farmland, not 66.5, puts digging about 13 months later (guess). The nearest thing to ours, self-driving railcars in Georgia, waited 17 months for leave to test^114 and is still testing.
+Farmland. Ohio may take land for the line^115. A farm of 15 acres or more that gets cut in two can ask for its own crossing at our cost^116. The line cuts 545 farms that size in two. Bridges for the owners who ask would cost about $402 million. Buying the cut-off sides and selling them to neighbors comes to about $12 million, so that is the plan (we guess that 40% ask). Ohio may not take land for the factory parks^108. Those need owners who want to sell.
+## When it could open
+[SVG chart]
+  svg: Likely
+  svg: Up to the slow case
+  svg: Every step at its fastest
+  svg: 2030
+  svg: 2035
+  svg: 2040
+  svg: 2045
+  svg: 2050
+  svg: 2055
+  svg: First test cars run
+  svg: 2028
+  svg: 2029
+  svg: Leave to dig
+  svg: 2031
+  svg: 2035
+  svg: First line opens
+  svg: 2034
+  svg: 2040
+  svg: Whole line, 10,000 a day
+  svg: 2039
+  svg: 2047
+[/SVG]
+Figure 25. The open dots are the case you asked for, with everyone behind it and every agency at its fastest guess at once. A fast but ordinary run, 1 chance in 10, opens the first line in 2037 and the whole line in 2041.
+Some things don't go faster however many people want them: proving the cars safe, concrete, a reactor, a court, and the federal study, which by law may take two years^117.
+## The stages, and what stops each one
+| Stage | Likely cost | Go only if
+| 1. Rigs in 2027, then 12 cars on a fenced siding at Conesville^118 | $106 million ($54 to $220 million). First year: $9 million | 300,000 clean rig joins, 1,000 at 20 below. A car burned in a lab. Brakes hold on wet rail with a part dead
+| 2. Real freight, 53 cars, on the state's own track at hours when no other train runs^119 | $156 million ($95 to $262 million) | 100 boxes a day signed
+| 3. The first line, starting with 94 miles from Jeffersonville to Intel | $6.1 billion ($4.5 to $8.5 billion) for all of it, before cars and ports | The cars pass, the megalopolis tax is law, and signed freight pays the first line's upkeep: $81 million a year, or about 1,110 average boxes a day. A box from a factory park goes a short way and leaves only $88, against $248, so what counts is the money
+| 4. The loop to Dayton and Toledo | $14.7 billion more | The first line has paid its own upkeep for 90 days, and the boxes riding and signed pay for running all of it: $249 million a year, 67% of what our whole list would earn. While the steel mill makes 3 of its 10 million tons it is 91%. If the loop has to wait for the full mill, all five cities are joined about 2053, not 2047
+| Or two branches in the loop's place (chapter 10) | $5.6 billion more | Boxes signed to and from the branches pay their upkeep, $59 million a year. That takes the full steel mill or other shippers
+[id=None]
+[id=ch17]
+# 17What we tried to break
+Sums
+work/break-*/
+work/auditor/
+Four separate checks attacked the design, and two auditors went through the sums and sources six times. None found anything that stops the engineering. These are the breaks that changed the plan:
+| What broke | What changed
+| Money. On the freight in sight, the first line never pays itself back | The build plan would have started digging on 2,200 signed boxes a day and borrowed the money. Now the megalopolis tax pays to build, and signed freight has to pay the upkeep first, $81 million a year. If freight had to pay back a first piece of 94 miles, it would take 3,960
+| Fire. Nobody would have known a car was burning, and the rules sent the next string to lock onto it | Sensors on every car, and new rules (chapter 9)
+| Junctions. Columbus South would have been needed 202% of the day | A string locks its path, not the junction
+| Rescue. The plan counted on side tracks nobody had drawn | One every 8 miles on the first line, every 10 on the loop. They cost $154 million on the first line. A stuck car clears in 22 minutes, not 122
+| Old batteries. Flat with three power strips dead | Cars leave port with 75% charge, not 60%
+| The lock's neck. It could tilt 3.5 degrees; a dip in the track needs up to 7 | Rebuilt to tilt 8.5. The new one passed every test again
+| Our own headline. We had said savings cover 58% of the public money. That mixed two cases | 36% on the same terms as the 31% saving
+| The new freight list. It let every load ride that could, and set steel against the wrong truck | 4,520 boxes a day, not 4,680 (chapter 14)
+| The loop's starting rule. It asked for 3,390 boxes a day riding the first line. That line can carry 3,326 at most before the loop exists, so the loop could never have started | The boxes riding and signed must pay for running both lines. And we now say that the loop loses about $49 million a year (chapter 10)
+| The saving with the boxes we can count. We had said 12% on the whole line, but on a longer trip than those boxes make | On their own trips it is 0% with the loop, 15% with two branches in its place and 24% on the first line alone (chapter 10)
+| Power, trains, chips. The ten projects' power and the factories' were never in one sum. The train yard the factories need had no date. The chip plants would have waited about eight years for the reactors | Their power is counted, the yard opens in 2036, and each chip plant brings its own gas power first (chapters 12 and 13)
+| What American goods cost. We guessed 1.25 times China's price. Canada really paid about 1.55 times | The lead over China shrinks to 1 to 11%, and two of the seven kinds miss our bar (chapter 13)
+| Homes nobody had counted. The first way round Columbus ran within 85 ft of 141 homes, and none was in the bill | The line moved off most of them. 66 homes are left along the whole first line, and all are paid for now (chapter 6)
+| The hills. We had spaced the strings for flat ground | On the new route only 2 of 227 miles are steeper than 2%, and no string has to slow down for a hill. One rule stays: leave in bigger groups in the morning (chapter 8)
+| Our own rush test. It shut a track only at 8 am, and 3.3% of boxes had to wait | The worst hour is 10 am. Now one box in ten waits (chapter 8)
+| A wrong label. We had said 72% are on time with both tracks shut for 14.5 hours. That run shut only one | With both shut it is 61% at the worst spot
+Those fixes cost $219 million on the first line and $618 million on the whole line. They are in every price in this report. What the attacks couldn't break: a full box loaded a foot off center, main line curves, the lost-radio test, and the loading port's safety fence.
+[id=None]
+[id=ch18]
+# 18Our worries, and ChatGPT's answers
+Sums
+work/chatgpt/
+work/lead/worries/
+You asked us to give ChatGPT what worries us and have it solve it. It had two rounds, with our real numbers. We ran each idea through our own models and opened the sources behind the ones we kept. Several hold up and are in the plan now. None of them stands in for signed shippers, a burned battery or a lock somebody has built.
+## Its strongest idea is the plan now: leave the middle of I-71
+ChatGPT said to build beside I-71, not in its middle. We priced that on the real ground, with a height every tenth of a mile, and it was the better road. When you told us to do everything needed to make this work, we moved the line. It now runs on its own land beside the highway for 158 miles. Our first sketch kept a mile east all the way. On the real map that ran through two towns, a metro park and a lake, so the line now bends round them. Chapter 6 has the route. The last 13 miles before Cleveland stay in the middle of I-71, because towns fill both sides.
+| | Middle of I-71, the old plan | Own land beside I-71, the plan now
+| Price, ready for its first car | $7.1 billion (5.4 to 10.1) | $6.1 billion (4.5 to 8.5)
+| Boxes a day that pay all of it back | 5,420 | 4,750
+| Our freight list covers, of Ohio's half | 90% | 99%
+| The same, if payments rise 2% a year | 112% | 123%
+| Miles steeper than 2% | 16.3 | 2.0. One 3% hill stays, near Cleveland
+| Old bridges over the track | 110, at least 108 of them lower than Ohio's 21 ft | 7, on the last 13 miles, with the track dug deeper under each
+| If the highway agency says no | The line stops | The last 13 miles need another way
+| Gaps that police and ambulances use | Closed. It took 14 locked crossings to make up for them | Stay open
+| A battery fire | Shuts I-71 too | Burns away from the highway, but for the last 13 miles
+| Land to buy | Farmland round Columbus only, but past 141 homes that nobody had counted | About 3,200 acres. By the map 66 homes and 41 other buildings stand on it
+| Extra time | None | About 13 months to buy the land (guess). ChatGPT said 2 to 4 years
+The new price holds $295 million that ChatGPT said we had missed: land cases, farm drains, streams and noise walls (guess). The two prices overlap, so money alone didn't settle it. Fire, hills, bridges and ambulances did. Ohio may take land for a railroad if the transportation director agrees^115. Nobody has walked this route yet.
+## Also in the plan now
+| Worry | Its answer | What our own test says
+| One bad day. A track shut in the rush | Move boxes that aren't in a hurry out of the busiest hours | It works, but it takes more than we first said. With 3.3% moved the worst day passed only because we shut the track at 8 am. At 10 am, the worst hour, it takes 9.9%, about 990 a day. Then the worst of 2,304 days is 95.3% on time. No shipper has been asked to wait
+| Wet hills. With one slow brake a car can't stop in 750 ft | Slow down when the rail is wet | 44 mph on the flat and 37 down 3%, and every car stops in time. An average trip takes 10 minutes longer, only in the wet. ChatGPT also saw that we missed on flat track, at 776 ft
+| Stuck brakes. 52 minutes to clear a track | The next string frees them through the lock and pushes the car off | 22 minutes, 37 at worst. Each car needs a small pump and wiring, about $10,000 (guess). That is $43 million, about $1.40 a box, and it isn't in the box price yet
+| The lock. Nobody has built it | Join it 300,000 times on the rig, not 2,000. Test a bought coupler beside it | We expect 2.75 million joins a year. After 2,000 clean ones there could still be 4,111 bad ones a year. After 300,000, at most 27. One rig does it in 69 days without a stop. Dellner's freight coupler^120 is twice as strong as ours must be and reaches further sideways. But it reaches 5.5 in up or down and we need 7.8, and it is rated to 13 below zero, not 20
+| Nobody aboard. The law may say not yet | Open with people aboard | Two on every string cost $78 a box (guess). With swap yards a box still beats a truck by $84. So a late yes doesn't have to keep the line shut
+| Freight. Nothing is signed | Sell first, then build | It has been done. In 2011 a buyer signed for 20 years with a gas export terminal in Louisiana, about $411 million a year^121, owed even for cargoes it cancels. The first ship loaded in 2016^122. Our gates in chapter 16 now mean contracts like that
+## Fire: an answer to test
+What counts is how long both tracks stay shut. Shut for one hour, 99% of boxes are still on time. For two hours it is 94%, for six 77%, and for 14.5 hours 61%. So the goal is to open one track again within two hours, and one hour is better.
+On its own land, the line has room for fire spurs: 28 of them, one every 8 miles. The cars behind a burning one let go. The cars ahead pull it to a side track that ends a third of a mile from the line, with a water main. Europe asks the same of its trains: with a fire aboard they must be able to run 15 minutes to a place where it can be fought^123. Ours takes about 14 minutes from the alarm (guess). The burning car is the last of its string. Going one way, the string backs it in to the far end and drives off, which takes a minute more. Going the other way it pulls in, lets the car go about 900 ft from the line, and rolls on to the end. Two crossovers let strings on either track reach the spur, and they are in the price.
+Then ChatGPT attacked the idea, and it has holes. About one fire in seven starts in a front car, with nobody ahead to pull. Wind feeds a fire, and burning pieces can fall on the track. Titanate cells do burn: one full 50 amp-hour cell gave off 40 kilowatts^124. So our on-time numbers still count a fire at its worst. First, burn a loaded car in a lab, in a 45 mph wind, for 25 minutes. We have no price for that test yet.
+## How the money could close
+These steps came before you chose the megalopolis tax (chapter 10). With the tax there is no loan, so freight has to earn only the first line's upkeep, $81 million a year. The odds below are for the case without it, with the automated factories on the list.
+[SVG chart]
+  svg: 0
+  svg: 25
+  svg: 50
+  svg: 75
+  svg: 100
+  svg: Middle of I-71
+  svg: the old plan
+  svg: 64 in 100
+  svg: Own land beside it
+  svg: the plan now
+  svg: 75 in 100
+  svg: and a share of the plants' tax
+  svg: 84 in 100
+  svg: and pay for truck miles
+  svg: lawmakers must vote it
+  svg: 90 in 100
+[/SVG]
+Figure 26. The chance that our freight list pays Ohio's half of the first line, if Washington gives the other half and payments rise 2% a year. Each blue bar adds one step to the one above it. The list itself is a guess, and these odds take it as given.
+- Tax from the new plants. A town may put up to 75% of a site's new property tax into public works for 10 years, or all of it for 30 if the schools agree or get their share^125. Machines don't count as real estate^126, so most of a steel mill is left out. We make it about $24 million a year (14 to 39, guess). It is nothing where a town gives the plant years without tax^127.
+- Pay for trucks kept off the road. On a country interstate a full truck costs everybody else about 31 cents a mile in road wear, crashes, noise and jams, in today's money^128,129. For the miles our list takes off the road, that is about $27 million a year. Britain already pays for this, up to £81 a container in its own examples^130. Ohio's gas tax can't^113, so lawmakers would have to find the money.
+- Bids first, then dig. Take the bids and price the bonds. Start only if the yearly bill is under 87% of the income signed for. In our draws we would dig in 63% of cases, and in nine of ten of those the freight alone pays.
+## What didn't hold up
+- "Your accounts don't add up." It said the line in the middle of I-71 needed 7,234 boxes a day, not 5,420. Our words were unclear. The $276 it costs to carry a box already holds $83 of the line's own upkeep, and so does what the line must earn in a year. Count it once and each box leaves about $330 for the line. Our number stands.
+- Use the bridge law we have. Its exceptions don't reach bridges over main tracks^131. So under the seven old bridges on the first line we dig the track deeper and meet the 21 ft. Old bridges on the loop would still need one new sentence of law.
+- Rent from land beside the line. Our ten sites have 1,940 acres. Even at $5,000 an acre a year (guess) that is only about $10 million.
+- Forget the line to the sea. It can't go first, but it stays as a later stage, because you want it.
+## New in the test plan
+ChatGPT also asked for three tests. The pass marks are its guesses. Catch 100 of 100 broken rails and wheels in time. Send 10,000 bad commands from a hijacked control room, with no unsafe move. Join 1,000 times in 18 inches of snow. The equipment, about $81 million (guess), isn't in our bill yet.
+[id=None]
+[id=ch19]
+# 19Your second PDF, tested
+Sums
+work/lead/pilot/pilot.py
+work/lead/pilot/marks.py
+work/lead/pilot/days.py
+Your second PDF looks at the 12 worries on our page and says: sell the freight service first, on hired trucks. Give the line, the factories and the mill separate accounts. Come back to the line when customers book again. Its prices are examples, so we ran its ideas with our own numbers.
+It helps. We kept what you had decided: the line, the tax, the factories and the mill. We took its order of work. Trucks go first, and signed freight decides when digging starts.
+## Sell the ride first
+For 90 days a small desk sells round trips on one lane, Columbus to Cleveland, on trucks it hires. It charges 5% less than a truck costs now. It earns that back by finding a load for the way home. The desk costs about $3,266 a day (guess). A desk like this must register as a freight broker and keep a $75,000 bond^132.
+The trial tests our biggest guess, on one road. If trucks here really run a third of their miles empty, as we guess, each load leaves the desk $36, and 91 loads a day pay for it. If they already run only a sixth empty, as American trucks do on average, there is nothing to win and each load loses $41. That same number decides whether our line is 31% cheaper than a truck or 16%. If nobody ships at all, the 90 days cost about $0.2 million. If 80 loads a day ride and every one loses money, about $0.4 million.
+## What if trucks get cheaper?
+| Truck prices fall by | An average trip costs | Boxes a day that pay the upkeep: ports at both ends | with short truck trips at the city ends | Boxes a day that pay back the line, ports
+| Nothing | $523 | 820 | 1,110 | 4,750
+| 10% | $471 | 970 | 1,420 | 5,640
+| 20% | $418 | 1,190 | 1,930 | 6,940
+| 30% | $366 | 1,560 | 3,040 | 9,000
+| 40% | $314 | 2,210 | 7,150 | 12,820
+With every project built, trucks can get 37% cheaper (18 to 58) before the first line stops paying its own upkeep. With no mill and no automated factories it is 20%. We guess that driverless trucks could be 32% cheaper once they are common.
+## What each choice leaves in a year
+| Boxes a day | Hired trucks | The first line, the tax has built it | The first line on a loan
+| 0 | $0 | −$81 | −$477
+| 92, the shippers we named | $0 | −$72 | −$467
+| 820, pays the upkeep with ports | $7 | $1 | −$394
+| 1,110, pays it with truck trips at the ends | $9 | $30 | −$365
+| 3,090, all freight in sight | $26 | $227 | −$168
+| 4,520, everything built | $37 | $370 | −$27
+| 10,000, the size we design for | $83 | $918 | $518
+In $ million, at an average box with a port at both ends. These are middle sums. Hired trucks earn a little if they really run a third empty now. If they already run nearly full, the desk loses money on every load, up to about $49 million a year at 4,520 boxes a day. But it can stop any day, and a line can't. The line loses more while it is empty and earns far more once it is full. That is why the trucks go first.
+## Does each part stand on its own?
+- The factories, yes. Our prices for their goods already hold the full cost of a truck, so they don't need the line. Without our mill they buy steel on the market. Tables then lead China by 8.4%, not 9.3%, and sofas by 2.2%, not 5.3%. The other five kinds hardly change.
+- The mill, only with other buyers. Our factories would use about 3% of its steel.
+- The first line, yes, if the tax builds it. It pays its own upkeep even if the mill and the factories never come. When everything goes wrong at once, it is an even bet:
+| What goes wrong | Boxes a day | Left after upkeep, $ million a year | Chance it still pays its upkeep
+| Nothing: every project is built | 3,326 | 174 (86 to 275) | 100%
+| Trucks get 20% cheaper | 3,326 | 79 (−9 to 180) | 93%
+| The steel mill, our biggest customer, never comes | 2,245 | 66 (8 to 130) | 97%
+| The import taxes go, rivals copy us, and no automated factory opens | 2,456 | 151 (76 to 238) | 100%
+| No mill and no factories | 1,375 | 43 (−3 to 94) | 94%
+| All three at once | 1,375 | 0 (−46 to 51) | 50%
+| All three, and trucks get 30% cheaper | 1,375 | −21 (−68 to 29) | 24%
+## If shippers won't wait, and on the worst day
+Our traffic rule asks one box in ten to leave the rush. If no shipper agrees, 94.9% of boxes are on time when the worst track shuts for two hours at 10 am, just under our 95%. If one in twenty agrees it is 95.6%, and that holds on all but 1 of 192 days. With one in ten it holds every day.
+If both tracks are shut for 14.5 hours at the worst spot, waiting hardly helps: 57% on time with nobody waiting, 61% with one in ten. That morning about 2,640 boxes still stand at their doors. Hired trucks could take them, but it would need about 1,750. So keep about 180 on call for the most urgent tenth (guess: 8 hours a round trip).
+## What the 45% is taken on
+Your PDF saw that $33.9 billion is not 45% more than $24.6 billion. It is right, and our words were unclear. We put the 45% on the line and its power, $20.7 billion, because cars and ports are bought in batches and can be stopped. If everything ran 45% over, the bill would be $35.6 billion.
+## One decision for each worry
+| Worry | What we do first | It counts as solved when | If not
+| Too little freight | Sell the ride on hired trucks first, for 90 days, on one lane both ways | About 91 loads a day book again, and 95 in 100 arrive within an hour | Stop. It cost about $0.2 to 0.4 million
+| No buyers for the goods or the steel | Buyers sign before a factory or a furnace is ordered | Stores sign for 70% of three years. Steel buyers sign for 1.05 million tons a year | Buy steel on the market and wait with the mill
+| Rivals copy us | Ask Congress for one lasting tax on every low-wage country, and hold the sofas back | The law passes before the first park is built | Stop at the kinds that hold with the older taxes
+| What robots can do | Two exams in a rented hall | 45% of the work with today's robots. Then 60% on tables, 75% on plastic boxes and 54% on sofas | Don't build that kind of factory
+| Seven yeses | Ask in order, the cheap ones first. Name each one (chapter 16) | Each is in writing before the money behind it is spent | Open with two people on every string if only the last is late
+| Driverless trucks | Keep the car's price a box under a driverless truck's, with ports at factory doors | Signed prices hold after trucks drop 20% | Don't dig. The line can live with trucks 37% cheaper if everything is built
+| Jobs behind the wheel | First call on the new jobs, and $2 a box for training (your PDF's idea) | 500 places a year at 10,000 boxes a day | Slow the change: trucks keep the ends of every trip
+| Price | Fixed bids for the line before digging | The bids stay under $8.8 billion for the first line, 45% over our sum | Redesign or stop
+| Fire with nobody near | Burn a car first. Side tracks every 8 miles. Trucks on call | The box on top and the next car don't catch. One track is open again within two hours | No freight without people aboard
+| Land | Walk the route and ask every owner | Survey, soil and well papers for each farm before anyone buys | Bend the line. The last 13 miles need another way if the highway says no
+| No room in the big cities | Swap yards at the edge, short truck trips from there | One yard at each end moves its boxes in the time we plan | The saving then is 31%, not 47%
+| The lock | 300,000 joins on the rig, 1,000 at 20 below zero Fahrenheit, a bought coupler beside it | Not one bad join | Use the bought one, and slow down at dips
+The marks in the third column are our proposals. The robot marks and the loads a day come from our sums. The rest are guesses, for you and the people who would run this to set.
+We left out one thing. The PDF would put off the line itself until trucks have shown repeat customers, and look at rail again after that. You decided on the line, so it stays the goal. But the two paths start the same way. The trial and the test rigs together cost about $9 million in 2027, before anyone buys land.
+[id=None]
+[id=ch20]
+# 20The tests
+Sums
+spec/check.py
+spec/extra_checks.py
+work/blind-checker/
+The project set 12 targets. The design meets 11.
+| Target | Result |
+| Climbs a 3% hill at 30 mph with a full box | 33 mph | Pass
+| Stops within 750 ft from 45 mph on wet rail | 697 ft | Pass
+| Car weighs 38,000 lb or less, empty | 31,484 lb | Pass
+| Loaded center of gravity 98 in or lower | 78 in | Pass
+| Empty box stands up to a 75 mph side wind | 87 mph | Pass
+| 6 in to spare under a 16 ft bridge | 30 in to spare | Pass
+| 25% cheaper than a truck, door to door | 31 % | Pass
+| Two cars lock together in 3 seconds | 2.74 s | Pass
+| A box slides on or off in 5 minutes, no crane | 4.4 min | Pass
+| I-71 runs with the engines off | yes, in January | Pass
+| 1,000 boxes a day from named shippers | 92 boxes | Miss
+| No single failure causes a hit over 1 mph | 0.7 mph | Pass
+We added 35 stricter ones. It meets 23. The first 29 are here; the other 6 check that a script stands behind each result, and all of them pass.
+| Stricter test | Result |
+| The motors alone can hold 30 mph up a 3% hill | needs 200 kW, motors hold 379 | Pass
+| No rounding: the hill speed is really 30 mph | 33.4 mph | Pass
+| Starts a full box on a 4% hill with one motor out | needs 4,648 lb, three motors pull 9,016 | Pass
+| Stops in 750 ft even with a slow brake (1.5 s), wet or dry | 747 ft on wet rail, slowed to 44 mph flat and 37 down 3%; 507 ft dry at 45 down 3%. At 45 on wet rail it needs 776 flat, 1,066 down 3% | Pass
+| Loaded center of gravity 90 in or lower | 77.8 in (some freight cars are held to 90, not 98) | Pass
+| Fits under every measured bridge on the route | needs 14.67 ft; lowest of 7 is 16.44. All I-71: 11 of 235 too low | Pass
+| Every bridge on the route has been measured | 0 of 7 has no height on record | Pass
+| Every bridge on the route gives Ohio's 21 ft above the rail | 0 of 7 do not, with the track dug 4.4 to 5.1 ft deeper under them. Undug, 7 don't | Pass
+| Cars leave port with 75% charge or more | 75%; at 60% aged packs ran flat with three power strips dead | Pass
+| A car with stuck brakes is off the line in 30 minutes | 22 minutes (37 at worst) if the next string frees them through the lock; 52 by hand. About 1 dead car in 4 (guess) | Pass
+| 95% on time even on the worst day, worst track shut 2 hours | 95.3% on the worst of 2,304 days at 10,000 a day, at six hours of the day, on the new route's hills, once 9.9% of boxes leave the rush; 93.6% with 3.3% | Pass
+| 9 in 10 boxes on time even with both tracks shut 14.5 hours | 61% within an hour of plan; a battery fire shut I-80 that long | Miss
+| The freight we can see today pays for I-71 | 3,090 a day in sight, all guesses; 4,750 needed with a port at both doors, 6,590 with swap yards | Miss
+| 25% cheaper even if trucks run only a sixth of their miles empty | 16%; the 31% rests on a guess that short trips run a third empty | Miss
+| Worn batteries cross three dead strips on the coldest day | 16.9% left, because everyone slows to 35 mph past them; at 45 mph the worst cars go flat | Pass
+| Ohio makes these goods for less than China, no import tax | 7 kinds, 5 to 13% cheaper at a door in Ohio, 84 to 98 of 100 draws of our own guesses; an ordinary Ohio plant wins on 0 | Pass
+| They still do at the prices Canada really paid for American goods | 5 of 7; the lead is 1 to 11%. Canada paid 1.55 times the Chinese price, we had guessed 1.25 | Miss
+| They also win at the average American's door, no tax | -4 to +6% | Miss
+| They win with robots anyone can buy, with today's taxes | 16 to 23% cheaper at a door in Ohio while China stands still | Pass
+| They win for most Americans if China copies the robots | 7 of 7 do while today's import taxes stay | Pass
+| They still do if a court strikes down the newest tax | 3 of 7 with the taxes of 2018 and 2019, 0 with none; 18 to 34% is needed | Miss
+| They win for most Americans if Vietnam copies them too | 0 of 7; 7 do while it stands still. It pays half of China's wages (guess) | Miss
+| The mill's other income covers everybody's pay | 23% chance over the grid prices seen; 57% at the price set for 2028 | Miss
+| Somebody in the plan uses the mill's steel | our factories take 3% of its 10 million tons | Miss
+| Worst hour, one reactor down: furnaces off and the spare gas plants close the gap | 696 megawatts short; the mill can switch off 342 at least, and 2 gas plants kept from the years before the reactors make 400 | Pass
+| The boxes we can count keep the whole line running | $374 million a year against $249 million of upkeep, with every project built and shippers paying what a truck costs | Pass
+| The loop pays its own upkeep | $49 million a year short; the first line's surplus covers it. Two branches in its place pay theirs in 81 of 100 draws | Miss
+| 25% cheaper with the boxes we can count | 0% on the whole line with swap yards, on those boxes' own trips; 15% with two branches in place of the loop, 24% on the first line alone. The 31% needs 10,000 boxes a day | Miss
+| The freight list pays Ohio's half at even odds or better | 99% of it, chance 49%, if Washington pays the other half and everything on the list is built | Miss
+## The blind check
+An engineer who saw none of our answers worked 28 questions from the raw inputs. The answers were locked before anyone compared. Eleven of the 28 matched within 5% on every number. We ran down every other gap by working the sum again, and changed ours where it was wrong.
+The design held. What had to change was mostly how we told it. The largest worry it left is the guess that trucks run a third of their miles empty: at 26% or less, our target of 25% cheaper fails.
+| Number | Ours | Blind check | Why they differ
+| Loaded car, lb | 98,684 | 98,684 | The same
+| Stop on wet rail, flat, ft | 697 | 697 | The same
+| Truck trip, $ | 523 | 514 | Within 2%
+| The bill, every price at its likeliest, $ billion | 25.4 | 25.1 | Within 1%. We now show the middle of all draws, 27.0 since the line moved
+| I-71 pays back with swap yards, boxes a day | 6,251 | 6,084 | Within 3%. The middle of all draws is 6,590 since the line moved
+| Upkeep only, boxes a day | 585 | 785 | We had left out paying for the ports and the city truck legs. Now 820 with a port at both doors, 1,110 with swap yards
+| Share of public money the saving covers | 38% | 48% | We had divided one kind of number by another. On one basis it is 36%
+| Worst battery, three strips dead | 10.4% | 19% | Ours holds only if everyone slows to 35 mph past them. That rule sat in the code. Now it is written down
+| Bump when two full cars meet at 1 mph, lb | 6,598 | 6,598 | Both used a simple sum. Our own lock simulation gives 17,928, which is the one to use. The lock holds 50,000
+| Average power, whole line, megawatts | 82 | 75 | Neither. Our day-long simulation gives 91
+| Steel mill boxes a day | 391 | 342 | We counted 350 days for the mill and 300 for everyone else. On 300 it is 456
+[id=None]
+[id=ch21]
+# 21The sums, worked
+The script that writes this report works each of these again and stops if one doesn't match the shared number sheet.
+The main sums, with the numbers in place. The full set is in the scripts named beside each chapter.
+| Load on one wheel
+Limit 32,875 lb | (67,200 + 31,484) lb ÷ 4
+= 24,671 lb
+| Balance point, full box
+Limit 98 in | (67,200 × (46 + 114 ÷ 2) + 31,484 × 23.9) ÷ 98,684
+= 77.8 in above the rail
+| Power to climb 3% at 30 mph
+The four motors hold 379 kW | (98,684 lb × (0.030 slope + 0.002 rolling) + 194 lb of air) × 44 ft a second ÷ 737.6
+= 200 kW
+| Pull to start on 4%, one motor dead
+Needed: 4,648 lb | 3 motors × 435 lb-ft × 9.5 ÷ 1.375 ft
+= 9,016 lb
+| Stopping, wet rail, flat
+Target 750 ft | 66² ÷ (2 × 0.1 × 32.2) + 66 × 0.3 s
+= 697 ft
+| Stopping, wet rail, down 3% | 66² ÷ (2 × (0.1 − 0.03) × 32.2) + 66 × 0.3 s
+= 987 ft
+| Under the lowest bridge
+Rule: 6 in | 16.44 ft × 12 − (46 + 114 + 7) in, less 2 for bounce and 1 for track error
+= 27.3 in to spare
+| Superconducting tape for the first line | 88 tapes out and 88 back × 2 cables × 365.3 km
+= 128,593 km
+| Power to keep it cold | 1.75 watts of heat a meter^133 × 2 pipes × 365,321 m × 15 watts of power for each watt of heat^134
+= 19.2 megawatts
+| A truck trip
+Drawing every guess thousands of times moves the middle to $523 | 121.7 loaded miles ÷ (1 − 0.33 of miles run empty, guess) × $2.50 a mile^135,136 + $60 of waiting (guess)
+= $514
+| One box on our line
+Each number is the middle of its own range. The middle of the sum is $276 | $57 + $40 + $27 + $11 + $83 + $11 + $42
+= $272
+| The bill | $20,800 + $5,900 + $290 million of tests
+= $27.0 billion
+| Public money in each box
+300 working days a year. Drawing every guess moves the middle to $444 | $23.2 billion at 5% over 40 years, $1,352 million a year ÷ 3 million boxes
+= $451
+| Ohio's half, if it borrowed | $11.6 billion at 5% over 30 years ÷ 11.9 million Ohioans
+= $755 million a year, $63 each
+| The megalopolis tax, on paper
+Counted the way Ohio taxes income today it is $5.23 billion | 6% × ($188.2 billion earned by the top 10% − 530,638 returns × $160,389)
+= $6.19 billion a year
+| What arrives, and for how long
+Drawing every guess moves the middle to 6.5 years | $5.23 billion × (1 − 0.29 lost as people react, guess), then $23.2 billion ÷ that
+= $3.7 billion a year, 6.2 years
+| Boxes that pay back the first line
+At the most likely guesses, a port at both doors. Costs run over more than under, so drawing every guess moves the middle to 4,750 | ($67 million of upkeep + $327 million of payback a year) ÷ $322 left over from each box ÷ 300 days
+= 4,086 a day
+| Car fires | 31 a billion miles × 537 million car miles a year × 0.3 (guess)
+= 5 a year
+| Freight in sight
+All guesses | 92 + 1,240 + 1,762
+= 3,094 a day
+| Washers | 16 million a year ÷ 96 in a 40 ft box ÷ 300 days
+= 556 boxes a day
+[id=None]
+[id=ch22]
+# 22What is not proven, and what comes next
+Everything here comes from sums, simulations and published pages. These questions are still open:
+- The lock: built, iced, frozen and worn. Whether it can let go at speed.
+- How a titanate battery burns, and how far the smoke goes.
+- Hacking. Nobody has attacked the system yet. Pay someone to, on the test line.
+- A broken rail, a cracked wheel, a cable that loses its cold, and a queue that backs up into the next junction.
+- Side ports in deep snow.
+- How much of the work in a furniture or plastics plant robots can really do. We guess 85%.
+- Who would buy the goods, and almost all of the mill's steel.
+- What factories in Vietnam really spend. We halved China's wages and changed nothing else.
+- Spare parts, and the unions' view.
+- How many high earners would move or shift their income to miss the new tax. We guess a quarter of the money or a bit more.
+- The loop's real route, and 212 miles of the first line that nobody has walked.
+## Next, in order
+- Sell the ride on hired trucks for 90 days, Columbus to Cleveland and back. It costs about $0.2 million if nobody ships. It shows who books again and how far trucks really run empty (chapter 19).
+- Read the two comments drafted for the February 16, 2027 deadlines, and decide whether to send them. One is on the railroad merger, which touches the state's own line. The other is on the self-driving railcar tests in Georgia.
+- Walk the new route beside I-71 with a surveyor, farm by farm, before anyone promises a price.
+- Pay plants that stand today to make one container of each of the seven goods with robots, and weigh the prices against boxes from China and Vietnam. If it isn't 15% cheaper with the import tax counted, stop and look again (ChatGPT's mark).
+- Ask two or three big store chains what they would sign for: five years, so many containers a month, at what price.
+- Ask the Ohio Department of Taxation to run three years of real tax returns through the megalopolis tax. Our count comes from printed tables.
+- Talk to the shippers. Ask what they send, where, and what they would sign. Ask five trucking fleets for 1,000 loads of records, about $5,000 (guess), to settle how far trucks run empty. No engineering matters more than this.
+- Decide on the research center's first step: a rented hall near Columbus in 2028, $32 million, where robots try tables and plastic boxes before anyone builds a factory for them (chapter 23).
+- Decide whether to ask Norfolk Southern about a first loading place at Rickenbacker: 24 stands, about $10 million. It is the cheapest way to join our line to the sea.
+- Spend $9 million on rigs in 2027 ($4 to $19 million): 300,000 joins, 1,000 of them at 20 below zero, a bought coupler beside our own, and the brakes on wet rail.
+- Vote on the 12-car test with those results in hand.
+[id=None]
+[id=ch23]
+# 23The last piece: a public research center
+Sums
+work/research-center/center.py
+work/research-center/report.md
+You asked for a public research center run by Washington, Ohio and companies together, and to put it last. It has one job: to test what this plan can't prove yet, before the big money goes in. It must be able to say no. This is an idea only. No agency, company or land owner has been asked.
+## Two steps
+- A rented hall near Columbus, 2028. About 50,000 square feet. $32 million to open ($21 to $46 million) and $14 million a year. Here robots try to make wood tables, plastic boxes and a sofa before anyone builds big factories for them.
+- The whole center, 2033, only if at least one of the first two factories passes its test. It stands beside our line, 2.9 miles north of the Jeffersonville stop: 320,000 square feet, 390 people, 519 acres and a 2.9-mile test loop. $640 million to build ($540 to $760 million) and $86 million a year ($53 to $117 million).
+The years and most of the prices are guesses, held against real centers in Detroit^137, Pittsburgh^138 and Albany. By the map, no home stands on the land. The nearest is 646 ft from the fence.
+[IMG alt=None src=(a full path on the owner's computer)]
+Figure 27. The research center on a scale model: the halls beside our line, and the test loop with the fire cell in its middle.
+## What it tests, and what waits for the answer
+| Before | What is tested | It passes if | Where
+| The first two factories open, 2029 | Robots anyone can buy today make wood tables and plastic boxes for 30 days | They do 45% of the work hours, spoiled goods counted | Rented hall
+| | A mold for plastic boxes that wasn't made in China | It lasts, at the plan's price | Rented hall
+| The first park's money, 2031 | Robots from Texas make the same goods, and try a sofa | They do 60% of the work on tables, 75% on plastic boxes and 54% on sofas | Rented hall
+| The first test cars run, 2030 | The lock: 300,000 joins on two rigs, 1,000 of them at 20 below | Not one bad join in 35 days | The plan's own rigs, 2027
+| | One full battery pack is set on fire | The other pack and the box on top don't catch | A hired fire lab
+| | Paid outsiders attack the radio and the computers | A car that is cut off or lied to still stops by itself | Rented hall
+| Digging, 2035 | 12 cars go round for 900,000 miles, about 5 months | No breakdown. That proves under 1 in 300,000 miles | Test loop
+| | A short superconducting cable at 100,000 volts | 1,000 hours with no fault | Cable bench
+| The sofa factories' money, about 2036 | Robots sew and pad sofas on a whole line | They still do 54% of the work hours | Robot hall
+Why the marks go up. A small first factory can live with robots that do 45% of the work. The big ones can't. At 60% on tables, 75% on plastic boxes and 54% on sofas our goods still beat China's three times in four, with no import tax. We count on about 85% for the first two and 64% for sofas. Robots that got stuck at 60%, and 45% on sofas, would pass on five of the seven kinds and fail on plastic boxes and sofas.
+The loop test is hard. A car that only just meets our goal, one breakdown in 300,000 miles, would fail it 95 times in 100, and would need about 2.8 years to get through. To pass at the first try three times in four, a car has to break down only once in 3 million miles. Digging would wait for it.
+The pass marks are set in public before each test. Every result comes out within 30 days, failures too. One catch: the money for the first two factories starts when stores sign, about the end of 2027. A hall that opens in 2028 can stop the robot orders, but not that first money.
+It also gives the first superconducting mile (chapter 7) a better place to end. A lab can live with a cable that fails now and then. A battery plant can't.
+## Who pays, who runs it, who may walk in
+| Who | Share | To build | Each year
+| Washington | 50% | $320 million | $43 million
+| Ohio | 25% | $160 million | $22 million
+| Companies, in cash | 25% | $160 million | $22 million
+The split is our choice. By law, others must bring half or more to a federal manufacturing center^139. Ohio's $160 million can't come from the megalopolis tax, which starts in 2035, after the center is built. It needs other state money. From then on the tax could pay Ohio's $22 million a year, if you want it to. No sum in this report counts on that.
+A nonprofit named in a federal and an Ohio law runs it. Its board has 11 seats: 3 each for Washington, Ohio and the companies, 1 for a worker and 1 for a neighbor. Nobody has a majority, and outside judges grade the tests.
+Public means anyone may walk in, watch from behind glass, and use the open workshop after a safety class. The big machines are free to people who publish what they find, as at Washington's own science labs^140. Military work stays off this site.
+## Is it worth the money?
+- The rented hall, yes, but only because of the sofas. Its first exam can stop no more than the two small factories, $276 million. If half of that would be lost (guess), the hall pays only when a fail is likelier than 49 in 100. The sofa plants cost $2.2 billion, and no early factory tries a sofa. If robots get stuck at 45% of that work, those plants only break even. The hall costs $68 million by 2031, so it pays if the chance of that is over 6 in 100.
+- The whole center, not clearly. It costs $836 million by the sofa decision. On robots alone that chance would have to be over 54 in 100.
+- The test loop, likely. The loop, port, fire cell and land cost $78 million. A fault found after the line is built would leave $6.1 billion standing idle. At 5% a year that is worth $305 million. The loop pays if it saves one such year more often than 1 time in 4.
+If money is short, keep the hall and build only the loop, the fire cell and the port: $111 million ($94 to $129 million). The center makes three answers surer: how much robots can do, how often a car breaks down, and whether a car stops by itself when someone attacks its radio. If the cars are only just good enough, the loop test comes in later than digging would, and digging waits. Another $442 million of tests was in the plan already and isn't counted twice.
+## How it could go wrong
+- Washington stops paying. In 2025 it took back $7.4 billion from one national chip center^141 and ended a $285 million deal with another^142. So a law must name this one, and two years of money must sit in a fund.
+- Good news on order. The people who pay want a yes. That is why the marks come first, the judges come from outside, and failures are published.
+- An empty showplace. Rent machines until they are booked. Get the companies' cash before work starts.
+[id=None]
+[id=ch24]
+# Appendix: corrections to the earlier research report
+The first report, Ohio Container Swarm: Feasibility Verdict, Design, Red Team, and Frontier Freight Ideas, needs three corrections.
+- The state-owned line is busy. The report called it lightly used, from a 2007 study. The line carried nearly 100,000 carloads in 2025^143. That is why our first test needs its own siding.
+- Self-driving railcars are not hauling paid freight yet. The head of Parallel Systems said in December 2026 that the first commercial loads come next year^144.
+- Crane-free swivel frames were left unchecked. A supplier says one person moves a loaded box between a truck and a railcar in about 60 seconds^8. It is a claim, not a test, but it is a real rival to our port at small stops.
+## Papers in the project folder
+Each engineer's report, scripts and data are in work/. The shared numbers are in spec/numbers.json, and both comments for February 16, 2027 in deliver/. The page with the map and 3D models is a separate link.
+[id=None]
+[id=ch25]
+# Sources
+Pages opened December 24 and 25, 2026, unless a report in work/ says otherwise.
+- Freight wheel sizes and load limits (AAR M-107/M-208), Figure B.9. ldz.lv
+- Cascadia SS-250-115 motor and drive, maker's data sheet. 18ee8201-0d88-4084-82c8-3d41854c8186.filesusr.com
+- Toshiba titanate battery life, IEEE Spectrum. spectrum.ieee.org
+- Freight cars: loaded center of gravity, 98 in limit. railcan.ca
+- Wet rail grip, UK accident report R252006. era.europa.eu
+- The Scharfenberg coupler. en.wikipedia.org
+- Ring springs and cold, Machine Design. machinedesign.com
+- Swivel frames that move a box in about 60 seconds, Railway Gazette. railwaygazette.com
+- Ohio's map of land parcels. services2.arcgis.com
+- Ohio law: 21 ft above a railroad track, section 4957.35. codes.ohio.gov
+- Ohio law: 8 ft beside a track, section 4963.42. codes.ohio.gov
+- Ohio's road design manual, section 700. dot.state.oh.us
+- Record order of superconducting tape, 10,000 km. khaleejtimes.com
+- The 2003 blackout. en.wikipedia.org
+- Price of a 100 kW generator. portlandiaelectric.supply
+- Trains in Japan fed by a superconducting cable, RTRI. rtri.or.jp
+- Superconducting cables at a Paris station, Nexans. nexans.fr
+- Superconducting power line of 5,000 megawatts, a cable maker's paper, 2010. eweb.irwaonline.org
+- European trains that couple by themselves, first stage. pmc.ncbi.nlm.nih.gov
+- Truck fires per mile, federal study. rosap.ntl.bts.gov
+- Federal guide for lithium battery fires, Guide 147. cameochemicals.noaa.gov
+- Truck battery fire that shut I-80, federal investigators. ntsb.gov
+- Deaths of people on railroad land, Operation Lifesaver. oli.org
+- Bond interest rates, December 24, 2026. hennionandwalsh.com
+- U.S. trucks ran 16.7% of their miles empty in 2024, ATRI. truckingresearch.org
+- Driverless truck fee, 85 cents a mile, Aurora. freightwaves.com
+- 58 rail projects ran about 45% over, World Bank paper. documents1.worldbank.org
+- The Dutch freight line, 2.3 to 4.7 billion euros. en.wikipedia.org
+- Ohio's 5% limit on debt payments, constitution, section 17. codes.ohio.gov
+- Ohio's debt payments today, 2.23%. ohiotreasurerbonds.com
+- Federal money for the Brent Spence Bridge, $1.6 billion. enotrans.org
+- IRS, income by percentile and state, tax year 2023: Ohio's row. irs.gov
+- Ohio Department of Taxation, 2025 annual report, table 12: returns by income, 2023. dam.assets.ohio.gov
+- Saez, Slemrod and Giertz, how income answers to tax rates, page 58. eml.berkeley.edu
+- Rauh and Shyu, high earners after California's 2012 tax rise. nber.org
+- What Massachusetts' 4% tax on income over $1 million took in, 2026. commonwealthbeacon.org
+- Ohio Constitution, article XII, section 3: income tax rates may rise with income. codes.ohio.gov
+- Ohio law: a city's income tax has one rate, section 718.04. codes.ohio.gov
+- Ohio Constitution, article XII, section 9: half of income tax goes back home. codes.ohio.gov
+- Ohio law: the half that goes home is checked county by county, section 5747.03. codes.ohio.gov
+- Ohio Legislative Service Commission, State Spending by County, fiscal 2025. lsc.ohio.gov
+- Ohio law: wage deals with other states, section 5747.05. The five are named on page 44 of the 2025 tax report. codes.ohio.gov
+- Tax Foundation, state income tax rates, 2026. taxfoundation.org
+- Ohio Constitution, article XII, section 5: a tax pays only for what its law names. codes.ohio.gov
+- Ohio Constitution, article II, section 22: money set aside for two years at most. codes.ohio.gov
+- Ohio income tax rates, 2.75% from 2026, section 5747.02. codes.ohio.gov
+- West Virginia Tax Division, 2026 income tax cut: top rate 4.58%. tax.wv.gov
+- Columbus coats steel coil from other Cleveland-Cliffs plants. clevelandcliffs.com
+- P&G's laundry soap plant in Lima. local12.com
+- Anheuser-Busch's Columbus brewery. ohiomfg.com
+- Rumpke's recycling towns. rumpke.com
+- Average trip of a ton that stays in Ohio, 2002 federal survey. www2.census.gov
+- Trucks a day on I-71, Ohio road inventory. tims.dot.state.oh.us
+- Cost and time of a large reactor, MIT. web.mit.edu
+- U.S. steel, 2025, U.S. Geological Survey. pubs.usgs.gov
+- Intel's Ohio factories, opening dates. wccftech.com
+- Whirlpool: about 4 million washers a year at Clyde. whirlpoolcorp.com
+- Columbus treats 179 million gallons a day. columbus.gov
+- Columbus could recycle 40 million gallons a day. aol.com
+- Ohio's siting board approves a 200-megawatt gas plant beside a New Albany data center, June 9, 2025. content.govdelivery.com
+- The same plant in service in late July 2026, Epoch AI. epoch.ai
+- Great Lakes Compact, Ohio section 1522.01. codes.ohio.gov
+[left out by the auditor: military freight, finding 1 in read9_report.md]
+[left out by the auditor: military freight, finding 1 in read9_report.md]
+- A 12.5% import tax on most Chinese goods from July 24, 2026, Federal Register. federalregister.gov
+- The older China tax goes from 10 to 25%, Federal Register, May 2019. govinfo.gov
+- U.S. imports from China by kind of goods, 2025, United Nations Comtrade. comtradeapi.un.org
+- The import tax on wood furniture, 25% and 30% from January 1, 2027, Federal Register. govinfo.gov
+- The 3-2-2 shift pattern in factories. teambridge.com
+- Factory robots installed in 2025, International Federation of Robotics. ifr.org
+- Robot orders in North America, third quarter of 2026, A3. automate.org
+- Pay and benefits an hour in U.S. manufacturing, Bureau of Labor Statistics. data.bls.gov
+- Average pay in China, 2025, National Bureau of Statistics. stats.gov.cn
+- Pay in U.S. iron and steel mills, 2025, Bureau of Labor Statistics. fred.stlouisfed.org
+- Steel mill at Sinton, Texas: about 600 jobs for 3 million tons a year. gov.texas.gov
+- The Texas mill can make 3 million tons a year, AIST. aist.org
+- What the grid pays for power held ready, 2028/2029. insidelines.pjm.com
+- Steel coil at $1,415 a ton in the U.S. Midwest, December 16, 2026, MeltValue. meltvalue.com
+- Steel coil at $488 a metric ton in Tianjin, December 2, 2026. uspeb.com
+- Steel coil at $695 a ton, September 2024. steelmarketupdate.com
+- LG's washer plant at Clarksville, Tennessee, about 950 people. koreaherald.com
+- Where each state's people live, 2020 census. www2.census.gov
+- Pratt's paper mill at Wapakoneta, Ohio, Voith. voith.com
+- Ohioans out of work, U.S. Bureau of Labor Statistics. bls.gov
+- Ohio lets a steel coil truck weigh up to 120,000 pounds, Ohio Administrative Code 5501:2-1-01, paragraph W. codes.ohio.gov
+- Washington's share of highway work, 23 U.S.C. 120. law.cornell.edu
+- Ohio's list of building sites, JobsOhio. properties.zoomprospector.com
+- Republic Steel's idle mill at Lorain. news5cleveland.com
+- Commerce Park 71 at Lodi, for sale or lease. jll.com
+- Port of New York and New Jersey: containers in 2025, port authority report. panynj.gov
+- Port of Baltimore: containers in 2025. mpa.maryland.gov
+- Port of Philadelphia: containers in 2025. porttechnology.org
+- Port of Virginia: containers in 2025, trade overview. wp.portofvirginia.com
+- The first Pennsylvania Turnpike: no grade over 3%, the Turnpike's own history. paturnpike.com
+- Semmering rail tunnel, Austria: length and price. en.wikipedia.org
+- Allegheny Mountain tunnel: the Turnpike's own prices. en.wikipedia.org
+- The Turnpike's new road past the Allegheny tunnel: 3.8 miles, $400 to $500 million. unionprogress.com
+- Truck freight between Ohio and New Jersey, 2024, federal figures shown by Shipixy. shipixy.com
+- Truck freight into Ohio, 2024, federal figures shown by Shipixy. shipixy.com
+- Norfolk Southern 2025 yearly report: income for each container moved. boardroomalpha.com
+- Trains from Port Newark: 59 hours to Columbus, four days a week. pnct.net
+- Rickenbacker train yard: 335,607 lifts in 2025, room for about 410,000, Norfolk Southern. norfolksouthern.com
+- Rickenbacker train yard opened March 3, 2008, for $68.5 million; ground was broken July 25, 2005. ble-t.org
+- Great Lakes and St. Lawrence Seaway: traffic in 2025. greatlakes-seaway.com
+- Ohio's ports: tons handled in 2022, state infographic. clevelandmetroparks.com
+- The Seaway's locks: biggest ship and sailing times. greatlakes-seaway.com
+- Permission to build a railroad, 49 USC 10901. law.cornell.edu
+- Ohio law: what land may be taken for, chapter 163. codes.ohio.gov
+- Federal rule on using interstate land, 23 CFR 710.405. law.cornell.edu
+- Ohio Rail Development Commission, September 2026 packet. dam.assets.ohio.gov
+- Federal railroad safety law, 49 USC 20102. law.cornell.edu
+- Ohio Rail Development Commission's powers, section 4981.14. codes.ohio.gov
+- Ohio gas tax may go only to highways, constitution, section 5a. codes.ohio.gov
+- Leave to test self-driving railcars in Georgia, 2025. govinfo.gov
+- Ohio law: the Rail Development Commission may take land, section 4981.06. codes.ohio.gov
+- Ohio law: a cut-up farm of 15 acres or more can ask the railroad for a crossing, section 4955.27. codes.ohio.gov
+- Two-year limit on federal studies, 42 USC 4336a. law.cornell.edu
+- Conesville Industrial Park. gwrr.com
+- Sharing track by hours, federal policy. law.cornell.edu
+- A freight coupler that joins by itself, maker's data sheet, page 3. dellner.com
+- Twenty-year contract for a gas export terminal in Louisiana, October 25, 2011. sec.gov
+- The terminal's first cargo, February 24, 2016. cqpir.cheniere.com
+- Europe's train rule: with a fire aboard, keep running for 15 minutes, Regulation 1302/2014, 4.2.10.4.4. eur-lex.europa.eu
+- How a titanate battery burns, Scientific Reports, 2015. pmc.ncbi.nlm.nih.gov
+- Ohio law: new property tax for public works, section 5709.40. codes.ohio.gov
+- Ohio law: a factory's machines are not real estate, section 5701.03. codes.ohio.gov
+- Ohio law: years without property tax for a new plant, section 3735.67. codes.ohio.gov
+- What a truck mile costs everybody else, federal study, year 2000 dollars, table ES-6. rosap.ntl.bts.gov
+- U.S. consumer prices, 172.2 in 2000 and 336.0 in November 2026. fred.stlouisfed.org
+- Britain's payment for freight kept off the road, guide, tables 2.2 and D1.3. assets.publishing.service.gov.uk
+- Ohio law: bridge exceptions don't reach main tracks, section 4957.36. codes.ohio.gov
+- Federal rule: a freight broker's $75,000 bond, 49 CFR 387.307. ecfr.gov
+- Heat leaking into cold cable pipes, Noe, 2018. indico.cern.ch
+- Power needed for cooling, Taiyo Nippon Sanso technical report 33. nsc.jp.nipponsanso.com
+- Truck running cost, $2.336 a mile in 2025. overdriveonline.com
+- U.S. diesel price, $4.786 a gallon, week of December 21, 2026. eia.gov
+- LIFT, Detroit: what it spends, tax filings. projects.propublica.org
+- Advanced Robotics for Manufacturing, Pittsburgh: what it spends, tax filings. projects.propublica.org
+- Federal manufacturing centers: half or more must come from others, 15 U.S.C. 278s. law.cornell.edu
+- Washington's science labs: free for work that gets published. science.osti.gov
+- Washington takes back $7.4 billion from the chip center Natcast, IEEE Spectrum. spectrum.ieee.org
+- SMART USA, a $285 million chip center, ended early, IEEE Spectrum. spectrum.ieee.org
+- Ohio Rail Development Commission, May 2026 packet. dam.assets.ohio.gov
+- Parallel Systems' chief executive, December 2026. cms.fintech.tv

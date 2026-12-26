@@ -71,24 +71,24 @@
  ],
  "years": {
   "the first line": [
-   1.35,
-   2.0,
-   3.17
+   1.14,
+   1.71,
+   2.67
   ],
-  "the first line on its own land": [
-   1.22,
-   1.82,
-   2.86
+  "the first line in the middle of I-71": [
+   1.36,
+   2.01,
+   3.19
   ],
   "the whole line": [
-   4.51,
-   6.81,
-   10.95
+   4.31,
+   6.52,
+   10.45
   ],
   "the whole line, Washington gives half": [
-   2.26,
-   3.41,
-   5.47
+   2.15,
+   3.26,
+   5.23
   ],
   "Ohio's ports": [
    0.2,
@@ -101,99 +101,99 @@
    10.64
   ],
   "the first line with its power stations": [
-   1.45,
-   2.19,
-   3.5
+   1.24,
+   1.89,
+   3.0
   ],
   "the whole line, business income counted like wages": [
-   3.96,
-   5.97,
-   9.59
+   3.78,
+   5.71,
+   9.16
   ]
  },
  "chance done in": {
-  "4": 0.01,
-  "5": 0.122,
-  "6": 0.33,
-  "7": 0.537,
-  "8": 0.709,
-  "10": 0.91,
-  "12": 0.975,
-  "15": 0.998
- },
- "start 2034": {
-  "ends": [
-   2038.5,
-   2040.8,
-   2044.9
-  ],
-  "short": 0.022,
-  "deepest_musd": 0,
-  "fullest_bn": [
-   6.5,
-   13.5,
-   17.1
-  ]
+  "4": 0.021,
+  "5": 0.165,
+  "6": 0.389,
+  "7": 0.597,
+  "8": 0.761,
+  "10": 0.933,
+  "12": 0.984,
+  "15": 0.999
  },
  "start 2035": {
   "ends": [
-   2039.5,
-   2041.8,
-   2045.9
+   2039.3,
+   2041.5,
+   2045.5
+  ],
+  "short": 0.008,
+  "deepest_musd": 0,
+  "fullest_bn": [
+   9.0,
+   14.9,
+   19.1
+  ]
+ },
+ "start 2036": {
+  "ends": [
+   2040.3,
+   2042.5,
+   2046.5
   ],
   "short": 1.0,
-  "deepest_musd": 477,
+  "deepest_musd": 140,
   "fullest_bn": [
-   3.8,
-   11.3,
-   14.6
+   6.4,
+   13.0,
+   16.5
   ]
  },
  "rate that spreads it to the end of building": {
-  "years": 12.2,
-  "rate": 0.0324
+  "years": 12.6,
+  "rate": 0.0299
  },
- "rate over 30 years, no loan": 0.0131,
+ "rate over 30 years, no loan": 0.0126,
  "loan": {
-  "all_by_loan_bn": 47.3,
-  "cash_bn": 24.3,
-  "interest_saved_bn": 23.1,
-  "interest_saved_half_bn": 11.6
+  "all_by_loan_bn": 45.3,
+  "cash_bn": 23.2,
+  "interest_saved_bn": 22.1,
+  "interest_saved_half_bn": 11.1
  },
  "freight with no loan": {
-  "list_musd": 275,
+  "list_musd": 298,
   "upkeep_musd": 81,
   "left_musd": [
-   107,
-   194,
-   295
+   117,
+   216,
+   331
   ],
   "chance_upkeep": 1.0,
   "in_sight_musd": 98,
-  "in_sight_chance": 0.766,
+  "in_sight_chance": 0.758,
   "boxes_upkeep": [
-   525,
-   807,
-   1235
+   528,
+   812,
+   1244
   ],
-  "back_a_year": 0.0245
+  "back_a_year": 0.0316
  },
  "shippers keep this much off the truck price": {
   "10%": {
-   "musd": 227,
-   "chance_upkeep": 0.999
+   "musd": 243,
+   "chance_upkeep": 0.998
   },
   "20%": {
-   "musd": 179,
-   "chance_upkeep": 0.971
+   "musd": 189,
+   "chance_upkeep": 0.963
   },
   "25%": {
-   "musd": 154,
-   "chance_upkeep": 0.915
+   "musd": 161,
+   "chance_upkeep": 0.902
   },
   "31%": {
-   "musd": 126,
-   "chance_upkeep": 0.789
+   "musd": 129,
+   "chance_upkeep": 0.771
   }
  },
  "business income counted like wages raises more by": 0.141,
@@ -216,12 +216,12 @@
   }
  },
  "a quarter of the top 1%'s income gone, $M a year less": 805,
- "the line in 2034 if incomes grow 3% a year (guess)": 222016,
- "interest on the pot at 3% (guess), $bn": 2.7,
+ "the line when it starts, if incomes grow 3% a year (guess)": 228676,
+ "interest on the pot at 3% (guess), $bn": 3.1,
  "loan on Ohio's half of the first line, $M a year": [
-  154,
-  208,
-  298
+  130,
+  178,
+  250
  ],
  "half goes home": {
   "income_tax_fy25_musd": 10986,

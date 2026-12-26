@@ -10,6 +10,7 @@ from check import R, S, n, t, G, MPH, DONE   # the same numbers and formulas the
 
 rows = []
 def test(name, good, got): rows.append((good, name, got))
+_res = lambda f: json.load(open(os.path.join(ROOT, "work", "lead", "power_own", "results", f), encoding="utf-8")); _OLD, _O45 = _res("old_packs.json"), _res("old_packs_45.json")      # worn batteries past three dead strips, at 35 mph and at 45
 
 def stop(mph, delay, grade=0.0, grip=None):
     v, a = mph * MPH, ((grip or n("brake_g")) - grade) * G
@@ -25,27 +26,49 @@ dry = stop(n("cruise_mph"), 1.5, .03, .196)
 test("Stops in 750 ft even with a slow brake (1.5 s), wet or dry", max(worst, dry) <= t("stop_ft"), f"{worst:,.0f} ft on wet rail, slowed to {n('wet_mph')} mph flat and {S['wet_mph']['low']} down 3%; {dry:,.0f} ft dry at 45 down 3%. At 45 on wet rail it needs {stop(45, 1.5):,.0f} flat, {stop(45, 1.5, .03):,.0f} down 3%")
 test("Loaded center of gravity 90 in or lower", R["cg_in"] <= 90, f"{R['cg_in']:.1f} in (some freight cars are held to 90, not 98)")
 
-# the line, against measured bridges on the route we would build (work/line-engineer)
-f = os.path.join(ROOT, "work", "line-engineer", "bridges_over_route.csv")
+# the line, against measured bridges on the route we would build: its own land beside I-71 since December 25, 2026, so only the last miles pass under old bridges (work/route-own)
+f = os.path.join(ROOT, "work", "route-own", "bridges_own.csv")
 if os.path.exists(f):
     every = list(csv.DictReader(open(f, encoding="utf-8"))); plan = [r for r in every if r["base_plan"] == "yes"]
     h = [float(r["height_ft"]) for r in plan if r["height_ft"]]; allh = [float(r["height_ft"]) for r in every if r["height_ft"]]
     need = R["over_ground_ft"] + 3 / 12 + t("bridge_spare_in") / 12      # 3 in for spring bounce and track error
     test("Fits under every measured bridge on the route", all(x >= need for x in h), f"needs {need:.2f} ft; lowest of {len(h)} is {min(h):.2f}. All I-71: {sum(x < need for x in allh)} of {len(allh)} too low")
-    test("Every bridge on the route has been measured", len(h) == len(plan), f"{len(plan) - len(h)} of {len(plan)} has no height on record")
-    law = sum(x < 21 + n("rail_to_ground_in") / 12 for x in h)
-    test("Every bridge on the route gives Ohio's 21 ft above the rail", law == 0, f"{law} of {len(h)} do not; whether the law reaches old bridges is open")
+    test("Every bridge on the route has been measured", len(h) == len(plan), f"all {len(plan)} have a height on record" if len(h) == len(plan) else f"{len(plan) - len(h)} of {len(plan)} have no height on record")
+    dig = [float(r["dig_down_ft_for_21_ft"] or 0) for r in plan if r["height_ft"]]; law = sum(x + d < 21 + n("rail_to_ground_in") / 12 - .01 for x, d in zip(h, dig))
+    test("Every bridge on the route gives Ohio's 21 ft above the rail", law == 0, (f"all {len(h)} do" if not law else f"{law} of {len(h)} do not") + f", with the track dug {min(dig):.1f} to {max(dig):.1f} ft deeper under them. Undug, " + (lambda k: "none does" if k == len(h) else f"{len(h) - k} do")(sum(x < 21 + n('rail_to_ground_in') / 12 for x in h)))
 
 # what the wave 3 attacks turned up (work/break-*)
 if "start_charge" in S:
-    test("Cars leave port with 75% charge or more", n("start_charge") >= .75, f"{n('start_charge'):.0%}; at 60% aged packs ran flat with three power strips dead")
+    test("Cars leave port with 75% charge or more", n("start_charge") >= .75, f"{n('start_charge'):.0%}; from 60% worn batteries fall to {_OLD['worst_at_60']:.1%} with three power strips dead, under our 10% floor")
     test("A car with stuck brakes is off the line in 30 minutes", n("dead_car_by_hand_min") <= 30, f"{n('dead_car_by_hand_min')} minutes ({S['dead_car_by_hand_min']['high']} at worst) if the next string frees them through the lock; 52 by hand. About 1 dead car in 4 (guess)")
-    if "on_time_track_shut" in S: test("95% on time even on the worst day, worst track shut 2 hours", S["on_time_track_shut"]["low"] >= .95, f"{S['on_time_track_shut']['low']:.1%} on the worst of 384 days at 10,000 a day, on the real hills, once {S['rush_moved']['value']:.1%} of boxes leave the rush; 94.6% without that")
+    if "on_time_track_shut" in S: test("95% on time even on the worst day, worst track shut 2 hours", S["on_time_track_shut"]["low"] >= .95, f"{S['on_time_track_shut']['low']:.1%} on the worst of 2,304 days at 10,000 a day, at six hours of the day, on the new route's hills, once {S['rush_moved']['value']:.1%} of boxes leave the rush; 93.6% with 3.3%")
     test("9 in 10 boxes on time even with both tracks shut 14.5 hours", n("long_block_on_time") >= .9, f"{n('long_block_on_time'):.0%} within an hour of plan; a battery fire shut I-80 that long")
     # wave 4, the blind check: a city end without a port of its own needs a short truck leg, so the higher gate is the honest one
     test("The freight we can see today pays for I-71", n("freight_in_sight") >= n("break_even_i71_yards"), f"{n('freight_in_sight'):,} a day in sight, all guesses; {n('break_even_i71'):,} needed with a port at both doors, {n('break_even_i71_yards'):,} with swap yards")
     test("25% cheaper even if trucks run only a sixth of their miles empty", n("cheaper_pct_sixth_empty") >= 25, f"{n('cheaper_pct_sixth_empty')}%; the 31% rests on a guess that short trips run a third empty")
-    test("Worn batteries cross three dead strips on the coldest day", n("worst_battery_left") >= .05, f"{n('worst_battery_left'):.1%} left, because everyone slows to {n('dead_strip_mph')} mph past them; at 45 mph the worst cars go flat")
+    test("Worn batteries cross three dead strips on the coldest day", n("worst_battery_left") >= .05, f"{n('worst_battery_left'):.1%} left, because everyone slows to {n('dead_strip_mph')} mph past them; at 45 mph the worst car would fall to {_O45['worst_at_75']:.1%}")
+
+# the owner's newest wish: Ohio's goods beat China's, an automated mill, factories that never stop (work/lead/china)
+f = os.path.join(ROOT, "work", "lead", "china", "beat.json")
+if "factories" in S and os.path.exists(f):
+    C_ = lambda k: json.load(open(os.path.join(ROOT, "work", "lead", "china", k + ".json"), encoding="utf-8")); sys.path.insert(0, os.path.dirname(f)); from flows24 import MIX; B_, M_, K_, W_ = C_("beat")["goods"], C_("mill"), C_("chain"), C_("power")
+    lead = lambda k: [B_[g][k]["cheaper"][1] for g in MIX]; T_ = [B_[g]["steps"]["and robots from Texas"] for g in MIX]; NOW_, W1_, OT_, LD_ = "robots we can buy today, with today's import taxes", K_["wins"], K_["others"], K_["lead"]; L_ = K_["line"]; pct2 = lambda q: f"{min(q):.0f} to {max(q):.0f}%"
+    test("Ohio makes these goods for less than China, no import tax", all(q["chance"] >= .75 for q in T_), f"{len(MIX)} kinds, {pct2([q['cheaper'][1] for q in T_])} cheaper at a door in Ohio, {100 * min(q['chance'] for q in T_):.0f} to {100 * max(q['chance'] for q in T_):.0f} of 100 draws of our own guesses; an ordinary Ohio plant wins on {len(K_['win_plain'])}")
+    CA_ = C_("canada"); test("They still do at the prices Canada really paid for American goods", CA_["still_pass"] == len(MIX), f"{CA_['still_pass']} of {len(MIX)}; the lead is {CA_['lead'][0]} to {CA_['lead'][1]}%. Canada paid {CA_['average']:.2f} times the Chinese price, we had guessed 1.25")
+    test("They also win at the average American's door, no tax", LD_["door_still"][0] > 0, f"{LD_['door_still'][0]:+d} to {LD_['door_still'][1]:+d}%")
+    test("They win with robots anyone can buy, with today's taxes", min(lead(NOW_)) > 0, f"{pct2(lead(NOW_))} cheaper at a door in Ohio while China stands still")
+    test("They win for most Americans if China copies the robots", W1_["half_today"] == len(MIX), f"{W1_['half_today']} of {len(MIX)} do while today's import taxes stay")
+    test("They still do if a court strikes down the newest tax", W1_["half_old"] == len(MIX), f"{W1_['half_old']} of {len(MIX)} with the taxes of 2018 and 2019, {W1_['half_none']} with none; {K_['tax_needed'][0]} to {K_['tax_needed'][1]}% is needed")
+    test("They win for most Americans if Vietnam copies them too", OT_["answers_wins"] == len(MIX), f"{OT_['answers_wins']} of {len(MIX)}; {OT_['still_wins']} do while it stands still. It pays half of China's wages (guess)")
+    test("The mill's other income covers everybody's pay", M_["Texas: chance side income covers the payroll"] >= .5, f"{M_['Texas: chance side income covers the payroll']:.0%} chance over the grid prices seen; {M_['Texas: the same at 2028' + chr(39) + 's grid price']:.0%} at the price set for 2028")
+    test("Somebody in the plan uses the mill's steel", K_["mill"]["ours_share"] >= .5, f"our factories take {K_['mill']['ours_share']:.0%} of its 10 million tons")
+    test("Worst hour, one reactor down: furnaces off and the spare gas plants close the gap", W_["short_peak_one_down"] <= M_["megawatts the furnaces can drop when asked"][0] + W_["gas"]["spare_mw"], f"{W_['short_peak_one_down']:,} megawatts short; the mill can switch off {M_['megawatts the furnaces can drop when asked'][0]:.0f} at least, and {W_['gas']['spare_blocks']} of the {W_['gas']['blocks']} gas plants kept from the years before the reactors make {W_['gas']['spare_mw']:,}")
+    if "whole_line_earns_musd" in S:
+        A_, U_, SH = S["whole_line_earns_musd"], S["upkeep_whole_musd"], S["loop_short_musd"]
+        test("The boxes we can count keep the whole line running", A_["value"] >= U_["value"], f"${A_['value']} million a year against ${U_['value']} million of upkeep, with every project built and shippers paying what a truck costs")
+        test("The loop pays its own upkeep", SH["value"] <= 0, f"${SH['value']} million a year short; the first line's surplus covers it. Two branches in its place pay theirs in {S['branches_own_way_pct']['value']} of 100 draws")
+        test("25% cheaper with the boxes we can count", S["cheaper_pct_counted"]["value"] >= 25, f"{S['cheaper_pct_counted']['value']}% on the whole line with swap yards, on those boxes' own trips; {S['branches_cheaper_pct']['value']}% with two branches in place of the loop, {S['cheaper_pct_first_line']['value']}% on the first line alone. The 31% needs 10,000 boxes a day")
+    test("The freight list pays Ohio's half at even odds or better", L_["chance_half"] >= .5, f"{L_['covers_half']:.0%} of it, chance {L_['chance_half']:.0%}, if Washington pays the other half and everything on the list is built")
 
 # design results must come from a script that still prints them, not from typing
 for key, item in DONE.items():

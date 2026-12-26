@@ -1,0 +1,6217 @@
+{
+"all": {
+"pieces": 769,
+"cut": 608,
+"cut_off_acres": 10010,
+"middle_cut_off": 10.2,
+"taken_acres": 2510
+},
+"farms": {
+"pieces": 684,
+"cut": 545,
+"cut_off_acres": 9238,
+"middle_cut_off": 11.2,
+"taken_acres": 2288
+},
+"farms_own": {
+"pieces": 507,
+"cut": 415,
+"cut_off_acres": 7123,
+"middle_cut_off": 10.7,
+"taken_acres": 1743
+},
+"farms_round_columbus": {
+"pieces": 177,
+"cut": 130,
+"cut_off_acres": 2115,
+"middle_cut_off": 13.3,
+"taken_acres": 545
+},
+"codes": {},
+"price_an_acre": [
+15150.0,
+30300,
+50500
+],
+"buy_every_cut_off_side_musd": 93.3,
+"bridge_for_every_one_musd": [
+531,
+843,
+1421
+],
+"buy_musd": [
+22.5,
+41.1,
+64.1
+],
+"after_resale_musd": [
+5.4,
+12.0,
+22.2
+],
+"bridges_musd": [
+204.1,
+401.5,
+702.3
+],
+"share_guess": [
+0.15,
+0.4,
+0.8
+],
+"miles": 211.8,
+"rows": [
+{
+"mile": 3.5,
+"kind": "own",
+"farm": false,
+"acres": 44.7,
+"taken": 3.51,
+"cut_off": 5.99
+},
+{
+"mile": 115.2,
+"kind": "farm",
+"farm": false,
+"acres": 35.9,
+"taken": 0.12,
+"cut_off": 0
+},
+{
+"mile": 92.1,
+"kind": "farm",
+"farm": false,
+"acres": 28.2,
+"taken": 0.37,
+"cut_off": 7.12
+},
+{
+"mile": 125.4,
+"kind": "farm",
+"farm": false,
+"acres": 41.5,
+"taken": 0.2,
+"cut_off": 34.56
+},
+{
+"mile": 173.7,
+"kind": "own",
+"farm": false,
+"acres": 20.9,
+"taken": 0.29,
+"cut_off": 0.28
+},
+{
+"mile": 2.6,
+"kind": "own",
+"farm": false,
+"acres": 28.5,
+"taken": 2.24,
+"cut_off": 4.94
+},
+{
+"mile": 5.6,
+"kind": "own",
+"farm": false,
+"acres": 137.0,
+"taken": 9.36,
+"cut_off": 9.8
+},
+{
+"mile": 0.4,
+"kind": "own",
+"farm": false,
+"acres": 56.8,
+"taken": 2.38,
+"cut_off": 3.42
+},
+{
+"mile": 6.1,
+"kind": "own",
+"farm": false,
+"acres": 18.5,
+"taken": 3.14,
+"cut_off": 7.6
+},
+{
+"mile": 10.5,
+"kind": "own",
+"farm": false,
+"acres": 381.4,
+"taken": 7.46,
+"cut_off": 4.75
+},
+{
+"mile": 6.4,
+"kind": "own",
+"farm": false,
+"acres": 39.0,
+"taken": 4.61,
+"cut_off": 8.58
+},
+{
+"mile": 28.9,
+"kind": "own",
+"farm": false,
+"acres": 44.7,
+"taken": 3.37,
+"cut_off": 16.24
+},
+{
+"mile": 40.9,
+"kind": "own",
+"farm": false,
+"acres": 158.9,
+"taken": 1.26,
+"cut_off": 24.84
+},
+{
+"mile": 175.6,
+"kind": "own",
+"farm": true,
+"acres": 80.5,
+"taken": 3.74,
+"cut_off": 25.7
+},
+{
+"mile": 175.3,
+"kind": "own",
+"farm": true,
+"acres": 20.7,
+"taken": 2.75,
+"cut_off": 4.17
+},
+{
+"mile": 174.2,
+"kind": "own",
+"farm": true,
+"acres": 62.5,
+"taken": 1.4,
+"cut_off": 0.7
+},
+{
+"mile": 175.8,
+"kind": "own",
+"farm": true,
+"acres": 53.2,
+"taken": 2.62,
+"cut_off": 19.36
+},
+{
+"mile": 174.4,
+"kind": "own",
+"farm": true,
+"acres": 51.7,
+"taken": 1.83,
+"cut_off": 1.57
+},
+{
+"mile": 183.7,
+"kind": "own",
+"farm": true,
+"acres": 20.2,
+"taken": 2.57,
+"cut_off": 7.08
+},
+{
+"mile": 183.4,
+"kind": "own",
+"farm": true,
+"acres": 31.4,
+"taken": 2.6,
+"cut_off": 10.67
+},
+{
+"mile": 181.8,
+"kind": "own",
+"farm": true,
+"acres": 43.4,
+"taken": 0.83,
+"cut_off": 0
+},
+{
+"mile": 182.2,
+"kind": "own",
+"farm": true,
+"acres": 22.0,
+"taken": 0.48,
+"cut_off": 0
+},
+{
+"mile": 181.6,
+"kind": "own",
+"farm": true,
+"acres": 37.5,
+"taken": 0.94,
+"cut_off": 5.1
+},
+{
+"mile": 180.6,
+"kind": "own",
+"farm": true,
+"acres": 89.1,
+"taken": 3.77,
+"cut_off": 9.25
+},
+{
+"mile": 178.4,
+"kind": "own",
+"farm": true,
+"acres": 116.7,
+"taken": 7.67,
+"cut_off": 25.54
+},
+{
+"mile": 179.2,
+"kind": "own",
+"farm": true,
+"acres": 42.2,
+"taken": 1.7,
+"cut_off": 0.82
+},
+{
+"mile": 174.1,
+"kind": "own",
+"farm": true,
+"acres": 30.8,
+"taken": 4.85,
+"cut_off": 3.17
+},
+{
+"mile": 173.8,
+"kind": "own",
+"farm": false,
+"acres": 25.2,
+"taken": 0.81,
+"cut_off": 0.42
+},
+{
+"mile": 174.0,
+"kind": "own",
+"farm": false,
+"acres": 34.0,
+"taken": 0.21,
+"cut_off": 0
+},
+{
+"mile": 175.0,
+"kind": "own",
+"farm": true,
+"acres": 181.6,
+"taken": 11.44,
+"cut_off": 51.07
+},
+{
+"mile": 183.3,
+"kind": "own",
+"farm": true,
+"acres": 63.7,
+"taken": 2.59,
+"cut_off": 1.42
+},
+{
+"mile": 181.4,
+"kind": "own",
+"farm": true,
+"acres": 33.9,
+"taken": 3.23,
+"cut_off": 6.68
+},
+{
+"mile": 180.9,
+"kind": "own",
+"farm": true,
+"acres": 128.3,
+"taken": 7.34,
+"cut_off": 38.07
+},
+{
+"mile": 178.9,
+"kind": "own",
+"farm": true,
+"acres": 74.7,
+"taken": 6.1,
+"cut_off": 15.03
+},
+{
+"mile": 179.5,
+"kind": "own",
+"farm": true,
+"acres": 23.9,
+"taken": 3.27,
+"cut_off": 8.67
+},
+{
+"mile": 189.7,
+"kind": "own",
+"farm": true,
+"acres": 80.2,
+"taken": 1.15,
+"cut_off": 0.41
+},
+{
+"mile": 182.5,
+"kind": "own",
+"farm": true,
+"acres": 81.3,
+"taken": 4.66,
+"cut_off": 22.52
+},
+{
+"mile": 181.5,
+"kind": "own",
+"farm": true,
+"acres": 19.7,
+"taken": 1.84,
+"cut_off": 7.25
+},
+{
+"mile": 180.4,
+"kind": "own",
+"farm": true,
+"acres": 77.2,
+"taken": 3.27,
+"cut_off": 8.65
+},
+{
+"mile": 178.0,
+"kind": "own",
+"farm": true,
+"acres": 59.5,
+"taken": 6.21,
+"cut_off": 24.46
+},
+{
+"mile": 182.0,
+"kind": "own",
+"farm": true,
+"acres": 102.4,
+"taken": 4.62,
+"cut_off": 13.16
+},
+{
+"mile": 182.9,
+"kind": "own",
+"farm": true,
+"acres": 56.4,
+"taken": 6.05,
+"cut_off": 22.09
+},
+{
+"mile": 179.5,
+"kind": "own",
+"farm": true,
+"acres": 16.2,
+"taken": 1.46,
+"cut_off": 0.89
+},
+{
+"mile": 179.4,
+"kind": "own",
+"farm": false,
+"acres": 24.9,
+"taken": 1.94,
+"cut_off": 1.24
+},
+{
+"mile": 179.9,
+"kind": "own",
+"farm": true,
+"acres": 31.4,
+"taken": 4.04,
+"cut_off": 12.5
+},
+{
+"mile": 185.7,
+"kind": "own",
+"farm": true,
+"acres": 75.2,
+"taken": 3.26,
+"cut_off": 9.01
+},
+{
+"mile": 185.3,
+"kind": "own",
+"farm": true,
+"acres": 41.4,
+"taken": 3.48,
+"cut_off": 3.6
+},
+{
+"mile": 184.0,
+"kind": "own",
+"farm": true,
+"acres": 167.8,
+"taken": 7.86,
+"cut_off": 46.33
+},
+{
+"mile": 186.2,
+"kind": "own",
+"farm": true,
+"acres": 77.1,
+"taken": 5.55,
+"cut_off": 13.85
+},
+{
+"mile": 189.1,
+"kind": "own",
+"farm": true,
+"acres": 122.0,
+"taken": 6.61,
+"cut_off": 48.79
+},
+{
+"mile": 187.9,
+"kind": "own",
+"farm": true,
+"acres": 80.2,
+"taken": 1.86,
+"cut_off": 1.24
+},
+{
+"mile": 177.4,
+"kind": "own",
+"farm": true,
+"acres": 85.8,
+"taken": 6.63,
+"cut_off": 17.37
+},
+{
+"mile": 185.5,
+"kind": "own",
+"farm": false,
+"acres": 18.2,
+"taken": 3.12,
+"cut_off": 2.59
+},
+{
+"mile": 187.2,
+"kind": "own",
+"farm": true,
+"acres": 44.1,
+"taken": 2.53,
+"cut_off": 4.61
+},
+{
+"mile": 188.6,
+"kind": "own",
+"farm": true,
+"acres": 132.3,
+"taken": 5.81,
+"cut_off": 60.43
+},
+{
+"mile": 185.0,
+"kind": "own",
+"farm": true,
+"acres": 93.5,
+"taken": 4.3,
+"cut_off": 28.99
+},
+{
+"mile": 184.7,
+"kind": "own",
+"farm": true,
+"acres": 83.8,
+"taken": 4.76,
+"cut_off": 9.65
+},
+{
+"mile": 184.5,
+"kind": "own",
+"farm": true,
+"acres": 144.2,
+"taken": 3.11,
+"cut_off": 3.48
+},
+{
+"mile": 186.7,
+"kind": "own",
+"farm": true,
+"acres": 39.6,
+"taken": 1.41,
+"cut_off": 0.77
+},
+{
+"mile": 188.3,
+"kind": "own",
+"farm": true,
+"acres": 34.8,
+"taken": 3.32,
+"cut_off": 7.37
+},
+{
+"mile": 187.4,
+"kind": "own",
+"farm": true,
+"acres": 74.7,
+"taken": 5.87,
+"cut_off": 32.41
+},
+{
+"mile": 177.0,
+"kind": "own",
+"farm": true,
+"acres": 96.8,
+"taken": 6.15,
+"cut_off": 40.36
+},
+{
+"mile": 186.7,
+"kind": "own",
+"farm": true,
+"acres": 117.8,
+"taken": 7.23,
+"cut_off": 17.14
+},
+{
+"mile": 188.8,
+"kind": "own",
+"farm": true,
+"acres": 83.2,
+"taken": 0.94,
+"cut_off": 0.34
+},
+{
+"mile": 187.9,
+"kind": "own",
+"farm": true,
+"acres": 55.2,
+"taken": 5.9,
+"cut_off": 9.95
+},
+{
+"mile": 187.1,
+"kind": "own",
+"farm": true,
+"acres": 36.6,
+"taken": 0.31,
+"cut_off": 0
+},
+{
+"mile": 17.7,
+"kind": "own",
+"farm": true,
+"acres": 20.6,
+"taken": 1.45,
+"cut_off": 0.78
+},
+{
+"mile": 16.3,
+"kind": "own",
+"farm": true,
+"acres": 38.1,
+"taken": 2.14,
+"cut_off": 7.17
+},
+{
+"mile": 18.1,
+"kind": "own",
+"farm": true,
+"acres": 17.0,
+"taken": 2.88,
+"cut_off": 2.59
+},
+{
+"mile": 19.1,
+"kind": "own",
+"farm": true,
+"acres": 42.4,
+"taken": 4.02,
+"cut_off": 17.76
+},
+{
+"mile": 20.2,
+"kind": "own",
+"farm": true,
+"acres": 100.3,
+"taken": 2.17,
+"cut_off": 4.71
+},
+{
+"mile": 19.9,
+"kind": "own",
+"farm": false,
+"acres": 16.3,
+"taken": 0.25,
+"cut_off": 1.18
+},
+{
+"mile": 17.3,
+"kind": "own",
+"farm": true,
+"acres": 23.0,
+"taken": 1.07,
+"cut_off": 0.54
+},
+{
+"mile": 16.0,
+"kind": "own",
+"farm": true,
+"acres": 116.4,
+"taken": 1.55,
+"cut_off": 1.97
+},
+{
+"mile": 16.1,
+"kind": "own",
+"farm": true,
+"acres": 48.2,
+"taken": 1.5,
+"cut_off": 1.05
+},
+{
+"mile": 16.6,
+"kind": "own",
+"farm": true,
+"acres": 105.7,
+"taken": 4.82,
+"cut_off": 16.41
+},
+{
+"mile": 18.8,
+"kind": "own",
+"farm": true,
+"acres": 85.6,
+"taken": 5.83,
+"cut_off": 33.71
+},
+{
+"mile": 19.3,
+"kind": "own",
+"farm": true,
+"acres": 32.4,
+"taken": 1.63,
+"cut_off": 7.96
+},
+{
+"mile": 19.7,
+"kind": "own",
+"farm": true,
+"acres": 68.2,
+"taken": 3.9,
+"cut_off": 30.39
+},
+{
+"mile": 21.3,
+"kind": "own",
+"farm": true,
+"acres": 56.3,
+"taken": 3.51,
+"cut_off": 4.75
+},
+{
+"mile": 27.5,
+"kind": "own",
+"farm": true,
+"acres": 49.7,
+"taken": 2.88,
+"cut_off": 19.14
+},
+{
+"mile": 26.9,
+"kind": "own",
+"farm": true,
+"acres": 113.0,
+"taken": 5.37,
+"cut_off": 14.63
+},
+{
+"mile": 26.5,
+"kind": "own",
+"farm": true,
+"acres": 115.3,
+"taken": 6.44,
+"cut_off": 32.05
+},
+{
+"mile": 17.1,
+"kind": "own",
+"farm": true,
+"acres": 79.4,
+"taken": 3.68,
+"cut_off": 27.71
+},
+{
+"mile": 17.7,
+"kind": "own",
+"farm": true,
+"acres": 301.3,
+"taken": 6.25,
+"cut_off": 13.04
+},
+{
+"mile": 16.4,
+"kind": "own",
+"farm": true,
+"acres": 62.8,
+"taken": 3.52,
+"cut_off": 25.08
+},
+{
+"mile": 18.4,
+"kind": "own",
+"farm": true,
+"acres": 93.3,
+"taken": 4.86,
+"cut_off": 38.27
+},
+{
+"mile": 20.1,
+"kind": "own",
+"farm": false,
+"acres": 17.4,
+"taken": 0.92,
+"cut_off": 0.34
+},
+{
+"mile": 20.0,
+"kind": "own",
+"farm": true,
+"acres": 17.6,
+"taken": 0.11,
+"cut_off": 0.52
+},
+{
+"mile": 20.7,
+"kind": "own",
+"farm": true,
+"acres": 199.6,
+"taken": 5.0,
+"cut_off": 14.5
+},
+{
+"mile": 21.6,
+"kind": "own",
+"farm": true,
+"acres": 93.3,
+"taken": 3.85,
+"cut_off": 14.86
+},
+{
+"mile": 29.5,
+"kind": "own",
+"farm": true,
+"acres": 49.3,
+"taken": 5.82,
+"cut_off": 12.81
+},
+{
+"mile": 27.4,
+"kind": "own",
+"farm": true,
+"acres": 30.0,
+"taken": 1.56,
+"cut_off": 12.95
+},
+{
+"mile": 16.9,
+"kind": "own",
+"farm": true,
+"acres": 61.4,
+"taken": 3.0,
+"cut_off": 6.01
+},
+{
+"mile": 19.5,
+"kind": "own",
+"farm": true,
+"acres": 45.5,
+"taken": 3.25,
+"cut_off": 19.52
+},
+{
+"mile": 21.1,
+"kind": "own",
+"farm": true,
+"acres": 35.1,
+"taken": 3.43,
+"cut_off": 12.43
+},
+{
+"mile": 28.3,
+"kind": "own",
+"farm": true,
+"acres": 105.8,
+"taken": 4.54,
+"cut_off": 15.1
+},
+{
+"mile": 27.3,
+"kind": "own",
+"farm": true,
+"acres": 23.9,
+"taken": 1.25,
+"cut_off": 11.27
+},
+{
+"mile": 26.1,
+"kind": "own",
+"farm": true,
+"acres": 78.2,
+"taken": 2.12,
+"cut_off": 1.84
+},
+{
+"mile": 29.3,
+"kind": "own",
+"farm": true,
+"acres": 129.4,
+"taken": 3.7,
+"cut_off": 5.63
+},
+{
+"mile": 28.6,
+"kind": "own",
+"farm": true,
+"acres": 137.9,
+"taken": 5.24,
+"cut_off": 36.72
+},
+{
+"mile": 27.9,
+"kind": "own",
+"farm": true,
+"acres": 107.8,
+"taken": 6.51,
+"cut_off": 25.37
+},
+{
+"mile": 27.2,
+"kind": "own",
+"farm": true,
+"acres": 50.6,
+"taken": 2.67,
+"cut_off": 18.8
+},
+{
+"mile": 27.6,
+"kind": "own",
+"farm": true,
+"acres": 25.0,
+"taken": 0.94,
+"cut_off": 5.38
+},
+{
+"mile": 27.0,
+"kind": "own",
+"farm": true,
+"acres": 61.0,
+"taken": 0.12,
+"cut_off": 0
+},
+{
+"mile": 24.0,
+"kind": "own",
+"farm": true,
+"acres": 215.5,
+"taken": 1.77,
+"cut_off": 1.36
+},
+{
+"mile": 23.5,
+"kind": "own",
+"farm": true,
+"acres": 123.6,
+"taken": 5.68,
+"cut_off": 50.36
+},
+{
+"mile": 24.1,
+"kind": "own",
+"farm": true,
+"acres": 302.9,
+"taken": 6.28,
+"cut_off": 17.94
+},
+{
+"mile": 22.5,
+"kind": "own",
+"farm": true,
+"acres": 48.3,
+"taken": 2.04,
+"cut_off": 11.18
+},
+{
+"mile": 25.1,
+"kind": "own",
+"farm": true,
+"acres": 174.9,
+"taken": 2.31,
+"cut_off": 6.0
+},
+{
+"mile": 25.9,
+"kind": "own",
+"farm": true,
+"acres": 78.3,
+"taken": 3.85,
+"cut_off": 3.57
+},
+{
+"mile": 23.7,
+"kind": "own",
+"farm": true,
+"acres": 113.7,
+"taken": 4.69,
+"cut_off": 24.06
+},
+{
+"mile": 22.3,
+"kind": "own",
+"farm": true,
+"acres": 41.0,
+"taken": 0.58,
+"cut_off": 0
+},
+{
+"mile": 22.9,
+"kind": "own",
+"farm": true,
+"acres": 304.8,
+"taken": 3.57,
+"cut_off": 14.58
+},
+{
+"mile": 25.8,
+"kind": "own",
+"farm": true,
+"acres": 22.9,
+"taken": 0.18,
+"cut_off": 0
+},
+{
+"mile": 24.4,
+"kind": "own",
+"farm": true,
+"acres": 25.8,
+"taken": 0.12,
+"cut_off": 0
+},
+{
+"mile": 22.1,
+"kind": "own",
+"farm": true,
+"acres": 35.4,
+"taken": 0.49,
+"cut_off": 0
+},
+{
+"mile": 21.8,
+"kind": "own",
+"farm": true,
+"acres": 19.6,
+"taken": 1.17,
+"cut_off": 6.65
+},
+{
+"mile": 25.1,
+"kind": "own",
+"farm": true,
+"acres": 320.6,
+"taken": 2.65,
+"cut_off": 3.08
+},
+{
+"mile": 24.9,
+"kind": "own",
+"farm": true,
+"acres": 153.4,
+"taken": 6.83,
+"cut_off": 18.53
+},
+{
+"mile": 25.6,
+"kind": "own",
+"farm": true,
+"acres": 112.3,
+"taken": 6.71,
+"cut_off": 31.19
+},
+{
+"mile": 23.1,
+"kind": "own",
+"farm": true,
+"acres": 56.3,
+"taken": 2.8,
+"cut_off": 4.62
+},
+{
+"mile": 22.0,
+"kind": "own",
+"farm": true,
+"acres": 54.3,
+"taken": 5.97,
+"cut_off": 19.29
+},
+{
+"mile": 22.8,
+"kind": "own",
+"farm": true,
+"acres": 21.6,
+"taken": 2.12,
+"cut_off": 4.79
+},
+{
+"mile": 31.0,
+"kind": "own",
+"farm": true,
+"acres": 73.4,
+"taken": 3.5,
+"cut_off": 1.23
+},
+{
+"mile": 29.5,
+"kind": "own",
+"farm": true,
+"acres": 39.4,
+"taken": 0.12,
+"cut_off": 0
+},
+{
+"mile": 30.5,
+"kind": "own",
+"farm": true,
+"acres": 136.4,
+"taken": 5.34,
+"cut_off": 36.29
+},
+{
+"mile": 32.3,
+"kind": "own",
+"farm": true,
+"acres": 52.2,
+"taken": 5.3,
+"cut_off": 2.19
+},
+{
+"mile": 31.0,
+"kind": "own",
+"farm": true,
+"acres": 46.7,
+"taken": 2.62,
+"cut_off": 0.87
+},
+{
+"mile": 31.8,
+"kind": "own",
+"farm": true,
+"acres": 137.0,
+"taken": 10.34,
+"cut_off": 55.41
+},
+{
+"mile": 32.8,
+"kind": "own",
+"farm": true,
+"acres": 46.1,
+"taken": 2.19,
+"cut_off": 2.99
+},
+{
+"mile": 31.3,
+"kind": "own",
+"farm": true,
+"acres": 75.0,
+"taken": 3.74,
+"cut_off": 33.02
+},
+{
+"mile": 30.0,
+"kind": "own",
+"farm": true,
+"acres": 93.0,
+"taken": 8.46,
+"cut_off": 25.71
+},
+{
+"mile": 32.6,
+"kind": "own",
+"farm": true,
+"acres": 24.5,
+"taken": 1.49,
+"cut_off": 1.64
+},
+{
+"mile": 125.4,
+"kind": "farm",
+"farm": true,
+"acres": 85.2,
+"taken": 7.6,
+"cut_off": 23.84
+},
+{
+"mile": 128.4,
+"kind": "own",
+"farm": true,
+"acres": 39.1,
+"taken": 1.4,
+"cut_off": 4.44
+},
+{
+"mile": 124.9,
+"kind": "farm",
+"farm": false,
+"acres": 15.4,
+"taken": 2.63,
+"cut_off": 2.36
+},
+{
+"mile": 124.4,
+"kind": "farm",
+"farm": true,
+"acres": 40.1,
+"taken": 3.07,
+"cut_off": 17.38
+},
+{
+"mile": 126.0,
+"kind": "farm",
+"farm": false,
+"acres": 30.3,
+"taken": 2.63,
+"cut_off": 4.85
+},
+{
+"mile": 124.0,
+"kind": "farm",
+"farm": true,
+"acres": 97.5,
+"taken": 5.49,
+"cut_off": 9.9
+},
+{
+"mile": 123.7,
+"kind": "farm",
+"farm": true,
+"acres": 35.4,
+"taken": 2.49,
+"cut_off": 3.37
+},
+{
+"mile": 123.4,
+"kind": "farm",
+"farm": true,
+"acres": 40.6,
+"taken": 2.87,
+"cut_off": 13.93
+},
+{
+"mile": 126.8,
+"kind": "farm",
+"farm": true,
+"acres": 170.2,
+"taken": 5.6,
+"cut_off": 22.36
+},
+{
+"mile": 127.4,
+"kind": "farm",
+"farm": true,
+"acres": 90.5,
+"taken": 0.77,
+"cut_off": 0
+},
+{
+"mile": 127.7,
+"kind": "own",
+"farm": true,
+"acres": 21.6,
+"taken": 2.85,
+"cut_off": 4.59
+},
+{
+"mile": 126.0,
+"kind": "farm",
+"farm": false,
+"acres": 30.7,
+"taken": 3.71,
+"cut_off": 10.7
+},
+{
+"mile": 125.0,
+"kind": "farm",
+"farm": true,
+"acres": 37.1,
+"taken": 2.45,
+"cut_off": 3.15
+},
+{
+"mile": 124.3,
+"kind": "farm",
+"farm": true,
+"acres": 15.0,
+"taken": 0.92,
+"cut_off": 3.95
+},
+{
+"mile": 123.8,
+"kind": "farm",
+"farm": true,
+"acres": 30.4,
+"taken": 0.9,
+"cut_off": 0
+},
+{
+"mile": 126.5,
+"kind": "farm",
+"farm": true,
+"acres": 101.8,
+"taken": 2.86,
+"cut_off": 4.76
+},
+{
+"mile": 127.1,
+"kind": "farm",
+"farm": true,
+"acres": 75.2,
+"taken": 1.43,
+"cut_off": 0.91
+},
+{
+"mile": 128.0,
+"kind": "own",
+"farm": true,
+"acres": 108.2,
+"taken": 5.9,
+"cut_off": 41.12
+},
+{
+"mile": 128.2,
+"kind": "own",
+"farm": false,
+"acres": 37.7,
+"taken": 1.51,
+"cut_off": 3.19
+},
+{
+"mile": 126.1,
+"kind": "farm",
+"farm": false,
+"acres": 29.6,
+"taken": 0.72,
+"cut_off": 0
+},
+{
+"mile": 128.6,
+"kind": "own",
+"farm": true,
+"acres": 60.5,
+"taken": 3.1,
+"cut_off": 18.21
+},
+{
+"mile": 128.8,
+"kind": "own",
+"farm": true,
+"acres": 46.2,
+"taken": 3.29,
+"cut_off": 14.51
+},
+{
+"mile": 124.6,
+"kind": "farm",
+"farm": true,
+"acres": 25.0,
+"taken": 2.3,
+"cut_off": 3.89
+},
+{
+"mile": 123.2,
+"kind": "farm",
+"farm": true,
+"acres": 76.3,
+"taken": 4.83,
+"cut_off": 24.68
+},
+{
+"mile": 133.9,
+"kind": "own",
+"farm": true,
+"acres": 42.0,
+"taken": 3.56,
+"cut_off": 3.93
+},
+{
+"mile": 131.6,
+"kind": "own",
+"farm": true,
+"acres": 54.5,
+"taken": 4.5,
+"cut_off": 18.97
+},
+{
+"mile": 132.1,
+"kind": "own",
+"farm": false,
+"acres": 25.0,
+"taken": 0.17,
+"cut_off": 0
+},
+{
+"mile": 130.6,
+"kind": "own",
+"farm": true,
+"acres": 41.1,
+"taken": 0.76,
+"cut_off": 0
+},
+{
+"mile": 130.6,
+"kind": "own",
+"farm": false,
+"acres": 37.1,
+"taken": 4.59,
+"cut_off": 4.76
+},
+{
+"mile": 129.8,
+"kind": "own",
+"farm": true,
+"acres": 112.4,
+"taken": 4.13,
+"cut_off": 2.45
+},
+{
+"mile": 133.3,
+"kind": "own",
+"farm": true,
+"acres": 49.9,
+"taken": 4.24,
+"cut_off": 19.58
+},
+{
+"mile": 134.1,
+"kind": "own",
+"farm": true,
+"acres": 44.0,
+"taken": 2.91,
+"cut_off": 10.87
+},
+{
+"mile": 131.1,
+"kind": "own",
+"farm": true,
+"acres": 23.9,
+"taken": 0.69,
+"cut_off": 0
+},
+{
+"mile": 130.3,
+"kind": "own",
+"farm": true,
+"acres": 31.7,
+"taken": 3.27,
+"cut_off": 7.11
+},
+{
+"mile": 130.9,
+"kind": "own",
+"farm": false,
+"acres": 19.9,
+"taken": 3.06,
+"cut_off": 4.25
+},
+{
+"mile": 131.5,
+"kind": "own",
+"farm": true,
+"acres": 81.5,
+"taken": 1.54,
+"cut_off": 9.33
+},
+{
+"mile": 129.0,
+"kind": "own",
+"farm": true,
+"acres": 43.3,
+"taken": 2.55,
+"cut_off": 19.43
+},
+{
+"mile": 132.5,
+"kind": "own",
+"farm": false,
+"acres": 15.4,
+"taken": 1.77,
+"cut_off": 6.64
+},
+{
+"mile": 129.8,
+"kind": "own",
+"farm": false,
+"acres": 17.1,
+"taken": 2.27,
+"cut_off": 1.51
+},
+{
+"mile": 131.2,
+"kind": "own",
+"farm": false,
+"acres": 31.7,
+"taken": 3.01,
+"cut_off": 10.46
+},
+{
+"mile": 129.3,
+"kind": "own",
+"farm": true,
+"acres": 38.4,
+"taken": 3.61,
+"cut_off": 3.19
+},
+{
+"mile": 129.5,
+"kind": "own",
+"farm": true,
+"acres": 82.0,
+"taken": 3.63,
+"cut_off": 6.73
+},
+{
+"mile": 88.3,
+"kind": "farm",
+"farm": true,
+"acres": 36.9,
+"taken": 0.37,
+"cut_off": 0
+},
+{
+"mile": 89.8,
+"kind": "farm",
+"farm": true,
+"acres": 113.9,
+"taken": 6.59,
+"cut_off": 34.1
+},
+{
+"mile": 90.1,
+"kind": "farm",
+"farm": true,
+"acres": 20.1,
+"taken": 0.69,
+"cut_off": 0.26
+},
+{
+"mile": 89.0,
+"kind": "farm",
+"farm": true,
+"acres": 45.4,
+"taken": 0.63,
+"cut_off": 0
+},
+{
+"mile": 89.0,
+"kind": "farm",
+"farm": true,
+"acres": 38.6,
+"taken": 2.75,
+"cut_off": 4.31
+},
+{
+"mile": 88.6,
+"kind": "farm",
+"farm": true,
+"acres": 58.7,
+"taken": 3.67,
+"cut_off": 10.04
+},
+{
+"mile": 87.8,
+"kind": "farm",
+"farm": false,
+"acres": 21.3,
+"taken": 2.09,
+"cut_off": 2.16
+},
+{
+"mile": 90.2,
+"kind": "farm",
+"farm": true,
+"acres": 17.1,
+"taken": 0.21,
+"cut_off": 0.26
+},
+{
+"mile": 87.1,
+"kind": "farm",
+"farm": true,
+"acres": 121.2,
+"taken": 6.7,
+"cut_off": 36.88
+},
+{
+"mile": 89.6,
+"kind": "farm",
+"farm": true,
+"acres": 125.7,
+"taken": 4.38,
+"cut_off": 27.3
+},
+{
+"mile": 94.5,
+"kind": "farm",
+"farm": true,
+"acres": 66.9,
+"taken": 4.37,
+"cut_off": 15.93
+},
+{
+"mile": 87.8,
+"kind": "farm",
+"farm": false,
+"acres": 19.7,
+"taken": 1.61,
+"cut_off": 1.15
+},
+{
+"mile": 90.3,
+"kind": "farm",
+"farm": true,
+"acres": 81.1,
+"taken": 5.69,
+"cut_off": 36.87
+},
+{
+"mile": 89.2,
+"kind": "farm",
+"farm": true,
+"acres": 118.9,
+"taken": 2.94,
+"cut_off": 22.05
+},
+{
+"mile": 88.9,
+"kind": "farm",
+"farm": false,
+"acres": 17.6,
+"taken": 1.46,
+"cut_off": 1.01
+},
+{
+"mile": 87.5,
+"kind": "farm",
+"farm": true,
+"acres": 57.1,
+"taken": 1.58,
+"cut_off": 1.04
+},
+{
+"mile": 99.4,
+"kind": "farm",
+"farm": true,
+"acres": 57.7,
+"taken": 3.12,
+"cut_off": 0.96
+},
+{
+"mile": 99.6,
+"kind": "farm",
+"farm": true,
+"acres": 82.3,
+"taken": 3.22,
+"cut_off": 3.32
+},
+{
+"mile": 100.3,
+"kind": "farm",
+"farm": true,
+"acres": 15.1,
+"taken": 1.78,
+"cut_off": 5.42
+},
+{
+"mile": 98.1,
+"kind": "farm",
+"farm": true,
+"acres": 70.2,
+"taken": 3.23,
+"cut_off": 15.25
+},
+{
+"mile": 95.6,
+"kind": "farm",
+"farm": false,
+"acres": 30.4,
+"taken": 0.08,
+"cut_off": 3.08
+},
+{
+"mile": 100.9,
+"kind": "farm",
+"farm": true,
+"acres": 37.3,
+"taken": 1.77,
+"cut_off": 0
+},
+{
+"mile": 95.9,
+"kind": "farm",
+"farm": true,
+"acres": 45.1,
+"taken": 6.62,
+"cut_off": 16.1
+},
+{
+"mile": 94.9,
+"kind": "farm",
+"farm": true,
+"acres": 97.8,
+"taken": 3.2,
+"cut_off": 43.5
+},
+{
+"mile": 96.8,
+"kind": "farm",
+"farm": true,
+"acres": 44.3,
+"taken": 3.71,
+"cut_off": 4.71
+},
+{
+"mile": 97.0,
+"kind": "farm",
+"farm": true,
+"acres": 30.3,
+"taken": 2.26,
+"cut_off": 0.83
+},
+{
+"mile": 91.9,
+"kind": "farm",
+"farm": true,
+"acres": 78.7,
+"taken": 1.15,
+"cut_off": 0.41
+},
+{
+"mile": 98.5,
+"kind": "farm",
+"farm": true,
+"acres": 64.3,
+"taken": 4.7,
+"cut_off": 9.96
+},
+{
+"mile": 100.9,
+"kind": "farm",
+"farm": true,
+"acres": 43.3,
+"taken": 5.69,
+"cut_off": 3.43
+},
+{
+"mile": 100.2,
+"kind": "farm",
+"farm": true,
+"acres": 15.1,
+"taken": 1.94,
+"cut_off": 4.84
+},
+{
+"mile": 99.3,
+"kind": "farm",
+"farm": true,
+"acres": 28.0,
+"taken": 2.02,
+"cut_off": 10.27
+},
+{
+"mile": 97.8,
+"kind": "farm",
+"farm": true,
+"acres": 117.0,
+"taken": 5.64,
+"cut_off": 44.72
+},
+{
+"mile": 97.4,
+"kind": "farm",
+"farm": true,
+"acres": 128.0,
+"taken": 6.26,
+"cut_off": 24.58
+},
+{
+"mile": 95.6,
+"kind": "farm",
+"farm": true,
+"acres": 24.9,
+"taken": 1.25,
+"cut_off": 0.37
+},
+{
+"mile": 96.4,
+"kind": "farm",
+"farm": true,
+"acres": 15.1,
+"taken": 0.6,
+"cut_off": 0.5
+},
+{
+"mile": 95.5,
+"kind": "farm",
+"farm": true,
+"acres": 73.9,
+"taken": 3.93,
+"cut_off": 13.27
+},
+{
+"mile": 94.7,
+"kind": "farm",
+"farm": true,
+"acres": 47.7,
+"taken": 3.91,
+"cut_off": 17.16
+},
+{
+"mile": 97.0,
+"kind": "farm",
+"farm": true,
+"acres": 60.1,
+"taken": 1.51,
+"cut_off": 0
+},
+{
+"mile": 96.5,
+"kind": "farm",
+"farm": true,
+"acres": 30.9,
+"taken": 2.77,
+"cut_off": 6.78
+},
+{
+"mile": 93.7,
+"kind": "farm",
+"farm": true,
+"acres": 85.8,
+"taken": 0.37,
+"cut_off": 0
+},
+{
+"mile": 93.1,
+"kind": "farm",
+"farm": true,
+"acres": 81.8,
+"taken": 4.81,
+"cut_off": 14.82
+},
+{
+"mile": 96.3,
+"kind": "farm",
+"farm": true,
+"acres": 15.1,
+"taken": 2.67,
+"cut_off": 1.11
+},
+{
+"mile": 95.3,
+"kind": "farm",
+"farm": true,
+"acres": 115.7,
+"taken": 2.58,
+"cut_off": 39.01
+},
+{
+"mile": 100.0,
+"kind": "farm",
+"farm": true,
+"acres": 82.3,
+"taken": 4.52,
+"cut_off": 4.69
+},
+{
+"mile": 94.1,
+"kind": "farm",
+"farm": true,
+"acres": 117.2,
+"taken": 0.11,
+"cut_off": 0
+},
+{
+"mile": 94.0,
+"kind": "farm",
+"farm": true,
+"acres": 82.2,
+"taken": 5.57,
+"cut_off": 22.48
+},
+{
+"mile": 92.2,
+"kind": "farm",
+"farm": false,
+"acres": 22.1,
+"taken": 2.56,
+"cut_off": 3.66
+},
+{
+"mile": 92.6,
+"kind": "farm",
+"farm": true,
+"acres": 58.7,
+"taken": 4.97,
+"cut_off": 21.31
+},
+{
+"mile": 93.8,
+"kind": "farm",
+"farm": true,
+"acres": 76.4,
+"taken": 3.72,
+"cut_off": 8.37
+},
+{
+"mile": 92.5,
+"kind": "farm",
+"farm": true,
+"acres": 62.7,
+"taken": 1.56,
+"cut_off": 1.64
+},
+{
+"mile": 92.8,
+"kind": "farm",
+"farm": true,
+"acres": 52.9,
+"taken": 0.23,
+"cut_off": 0
+},
+{
+"mile": 91.2,
+"kind": "farm",
+"farm": true,
+"acres": 134.1,
+"taken": 5.15,
+"cut_off": 29.94
+},
+{
+"mile": 91.4,
+"kind": "farm",
+"farm": true,
+"acres": 35.2,
+"taken": 1.82,
+"cut_off": 4.0
+},
+{
+"mile": 91.8,
+"kind": "farm",
+"farm": true,
+"acres": 113.6,
+"taken": 5.06,
+"cut_off": 20.2
+},
+{
+"mile": 90.5,
+"kind": "farm",
+"farm": true,
+"acres": 118.7,
+"taken": 0.47,
+"cut_off": 0
+},
+{
+"mile": 90.7,
+"kind": "farm",
+"farm": true,
+"acres": 51.7,
+"taken": 0.73,
+"cut_off": 0
+},
+{
+"mile": 93.4,
+"kind": "farm",
+"farm": true,
+"acres": 164.4,
+"taken": 5.28,
+"cut_off": 19.09
+},
+{
+"mile": 39.4,
+"kind": "own",
+"farm": true,
+"acres": 64.0,
+"taken": 3.01,
+"cut_off": 8.23
+},
+{
+"mile": 38.9,
+"kind": "own",
+"farm": true,
+"acres": 17.6,
+"taken": 2.63,
+"cut_off": 4.04
+},
+{
+"mile": 39.1,
+"kind": "own",
+"farm": true,
+"acres": 44.3,
+"taken": 2.66,
+"cut_off": 12.38
+},
+{
+"mile": 37.7,
+"kind": "own",
+"farm": true,
+"acres": 380.5,
+"taken": 15.2,
+"cut_off": 121.66
+},
+{
+"mile": 38.2,
+"kind": "own",
+"farm": true,
+"acres": 96.4,
+"taken": 3.24,
+"cut_off": 32.77
+},
+{
+"mile": 38.5,
+"kind": "own",
+"farm": true,
+"acres": 47.4,
+"taken": 3.31,
+"cut_off": 6.13
+},
+{
+"mile": 35.5,
+"kind": "own",
+"farm": true,
+"acres": 52.8,
+"taken": 2.3,
+"cut_off": 0.5
+},
+{
+"mile": 52.0,
+"kind": "own",
+"farm": true,
+"acres": 88.3,
+"taken": 3.58,
+"cut_off": 33.36
+},
+{
+"mile": 44.6,
+"kind": "own",
+"farm": true,
+"acres": 50.1,
+"taken": 5.11,
+"cut_off": 14.41
+},
+{
+"mile": 45.1,
+"kind": "own",
+"farm": true,
+"acres": 128.6,
+"taken": 5.03,
+"cut_off": 43.25
+},
+{
+"mile": 45.5,
+"kind": "own",
+"farm": true,
+"acres": 158.0,
+"taken": 7.75,
+"cut_off": 43.77
+},
+{
+"mile": 38.7,
+"kind": "own",
+"farm": true,
+"acres": 44.1,
+"taken": 3.77,
+"cut_off": 3.05
+},
+{
+"mile": 39.3,
+"kind": "own",
+"farm": true,
+"acres": 69.2,
+"taken": 3.53,
+"cut_off": 3.33
+},
+{
+"mile": 39.9,
+"kind": "own",
+"farm": true,
+"acres": 159.9,
+"taken": 5.47,
+"cut_off": 51.24
+},
+{
+"mile": 40.1,
+"kind": "own",
+"farm": true,
+"acres": 122.2,
+"taken": 1.81,
+"cut_off": 0.74
+},
+{
+"mile": 41.0,
+"kind": "own",
+"farm": true,
+"acres": 22.7,
+"taken": 2.26,
+"cut_off": 9.18
+},
+{
+"mile": 36.9,
+"kind": "own",
+"farm": true,
+"acres": 75.6,
+"taken": 4.77,
+"cut_off": 12.1
+},
+{
+"mile": 36.0,
+"kind": "own",
+"farm": true,
+"acres": 408.4,
+"taken": 13.61,
+"cut_off": 81.81
+},
+{
+"mile": 51.6,
+"kind": "own",
+"farm": true,
+"acres": 212.9,
+"taken": 1.32,
+"cut_off": 0.57
+},
+{
+"mile": 52.2,
+"kind": "own",
+"farm": true,
+"acres": 76.1,
+"taken": 2.95,
+"cut_off": 13.46
+},
+{
+"mile": 41.9,
+"kind": "own",
+"farm": true,
+"acres": 454.6,
+"taken": 2.37,
+"cut_off": 3.1
+},
+{
+"mile": 42.6,
+"kind": "own",
+"farm": true,
+"acres": 89.2,
+"taken": 6.53,
+"cut_off": 13.11
+},
+{
+"mile": 43.0,
+"kind": "own",
+"farm": true,
+"acres": 45.7,
+"taken": 0.52,
+"cut_off": 0
+},
+{
+"mile": 51.0,
+"kind": "own",
+"farm": true,
+"acres": 98.6,
+"taken": 3.99,
+"cut_off": 36.14
+},
+{
+"mile": 47.8,
+"kind": "own",
+"farm": true,
+"acres": 61.3,
+"taken": 2.94,
+"cut_off": 2.4
+},
+{
+"mile": 48.9,
+"kind": "own",
+"farm": true,
+"acres": 97.8,
+"taken": 6.26,
+"cut_off": 0.54
+},
+{
+"mile": 45.8,
+"kind": "own",
+"farm": true,
+"acres": 44.0,
+"taken": 3.28,
+"cut_off": 4.64
+},
+{
+"mile": 40.6,
+"kind": "own",
+"farm": true,
+"acres": 181.6,
+"taken": 3.08,
+"cut_off": 100.47
+},
+{
+"mile": 40.2,
+"kind": "own",
+"farm": true,
+"acres": 35.3,
+"taken": 3.33,
+"cut_off": 4.3
+},
+{
+"mile": 40.8,
+"kind": "own",
+"farm": true,
+"acres": 62.6,
+"taken": 3.01,
+"cut_off": 6.43
+},
+{
+"mile": 43.5,
+"kind": "own",
+"farm": true,
+"acres": 58.0,
+"taken": 3.3,
+"cut_off": 12.54
+},
+{
+"mile": 41.0,
+"kind": "own",
+"farm": true,
+"acres": 39.3,
+"taken": 2.95,
+"cut_off": 4.43
+},
+{
+"mile": 50.6,
+"kind": "own",
+"farm": true,
+"acres": 242.8,
+"taken": 8.66,
+"cut_off": 62.7
+},
+{
+"mile": 52.5,
+"kind": "own",
+"farm": true,
+"acres": 81.4,
+"taken": 0.62,
+"cut_off": 0
+},
+{
+"mile": 52.4,
+"kind": "own",
+"farm": true,
+"acres": 110.1,
+"taken": 5.29,
+"cut_off": 39.91
+},
+{
+"mile": 49.3,
+"kind": "own",
+"farm": true,
+"acres": 100.1,
+"taken": 3.57,
+"cut_off": 0
+},
+{
+"mile": 50.0,
+"kind": "own",
+"farm": true,
+"acres": 346.2,
+"taken": 3.81,
+"cut_off": 18.91
+},
+{
+"mile": 46.1,
+"kind": "own",
+"farm": true,
+"acres": 54.6,
+"taken": 4.16,
+"cut_off": 19.42
+},
+{
+"mile": 36.5,
+"kind": "own",
+"farm": true,
+"acres": 64.0,
+"taken": 3.69,
+"cut_off": 1.64
+},
+{
+"mile": 35.6,
+"kind": "own",
+"farm": true,
+"acres": 84.0,
+"taken": 0.2,
+"cut_off": 0
+},
+{
+"mile": 43.3,
+"kind": "own",
+"farm": true,
+"acres": 59.2,
+"taken": 4.06,
+"cut_off": 10.71
+},
+{
+"mile": 43.8,
+"kind": "own",
+"farm": true,
+"acres": 145.6,
+"taken": 2.55,
+"cut_off": 39.82
+},
+{
+"mile": 44.4,
+"kind": "own",
+"farm": true,
+"acres": 152.9,
+"taken": 6.33,
+"cut_off": 69.33
+},
+{
+"mile": 41.6,
+"kind": "own",
+"farm": true,
+"acres": 84.4,
+"taken": 5.37,
+"cut_off": 38.83
+},
+{
+"mile": 42.3,
+"kind": "own",
+"farm": true,
+"acres": 78.7,
+"taken": 3.59,
+"cut_off": 7.7
+},
+{
+"mile": 43.1,
+"kind": "own",
+"farm": true,
+"acres": 46.7,
+"taken": 4.02,
+"cut_off": 12.65
+},
+{
+"mile": 49.7,
+"kind": "own",
+"farm": true,
+"acres": 178.7,
+"taken": 7.11,
+"cut_off": 55.05
+},
+{
+"mile": 51.6,
+"kind": "own",
+"farm": true,
+"acres": 175.9,
+"taken": 5.49,
+"cut_off": 14.78
+},
+{
+"mile": 52.9,
+"kind": "own",
+"farm": true,
+"acres": 53.1,
+"taken": 3.14,
+"cut_off": 10.18
+},
+{
+"mile": 47.5,
+"kind": "own",
+"farm": true,
+"acres": 344.0,
+"taken": 13.95,
+"cut_off": 64.6
+},
+{
+"mile": 48.9,
+"kind": "own",
+"farm": true,
+"acres": 36.5,
+"taken": 2.59,
+"cut_off": 1.48
+},
+{
+"mile": 46.6,
+"kind": "own",
+"farm": true,
+"acres": 343.9,
+"taken": 9.21,
+"cut_off": 62.26
+},
+{
+"mile": 41.3,
+"kind": "own",
+"farm": true,
+"acres": 27.3,
+"taken": 2.82,
+"cut_off": 4.57
+},
+{
+"mile": 42.7,
+"kind": "own",
+"farm": true,
+"acres": 143.5,
+"taken": 0.72,
+"cut_off": 0
+},
+{
+"mile": 51.2,
+"kind": "own",
+"farm": true,
+"acres": 100.6,
+"taken": 4.08,
+"cut_off": 15.8
+},
+{
+"mile": 52.8,
+"kind": "own",
+"farm": true,
+"acres": 30.8,
+"taken": 0.79,
+"cut_off": 0.28
+},
+{
+"mile": 48.4,
+"kind": "own",
+"farm": true,
+"acres": 71.4,
+"taken": 6.01,
+"cut_off": 8.37
+},
+{
+"mile": 46.8,
+"kind": "own",
+"farm": true,
+"acres": 248.2,
+"taken": 0.24,
+"cut_off": 0
+},
+{
+"mile": 75.0,
+"kind": "farm",
+"farm": true,
+"acres": 144.3,
+"taken": 11.28,
+"cut_off": 50.94
+},
+{
+"mile": 71.9,
+"kind": "own",
+"farm": true,
+"acres": 57.8,
+"taken": 0.79,
+"cut_off": 0
+},
+{
+"mile": 72.7,
+"kind": "own",
+"farm": true,
+"acres": 44.1,
+"taken": 5.56,
+"cut_off": 17.06
+},
+{
+"mile": 74.4,
+"kind": "own",
+"farm": true,
+"acres": 35.3,
+"taken": 3.38,
+"cut_off": 14.94
+},
+{
+"mile": 73.2,
+"kind": "own",
+"farm": true,
+"acres": 60.5,
+"taken": 2.1,
+"cut_off": 6.65
+},
+{
+"mile": 72.3,
+"kind": "own",
+"farm": true,
+"acres": 76.7,
+"taken": 5.52,
+"cut_off": 24.69
+},
+{
+"mile": 74.5,
+"kind": "farm",
+"farm": true,
+"acres": 19.7,
+"taken": 1.9,
+"cut_off": 8.88
+},
+{
+"mile": 72.1,
+"kind": "own",
+"farm": true,
+"acres": 49.2,
+"taken": 2.77,
+"cut_off": 3.87
+},
+{
+"mile": 74.1,
+"kind": "own",
+"farm": false,
+"acres": 31.6,
+"taken": 3.94,
+"cut_off": 6.47
+},
+{
+"mile": 73.6,
+"kind": "own",
+"farm": true,
+"acres": 27.8,
+"taken": 1.54,
+"cut_off": 2.14
+},
+{
+"mile": 33.7,
+"kind": "own",
+"farm": true,
+"acres": 50.8,
+"taken": 3.68,
+"cut_off": 14.28
+},
+{
+"mile": 34.0,
+"kind": "own",
+"farm": true,
+"acres": 78.1,
+"taken": 5.95,
+"cut_off": 25.06
+},
+{
+"mile": 35.2,
+"kind": "own",
+"farm": true,
+"acres": 71.1,
+"taken": 3.42,
+"cut_off": 4.34
+},
+{
+"mile": 33.4,
+"kind": "own",
+"farm": true,
+"acres": 70.5,
+"taken": 4.39,
+"cut_off": 32.9
+},
+{
+"mile": 34.4,
+"kind": "own",
+"farm": true,
+"acres": 421.7,
+"taken": 7.23,
+"cut_off": 18.57
+},
+{
+"mile": 33.2,
+"kind": "own",
+"farm": true,
+"acres": 19.9,
+"taken": 1.45,
+"cut_off": 8.95
+},
+{
+"mile": 33.0,
+"kind": "own",
+"farm": true,
+"acres": 42.6,
+"taken": 3.84,
+"cut_off": 20.51
+},
+{
+"mile": 34.8,
+"kind": "own",
+"farm": true,
+"acres": 44.8,
+"taken": 5.59,
+"cut_off": 7.18
+},
+{
+"mile": 151.3,
+"kind": "own",
+"farm": true,
+"acres": 147.2,
+"taken": 2.93,
+"cut_off": 4.13
+},
+{
+"mile": 151.1,
+"kind": "own",
+"farm": true,
+"acres": 82.1,
+"taken": 5.39,
+"cut_off": 15.37
+},
+{
+"mile": 151.8,
+"kind": "own",
+"farm": true,
+"acres": 63.8,
+"taken": 1.66,
+"cut_off": 0.62
+},
+{
+"mile": 152.3,
+"kind": "own",
+"farm": true,
+"acres": 72.7,
+"taken": 5.01,
+"cut_off": 12.31
+},
+{
+"mile": 152.4,
+"kind": "own",
+"farm": true,
+"acres": 175.5,
+"taken": 2.47,
+"cut_off": 3.31
+},
+{
+"mile": 150.5,
+"kind": "own",
+"farm": true,
+"acres": 78.0,
+"taken": 4.03,
+"cut_off": 26.14
+},
+{
+"mile": 151.7,
+"kind": "own",
+"farm": true,
+"acres": 80.8,
+"taken": 5.6,
+"cut_off": 31.44
+},
+{
+"mile": 150.7,
+"kind": "own",
+"farm": true,
+"acres": 70.6,
+"taken": 3.97,
+"cut_off": 22.58
+},
+{
+"mile": 101.3,
+"kind": "farm",
+"farm": true,
+"acres": 49.2,
+"taken": 4.42,
+"cut_off": 11.73
+},
+{
+"mile": 102.4,
+"kind": "farm",
+"farm": false,
+"acres": 20.1,
+"taken": 0.47,
+"cut_off": 0
+},
+{
+"mile": 103.5,
+"kind": "farm",
+"farm": true,
+"acres": 17.8,
+"taken": 1.09,
+"cut_off": 7.99
+},
+{
+"mile": 101.5,
+"kind": "farm",
+"farm": false,
+"acres": 16.2,
+"taken": 1.45,
+"cut_off": 1.14
+},
+{
+"mile": 103.4,
+"kind": "farm",
+"farm": true,
+"acres": 23.4,
+"taken": 0.7,
+"cut_off": 7.38
+},
+{
+"mile": 101.8,
+"kind": "farm",
+"farm": true,
+"acres": 25.1,
+"taken": 3.64,
+"cut_off": 5.85
+},
+{
+"mile": 101.6,
+"kind": "farm",
+"farm": false,
+"acres": 17.6,
+"taken": 1.24,
+"cut_off": 0
+},
+{
+"mile": 103.3,
+"kind": "farm",
+"farm": true,
+"acres": 49.3,
+"taken": 2.12,
+"cut_off": 23.44
+},
+{
+"mile": 101.9,
+"kind": "farm",
+"farm": true,
+"acres": 46.4,
+"taken": 1.8,
+"cut_off": 0.86
+},
+{
+"mile": 102.7,
+"kind": "farm",
+"farm": true,
+"acres": 15.4,
+"taken": 0.74,
+"cut_off": 1.01
+},
+{
+"mile": 102.0,
+"kind": "farm",
+"farm": true,
+"acres": 15.3,
+"taken": 0.62,
+"cut_off": 0
+},
+{
+"mile": 103.1,
+"kind": "farm",
+"farm": false,
+"acres": 15.6,
+"taken": 2.64,
+"cut_off": 1.41
+},
+{
+"mile": 103.8,
+"kind": "farm",
+"farm": false,
+"acres": 24.8,
+"taken": 2.4,
+"cut_off": 10.76
+},
+{
+"mile": 102.2,
+"kind": "farm",
+"farm": false,
+"acres": 24.9,
+"taken": 1.52,
+"cut_off": 3.99
+},
+{
+"mile": 102.3,
+"kind": "farm",
+"farm": true,
+"acres": 35.9,
+"taken": 1.73,
+"cut_off": 1.52
+},
+{
+"mile": 103.7,
+"kind": "farm",
+"farm": true,
+"acres": 25.5,
+"taken": 0.28,
+"cut_off": 10.21
+},
+{
+"mile": 103.6,
+"kind": "farm",
+"farm": true,
+"acres": 38.6,
+"taken": 1.99,
+"cut_off": 13.41
+},
+{
+"mile": 102.6,
+"kind": "farm",
+"farm": true,
+"acres": 16.9,
+"taken": 0.63,
+"cut_off": 0
+},
+{
+"mile": 102.6,
+"kind": "farm",
+"farm": true,
+"acres": 16.7,
+"taken": 0.8,
+"cut_off": 0.48
+},
+{
+"mile": 102.9,
+"kind": "farm",
+"farm": true,
+"acres": 116.7,
+"taken": 6.36,
+"cut_off": 29.85
+},
+{
+"mile": 101.5,
+"kind": "farm",
+"farm": true,
+"acres": 82.8,
+"taken": 0.37,
+"cut_off": 0
+},
+{
+"mile": 106.4,
+"kind": "farm",
+"farm": true,
+"acres": 31.6,
+"taken": 3.25,
+"cut_off": 4.78
+},
+{
+"mile": 105.7,
+"kind": "farm",
+"farm": false,
+"acres": 30.0,
+"taken": 2.67,
+"cut_off": 0.75
+},
+{
+"mile": 106.0,
+"kind": "farm",
+"farm": true,
+"acres": 61.4,
+"taken": 3.17,
+"cut_off": 28.89
+},
+{
+"mile": 106.5,
+"kind": "farm",
+"farm": true,
+"acres": 29.5,
+"taken": 1.6,
+"cut_off": 4.92
+},
+{
+"mile": 104.2,
+"kind": "farm",
+"farm": true,
+"acres": 44.3,
+"taken": 3.86,
+"cut_off": 13.36
+},
+{
+"mile": 109.2,
+"kind": "farm",
+"farm": true,
+"acres": 212.7,
+"taken": 5.11,
+"cut_off": 16.05
+},
+{
+"mile": 108.8,
+"kind": "farm",
+"farm": true,
+"acres": 54.3,
+"taken": 3.23,
+"cut_off": 21.34
+},
+{
+"mile": 108.6,
+"kind": "farm",
+"farm": true,
+"acres": 51.6,
+"taken": 4.27,
+"cut_off": 11.39
+},
+{
+"mile": 106.3,
+"kind": "farm",
+"farm": true,
+"acres": 73.9,
+"taken": 1.55,
+"cut_off": 12.68
+},
+{
+"mile": 106.8,
+"kind": "farm",
+"farm": false,
+"acres": 43.9,
+"taken": 3.05,
+"cut_off": 10.36
+},
+{
+"mile": 104.9,
+"kind": "farm",
+"farm": true,
+"acres": 134.8,
+"taken": 6.12,
+"cut_off": 47.48
+},
+{
+"mile": 108.2,
+"kind": "farm",
+"farm": true,
+"acres": 22.1,
+"taken": 1.74,
+"cut_off": 6.85
+},
+{
+"mile": 105.8,
+"kind": "farm",
+"farm": true,
+"acres": 39.0,
+"taken": 1.19,
+"cut_off": 0
+},
+{
+"mile": 107.8,
+"kind": "farm",
+"farm": true,
+"acres": 35.3,
+"taken": 1.62,
+"cut_off": 6.56
+},
+{
+"mile": 105.5,
+"kind": "farm",
+"farm": true,
+"acres": 61.4,
+"taken": 2.95,
+"cut_off": 23.13
+},
+{
+"mile": 105.2,
+"kind": "farm",
+"farm": true,
+"acres": 92.5,
+"taken": 4.61,
+"cut_off": 18.47
+},
+{
+"mile": 108.0,
+"kind": "farm",
+"farm": true,
+"acres": 53.8,
+"taken": 2.65,
+"cut_off": 10.29
+},
+{
+"mile": 104.5,
+"kind": "farm",
+"farm": true,
+"acres": 85.9,
+"taken": 4.34,
+"cut_off": 29.47
+},
+{
+"mile": 114.7,
+"kind": "farm",
+"farm": true,
+"acres": 36.2,
+"taken": 3.05,
+"cut_off": 3.87
+},
+{
+"mile": 122.8,
+"kind": "farm",
+"farm": false,
+"acres": 21.3,
+"taken": 1.12,
+"cut_off": 0.43
+},
+{
+"mile": 122.6,
+"kind": "farm",
+"farm": true,
+"acres": 60.6,
+"taken": 5.6,
+"cut_off": 16.55
+},
+{
+"mile": 113.9,
+"kind": "farm",
+"farm": true,
+"acres": 67.5,
+"taken": 1.79,
+"cut_off": 0.73
+},
+{
+"mile": 114.2,
+"kind": "farm",
+"farm": false,
+"acres": 213.7,
+"taken": 6.62,
+"cut_off": 36.12
+},
+{
+"mile": 113.7,
+"kind": "farm",
+"farm": true,
+"acres": 35.7,
+"taken": 2.1,
+"cut_off": 2.59
+},
+{
+"mile": 113.5,
+"kind": "farm",
+"farm": true,
+"acres": 38.0,
+"taken": 3.22,
+"cut_off": 15.77
+},
+{
+"mile": 117.4,
+"kind": "farm",
+"farm": true,
+"acres": 80.6,
+"taken": 2.97,
+"cut_off": 1.92
+},
+{
+"mile": 118.8,
+"kind": "farm",
+"farm": true,
+"acres": 111.4,
+"taken": 7.65,
+"cut_off": 39.54
+},
+{
+"mile": 117.9,
+"kind": "farm",
+"farm": true,
+"acres": 121.8,
+"taken": 7.41,
+"cut_off": 22.68
+},
+{
+"mile": 117.8,
+"kind": "farm",
+"farm": true,
+"acres": 36.0,
+"taken": 0.17,
+"cut_off": 0
+},
+{
+"mile": 119.9,
+"kind": "farm",
+"farm": true,
+"acres": 49.8,
+"taken": 6.13,
+"cut_off": 19.73
+},
+{
+"mile": 121.8,
+"kind": "farm",
+"farm": true,
+"acres": 108.8,
+"taken": 2.58,
+"cut_off": 2.08
+},
+{
+"mile": 121.6,
+"kind": "farm",
+"farm": true,
+"acres": 39.4,
+"taken": 3.79,
+"cut_off": 6.19
+},
+{
+"mile": 122.1,
+"kind": "farm",
+"farm": true,
+"acres": 98.6,
+"taken": 5.85,
+"cut_off": 16.56
+},
+{
+"mile": 119.4,
+"kind": "farm",
+"farm": true,
+"acres": 84.9,
+"taken": 7.72,
+"cut_off": 28.96
+},
+{
+"mile": 120.7,
+"kind": "farm",
+"farm": true,
+"acres": 53.4,
+"taken": 4.35,
+"cut_off": 12.49
+},
+{
+"mile": 122.3,
+"kind": "farm",
+"farm": true,
+"acres": 23.5,
+"taken": 1.08,
+"cut_off": 0
+},
+{
+"mile": 110.1,
+"kind": "farm",
+"farm": true,
+"acres": 17.7,
+"taken": 0.94,
+"cut_off": 0.28
+},
+{
+"mile": 109.5,
+"kind": "farm",
+"farm": true,
+"acres": 182.8,
+"taken": 6.31,
+"cut_off": 23.18
+},
+{
+"mile": 110.4,
+"kind": "farm",
+"farm": true,
+"acres": 74.1,
+"taken": 5.74,
+"cut_off": 31.91
+},
+{
+"mile": 109.8,
+"kind": "farm",
+"farm": true,
+"acres": 22.4,
+"taken": 1.18,
+"cut_off": 0.54
+},
+{
+"mile": 110.7,
+"kind": "farm",
+"farm": true,
+"acres": 18.3,
+"taken": 1.01,
+"cut_off": 0.65
+},
+{
+"mile": 111.1,
+"kind": "farm",
+"farm": true,
+"acres": 89.4,
+"taken": 2.59,
+"cut_off": 2.0
+},
+{
+"mile": 109.9,
+"kind": "farm",
+"farm": true,
+"acres": 22.4,
+"taken": 0.21,
+"cut_off": 0
+},
+{
+"mile": 110.0,
+"kind": "farm",
+"farm": false,
+"acres": 17.9,
+"taken": 2.87,
+"cut_off": 7.5
+},
+{
+"mile": 110.9,
+"kind": "farm",
+"farm": true,
+"acres": 72.8,
+"taken": 2.5,
+"cut_off": 10.33
+},
+{
+"mile": 111.0,
+"kind": "farm",
+"farm": false,
+"acres": 39.3,
+"taken": 2.41,
+"cut_off": 1.84
+},
+{
+"mile": 112.7,
+"kind": "farm",
+"farm": true,
+"acres": 138.0,
+"taken": 0.16,
+"cut_off": 0
+},
+{
+"mile": 112.2,
+"kind": "farm",
+"farm": true,
+"acres": 40.5,
+"taken": 2.0,
+"cut_off": 11.46
+},
+{
+"mile": 111.9,
+"kind": "farm",
+"farm": true,
+"acres": 22.3,
+"taken": 1.45,
+"cut_off": 1.97
+},
+{
+"mile": 111.7,
+"kind": "farm",
+"farm": true,
+"acres": 49.1,
+"taken": 3.85,
+"cut_off": 20.45
+},
+{
+"mile": 112.4,
+"kind": "farm",
+"farm": true,
+"acres": 39.9,
+"taken": 1.99,
+"cut_off": 19.25
+},
+{
+"mile": 112.5,
+"kind": "farm",
+"farm": true,
+"acres": 17.2,
+"taken": 0.92,
+"cut_off": 0.33
+},
+{
+"mile": 116.4,
+"kind": "farm",
+"farm": false,
+"acres": 28.4,
+"taken": 2.76,
+"cut_off": 4.55
+},
+{
+"mile": 116.2,
+"kind": "farm",
+"farm": true,
+"acres": 118.1,
+"taken": 0.19,
+"cut_off": 0
+},
+{
+"mile": 112.4,
+"kind": "farm",
+"farm": true,
+"acres": 17.4,
+"taken": 0.87,
+"cut_off": 2.14
+},
+{
+"mile": 112.0,
+"kind": "farm",
+"farm": true,
+"acres": 22.8,
+"taken": 1.52,
+"cut_off": 5.81
+},
+{
+"mile": 112.6,
+"kind": "farm",
+"farm": true,
+"acres": 76.2,
+"taken": 0.3,
+"cut_off": 0
+},
+{
+"mile": 113.1,
+"kind": "farm",
+"farm": false,
+"acres": 96.0,
+"taken": 5.51,
+"cut_off": 32.03
+},
+{
+"mile": 116.5,
+"kind": "farm",
+"farm": true,
+"acres": 20.1,
+"taken": 2.49,
+"cut_off": 8.48
+},
+{
+"mile": 112.1,
+"kind": "farm",
+"farm": true,
+"acres": 39.6,
+"taken": 1.92,
+"cut_off": 15.57
+},
+{
+"mile": 111.4,
+"kind": "farm",
+"farm": true,
+"acres": 37.9,
+"taken": 3.92,
+"cut_off": 9.43
+},
+{
+"mile": 111.9,
+"kind": "farm",
+"farm": true,
+"acres": 23.1,
+"taken": 1.33,
+"cut_off": 6.13
+},
+{
+"mile": 116.8,
+"kind": "farm",
+"farm": true,
+"acres": 55.2,
+"taken": 3.02,
+"cut_off": 3.51
+},
+{
+"mile": 116.7,
+"kind": "farm",
+"farm": true,
+"acres": 53.3,
+"taken": 2.2,
+"cut_off": 1.82
+},
+{
+"mile": 115.7,
+"kind": "farm",
+"farm": false,
+"acres": 237.6,
+"taken": 10.61,
+"cut_off": 75.36
+},
+{
+"mile": 115.4,
+"kind": "farm",
+"farm": true,
+"acres": 112.0,
+"taken": 2.81,
+"cut_off": 3.69
+},
+{
+"mile": 15.7,
+"kind": "own",
+"farm": true,
+"acres": 55.0,
+"taken": 3.91,
+"cut_off": 5.53
+},
+{
+"mile": 15.2,
+"kind": "own",
+"farm": true,
+"acres": 133.5,
+"taken": 0.96,
+"cut_off": 0
+},
+{
+"mile": 14.5,
+"kind": "own",
+"farm": true,
+"acres": 79.8,
+"taken": 4.05,
+"cut_off": 5.45
+},
+{
+"mile": 13.1,
+"kind": "own",
+"farm": true,
+"acres": 22.6,
+"taken": 3.03,
+"cut_off": 3.37
+},
+{
+"mile": 13.9,
+"kind": "own",
+"farm": true,
+"acres": 56.5,
+"taken": 3.93,
+"cut_off": 24.31
+},
+{
+"mile": 15.0,
+"kind": "own",
+"farm": true,
+"acres": 102.1,
+"taken": 7.2,
+"cut_off": 42.11
+},
+{
+"mile": 7.2,
+"kind": "own",
+"farm": true,
+"acres": 55.6,
+"taken": 5.56,
+"cut_off": 14.68
+},
+{
+"mile": 5.2,
+"kind": "own",
+"farm": true,
+"acres": 61.7,
+"taken": 2.93,
+"cut_off": 3.4
+},
+{
+"mile": 13.4,
+"kind": "own",
+"farm": true,
+"acres": 160.6,
+"taken": 6.5,
+"cut_off": 32.85
+},
+{
+"mile": 15.7,
+"kind": "own",
+"farm": true,
+"acres": 28.6,
+"taken": 0.12,
+"cut_off": 0
+},
+{
+"mile": 14.6,
+"kind": "own",
+"farm": true,
+"acres": 68.1,
+"taken": 4.01,
+"cut_off": 27.53
+},
+{
+"mile": 14.1,
+"kind": "own",
+"farm": true,
+"acres": 31.9,
+"taken": 1.91,
+"cut_off": 1.66
+},
+{
+"mile": 4.1,
+"kind": "own",
+"farm": true,
+"acres": 83.0,
+"taken": 4.7,
+"cut_off": 15.68
+},
+{
+"mile": 6.8,
+"kind": "own",
+"farm": true,
+"acres": 45.3,
+"taken": 4.53,
+"cut_off": 5.32
+},
+{
+"mile": 6.5,
+"kind": "own",
+"farm": true,
+"acres": 40.0,
+"taken": 1.0,
+"cut_off": 0
+},
+{
+"mile": 4.3,
+"kind": "own",
+"farm": true,
+"acres": 56.1,
+"taken": 4.77,
+"cut_off": 13.47
+},
+{
+"mile": 5.0,
+"kind": "own",
+"farm": true,
+"acres": 122.8,
+"taken": 3.15,
+"cut_off": 50.51
+},
+{
+"mile": 3.8,
+"kind": "own",
+"farm": true,
+"acres": 55.3,
+"taken": 0.47,
+"cut_off": 0
+},
+{
+"mile": 7.6,
+"kind": "own",
+"farm": true,
+"acres": 85.8,
+"taken": 4.65,
+"cut_off": 9.09
+},
+{
+"mile": 2.0,
+"kind": "own",
+"farm": true,
+"acres": 100.8,
+"taken": 4.74,
+"cut_off": 16.87
+},
+{
+"mile": 2.7,
+"kind": "own",
+"farm": true,
+"acres": 49.3,
+"taken": 4.12,
+"cut_off": 9.77
+},
+{
+"mile": 1.7,
+"kind": "own",
+"farm": true,
+"acres": 46.5,
+"taken": 2.92,
+"cut_off": 4.85
+},
+{
+"mile": 0.9,
+"kind": "own",
+"farm": true,
+"acres": 104.4,
+"taken": 7.13,
+"cut_off": 40.26
+},
+{
+"mile": 0.0,
+"kind": "own",
+"farm": true,
+"acres": 98.4,
+"taken": 0.81,
+"cut_off": 0
+},
+{
+"mile": 3.8,
+"kind": "own",
+"farm": true,
+"acres": 27.6,
+"taken": 2.62,
+"cut_off": 3.88
+},
+{
+"mile": 1.3,
+"kind": "own",
+"farm": true,
+"acres": 182.9,
+"taken": 8.25,
+"cut_off": 21.48
+},
+{
+"mile": 11.3,
+"kind": "own",
+"farm": true,
+"acres": 18.2,
+"taken": 2.16,
+"cut_off": 5.52
+},
+{
+"mile": 10.0,
+"kind": "own",
+"farm": true,
+"acres": 35.4,
+"taken": 3.65,
+"cut_off": 1.28
+},
+{
+"mile": 12.2,
+"kind": "own",
+"farm": true,
+"acres": 82.8,
+"taken": 1.48,
+"cut_off": 0.89
+},
+{
+"mile": 0.1,
+"kind": "own",
+"farm": true,
+"acres": 51.6,
+"taken": 1.98,
+"cut_off": 1.18
+},
+{
+"mile": 3.3,
+"kind": "own",
+"farm": true,
+"acres": 30.3,
+"taken": 5.11,
+"cut_off": 8.82
+},
+{
+"mile": 12.8,
+"kind": "own",
+"farm": true,
+"acres": 237.0,
+"taken": 10.86,
+"cut_off": 66.46
+},
+{
+"mile": 11.6,
+"kind": "own",
+"farm": true,
+"acres": 33.3,
+"taken": 2.86,
+"cut_off": 7.74
+},
+{
+"mile": 11.5,
+"kind": "own",
+"farm": true,
+"acres": 28.4,
+"taken": 1.77,
+"cut_off": 9.75
+},
+{
+"mile": 11.7,
+"kind": "own",
+"farm": true,
+"acres": 29.9,
+"taken": 2.55,
+"cut_off": 10.0
+},
+{
+"mile": 11.9,
+"kind": "own",
+"farm": true,
+"acres": 27.2,
+"taken": 0.7,
+"cut_off": 0
+},
+{
+"mile": 198.2,
+"kind": "own",
+"farm": true,
+"acres": 15.8,
+"taken": 2.86,
+"cut_off": 6.02
+},
+{
+"mile": 195.7,
+"kind": "own",
+"farm": true,
+"acres": 161.3,
+"taken": 7.52,
+"cut_off": 34.73
+},
+{
+"mile": 193.6,
+"kind": "own",
+"farm": true,
+"acres": 31.8,
+"taken": 1.68,
+"cut_off": 9.89
+},
+{
+"mile": 194.5,
+"kind": "own",
+"farm": true,
+"acres": 58.3,
+"taken": 3.73,
+"cut_off": 9.9
+},
+{
+"mile": 194.9,
+"kind": "own",
+"farm": true,
+"acres": 38.5,
+"taken": 1.19,
+"cut_off": 0.57
+},
+{
+"mile": 193.9,
+"kind": "own",
+"farm": true,
+"acres": 57.4,
+"taken": 2.1,
+"cut_off": 2.22
+},
+{
+"mile": 191.7,
+"kind": "own",
+"farm": true,
+"acres": 33.7,
+"taken": 0.22,
+"cut_off": 0.72
+},
+{
+"mile": 190.9,
+"kind": "own",
+"farm": true,
+"acres": 65.6,
+"taken": 3.14,
+"cut_off": 3.42
+},
+{
+"mile": 191.4,
+"kind": "own",
+"farm": true,
+"acres": 30.4,
+"taken": 2.42,
+"cut_off": 3.37
+},
+{
+"mile": 196.3,
+"kind": "own",
+"farm": true,
+"acres": 84.6,
+"taken": 5.77,
+"cut_off": 24.05
+},
+{
+"mile": 193.7,
+"kind": "own",
+"farm": true,
+"acres": 31.8,
+"taken": 1.74,
+"cut_off": 6.37
+},
+{
+"mile": 194.1,
+"kind": "own",
+"farm": true,
+"acres": 63.8,
+"taken": 2.26,
+"cut_off": 2.68
+},
+{
+"mile": 192.4,
+"kind": "own",
+"farm": true,
+"acres": 471.4,
+"taken": 11.69,
+"cut_off": 228.22
+},
+{
+"mile": 196.8,
+"kind": "own",
+"farm": true,
+"acres": 84.0,
+"taken": 2.1,
+"cut_off": 2.5
+},
+{
+"mile": 194.3,
+"kind": "own",
+"farm": true,
+"acres": 75.1,
+"taken": 4.71,
+"cut_off": 29.25
+},
+{
+"mile": 190.4,
+"kind": "own",
+"farm": true,
+"acres": 102.4,
+"taken": 5.01,
+"cut_off": 14.04
+},
+{
+"mile": 195.4,
+"kind": "own",
+"farm": true,
+"acres": 81.9,
+"taken": 3.75,
+"cut_off": 8.63
+},
+{
+"mile": 195.0,
+"kind": "own",
+"farm": true,
+"acres": 64.9,
+"taken": 5.06,
+"cut_off": 19.09
+},
+{
+"mile": 196.1,
+"kind": "own",
+"farm": true,
+"acres": 52.6,
+"taken": 1.71,
+"cut_off": 1.27
+},
+{
+"mile": 189.9,
+"kind": "own",
+"farm": true,
+"acres": 138.7,
+"taken": 6.2,
+"cut_off": 25.89
+},
+{
+"mile": 191.7,
+"kind": "own",
+"farm": true,
+"acres": 16.6,
+"taken": 2.57,
+"cut_off": 5.12
+},
+{
+"mile": 191.1,
+"kind": "own",
+"farm": true,
+"acres": 39.9,
+"taken": 1.67,
+"cut_off": 4.66
+},
+{
+"mile": 193.0,
+"kind": "own",
+"farm": true,
+"acres": 192.0,
+"taken": 7.92,
+"cut_off": 77.36
+},
+{
+"mile": 197.2,
+"kind": "own",
+"farm": true,
+"acres": 283.7,
+"taken": 8.55,
+"cut_off": 122.79
+},
+{
+"mile": 197.8,
+"kind": "own",
+"farm": true,
+"acres": 84.0,
+"taken": 6.42,
+"cut_off": 45.42
+},
+{
+"mile": 194.7,
+"kind": "own",
+"farm": true,
+"acres": 56.5,
+"taken": 0.46,
+"cut_off": 0
+},
+{
+"mile": 190.6,
+"kind": "own",
+"farm": true,
+"acres": 15.9,
+"taken": 0.24,
+"cut_off": 0
+},
+{
+"mile": 193.5,
+"kind": "own",
+"farm": true,
+"acres": 31.9,
+"taken": 1.66,
+"cut_off": 13.66
+},
+{
+"mile": 190.1,
+"kind": "own",
+"farm": true,
+"acres": 49.4,
+"taken": 2.85,
+"cut_off": 13.3
+},
+{
+"mile": 60.1,
+"kind": "own",
+"farm": true,
+"acres": 149.5,
+"taken": 9.67,
+"cut_off": 35.99
+},
+{
+"mile": 59.0,
+"kind": "own",
+"farm": true,
+"acres": 101.5,
+"taken": 1.15,
+"cut_off": 0
+},
+{
+"mile": 57.9,
+"kind": "own",
+"farm": true,
+"acres": 55.8,
+"taken": 3.17,
+"cut_off": 25.55
+},
+{
+"mile": 58.6,
+"kind": "own",
+"farm": true,
+"acres": 133.7,
+"taken": 1.52,
+"cut_off": 6.9
+},
+{
+"mile": 54.4,
+"kind": "own",
+"farm": true,
+"acres": 42.4,
+"taken": 3.63,
+"cut_off": 11.01
+},
+{
+"mile": 53.5,
+"kind": "own",
+"farm": true,
+"acres": 39.9,
+"taken": 1.35,
+"cut_off": 2.85
+},
+{
+"mile": 53.1,
+"kind": "own",
+"farm": true,
+"acres": 77.5,
+"taken": 2.45,
+"cut_off": 13.88
+},
+{
+"mile": 61.5,
+"kind": "own",
+"farm": true,
+"acres": 156.0,
+"taken": 5.29,
+"cut_off": 64.25
+},
+{
+"mile": 59.0,
+"kind": "own",
+"farm": true,
+"acres": 61.7,
+"taken": 5.25,
+"cut_off": 23.79
+},
+{
+"mile": 58.2,
+"kind": "own",
+"farm": true,
+"acres": 199.9,
+"taken": 5.62,
+"cut_off": 93.61
+},
+{
+"mile": 57.6,
+"kind": "own",
+"farm": true,
+"acres": 27.7,
+"taken": 0.17,
+"cut_off": 0.39
+},
+{
+"mile": 59.0,
+"kind": "own",
+"farm": true,
+"acres": 61.7,
+"taken": 5.77,
+"cut_off": 5.59
+},
+{
+"mile": 61.0,
+"kind": "own",
+"farm": true,
+"acres": 228.1,
+"taken": 7.59,
+"cut_off": 16.98
+},
+{
+"mile": 58.7,
+"kind": "own",
+"farm": true,
+"acres": 55.5,
+"taken": 0.1,
+"cut_off": 2.57
+},
+{
+"mile": 53.9,
+"kind": "own",
+"farm": true,
+"acres": 86.5,
+"taken": 6.78,
+"cut_off": 39.52
+},
+{
+"mile": 54.7,
+"kind": "own",
+"farm": true,
+"acres": 60.0,
+"taken": 2.16,
+"cut_off": 1.02
+},
+{
+"mile": 55.4,
+"kind": "own",
+"farm": true,
+"acres": 150.1,
+"taken": 0.5,
+"cut_off": 0
+},
+{
+"mile": 53.8,
+"kind": "own",
+"farm": true,
+"acres": 44.1,
+"taken": 0.42,
+"cut_off": 0
+},
+{
+"mile": 56.4,
+"kind": "own",
+"farm": true,
+"acres": 25.3,
+"taken": 1.75,
+"cut_off": 7.52
+},
+{
+"mile": 56.7,
+"kind": "own",
+"farm": true,
+"acres": 142.2,
+"taken": 5.36,
+"cut_off": 65.46
+},
+{
+"mile": 57.3,
+"kind": "own",
+"farm": true,
+"acres": 24.8,
+"taken": 1.64,
+"cut_off": 1.74
+},
+{
+"mile": 57.0,
+"kind": "own",
+"farm": true,
+"acres": 55.5,
+"taken": 4.09,
+"cut_off": 12.34
+},
+{
+"mile": 58.0,
+"kind": "own",
+"farm": true,
+"acres": 50.3,
+"taken": 0.17,
+"cut_off": 1.77
+},
+{
+"mile": 57.5,
+"kind": "own",
+"farm": true,
+"acres": 88.4,
+"taken": 4.64,
+"cut_off": 19.24
+},
+{
+"mile": 54.4,
+"kind": "own",
+"farm": true,
+"acres": 57.2,
+"taken": 2.11,
+"cut_off": 8.35
+},
+{
+"mile": 53.4,
+"kind": "own",
+"farm": true,
+"acres": 91.8,
+"taken": 1.84,
+"cut_off": 2.32
+},
+{
+"mile": 59.9,
+"kind": "own",
+"farm": true,
+"acres": 65.4,
+"taken": 8.3,
+"cut_off": 25.49
+},
+{
+"mile": 57.7,
+"kind": "own",
+"farm": true,
+"acres": 31.4,
+"taken": 1.82,
+"cut_off": 13.12
+},
+{
+"mile": 56.5,
+"kind": "own",
+"farm": true,
+"acres": 37.7,
+"taken": 1.69,
+"cut_off": 3.66
+},
+{
+"mile": 58.4,
+"kind": "own",
+"farm": true,
+"acres": 93.4,
+"taken": 2.31,
+"cut_off": 12.0
+},
+{
+"mile": 57.2,
+"kind": "own",
+"farm": true,
+"acres": 48.6,
+"taken": 0.4,
+"cut_off": 0
+},
+{
+"mile": 55.9,
+"kind": "own",
+"farm": true,
+"acres": 526.3,
+"taken": 15.67,
+"cut_off": 137.86
+},
+{
+"mile": 54.2,
+"kind": "own",
+"farm": true,
+"acres": 55.8,
+"taken": 1.75,
+"cut_off": 3.3
+},
+{
+"mile": 55.0,
+"kind": "own",
+"farm": true,
+"acres": 205.5,
+"taken": 4.29,
+"cut_off": 5.58
+},
+{
+"mile": 55.4,
+"kind": "own",
+"farm": true,
+"acres": 167.3,
+"taken": 2.54,
+"cut_off": 10.39
+},
+{
+"mile": 53.3,
+"kind": "own",
+"farm": true,
+"acres": 55.9,
+"taken": 2.99,
+"cut_off": 7.78
+},
+{
+"mile": 208.8,
+"kind": "own",
+"farm": true,
+"acres": 18.6,
+"taken": 2.06,
+"cut_off": 2.11
+},
+{
+"mile": 208.4,
+"kind": "own",
+"farm": false,
+"acres": 20.0,
+"taken": 1.68,
+"cut_off": 1.21
+},
+{
+"mile": 208.1,
+"kind": "own",
+"farm": true,
+"acres": 33.3,
+"taken": 4.07,
+"cut_off": 2.33
+},
+{
+"mile": 206.9,
+"kind": "own",
+"farm": false,
+"acres": 34.1,
+"taken": 0.1,
+"cut_off": 0
+},
+{
+"mile": 207.2,
+"kind": "own",
+"farm": true,
+"acres": 52.4,
+"taken": 4.74,
+"cut_off": 2.63
+},
+{
+"mile": 199.9,
+"kind": "own",
+"farm": true,
+"acres": 25.8,
+"taken": 1.05,
+"cut_off": 0
+},
+{
+"mile": 200.0,
+"kind": "own",
+"farm": true,
+"acres": 19.8,
+"taken": 3.56,
+"cut_off": 0
+},
+{
+"mile": 198.5,
+"kind": "own",
+"farm": true,
+"acres": 128.6,
+"taken": 4.94,
+"cut_off": 10.76
+},
+{
+"mile": 208.4,
+"kind": "own",
+"farm": false,
+"acres": 16.4,
+"taken": 1.73,
+"cut_off": 1.43
+},
+{
+"mile": 206.7,
+"kind": "own",
+"farm": true,
+"acres": 19.6,
+"taken": 4.32,
+"cut_off": 3.41
+},
+{
+"mile": 199.4,
+"kind": "own",
+"farm": true,
+"acres": 36.1,
+"taken": 5.85,
+"cut_off": 10.5
+},
+{
+"mile": 211.0,
+"kind": "own",
+"farm": true,
+"acres": 23.7,
+"taken": 0.33,
+"cut_off": 0
+},
+{
+"mile": 213.1,
+"kind": "own",
+"farm": false,
+"acres": 39.4,
+"taken": 0.27,
+"cut_off": 0
+},
+{
+"mile": 210.0,
+"kind": "own",
+"farm": true,
+"acres": 32.3,
+"taken": 1.74,
+"cut_off": 1.71
+},
+{
+"mile": 209.4,
+"kind": "own",
+"farm": true,
+"acres": 19.8,
+"taken": 1.61,
+"cut_off": 1.17
+},
+{
+"mile": 213.4,
+"kind": "own",
+"farm": false,
+"acres": 19.2,
+"taken": 1.74,
+"cut_off": 2.49
+},
+{
+"mile": 209.3,
+"kind": "own",
+"farm": true,
+"acres": 16.4,
+"taken": 1.37,
+"cut_off": 3.54
+},
+{
+"mile": 211.1,
+"kind": "own",
+"farm": true,
+"acres": 32.3,
+"taken": 3.89,
+"cut_off": 13.5
+},
+{
+"mile": 210.5,
+"kind": "own",
+"farm": true,
+"acres": 60.6,
+"taken": 4.08,
+"cut_off": 27.45
+},
+{
+"mile": 212.2,
+"kind": "own",
+"farm": true,
+"acres": 96.8,
+"taken": 2.9,
+"cut_off": 2.09
+},
+{
+"mile": 210.7,
+"kind": "own",
+"farm": true,
+"acres": 17.3,
+"taken": 2.17,
+"cut_off": 2.39
+},
+{
+"mile": 209.8,
+"kind": "own",
+"farm": true,
+"acres": 63.7,
+"taken": 6.08,
+"cut_off": 17.28
+},
+{
+"mile": 210.1,
+"kind": "own",
+"farm": true,
+"acres": 17.8,
+"taken": 1.66,
+"cut_off": 1.32
+},
+{
+"mile": 212.4,
+"kind": "own",
+"farm": false,
+"acres": 27.5,
+"taken": 2.9,
+"cut_off": 0.8
+},
+{
+"mile": 211.7,
+"kind": "own",
+"farm": true,
+"acres": 60.7,
+"taken": 5.25,
+"cut_off": 25.12
+},
+{
+"mile": 201.4,
+"kind": "own",
+"farm": true,
+"acres": 29.8,
+"taken": 3.14,
+"cut_off": 7.2
+},
+{
+"mile": 205.0,
+"kind": "own",
+"farm": true,
+"acres": 94.3,
+"taken": 6.01,
+"cut_off": 37.48
+},
+{
+"mile": 205.2,
+"kind": "own",
+"farm": true,
+"acres": 45.4,
+"taken": 1.5,
+"cut_off": 0.97
+},
+{
+"mile": 204.1,
+"kind": "own",
+"farm": false,
+"acres": 39.9,
+"taken": 0.59,
+"cut_off": 0
+},
+{
+"mile": 203.2,
+"kind": "own",
+"farm": true,
+"acres": 40.3,
+"taken": 2.4,
+"cut_off": 15.56
+},
+{
+"mile": 202.1,
+"kind": "own",
+"farm": true,
+"acres": 71.2,
+"taken": 4.32,
+"cut_off": 20.28
+},
+{
+"mile": 200.4,
+"kind": "own",
+"farm": false,
+"acres": 16.3,
+"taken": 1.43,
+"cut_off": 0
+},
+{
+"mile": 201.0,
+"kind": "own",
+"farm": true,
+"acres": 97.7,
+"taken": 7.29,
+"cut_off": 26.84
+},
+{
+"mile": 204.4,
+"kind": "own",
+"farm": true,
+"acres": 51.0,
+"taken": 4.02,
+"cut_off": 10.42
+},
+{
+"mile": 204.8,
+"kind": "own",
+"farm": true,
+"acres": 40.6,
+"taken": 2.32,
+"cut_off": 1.07
+},
+{
+"mile": 202.3,
+"kind": "own",
+"farm": true,
+"acres": 60.7,
+"taken": 4.2,
+"cut_off": 19.96
+},
+{
+"mile": 202.9,
+"kind": "own",
+"farm": true,
+"acres": 40.1,
+"taken": 4.1,
+"cut_off": 7.06
+},
+{
+"mile": 202.9,
+"kind": "own",
+"farm": true,
+"acres": 35.7,
+"taken": 0.14,
+"cut_off": 0
+},
+{
+"mile": 201.6,
+"kind": "own",
+"farm": true,
+"acres": 65.1,
+"taken": 3.6,
+"cut_off": 7.14
+},
+{
+"mile": 202.6,
+"kind": "own",
+"farm": true,
+"acres": 48.4,
+"taken": 0.22,
+"cut_off": 0
+},
+{
+"mile": 206.0,
+"kind": "own",
+"farm": true,
+"acres": 44.1,
+"taken": 2.67,
+"cut_off": 7.54
+},
+{
+"mile": 205.9,
+"kind": "own",
+"farm": true,
+"acres": 30.4,
+"taken": 1.35,
+"cut_off": 1.7
+},
+{
+"mile": 201.9,
+"kind": "own",
+"farm": true,
+"acres": 24.5,
+"taken": 1.57,
+"cut_off": 1.02
+},
+{
+"mile": 200.6,
+"kind": "own",
+"farm": true,
+"acres": 72.3,
+"taken": 3.76,
+"cut_off": 2.3
+},
+{
+"mile": 202.6,
+"kind": "own",
+"farm": true,
+"acres": 21.4,
+"taken": 3.44,
+"cut_off": 7.46
+},
+{
+"mile": 203.4,
+"kind": "own",
+"farm": false,
+"acres": 44.9,
+"taken": 5.06,
+"cut_off": 10.7
+},
+{
+"mile": 206.3,
+"kind": "own",
+"farm": true,
+"acres": 19.0,
+"taken": 2.92,
+"cut_off": 3.46
+},
+{
+"mile": 138.0,
+"kind": "own",
+"farm": true,
+"acres": 45.4,
+"taken": 3.18,
+"cut_off": 3.7
+},
+{
+"mile": 137.7,
+"kind": "own",
+"farm": true,
+"acres": 60.2,
+"taken": 0.43,
+"cut_off": 0
+},
+{
+"mile": 137.4,
+"kind": "own",
+"farm": true,
+"acres": 40.4,
+"taken": 0.9,
+"cut_off": 1.0
+},
+{
+"mile": 134.9,
+"kind": "own",
+"farm": false,
+"acres": 18.5,
+"taken": 1.73,
+"cut_off": 1.56
+},
+{
+"mile": 135.2,
+"kind": "own",
+"farm": true,
+"acres": 28.0,
+"taken": 2.19,
+"cut_off": 0.84
+},
+{
+"mile": 134.7,
+"kind": "own",
+"farm": true,
+"acres": 65.7,
+"taken": 3.07,
+"cut_off": 4.56
+},
+{
+"mile": 139.0,
+"kind": "own",
+"farm": true,
+"acres": 22.3,
+"taken": 1.83,
+"cut_off": 8.81
+},
+{
+"mile": 138.4,
+"kind": "own",
+"farm": true,
+"acres": 57.3,
+"taken": 2.46,
+"cut_off": 2.95
+},
+{
+"mile": 138.0,
+"kind": "own",
+"farm": true,
+"acres": 36.8,
+"taken": 0.29,
+"cut_off": 0
+},
+{
+"mile": 137.3,
+"kind": "own",
+"farm": true,
+"acres": 28.8,
+"taken": 2.85,
+"cut_off": 10.78
+},
+{
+"mile": 134.2,
+"kind": "own",
+"farm": true,
+"acres": 52.4,
+"taken": 2.39,
+"cut_off": 9.62
+},
+{
+"mile": 135.0,
+"kind": "own",
+"farm": true,
+"acres": 24.5,
+"taken": 1.79,
+"cut_off": 0
+},
+{
+"mile": 136.0,
+"kind": "own",
+"farm": true,
+"acres": 60.2,
+"taken": 3.19,
+"cut_off": 21.28
+},
+{
+"mile": 136.1,
+"kind": "own",
+"farm": false,
+"acres": 37.2,
+"taken": 0.08,
+"cut_off": 0.35
+},
+{
+"mile": 138.7,
+"kind": "own",
+"farm": true,
+"acres": 129.3,
+"taken": 0.31,
+"cut_off": 0
+},
+{
+"mile": 138.9,
+"kind": "own",
+"farm": true,
+"acres": 55.1,
+"taken": 3.85,
+"cut_off": 11.69
+},
+{
+"mile": 138.4,
+"kind": "own",
+"farm": true,
+"acres": 15.7,
+"taken": 1.32,
+"cut_off": 3.41
+},
+{
+"mile": 137.6,
+"kind": "own",
+"farm": true,
+"acres": 17.4,
+"taken": 2.67,
+"cut_off": 6.54
+},
+{
+"mile": 135.0,
+"kind": "own",
+"farm": true,
+"acres": 20.7,
+"taken": 0.49,
+"cut_off": 0
+},
+{
+"mile": 135.8,
+"kind": "own",
+"farm": false,
+"acres": 17.7,
+"taken": 1.56,
+"cut_off": 5.89
+},
+{
+"mile": 136.4,
+"kind": "own",
+"farm": true,
+"acres": 31.2,
+"taken": 2.72,
+"cut_off": 3.54
+},
+{
+"mile": 136.9,
+"kind": "own",
+"farm": true,
+"acres": 41.6,
+"taken": 3.91,
+"cut_off": 11.94
+},
+{
+"mile": 139.4,
+"kind": "own",
+"farm": true,
+"acres": 35.9,
+"taken": 0.81,
+"cut_off": 0
+},
+{
+"mile": 144.5,
+"kind": "own",
+"farm": true,
+"acres": 100.3,
+"taken": 5.55,
+"cut_off": 18.19
+},
+{
+"mile": 146.0,
+"kind": "own",
+"farm": true,
+"acres": 43.8,
+"taken": 1.25,
+"cut_off": 0.54
+},
+{
+"mile": 144.7,
+"kind": "own",
+"farm": true,
+"acres": 47.7,
+"taken": 2.16,
+"cut_off": 2.65
+},
+{
+"mile": 143.9,
+"kind": "own",
+"farm": true,
+"acres": 57.5,
+"taken": 5.26,
+"cut_off": 15.14
+},
+{
+"mile": 145.6,
+"kind": "own",
+"farm": false,
+"acres": 157.4,
+"taken": 4.94,
+"cut_off": 55.4
+},
+{
+"mile": 145.0,
+"kind": "own",
+"farm": true,
+"acres": 43.0,
+"taken": 0.3,
+"cut_off": 0
+},
+{
+"mile": 149.9,
+"kind": "own",
+"farm": true,
+"acres": 33.1,
+"taken": 2.88,
+"cut_off": 3.62
+},
+{
+"mile": 146.4,
+"kind": "own",
+"farm": true,
+"acres": 16.5,
+"taken": 1.23,
+"cut_off": 0.53
+},
+{
+"mile": 146.7,
+"kind": "own",
+"farm": true,
+"acres": 20.3,
+"taken": 3.78,
+"cut_off": 5.03
+},
+{
+"mile": 147.1,
+"kind": "own",
+"farm": true,
+"acres": 37.4,
+"taken": 4.82,
+"cut_off": 13.23
+},
+{
+"mile": 147.6,
+"kind": "own",
+"farm": true,
+"acres": 34.9,
+"taken": 3.73,
+"cut_off": 13.32
+},
+{
+"mile": 148.3,
+"kind": "own",
+"farm": true,
+"acres": 28.2,
+"taken": 1.04,
+"cut_off": 0
+},
+{
+"mile": 139.4,
+"kind": "own",
+"farm": false,
+"acres": 19.5,
+"taken": 2.43,
+"cut_off": 2.93
+},
+{
+"mile": 145.4,
+"kind": "own",
+"farm": false,
+"acres": 24.0,
+"taken": 0.5,
+"cut_off": 0
+},
+{
+"mile": 149.1,
+"kind": "own",
+"farm": true,
+"acres": 34.9,
+"taken": 0.91,
+"cut_off": 1.53
+},
+{
+"mile": 146.2,
+"kind": "own",
+"farm": true,
+"acres": 22.3,
+"taken": 2.66,
+"cut_off": 5.14
+},
+{
+"mile": 144.3,
+"kind": "own",
+"farm": true,
+"acres": 94.3,
+"taken": 3.31,
+"cut_off": 5.79
+},
+{
+"mile": 145.2,
+"kind": "own",
+"farm": true,
+"acres": 94.6,
+"taken": 4.53,
+"cut_off": 26.0
+},
+{
+"mile": 149.6,
+"kind": "own",
+"farm": true,
+"acres": 28.7,
+"taken": 1.52,
+"cut_off": 11.62
+},
+{
+"mile": 149.8,
+"kind": "own",
+"farm": true,
+"acres": 27.8,
+"taken": 0.85,
+"cut_off": 2.9
+},
+{
+"mile": 148.9,
+"kind": "own",
+"farm": true,
+"acres": 101.4,
+"taken": 2.6,
+"cut_off": 2.68
+},
+{
+"mile": 147.5,
+"kind": "own",
+"farm": true,
+"acres": 33.5,
+"taken": 0.5,
+"cut_off": 0
+},
+{
+"mile": 147.8,
+"kind": "own",
+"farm": true,
+"acres": 96.2,
+"taken": 3.59,
+"cut_off": 7.4
+},
+{
+"mile": 150.3,
+"kind": "own",
+"farm": true,
+"acres": 79.0,
+"taken": 3.6,
+"cut_off": 5.99
+},
+{
+"mile": 149.4,
+"kind": "own",
+"farm": true,
+"acres": 104.9,
+"taken": 5.39,
+"cut_off": 34.97
+},
+{
+"mile": 148.6,
+"kind": "own",
+"farm": true,
+"acres": 97.6,
+"taken": 3.88,
+"cut_off": 9.02
+},
+{
+"mile": 146.3,
+"kind": "own",
+"farm": true,
+"acres": 25.1,
+"taken": 2.64,
+"cut_off": 7.98
+},
+{
+"mile": 148.2,
+"kind": "own",
+"farm": true,
+"acres": 91.9,
+"taken": 6.75,
+"cut_off": 22.46
+},
+{
+"mile": 142.4,
+"kind": "own",
+"farm": true,
+"acres": 87.7,
+"taken": 3.0,
+"cut_off": 5.2
+},
+{
+"mile": 140.4,
+"kind": "own",
+"farm": true,
+"acres": 36.8,
+"taken": 0.89,
+"cut_off": 0
+},
+{
+"mile": 141.1,
+"kind": "own",
+"farm": true,
+"acres": 24.1,
+"taken": 0.64,
+"cut_off": 0
+},
+{
+"mile": 142.9,
+"kind": "own",
+"farm": true,
+"acres": 80.1,
+"taken": 5.17,
+"cut_off": 28.95
+},
+{
+"mile": 143.3,
+"kind": "own",
+"farm": true,
+"acres": 35.2,
+"taken": 4.57,
+"cut_off": 8.72
+},
+{
+"mile": 142.1,
+"kind": "own",
+"farm": true,
+"acres": 103.1,
+"taken": 5.52,
+"cut_off": 39.52
+},
+{
+"mile": 140.2,
+"kind": "own",
+"farm": false,
+"acres": 20.9,
+"taken": 1.4,
+"cut_off": 1.36
+},
+{
+"mile": 143.6,
+"kind": "own",
+"farm": true,
+"acres": 39.8,
+"taken": 0.98,
+"cut_off": 0
+},
+{
+"mile": 143.5,
+"kind": "own",
+"farm": true,
+"acres": 15.8,
+"taken": 0.71,
+"cut_off": 1.38
+},
+{
+"mile": 143.3,
+"kind": "own",
+"farm": true,
+"acres": 39.6,
+"taken": 1.9,
+"cut_off": 1.01
+},
+{
+"mile": 141.3,
+"kind": "own",
+"farm": false,
+"acres": 15.5,
+"taken": 2.14,
+"cut_off": 4.84
+},
+{
+"mile": 141.9,
+"kind": "own",
+"farm": true,
+"acres": 23.0,
+"taken": 1.9,
+"cut_off": 9.59
+},
+{
+"mile": 141.8,
+"kind": "own",
+"farm": true,
+"acres": 72.5,
+"taken": 3.2,
+"cut_off": 4.32
+},
+{
+"mile": 142.6,
+"kind": "own",
+"farm": true,
+"acres": 103.2,
+"taken": 1.91,
+"cut_off": 1.71
+},
+{
+"mile": 63.9,
+"kind": "own",
+"farm": true,
+"acres": 36.3,
+"taken": 2.87,
+"cut_off": 6.99
+},
+{
+"mile": 64.3,
+"kind": "own",
+"farm": true,
+"acres": 124.4,
+"taken": 5.12,
+"cut_off": 18.1
+},
+{
+"mile": 62.7,
+"kind": "own",
+"farm": true,
+"acres": 172.4,
+"taken": 2.88,
+"cut_off": 1.61
+},
+{
+"mile": 66.0,
+"kind": "own",
+"farm": true,
+"acres": 64.4,
+"taken": 5.13,
+"cut_off": 24.8
+},
+{
+"mile": 65.2,
+"kind": "own",
+"farm": true,
+"acres": 76.8,
+"taken": 3.68,
+"cut_off": 20.17
+},
+{
+"mile": 65.1,
+"kind": "own",
+"farm": true,
+"acres": 39.5,
+"taken": 1.15,
+"cut_off": 0.83
+},
+{
+"mile": 64.0,
+"kind": "own",
+"farm": true,
+"acres": 75.9,
+"taken": 0.97,
+"cut_off": 0.38
+},
+{
+"mile": 63.4,
+"kind": "own",
+"farm": true,
+"acres": 76.9,
+"taken": 0.37,
+"cut_off": 0
+},
+{
+"mile": 65.3,
+"kind": "own",
+"farm": true,
+"acres": 95.1,
+"taken": 4.87,
+"cut_off": 23.93
+},
+{
+"mile": 66.9,
+"kind": "own",
+"farm": false,
+"acres": 22.2,
+"taken": 0.87,
+"cut_off": 0
+},
+{
+"mile": 66.8,
+"kind": "own",
+"farm": true,
+"acres": 32.8,
+"taken": 0.18,
+"cut_off": 0
+},
+{
+"mile": 63.6,
+"kind": "own",
+"farm": true,
+"acres": 22.2,
+"taken": 2.47,
+"cut_off": 3.8
+},
+{
+"mile": 63.2,
+"kind": "own",
+"farm": true,
+"acres": 84.6,
+"taken": 7.93,
+"cut_off": 37.97
+},
+{
+"mile": 62.1,
+"kind": "own",
+"farm": true,
+"acres": 47.2,
+"taken": 3.28,
+"cut_off": 9.14
+},
+{
+"mile": 65.7,
+"kind": "own",
+"farm": true,
+"acres": 86.4,
+"taken": 4.26,
+"cut_off": 36.19
+},
+{
+"mile": 66.6,
+"kind": "own",
+"farm": true,
+"acres": 24.3,
+"taken": 3.32,
+"cut_off": 6.28
+},
+{
+"mile": 80.0,
+"kind": "farm",
+"farm": true,
+"acres": 70.0,
+"taken": 3.48,
+"cut_off": 28.28
+},
+{
+"mile": 80.2,
+"kind": "farm",
+"farm": true,
+"acres": 41.5,
+"taken": 0.87,
+"cut_off": 0
+},
+{
+"mile": 63.8,
+"kind": "own",
+"farm": true,
+"acres": 36.4,
+"taken": 0.89,
+"cut_off": 0
+},
+{
+"mile": 62.8,
+"kind": "own",
+"farm": true,
+"acres": 206.2,
+"taken": 2.55,
+"cut_off": 1.58
+},
+{
+"mile": 62.4,
+"kind": "own",
+"farm": true,
+"acres": 267.2,
+"taken": 3.96,
+"cut_off": 86.62
+},
+{
+"mile": 61.8,
+"kind": "own",
+"farm": true,
+"acres": 149.6,
+"taken": 5.52,
+"cut_off": 29.62
+},
+{
+"mile": 64.7,
+"kind": "own",
+"farm": true,
+"acres": 119.5,
+"taken": 6.86,
+"cut_off": 24.73
+},
+{
+"mile": 79.6,
+"kind": "farm",
+"farm": true,
+"acres": 117.9,
+"taken": 7.0,
+"cut_off": 42.35
+},
+{
+"mile": 79.2,
+"kind": "farm",
+"farm": true,
+"acres": 51.5,
+"taken": 3.06,
+"cut_off": 1.36
+},
+{
+"mile": 78.8,
+"kind": "farm",
+"farm": true,
+"acres": 86.1,
+"taken": 0.51,
+"cut_off": 0
+},
+{
+"mile": 78.2,
+"kind": "farm",
+"farm": true,
+"acres": 286.2,
+"taken": 11.09,
+"cut_off": 122.02
+},
+{
+"mile": 77.2,
+"kind": "farm",
+"farm": true,
+"acres": 87.7,
+"taken": 1.16,
+"cut_off": 0
+},
+{
+"mile": 83.0,
+"kind": "farm",
+"farm": true,
+"acres": 51.5,
+"taken": 0.4,
+"cut_off": 0
+},
+{
+"mile": 80.8,
+"kind": "farm",
+"farm": true,
+"acres": 35.2,
+"taken": 3.24,
+"cut_off": 11.37
+},
+{
+"mile": 81.5,
+"kind": "farm",
+"farm": true,
+"acres": 77.1,
+"taken": 5.0,
+"cut_off": 3.1
+},
+{
+"mile": 84.0,
+"kind": "farm",
+"farm": true,
+"acres": 150.6,
+"taken": 0.69,
+"cut_off": 0
+},
+{
+"mile": 86.5,
+"kind": "farm",
+"farm": true,
+"acres": 57.2,
+"taken": 1.54,
+"cut_off": 0
+},
+{
+"mile": 85.4,
+"kind": "farm",
+"farm": true,
+"acres": 153.5,
+"taken": 6.99,
+"cut_off": 16.13
+},
+{
+"mile": 79.0,
+"kind": "farm",
+"farm": true,
+"acres": 23.3,
+"taken": 1.1,
+"cut_off": 0
+},
+{
+"mile": 77.6,
+"kind": "farm",
+"farm": true,
+"acres": 122.6,
+"taken": 4.71,
+"cut_off": 14.0
+},
+{
+"mile": 76.1,
+"kind": "farm",
+"farm": false,
+"acres": 397.7,
+"taken": 12.58,
+"cut_off": 149.8
+},
+{
+"mile": 77.4,
+"kind": "farm",
+"farm": true,
+"acres": 32.9,
+"taken": 2.64,
+"cut_off": 13.73
+},
+{
+"mile": 82.7,
+"kind": "farm",
+"farm": true,
+"acres": 79.7,
+"taken": 5.78,
+"cut_off": 21.82
+},
+{
+"mile": 83.3,
+"kind": "farm",
+"farm": true,
+"acres": 56.1,
+"taken": 4.87,
+"cut_off": 14.03
+},
+{
+"mile": 83.0,
+"kind": "farm",
+"farm": true,
+"acres": 82.7,
+"taken": 0.67,
+"cut_off": 0
+},
+{
+"mile": 81.2,
+"kind": "farm",
+"farm": true,
+"acres": 65.4,
+"taken": 2.69,
+"cut_off": 16.93
+},
+{
+"mile": 85.1,
+"kind": "farm",
+"farm": true,
+"acres": 30.9,
+"taken": 2.27,
+"cut_off": 9.27
+},
+{
+"mile": 80.2,
+"kind": "farm",
+"farm": true,
+"acres": 39.0,
+"taken": 2.8,
+"cut_off": 0
+},
+{
+"mile": 76.7,
+"kind": "farm",
+"farm": true,
+"acres": 254.6,
+"taken": 11.14,
+"cut_off": 75.42
+},
+{
+"mile": 81.4,
+"kind": "farm",
+"farm": true,
+"acres": 28.5,
+"taken": 2.03,
+"cut_off": 8.42
+},
+{
+"mile": 82.2,
+"kind": "farm",
+"farm": true,
+"acres": 115.1,
+"taken": 4.63,
+"cut_off": 24.67
+},
+{
+"mile": 82.5,
+"kind": "farm",
+"farm": true,
+"acres": 60.7,
+"taken": 2.6,
+"cut_off": 23.91
+},
+{
+"mile": 83.8,
+"kind": "farm",
+"farm": true,
+"acres": 81.2,
+"taken": 6.42,
+"cut_off": 22.6
+},
+{
+"mile": 83.2,
+"kind": "farm",
+"farm": true,
+"acres": 32.4,
+"taken": 1.59,
+"cut_off": 2.26
+},
+{
+"mile": 81.0,
+"kind": "farm",
+"farm": true,
+"acres": 34.3,
+"taken": 2.4,
+"cut_off": 14.21
+},
+{
+"mile": 80.5,
+"kind": "farm",
+"farm": true,
+"acres": 46.9,
+"taken": 3.63,
+"cut_off": 7.39
+},
+{
+"mile": 86.5,
+"kind": "farm",
+"farm": true,
+"acres": 88.0,
+"taken": 2.86,
+"cut_off": 2.33
+},
+{
+"mile": 86.0,
+"kind": "farm",
+"farm": true,
+"acres": 159.6,
+"taken": 7.37,
+"cut_off": 19.26
+},
+{
+"mile": 82.0,
+"kind": "farm",
+"farm": false,
+"acres": 17.0,
+"taken": 3.23,
+"cut_off": 1.9
+},
+{
+"mile": 83.4,
+"kind": "farm",
+"farm": true,
+"acres": 62.1,
+"taken": 0.97,
+"cut_off": 0.26
+},
+{
+"mile": 84.8,
+"kind": "farm",
+"farm": true,
+"acres": 98.3,
+"taken": 5.07,
+"cut_off": 45.12
+},
+{
+"mile": 84.3,
+"kind": "farm",
+"farm": true,
+"acres": 48.5,
+"taken": 5.8,
+"cut_off": 9.22
+},
+{
+"mile": 84.6,
+"kind": "farm",
+"farm": true,
+"acres": 59.7,
+"taken": 3.05,
+"cut_off": 21.7
+},
+{
+"mile": 85.7,
+"kind": "farm",
+"farm": true,
+"acres": 35.1,
+"taken": 0.69,
+"cut_off": 0
+},
+{
+"mile": 68.7,
+"kind": "own",
+"farm": true,
+"acres": 56.2,
+"taken": 3.41,
+"cut_off": 2.52
+},
+{
+"mile": 69.4,
+"kind": "own",
+"farm": true,
+"acres": 111.0,
+"taken": 0.26,
+"cut_off": 0
+},
+{
+"mile": 71.1,
+"kind": "own",
+"farm": true,
+"acres": 35.3,
+"taken": 3.62,
+"cut_off": 15.24
+},
+{
+"mile": 69.1,
+"kind": "own",
+"farm": true,
+"acres": 100.4,
+"taken": 5.94,
+"cut_off": 44.78
+},
+{
+"mile": 70.9,
+"kind": "own",
+"farm": true,
+"acres": 53.1,
+"taken": 4.36,
+"cut_off": 16.17
+},
+{
+"mile": 71.4,
+"kind": "own",
+"farm": true,
+"acres": 45.2,
+"taken": 3.49,
+"cut_off": 9.17
+},
+{
+"mile": 69.8,
+"kind": "own",
+"farm": true,
+"acres": 100.8,
+"taken": 5.01,
+"cut_off": 44.76
+},
+{
+"mile": 70.2,
+"kind": "own",
+"farm": true,
+"acres": 26.5,
+"taken": 2.22,
+"cut_off": 11.28
+},
+{
+"mile": 70.5,
+"kind": "own",
+"farm": true,
+"acres": 48.0,
+"taken": 4.75,
+"cut_off": 8.22
+},
+{
+"mile": 71.6,
+"kind": "own",
+"farm": true,
+"acres": 28.5,
+"taken": 4.33,
+"cut_off": 8.22
+},
+{
+"mile": 69.4,
+"kind": "own",
+"farm": true,
+"acres": 66.2,
+"taken": 4.86,
+"cut_off": 12.05
+},
+{
+"mile": 70.1,
+"kind": "own",
+"farm": true,
+"acres": 25.6,
+"taken": 1.1,
+"cut_off": 7.35
+},
+{
+"mile": 68.1,
+"kind": "own",
+"farm": false,
+"acres": 1240.8,
+"taken": 21.55,
+"cut_off": 74.84
+},
+{
+"mile": 158.6,
+"kind": "own",
+"farm": false,
+"acres": 15.7,
+"taken": 2.76,
+"cut_off": 2.47
+},
+{
+"mile": 159.3,
+"kind": "own",
+"farm": false,
+"acres": 17.5,
+"taken": 2.22,
+"cut_off": 3.96
+},
+{
+"mile": 157.7,
+"kind": "own",
+"farm": true,
+"acres": 95.3,
+"taken": 6.87,
+"cut_off": 35.34
+},
+{
+"mile": 159.2,
+"kind": "own",
+"farm": true,
+"acres": 46.7,
+"taken": 0.66,
+"cut_off": 0
+},
+{
+"mile": 159.6,
+"kind": "own",
+"farm": true,
+"acres": 58.7,
+"taken": 2.38,
+"cut_off": 2.87
+},
+{
+"mile": 167.3,
+"kind": "own",
+"farm": true,
+"acres": 25.7,
+"taken": 2.92,
+"cut_off": 4.83
+},
+{
+"mile": 168.7,
+"kind": "own",
+"farm": true,
+"acres": 74.2,
+"taken": 3.56,
+"cut_off": 24.97
+},
+{
+"mile": 171.9,
+"kind": "own",
+"farm": false,
+"acres": 29.5,
+"taken": 2.15,
+"cut_off": 10.85
+},
+{
+"mile": 170.5,
+"kind": "own",
+"farm": true,
+"acres": 167.8,
+"taken": 6.87,
+"cut_off": 29.8
+},
+{
+"mile": 168.5,
+"kind": "own",
+"farm": true,
+"acres": 53.1,
+"taken": 4.28,
+"cut_off": 17.57
+},
+{
+"mile": 168.3,
+"kind": "own",
+"farm": true,
+"acres": 96.4,
+"taken": 0.28,
+"cut_off": 1.24
+},
+{
+"mile": 158.1,
+"kind": "own",
+"farm": true,
+"acres": 36.8,
+"taken": 1.62,
+"cut_off": 1.22
+},
+{
+"mile": 159.7,
+"kind": "own",
+"farm": false,
+"acres": 19.7,
+"taken": 0.2,
+"cut_off": 11.77
+},
+{
+"mile": 167.5,
+"kind": "own",
+"farm": true,
+"acres": 41.8,
+"taken": 3.23,
+"cut_off": 12.96
+},
+{
+"mile": 171.3,
+"kind": "own",
+"farm": true,
+"acres": 49.2,
+"taken": 0.77,
+"cut_off": 0
+},
+{
+"mile": 173.1,
+"kind": "own",
+"farm": true,
+"acres": 169.1,
+"taken": 1.06,
+"cut_off": 0.42
+},
+{
+"mile": 170.2,
+"kind": "own",
+"farm": true,
+"acres": 65.1,
+"taken": 2.03,
+"cut_off": 2.0
+},
+{
+"mile": 159.1,
+"kind": "own",
+"farm": true,
+"acres": 79.5,
+"taken": 4.18,
+"cut_off": 34.63
+},
+{
+"mile": 157.9,
+"kind": "own",
+"farm": true,
+"acres": 54.7,
+"taken": 2.67,
+"cut_off": 4.49
+},
+{
+"mile": 158.4,
+"kind": "own",
+"farm": true,
+"acres": 72.9,
+"taken": 5.02,
+"cut_off": 22.84
+},
+{
+"mile": 167.6,
+"kind": "own",
+"farm": true,
+"acres": 28.6,
+"taken": 0.88,
+"cut_off": 0
+},
+{
+"mile": 167.6,
+"kind": "own",
+"farm": false,
+"acres": 25.0,
+"taken": 0.27,
+"cut_off": 9.02
+},
+{
+"mile": 169.7,
+"kind": "own",
+"farm": false,
+"acres": 19.1,
+"taken": 1.11,
+"cut_off": 7.15
+},
+{
+"mile": 172.8,
+"kind": "own",
+"farm": true,
+"acres": 89.1,
+"taken": 5.47,
+"cut_off": 35.85
+},
+{
+"mile": 169.9,
+"kind": "own",
+"farm": true,
+"acres": 57.3,
+"taken": 3.8,
+"cut_off": 19.81
+},
+{
+"mile": 171.1,
+"kind": "own",
+"farm": true,
+"acres": 19.5,
+"taken": 3.15,
+"cut_off": 7.75
+},
+{
+"mile": 173.3,
+"kind": "own",
+"farm": true,
+"acres": 57.2,
+"taken": 5.63,
+"cut_off": 9.98
+},
+{
+"mile": 167.7,
+"kind": "own",
+"farm": true,
+"acres": 15.8,
+"taken": 0.35,
+"cut_off": 0
+},
+{
+"mile": 168.1,
+"kind": "own",
+"farm": true,
+"acres": 47.2,
+"taken": 3.37,
+"cut_off": 15.45
+},
+{
+"mile": 169.4,
+"kind": "own",
+"farm": true,
+"acres": 113.8,
+"taken": 1.36,
+"cut_off": 45.51
+},
+{
+"mile": 171.6,
+"kind": "own",
+"farm": true,
+"acres": 133.9,
+"taken": 8.24,
+"cut_off": 32.58
+},
+{
+"mile": 169.1,
+"kind": "own",
+"farm": true,
+"acres": 154.5,
+"taken": 5.14,
+"cut_off": 14.04
+},
+{
+"mile": 168.0,
+"kind": "own",
+"farm": true,
+"acres": 40.5,
+"taken": 1.11,
+"cut_off": 1.11
+},
+{
+"mile": 168.0,
+"kind": "own",
+"farm": true,
+"acres": 41.1,
+"taken": 3.0,
+"cut_off": 13.45
+},
+{
+"mile": 155.8,
+"kind": "own",
+"farm": true,
+"acres": 31.2,
+"taken": 4.29,
+"cut_off": 11.31
+},
+{
+"mile": 156.8,
+"kind": "own",
+"farm": true,
+"acres": 25.5,
+"taken": 2.23,
+"cut_off": 2.51
+},
+{
+"mile": 152.9,
+"kind": "own",
+"farm": true,
+"acres": 75.2,
+"taken": 5.59,
+"cut_off": 17.39
+},
+{
+"mile": 152.8,
+"kind": "own",
+"farm": true,
+"acres": 79.2,
+"taken": 3.46,
+"cut_off": 7.14
+},
+{
+"mile": 157.3,
+"kind": "own",
+"farm": true,
+"acres": 137.7,
+"taken": 1.57,
+"cut_off": 1.06
+},
+{
+"mile": 156.2,
+"kind": "own",
+"farm": true,
+"acres": 21.8,
+"taken": 1.03,
+"cut_off": 0.6
+},
+{
+"mile": 154.9,
+"kind": "own",
+"farm": true,
+"acres": 49.2,
+"taken": 2.91,
+"cut_off": 2.3
+},
+{
+"mile": 153.5,
+"kind": "own",
+"farm": true,
+"acres": 126.8,
+"taken": 7.7,
+"cut_off": 41.33
+},
+{
+"mile": 154.0,
+"kind": "own",
+"farm": true,
+"acres": 60.0,
+"taken": 0.23,
+"cut_off": 0
+},
+{
+"mile": 155.2,
+"kind": "own",
+"farm": false,
+"acres": 43.3,
+"taken": 3.1,
+"cut_off": 4.46
+},
+{
+"mile": 153.3,
+"kind": "own",
+"farm": true,
+"acres": 82.2,
+"taken": 0.37,
+"cut_off": 0
+},
+{
+"mile": 154.4,
+"kind": "own",
+"farm": true,
+"acres": 35.9,
+"taken": 1.51,
+"cut_off": 6.63
+},
+{
+"mile": 157.1,
+"kind": "own",
+"farm": true,
+"acres": 25.4,
+"taken": 2.71,
+"cut_off": 4.8
+},
+{
+"mile": 156.5,
+"kind": "own",
+"farm": true,
+"acres": 42.7,
+"taken": 3.14,
+"cut_off": 7.9
+},
+{
+"mile": 154.3,
+"kind": "own",
+"farm": true,
+"acres": 18.4,
+"taken": 1.47,
+"cut_off": 0.87
+},
+{
+"mile": 156.3,
+"kind": "own",
+"farm": true,
+"acres": 31.2,
+"taken": 3.11,
+"cut_off": 13.03
+},
+{
+"mile": 154.2,
+"kind": "own",
+"farm": true,
+"acres": 25.1,
+"taken": 1.2,
+"cut_off": 4.56
+},
+{
+"mile": 156.9,
+"kind": "own",
+"farm": true,
+"acres": 31.1,
+"taken": 3.07,
+"cut_off": 5.97
+},
+{
+"mile": 153.8,
+"kind": "own",
+"farm": true,
+"acres": 24.6,
+"taken": 2.38,
+"cut_off": 4.02
+},
+{
+"mile": 154.6,
+"kind": "own",
+"farm": true,
+"acres": 71.2,
+"taken": 3.1,
+"cut_off": 12.16
+},
+{
+"mile": 155.0,
+"kind": "own",
+"farm": false,
+"acres": 25.4,
+"taken": 0.92,
+"cut_off": 0
+},
+{
+"mile": 154.1,
+"kind": "own",
+"farm": true,
+"acres": 56.9,
+"taken": 3.52,
+"cut_off": 9.15
+},
+{
+"mile": 155.4,
+"kind": "own",
+"farm": false,
+"acres": 15.5,
+"taken": 0.79,
+"cut_off": 0
+},
+{
+"mile": 160.1,
+"kind": "own",
+"farm": true,
+"acres": 55.2,
+"taken": 3.27,
+"cut_off": 5.2
+},
+{
+"mile": 161.6,
+"kind": "own",
+"farm": true,
+"acres": 110.4,
+"taken": 6.75,
+"cut_off": 29.89
+},
+{
+"mile": 160.2,
+"kind": "own",
+"farm": true,
+"acres": 17.2,
+"taken": 0.91,
+"cut_off": 0
+},
+{
+"mile": 165.9,
+"kind": "own",
+"farm": true,
+"acres": 18.8,
+"taken": 2.02,
+"cut_off": 0.66
+},
+{
+"mile": 161.3,
+"kind": "own",
+"farm": true,
+"acres": 24.8,
+"taken": 1.34,
+"cut_off": 0.75
+},
+{
+"mile": 163.0,
+"kind": "own",
+"farm": false,
+"acres": 24.1,
+"taken": 3.88,
+"cut_off": 4.73
+},
+{
+"mile": 163.0,
+"kind": "own",
+"farm": false,
+"acres": 53.7,
+"taken": 2.02,
+"cut_off": 4.68
+},
+{
+"mile": 164.8,
+"kind": "own",
+"farm": false,
+"acres": 39.1,
+"taken": 2.91,
+"cut_off": 14.95
+},
+{
+"mile": 165.1,
+"kind": "own",
+"farm": true,
+"acres": 68.0,
+"taken": 1.05,
+"cut_off": 0.4
+},
+{
+"mile": 166.7,
+"kind": "own",
+"farm": true,
+"acres": 93.8,
+"taken": 5.47,
+"cut_off": 21.16
+},
+{
+"mile": 166.2,
+"kind": "own",
+"farm": true,
+"acres": 49.5,
+"taken": 3.06,
+"cut_off": 7.19
+},
+{
+"mile": 161.4,
+"kind": "own",
+"farm": true,
+"acres": 22.4,
+"taken": 2.66,
+"cut_off": 6.5
+},
+{
+"mile": 162.4,
+"kind": "own",
+"farm": true,
+"acres": 55.6,
+"taken": 2.97,
+"cut_off": 4.82
+},
+{
+"mile": 162.5,
+"kind": "own",
+"farm": true,
+"acres": 18.1,
+"taken": 2.14,
+"cut_off": 4.44
+},
+{
+"mile": 163.5,
+"kind": "own",
+"farm": true,
+"acres": 25.7,
+"taken": 3.62,
+"cut_off": 10.85
+},
+{
+"mile": 164.6,
+"kind": "own",
+"farm": true,
+"acres": 77.0,
+"taken": 4.09,
+"cut_off": 32.79
+},
+{
+"mile": 160.9,
+"kind": "own",
+"farm": true,
+"acres": 53.0,
+"taken": 4.32,
+"cut_off": 16.8
+},
+{
+"mile": 165.3,
+"kind": "own",
+"farm": true,
+"acres": 39.6,
+"taken": 1.6,
+"cut_off": 6.03
+},
+{
+"mile": 165.4,
+"kind": "own",
+"farm": true,
+"acres": 77.3,
+"taken": 5.25,
+"cut_off": 21.42
+},
+{
+"mile": 166.3,
+"kind": "own",
+"farm": true,
+"acres": 18.5,
+"taken": 0.36,
+"cut_off": 0
+},
+{
+"mile": 166.2,
+"kind": "own",
+"farm": true,
+"acres": 23.9,
+"taken": 0.67,
+"cut_off": 0
+},
+{
+"mile": 160.7,
+"kind": "own",
+"farm": false,
+"acres": 159.3,
+"taken": 0.22,
+"cut_off": 0
+}
+]
+}

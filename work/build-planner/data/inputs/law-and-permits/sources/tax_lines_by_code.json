@@ -1,0 +1,5961 @@
+{
+"_what": "Every eight-digit line of our 29 kinds of goods: normal duty, old China tax in % and how we know it, whether the June 2026 metal list names it (all, or only these ten-digit endings), and the July 2026 tax (0 only for computers, which its exempt list names). Built December 25, 2026 from the pages below. The final 2018 list is printed as a picture, so we read its July 2018 draft and checked it against the August 2019 lists, which cover what was left.",
+"_pages": [
+"https://hts.usitc.gov (official schedule)",
+"https://www.govinfo.gov/content/pkg/FR-2018-07-17/html/2018-15090.htm",
+"https://ustr.gov/sites/default/files/enforcement/301Investigations/Notice_of_Modification_%28List_4A_and_List_4B%29.pdf",
+"https://www.whitehouse.gov/wp-content/uploads/2026/06/Annex-I-B.pdf",
+"https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm"
+],
+"lines": {
+"3918.10.10": {
+"what": "Vinyl tile",
+"duty": "5.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3918.10.20": {
+"what": "Other",
+"duty": "5.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3918.10.31": {
+"what": "Over 70 percent by weight of plastics",
+"duty": "4.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3918.10.32": {
+"what": "Other",
+"duty": "6.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3918.10.40": {
+"what": "Other",
+"duty": "5.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3918.10.50": {
+"what": "Other",
+"duty": "4.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3918.90.10": {
+"what": "Floor coverings",
+"duty": "5.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3918.90.20": {
+"what": "With a backing of man-made fibers",
+"duty": "6.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3918.90.30": {
+"what": "Other",
+"duty": "5.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3918.90.50": {
+"what": "Other",
+"duty": "4.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3923.10.20": {
+"what": "Specially shaped or fitted for the conveyance or packing of semiconductor wafers",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3923.10.90": {
+"what": "Other",
+"duty": "3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3923.21.00": {
+"what": "Of polymers of ethylene",
+"duty": "3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3923.29.00": {
+"what": "Of other plastics",
+"duty": "3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3923.30.00": {
+"what": "Carboys, bottles, flasks and similar articles",
+"duty": "3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3923.40.00": {
+"what": "Spools, cops, bobbins and similar supports",
+"duty": "5.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3923.50.00": {
+"what": "Stoppers, lids, caps and other closures",
+"duty": "5.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3923.90.00": {
+"what": "Other",
+"duty": "3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3924.10.10": {
+"what": "Salt, pepper, mustard and ketchup dispensers and similar dispensers",
+"duty": "3.4%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3924.10.20": {
+"what": "Plates, cups, saucers, soup bowls, cereal bowls, sugar bowls, creamers, gravy bo",
+"duty": "6.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3924.10.30": {
+"what": "Trays",
+"duty": "5.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3924.10.40": {
+"what": "Other",
+"duty": "3.4%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3924.90.05": {
+"what": "Nursing nipples and finger cots",
+"duty": "3.1%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3924.90.10": {
+"what": "Curtains and drapes, including panels and valances; napkins, table covers, mats,",
+"duty": "3.3%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3924.90.20": {
+"what": "Picture frames",
+"duty": "3.4%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3924.90.56": {
+"what": "Other",
+"duty": "3.4%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"4011.10.10": {
+"what": "Radial",
+"duty": "4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.10.50": {
+"what": "Other",
+"duty": "3.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.20.10": {
+"what": "Radial",
+"duty": "4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.20.50": {
+"what": "Other",
+"duty": "3.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.30.00": {
+"what": "Of a kind used on aircraft",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"4011.40.00": {
+"what": "Of a kind used on motorcycles",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.50.00": {
+"what": "Of a kind used on bicycles",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.70.00": {
+"what": "Of a kind used on agricultural or forestry vehicles and machines",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.80.10": {
+"what": "Having a \"herring-bone\" or similar tread",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.80.20": {
+"what": "Radial",
+"duty": "4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.80.80": {
+"what": "Other",
+"duty": "3.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.90.10": {
+"what": "Having a \"herring-bone\" or similar tread",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.90.20": {
+"what": "Radial",
+"duty": "4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4011.90.80": {
+"what": "Other",
+"duty": "3.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4818.10.00": {
+"what": "Toilet paper",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4818.20.00": {
+"what": "Handkerchiefs, cleansing or facial tissues and towels",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4818.30.00": {
+"what": "Tablecloths and table napkins",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4818.50.00": {
+"what": "Articles of apparel and clothing accessories",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4818.90.00": {
+"what": "Other",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"4819.10.00": {
+"what": "Cartons, boxes and cases, of corrugated paper or paperboard",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4819.20.00": {
+"what": "Folding cartons, boxes and cases, of non-corrugated paper or paperboard",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4819.30.00": {
+"what": "Sacks and bags, having a base of a width of 40 cm or more",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4819.40.00": {
+"what": "Other sacks and bags, including cones",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4819.50.20": {
+"what": "Sanitary food and beverage containers",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4819.50.30": {
+"what": "Record sleeves",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4819.50.40": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4819.60.00": {
+"what": "Box files, letter trays, storage boxes and similar articles, of a kind used in o",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"6110.11.00": {
+"what": "Of wool",
+"duty": "16%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6110.12.10": {
+"what": "Wholly of cashmere",
+"duty": "4%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6110.12.20": {
+"what": "Other",
+"duty": "16%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6110.19.00": {
+"what": "Other",
+"duty": "16%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6110.20.10": {
+"what": "Containing 36 percent or more by weight of flax fibers",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6110.20.20": {
+"what": "Other",
+"duty": "16.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6110.30.10": {
+"what": "Containing 25 percent or more by weight of leather",
+"duty": "6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6110.30.15": {
+"what": "Containing 23 percent or more by weight of wool or fine animal hair",
+"duty": "17%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6110.30.20": {
+"what": "Containing 30 percent or more by weight of silk or silk waste",
+"duty": "6.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6110.30.30": {
+"what": "Other",
+"duty": "32%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6110.90.10": {
+"what": "Containing 70 percent or more by weight of silk or silk waste",
+"duty": "0.9%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6110.90.90": {
+"what": "Other",
+"duty": "6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.12.30": {
+"what": "Welt footwear",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.12.60": {
+"what": "Other",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.19.10": {
+"what": "Golf shoes",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.19.20": {
+"what": "Other",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.19.30": {
+"what": "Golf shoes",
+"duty": "8.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6403.19.40": {
+"what": "Other",
+"duty": "4.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.19.50": {
+"what": "Golf shoes",
+"duty": "10%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.19.70": {
+"what": "Other",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.20.00": {
+"what": "Footwear with outer soles of leather, and uppers which consist of leather straps",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.40.30": {
+"what": "Welt footwear",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.40.60": {
+"what": "Other",
+"duty": "8.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6403.51.11": {
+"what": "Footwear made on a base or platform of wood, not having an inner sole or a prote",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.51.30": {
+"what": "Welt footwear",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.51.60": {
+"what": "For men, youths and boys",
+"duty": "8.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.51.90": {
+"what": "For other persons",
+"duty": "10%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.59.10": {
+"what": "Footwear made on a base or platform of wood, not having an inner sole or a prote",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.59.15": {
+"what": "Turn or turned footwear",
+"duty": "2.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.59.30": {
+"what": "Welt footwear",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.59.60": {
+"what": "For men, youths and boys",
+"duty": "8.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.59.90": {
+"what": "For other persons",
+"duty": "10%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.91.11": {
+"what": "Footwear made on a base or platform of wood, not having an inner sole or a prote",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.91.30": {
+"what": "Welt footwear",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.91.60": {
+"what": "For men, youths and boys",
+"duty": "8.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.91.90": {
+"what": "For other persons",
+"duty": "10%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.99.10": {
+"what": "Footwear made on a base or platform of wood, not having an inner sole or a prote",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.99.20": {
+"what": "Footwear made on a base or platform of wood",
+"duty": "8%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.99.40": {
+"what": "Welt footwear",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.99.60": {
+"what": "For men, youths and boys",
+"duty": "8.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6403.99.75": {
+"what": "Valued not over $2.50/pair",
+"duty": "7%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6403.99.90": {
+"what": "Valued over $2.50/pair",
+"duty": "10%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.11.20": {
+"what": "Having uppers of which over 50 percent of the external surface area (including a",
+"duty": "10.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.11.41": {
+"what": "With uppers of vegetable fibers and having outer soles with textile materials ha",
+"duty": "7.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.11.49": {
+"what": "Other",
+"duty": "37.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.11.51": {
+"what": "With uppers of vegetable fibers and having outer soles with textile materials ha",
+"duty": "7.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.11.59": {
+"what": "Other",
+"duty": "48%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.11.61": {
+"what": "With uppers of vegetable fibers and having outer soles with textile materials ha",
+"duty": "7.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.11.69": {
+"what": "Other",
+"duty": "37.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.11.71": {
+"what": "With uppers of vegetable fibers and having outer soles with textile materials ha",
+"duty": "7.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.11.75": {
+"what": "With uppers of textile materials other than vegetable fibers and having outer so",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.11.79": {
+"what": "Other",
+"duty": "90¢/pr. + 37.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.11.81": {
+"what": "With uppers of vegetable fibers and having outer soles with textile materials ha",
+"duty": "7.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.11.85": {
+"what": "With uppers of textile material other than vegetable fibers and having outer sol",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.11.89": {
+"what": "Other",
+"duty": "90¢/pr. + 20%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.11.90": {
+"what": "Valued over $12/pair",
+"duty": "20%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.19.15": {
+"what": "Footwear having uppers of which over 50 percent of the external surface area (in",
+"duty": "10.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.19.20": {
+"what": "Footwear designed to be worn over, or in lieu of, other footwear as a protection",
+"duty": "37.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.25": {
+"what": "With uppers of vegetable fibers",
+"duty": "7.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.19.30": {
+"what": "Other",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.36": {
+"what": "With uppers of vegetable fibers and having outer soles with textile materials ha",
+"duty": "7.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.37": {
+"what": "With uppers of textile material other than vegetable fibers and having outer sol",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.39": {
+"what": "Other",
+"duty": "37.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.19.42": {
+"what": "With uppers of vegetable fibers and having outer soles with textile materials ha",
+"duty": "7.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.47": {
+"what": "With uppers of textile material other than vegetable fibers and having outer sol",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.49": {
+"what": "Other",
+"duty": "37.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.52": {
+"what": "With uppers of vegetable fibers and having outer soles with textile textile mate",
+"duty": "7.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.57": {
+"what": "With uppers of textile material other than vegetable fibers and having outer sol",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.59": {
+"what": "Other",
+"duty": "48%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.61": {
+"what": "With uppers of textile material other than vegetable fibers and having outer sol",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.69": {
+"what": "Other",
+"duty": "37.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.72": {
+"what": "With uppers of vegetable fibers and having outer soles with textile materials ha",
+"duty": "7.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.77": {
+"what": "With uppers of textile material other than vegetable fibers and having outer sol",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.79": {
+"what": "Other",
+"duty": "90¢/pr. + 37.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.19.82": {
+"what": "Wither uppers of vegetable fibers and having outer soles with textile materials ",
+"duty": "7.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.19.87": {
+"what": "With uppers of textile material other than vegetable fibers and having outer sol",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6404.19.89": {
+"what": "Other",
+"duty": "90¢/pr. + 20%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.19.90": {
+"what": "Valued over $12/pair",
+"duty": "9%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.20.20": {
+"what": "Valued not over $2.50/pair",
+"duty": "15%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.20.40": {
+"what": "Valued over $2.50/pair",
+"duty": "10%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6404.20.60": {
+"what": "Other",
+"duty": "37.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"6910.10.00": {
+"what": "Of porcelain or china",
+"duty": "5.8%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"6910.90.00": {
+"what": "Other",
+"duty": "5.7%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7007.11.00": {
+"what": "Of size and shape suitable for incorporation in vehicles, aircraft, spacecraft o",
+"duty": "5.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7007.19.00": {
+"what": "Other",
+"duty": "5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7007.21.11": {
+"what": "Windshields",
+"duty": "4.9%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"7007.21.51": {
+"what": "Other",
+"duty": "4.9%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"7007.29.00": {
+"what": "Other",
+"duty": "4.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7321.11.10": {
+"what": "Portable",
+"duty": "5.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7321.11.30": {
+"what": "Stoves or ranges:",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7321.11.60": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7321.12.00": {
+"what": "For liquid fuel",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "all",
+"july": 12.5
+},
+"7321.19.00": {
+"what": "Other, including appliances for solid fuel",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "all",
+"july": 12.5
+},
+"7321.81.10": {
+"what": "Portable",
+"duty": "2.9%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "all",
+"july": 12.5
+},
+"7321.81.50": {
+"what": "Other",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"7321.82.10": {
+"what": "Portable",
+"duty": "2.9%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"7321.82.50": {
+"what": "Other",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"7321.89.00": {
+"what": "Other, including appliances for solid fuel",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"7321.90.10": {
+"what": "Cooking chambers, whether or not assembled",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7321.90.20": {
+"what": "Top surface panels with or without burners or controls",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7321.90.40": {
+"what": "Door assemblies, incorporating more than one of the following: inner panel, oute",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7321.90.50": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7321.90.60": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7323.10.00": {
+"what": "Iron or steel wool; pot scourers and scouring or polishing pads, gloves and the ",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7323.91.10": {
+"what": "Coated or plated with precious metal",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7323.91.50": {
+"what": "Other",
+"duty": "5.3%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7323.92.00": {
+"what": "Of cast iron, enameled",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7323.93.00": {
+"what": "Of stainless steel",
+"duty": "2%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "all",
+"july": 12.5
+},
+"7323.94.00": {
+"what": "Of iron (other than cast iron) or steel, enameled",
+"duty": "2.7%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"7326.11.00": {
+"what": "Grinding balls and similar articles for mills",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7326.19.00": {
+"what": "Other",
+"duty": "2.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7326.20.00": {
+"what": "Articles of iron or steel wire",
+"duty": "3.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "10 20 30 40 55",
+"july": 12.5
+},
+"7326.90.10": {
+"what": "Of tinplate",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7326.90.25": {
+"what": "Cable or inner wire for caliper and cantilever brakes and casing therefor, wheth",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7326.90.35": {
+"what": "Containers of a kind normally carried on the person, in the pocket or in the han",
+"duty": "7.8%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7326.90.45": {
+"what": "Horse and mule shoes",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"7326.90.60": {
+"what": "Coated or plated with precious metal",
+"duty": "8.6%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7326.90.86": {
+"what": "Other",
+"duty": "2.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "60 75 76 77",
+"july": 12.5
+},
+"8302.10.30": {
+"what": "Designed for motor vehicles",
+"duty": "2%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"8302.10.60": {
+"what": "Other",
+"duty": "3.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8302.10.90": {
+"what": "Other",
+"duty": "3.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8302.20.00": {
+"what": "Castors, and parts thereof",
+"duty": "5.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8302.30.30": {
+"what": "Of iron or steel, of aluminum or of zinc",
+"duty": "2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8302.30.60": {
+"what": "Other",
+"duty": "3.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8302.41.30": {
+"what": "Door closers (except automatic door closers), and parts thereof",
+"duty": "3.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8302.41.60": {
+"what": "Of iron or steel, of aluminum or of zinc",
+"duty": "3.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8302.41.90": {
+"what": "Other",
+"duty": "3.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8302.42.30": {
+"what": "Of iron or steel, of aluminum or of zinc",
+"duty": "3.9%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"8302.42.60": {
+"what": "Other",
+"duty": "3.4%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8302.49.20": {
+"what": "Coated or plated with precious metal",
+"duty": "7.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8302.49.40": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8302.49.60": {
+"what": "Of iron or steel, of aluminum or of zinc",
+"duty": "5.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8302.49.80": {
+"what": "Other",
+"duty": "3.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8302.50.00": {
+"what": "Hat-racks, hat pegs, brackets and similar fixtures, and parts thereof",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8302.60.30": {
+"what": "Automatic door closers",
+"duty": "3.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8302.60.90": {
+"what": "Parts",
+"duty": "3.1%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8414.10.00": {
+"what": "Vacuum pumps",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8414.20.00": {
+"what": "Hand- or foot-operated air pumps",
+"duty": "3.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8414.30.40": {
+"what": "Not exceeding 1/4 horsepower",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "all",
+"july": 12.5
+},
+"8414.30.80": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8414.40.00": {
+"what": "Air compressors mounted on a wheeled chassis for towing",
+"duty": "2.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8414.51.30": {
+"what": "Ceiling fans for permanent installation",
+"duty": "4.7%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8414.51.90": {
+"what": "Other",
+"duty": "4.7%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8414.59.10": {
+"what": "Blowers for pipe organs",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8414.59.15": {
+"what": "Fans of a kind used solely or principally for cooling microprocessors, telecommu",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8414.59.30": {
+"what": "Turbochargers and superchargers",
+"duty": "2.3%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8414.59.65": {
+"what": "Other",
+"duty": "2.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "90",
+"july": 12.5
+},
+"8414.60.00": {
+"what": "Hoods having a maximum horizontal side not exceeding 120 cm",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8414.70.00": {
+"what": "Gas-tight biological safety cabinets",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8414.80.05": {
+"what": "Turbochargers and superchargers",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8414.80.16": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8414.80.20": {
+"what": "Other compressors",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8414.80.90": {
+"what": "Other",
+"duty": "3.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8414.90.10": {
+"what": "Of fans (including blowers) and ventilating or recycling hoods",
+"duty": "4.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8414.90.30": {
+"what": "Stators and rotors of goods of subheading 8414.30",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "all",
+"july": 12.5
+},
+"8414.90.41": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "all",
+"july": 12.5
+},
+"8414.90.91": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8415.10.30": {
+"what": "Self-contained",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8415.10.60": {
+"what": "Incorporating a refrigerating unit and a valve for reversal of the cooling/heat ",
+"duty": "1%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8415.10.90": {
+"what": "Other",
+"duty": "2.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8415.20.00": {
+"what": "Of a kind used for persons, in motor vehicles",
+"duty": "1.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8415.81.01": {
+"what": "Incorporating a refrigerating unit and a valve for reversal of the cooling/heat ",
+"duty": "1%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8415.82.01": {
+"what": "Other, incorporating a refrigerating unit",
+"duty": "2.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8415.83.00": {
+"what": "Not incorporating a refrigerating unit",
+"duty": "1.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8415.90.40": {
+"what": "Chassis, chassis bases and outer cabinets",
+"duty": "1.4%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"8415.90.80": {
+"what": "Other",
+"duty": "1.4%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8418.10.00": {
+"what": "Combined refrigerator-freezers, fitted with separate external doors or drawers, ",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8418.21.00": {
+"what": "Compression type",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8418.29.10": {
+"what": "Absorption type, electrical",
+"duty": "1%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8418.29.20": {
+"what": "Other",
+"duty": "1.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8418.30.00": {
+"what": "Freezers of the chest type, not exceeding 800 liters capacity",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8418.40.00": {
+"what": "Freezers of the upright type, not exceeding 900 liters capacity",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8418.50.00": {
+"what": "Other furniture (chests, cabinets, display counters, show-cases and the like) fo",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8418.61.01": {
+"what": "Heat pumps other than air conditioning machines of heading 8415",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8418.69.01": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8418.91.00": {
+"what": "Furniture designed to receive refrigerating or freezing equipment",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8450.11.00": {
+"what": "Fully automatic machines",
+"duty": "1.4%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"8450.12.00": {
+"what": "Other machines with built-in centrifugal dryer",
+"duty": "2.6%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8450.19.00": {
+"what": "Other",
+"duty": "1.8%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8450.20.00": {
+"what": "Machines, each of a dry linen capacity exceeding 10 kg",
+"duty": "1%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"8450.90.20": {
+"what": "Tubs and tub assemblies",
+"duty": "2.6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8450.90.40": {
+"what": "Furniture designed to receive the machines of subheadings 8450.11 through 8450.2",
+"duty": "2.6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8450.90.60": {
+"what": "Other",
+"duty": "2.6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8467.11.10": {
+"what": "Suitable for metal working",
+"duty": "4.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8467.11.50": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8467.19.10": {
+"what": "Suitable for metal working",
+"duty": "4.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8467.19.50": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8467.21.00": {
+"what": "Drills of all kinds",
+"duty": "1.7%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8467.22.00": {
+"what": "Saws",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "all",
+"july": 12.5
+},
+"8467.29.00": {
+"what": "Other",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"8467.81.00": {
+"what": "Chain saws",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"8467.89.10": {
+"what": "Suitable for metal working",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8467.89.50": {
+"what": "Other",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"8467.91.01": {
+"what": "Of chain saws",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8467.92.00": {
+"what": "Of pneumatic tools",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8471.30.01": {
+"what": "Portable automatic data processing machines, weighing not more than 10 kg, consi",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 0
+},
+"8471.41.01": {
+"what": "Comprising in the same housing at least a central processing unit and an input a",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 0
+},
+"8471.49.00": {
+"what": "Other, entered in the form of systems",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 0
+},
+"8471.50.01": {
+"what": "Processing units other than those of subheading 8471.41 or 8471.49, whether or n",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8471.60.10": {
+"what": "Combined input/output units",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8471.60.20": {
+"what": "Keyboards",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 0
+},
+"8471.60.70": {
+"what": "Units suitable for physical incorporation into automatic data processing machine",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8471.60.80": {
+"what": "Optical scanners and magnetic ink recognition devices",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 0
+},
+"8471.60.90": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8471.70.10": {
+"what": "Without read-write unit assembled therein; read-write units entered separately",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8471.70.20": {
+"what": "Units for physical incorporation into automatic data processing machines or unit",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8471.70.30": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 0
+},
+"8471.70.40": {
+"what": "Not assembled in cabinets, and without attached external power supply",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 0
+},
+"8471.70.50": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8471.70.60": {
+"what": "Not assembled in cabinets for placing on a table, desk, wall, floor or similar p",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 0
+},
+"8471.70.90": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 0
+},
+"8471.80.10": {
+"what": "Control or adapter units",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8471.80.40": {
+"what": "Units suitable for physical incorporation into automatic data processing machine",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8471.80.90": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8471.90.00": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 0
+},
+"8501.10.20": {
+"what": "Synchronous, valued not over $4 each",
+"duty": "6.7%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.10.40": {
+"what": "Other",
+"duty": "4.4%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.10.60": {
+"what": "Of 18.65 W or more but not exceeding 37.5 W",
+"duty": "2.8%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.20.20": {
+"what": "Exceeding 37.5 W but not exceeding 74.6 W",
+"duty": "3.3%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.20.40": {
+"what": "Exceeding 74.6 W but not exceeding 735 W",
+"duty": "4%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.20.50": {
+"what": "Exceeding 735 W but under 746 W",
+"duty": "3.3%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.20.60": {
+"what": "Other",
+"duty": "2.4%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.31.20": {
+"what": "Exceeding 37.5 W but not exceeding 74.6 W",
+"duty": "2.8%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.31.40": {
+"what": "Exceeding 74.6 W but not exceeding 735 W",
+"duty": "4%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.31.50": {
+"what": "Exceeding 735 W but under 746 W",
+"duty": "3.3%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.31.60": {
+"what": "Other",
+"duty": "2.4%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.31.81": {
+"what": "Generators",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.32.20": {
+"what": "Exceeding 750 W but not exceeding 14.92 kW",
+"duty": "2.9%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.32.45": {
+"what": "Electric motors of a kind used as the primary source of mechanical power for ele",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.32.55": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.32.61": {
+"what": "Generators",
+"duty": "2%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.33.20": {
+"what": "Exceeding 75 kW but under 149.2 kW",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.33.30": {
+"what": "149.2 kW or more but not exceeding 150 kW",
+"duty": "2.8%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.33.40": {
+"what": "Other",
+"duty": "2.8%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.33.61": {
+"what": "Generators",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.34.30": {
+"what": "Motors",
+"duty": "2.8%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.34.61": {
+"what": "Generators",
+"duty": "2%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.40.20": {
+"what": "Of an output exceeding 37.5 W but not exceeding 74.6 W",
+"duty": "3.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8501.40.40": {
+"what": "Of an output exceeding 74.6 W but not exceeding 735 W",
+"duty": "4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8501.40.50": {
+"what": "Of an output exceeding 735 W but under 746 W",
+"duty": "3.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8501.40.60": {
+"what": "Other",
+"duty": "3.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8501.51.20": {
+"what": "Exceeding 37.5 W but not exceeding 74.6 W",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.51.40": {
+"what": "Exceeding 74.6 W but not exceeding 735 W",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.51.50": {
+"what": "Exceeding 735 W but under 746 W",
+"duty": "3.3%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.51.60": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.52.40": {
+"what": "Exceeding 750 W but not exceeding 14.92 kW",
+"duty": "3.7%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.52.80": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.53.40": {
+"what": "Exceeding 75 kW but under 149.2 kW",
+"duty": "Free",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.53.60": {
+"what": "149.2 kW or more but not exceeding 150 kW",
+"duty": "4.2%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "all",
+"july": 12.5
+},
+"8501.53.80": {
+"what": "Other",
+"duty": "2.8%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "all",
+"july": 12.5
+},
+"8501.61.01": {
+"what": "Of an output not exceeding 75 kVA",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.62.01": {
+"what": "Of an output exceeding 75 kVA but not exceeding 375 kVA",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.63.01": {
+"what": "Of an output exceeding 375 kVA but not exceeding 750 kVA",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.64.01": {
+"what": "Of an output exceeding 750 kVA",
+"duty": "2.4%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "10",
+"july": 12.5
+},
+"8501.71.00": {
+"what": "Of an output not exceeding 50 W",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.72.10": {
+"what": "Of an output not exceeding 750 W",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.72.20": {
+"what": "Of an output exceeding 750 W but not exceeding 75 kW",
+"duty": "2%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.72.30": {
+"what": "Of an output exceeding 75 kW but not exceeding 375 kW",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.72.90": {
+"what": "Other",
+"duty": "2%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.80.10": {
+"what": "Of an output not exceeding 75 kVA",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.80.20": {
+"what": "Of an output exceeding 75 kVA but not exceeding 375 kVA",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.80.30": {
+"what": "Of an output exceeding 375 kVA but not exceeding 750 kVA",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8501.80.90": {
+"what": "Other",
+"duty": "2.4%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "",
+"july": 12.5
+},
+"8509.40.00": {
+"what": "Food grinders, processors and mixers; fruit or vegetable juice extractors",
+"duty": "4.2%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8509.80.10": {
+"what": "Floor polishers",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8509.80.20": {
+"what": "Kitchen waste disposers (disposals)",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8509.80.50": {
+"what": "Other",
+"duty": "4.2%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8509.90.25": {
+"what": "Housings",
+"duty": "3.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8509.90.35": {
+"what": "Other",
+"duty": "3.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8509.90.45": {
+"what": "Housings",
+"duty": "4.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8509.90.55": {
+"what": "Other",
+"duty": "4.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.10.00": {
+"what": "Electric instantaneous or storage water heaters and immersion heaters",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8516.21.00": {
+"what": "Storage heating radiators",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.29.00": {
+"what": "Other",
+"duty": "3.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.31.00": {
+"what": "Hair dryers",
+"duty": "3.9%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8516.32.00": {
+"what": "Other hairdressing apparatus",
+"duty": "3.9%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8516.33.00": {
+"what": "Hand-drying apparatus",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8516.40.20": {
+"what": "Travel type",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8516.40.40": {
+"what": "Other",
+"duty": "2.8%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8516.50.00": {
+"what": "Microwave ovens",
+"duty": "2%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8516.60.40": {
+"what": "Cooking stoves, ranges and ovens",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8516.60.60": {
+"what": "Other",
+"duty": "2.7%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "all",
+"july": 12.5
+},
+"8516.71.00": {
+"what": "Coffee or tea makers",
+"duty": "3.7%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"8516.72.00": {
+"what": "Toasters",
+"duty": "5.3%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8516.79.00": {
+"what": "Other",
+"duty": "2.7%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"8516.80.40": {
+"what": "Assembled only with simple insulated former and electrical connections, used for",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.80.80": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.90.05": {
+"what": "Of heaters or heating apparatus of subheading 8516.10, 8516.21 or 8516.29",
+"duty": "3.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.90.15": {
+"what": "Housings for the hand-drying apparatus of subheading 8516.33",
+"duty": "3.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.90.25": {
+"what": "Housings and steel bases for the electric flatirons of subheading 8516.40",
+"duty": "3.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.90.35": {
+"what": "Assemblies, incorporating more than one of the following: cooking chamber; struc",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.90.45": {
+"what": "Printed circuit assemblies",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.90.50": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8516.90.55": {
+"what": "Cooking chambers, whether or not assembled",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.90.65": {
+"what": "Top surface panels with or without heating elements or controls",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.90.75": {
+"what": "Door assemblies, incorporating more than one of the following: inner panel; oute",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.90.80": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "50",
+"july": 12.5
+},
+"8516.90.85": {
+"what": "Housings for toasters",
+"duty": "3.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8516.90.90": {
+"what": "Other",
+"duty": "3.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.10.30": {
+"what": "Bumpers",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8708.10.60": {
+"what": "Parts of bumpers",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8708.21.00": {
+"what": "Safety seat belts",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.22.00": {
+"what": "Front windscreens (windshields), rear windows and other windows specified in sub",
+"duty": "2.5%",
+"old": 25,
+"how": "by its old number, 8708.29",
+"metal": "",
+"july": 12.5
+},
+"8708.29.15": {
+"what": "Door assemblies",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.29.21": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.29.25": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.29.51": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "on none of the three lists we could read, so on the first or second 25% list, by elimination",
+"metal": "60",
+"july": 12.5
+},
+"8708.30.10": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.30.50": {
+"what": "For other vehicles",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.40.11": {
+"what": "For vehicles of subheading 8701.21, 8701.22, 8701.23, 8701.24 or 8701.29 or head",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.40.30": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.40.50": {
+"what": "For other vehicles",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.40.60": {
+"what": "Of tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.40.65": {
+"what": "Of other tractors (except road tractors)",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.40.70": {
+"what": "Of cast iron",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.40.75": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.11": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.31": {
+"what": "For other tractors",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.51": {
+"what": "For vehicles of heading 8703",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.61": {
+"what": "Drive axles with differential, whether or not provided with other transmission c",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.65": {
+"what": "Non-driving axles",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.70": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.75": {
+"what": "For other tractors",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.79": {
+"what": "Parts of non-driving axles",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.81": {
+"what": "Of cast iron",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.85": {
+"what": "Half-shafts",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.89": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.91": {
+"what": "Parts of non-driving axles",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.93": {
+"what": "Of cast iron",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.95": {
+"what": "Half-shafts",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.50.99": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.70.05": {
+"what": "Road wheels",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.70.15": {
+"what": "Parts and accessories",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.70.25": {
+"what": "Road wheels",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.70.35": {
+"what": "Parts and accessories",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.70.45": {
+"what": "Road wheels",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.70.60": {
+"what": "Parts and accessories",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.80.03": {
+"what": "McPherson struts",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.80.05": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.80.13": {
+"what": "McPherson struts",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.80.16": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.80.51": {
+"what": "Of tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.80.55": {
+"what": "Of other tractors (except road tractors)",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.80.60": {
+"what": "Of cast iron",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.80.65": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "90",
+"july": 12.5
+},
+"8708.91.10": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.91.50": {
+"what": "For other vehicles",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.91.60": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.91.65": {
+"what": "For other tractors (except road tractors)",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.91.70": {
+"what": "Of cast iron",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.91.75": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.92.10": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.92.50": {
+"what": "For other vehicles",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8708.92.60": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.92.65": {
+"what": "For other tractors (except road tractors)",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.92.70": {
+"what": "Of cast iron",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.92.75": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8708.93.15": {
+"what": "Clutches",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.93.30": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.93.60": {
+"what": "Clutches",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.93.75": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.94.10": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.94.50": {
+"what": "For other vehicles",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.94.60": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.94.65": {
+"what": "For other tractors (except road tractors)",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.94.70": {
+"what": "Of cast iron",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.94.75": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.95.05": {
+"what": "Inflaters and modules for airbags",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.95.10": {
+"what": "For tractors suitable for agricultural use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.95.15": {
+"what": "For other tractors (except road tractors)",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.95.20": {
+"what": "For other vehicles",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8716.10.00": {
+"what": "Trailers and semi-trailers for housing or camping",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8716.20.00": {
+"what": "Self-loading or self-unloading trailers and semi-trailers for agricultural purpo",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8716.31.00": {
+"what": "Tanker trailers and tanker semi-trailers",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8716.39.00": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8716.40.00": {
+"what": "Other trailers and semi-trailers",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8716.80.10": {
+"what": "Farm wagons and carts",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8716.80.50": {
+"what": "Other",
+"duty": "3.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8716.90.10": {
+"what": "Parts of farm wagons and carts:",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8716.90.30": {
+"what": "Castors, other than those of heading 8302",
+"duty": "5.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8716.90.50": {
+"what": "Other",
+"duty": "3.1%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"9401.10.40": {
+"what": "Leather upholstered",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9401.10.80": {
+"what": "Other",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9401.20.00": {
+"what": "Seats of a kind used for motor vehicles",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9401.31.00": {
+"what": "Of wood",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9401.30",
+"metal": "",
+"july": 12.5
+},
+"9401.39.00": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9401.30",
+"metal": "",
+"july": 12.5
+},
+"9401.41.00": {
+"what": "Of wood",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9401.40",
+"metal": "",
+"july": 12.5
+},
+"9401.49.00": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9401.40",
+"metal": "",
+"july": 12.5
+},
+"9401.52.00": {
+"what": "Of bamboo ",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9401.53.00": {
+"what": "Of rattan",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9401.59.00": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9401.61.20": {
+"what": "Of teak",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9401.61.40": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "25% list; children's seats and a few others on the never-charged list",
+"metal": "",
+"july": 12.5
+},
+"9401.61.60": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9401.69.20": {
+"what": "Bent-wood seats",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9401.69.40": {
+"what": "Of teak",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9401.69.60": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "25% list; children's seats and a few others are on list 4A (7.5%)",
+"metal": "",
+"july": 12.5
+},
+"9401.69.80": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9401.71.00": {
+"what": "Upholstered",
+"duty": "Free",
+"old": 25,
+"how": "25% list; children's seats and a few others on the never-charged list",
+"metal": "",
+"july": 12.5
+},
+"9401.79.00": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "25% list; children's seats and a few others on the never-charged list",
+"metal": "",
+"july": 12.5
+},
+"9401.80.20": {
+"what": "Of reinforced or laminated plastics",
+"duty": "Free",
+"old": 25,
+"how": "25% list; children's seats and a few others on the never-charged list",
+"metal": "",
+"july": 12.5
+},
+"9401.80.40": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "25% list; children's seats and a few others on the never-charged list",
+"metal": "",
+"july": 12.5
+},
+"9401.80.60": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9401.91.15": {
+"what": "Of seats of a kind used for motor vehicles",
+"duty": "Free",
+"old": [
+7.5,
+25
+],
+"how": "by its old number, 9401.90",
+"metal": "",
+"july": 12.5
+},
+"9401.91.20": {
+"what": "Of bent wood seats",
+"duty": "Free",
+"old": [
+7.5,
+25
+],
+"how": "by its old number, 9401.90",
+"metal": "",
+"july": 12.5
+},
+"9401.91.90": {
+"what": "Other",
+"duty": "Free",
+"old": [
+7.5,
+25
+],
+"how": "by its old number, 9401.90",
+"metal": "",
+"july": 12.5
+},
+"9401.99.10": {
+"what": "Of seats of a kind used for motor vehicles",
+"duty": "Free",
+"old": [
+7.5,
+25
+],
+"how": "by its old number, 9401.90",
+"metal": "",
+"july": 12.5
+},
+"9401.99.25": {
+"what": "Of cane, osier, bamboo or similar materials",
+"duty": "Free",
+"old": [
+7.5,
+25
+],
+"how": "by its old number, 9401.90",
+"metal": "",
+"july": 12.5
+},
+"9401.99.35": {
+"what": "Of rubber or plastics",
+"duty": "Free",
+"old": [
+7.5,
+25
+],
+"how": "by its old number, 9401.90",
+"metal": "",
+"july": 12.5
+},
+"9401.99.90": {
+"what": "Other",
+"duty": "Free",
+"old": [
+7.5,
+25
+],
+"how": "by its old number, 9401.90",
+"metal": "",
+"july": 12.5
+},
+"9403.10.00": {
+"what": "Metal furniture of a kind used in offices",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.20.00": {
+"what": "Other metal furniture",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "75 82",
+"july": 12.5
+},
+"9403.30.40": {
+"what": "Bent-wood furniture",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.30.80": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.40.40": {
+"what": "Bent-wood furniture",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.40.60": {
+"what": "Designed for motor vehicle use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.40.90": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.50.40": {
+"what": "Bent-wood furniture",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.50.60": {
+"what": "Designed for motor vehicle use",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.50.90": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.60.40": {
+"what": "Bent-wood furniture",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.60.80": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.70.40": {
+"what": "Of reinforced or laminated plastics",
+"duty": "Free",
+"old": 25,
+"how": "25% list; children's seats and a few others on the never-charged list",
+"metal": "",
+"july": 12.5
+},
+"9403.70.80": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "25% list; children's seats and a few others on the never-charged list",
+"metal": "",
+"july": 12.5
+},
+"9403.82.00": {
+"what": "Of bamboo",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.83.00": {
+"what": "Of rattan",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.89.30": {
+"what": "Of cane, osier or similar materials",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.89.60": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9403.91.00": {
+"what": "Of wood",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9403.90",
+"metal": "",
+"july": 12.5
+},
+"9403.99.10": {
+"what": "Of furniture of a kind used for motor vehicles",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9403.90",
+"metal": "",
+"july": 12.5
+},
+"9403.99.20": {
+"what": "Of cane, osier, bamboo or similar materials",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9403.90",
+"metal": "",
+"july": 12.5
+},
+"9403.99.30": {
+"what": "Of reinforced or laminated plastics",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9403.90",
+"metal": "",
+"july": 12.5
+},
+"9403.99.40": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9403.90",
+"metal": "",
+"july": 12.5
+},
+"9403.99.50": {
+"what": "Of textile material, except cotton",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9403.90",
+"metal": "",
+"july": 12.5
+},
+"9403.99.90": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9403.90",
+"metal": "20 40",
+"july": 12.5
+},
+"9404.10.00": {
+"what": "Mattress supports",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9404.21.00": {
+"what": "Of cellular rubber or plastics, whether or not covered",
+"duty": "3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9404.29.10": {
+"what": "Of cotton",
+"duty": "3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9404.29.90": {
+"what": "Other",
+"duty": "6%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9404.30.40": {
+"what": "Containing 20 percent or more by weight of feathers and/or down",
+"duty": "4.7%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9404.30.80": {
+"what": "Other",
+"duty": "9%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9404.40.10": {
+"what": "Of cotton, not containing any embroidery, lace, braid, edging, trimming, piping ",
+"duty": "4.4%",
+"old": 0,
+"how": "list 4B, never charged (then numbered 9404.90.80)",
+"metal": "",
+"july": 12.5
+},
+"9404.40.90": {
+"what": "Other",
+"duty": "12.8%",
+"old": 0,
+"how": "list 4B, never charged (then numbered 9404.90.85)",
+"metal": "",
+"july": 12.5
+},
+"9404.90.10": {
+"what": "Of cotton (369)",
+"duty": "5.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9404.90.20": {
+"what": "Other",
+"duty": "6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9404.90.81": {
+"what": "Of cotton, not containing any embroidery, lace, braid, edging, trimming, piping ",
+"duty": "4.4%",
+"old": 0,
+"how": "list 4B, never charged (then numbered 9404.90.80)",
+"metal": "",
+"july": 12.5
+},
+"9404.90.96": {
+"what": "Other",
+"duty": "7.3%",
+"old": 0,
+"how": "list 4B, never charged (then numbered 9404.90.95)",
+"metal": "",
+"july": 12.5
+},
+"9405.11.40": {
+"what": "Of brass",
+"duty": "3.9%",
+"old": 25,
+"how": "by its old number, 9405.10",
+"metal": "",
+"july": 12.5
+},
+"9405.11.60": {
+"what": "Other",
+"duty": "7.6%",
+"old": 25,
+"how": "by its old number, 9405.10",
+"metal": "",
+"july": 12.5
+},
+"9405.11.80": {
+"what": "Other",
+"duty": "3.9%",
+"old": 25,
+"how": "by its old number, 9405.10",
+"metal": "",
+"july": 12.5
+},
+"9405.19.40": {
+"what": "Of brass",
+"duty": "3.9%",
+"old": 25,
+"how": "by its old number, 9405.10",
+"metal": "",
+"july": 12.5
+},
+"9405.19.60": {
+"what": "Other",
+"duty": "7.6%",
+"old": 25,
+"how": "by its old number, 9405.10",
+"metal": "",
+"july": 12.5
+},
+"9405.19.80": {
+"what": "Other",
+"duty": "3.9%",
+"old": 25,
+"how": "by its old number, 9405.10",
+"metal": "",
+"july": 12.5
+},
+"9405.21.40": {
+"what": "Of brass",
+"duty": "3.7%",
+"old": 25,
+"how": "by its old number, 9405.20",
+"metal": "",
+"july": 12.5
+},
+"9405.21.60": {
+"what": "Other",
+"duty": "6%",
+"old": 25,
+"how": "by its old number, 9405.20",
+"metal": "",
+"july": 12.5
+},
+"9405.21.80": {
+"what": "Other",
+"duty": "3.9%",
+"old": 25,
+"how": "by its old number, 9405.20",
+"metal": "",
+"july": 12.5
+},
+"9405.29.40": {
+"what": "Of brass",
+"duty": "3.7%",
+"old": 25,
+"how": "by its old number, 9405.20",
+"metal": "",
+"july": 12.5
+},
+"9405.29.60": {
+"what": "Other",
+"duty": "6%",
+"old": 25,
+"how": "by its old number, 9405.20",
+"metal": "",
+"july": 12.5
+},
+"9405.29.80": {
+"what": "Other",
+"duty": "3.9%",
+"old": 25,
+"how": "by its old number, 9405.20",
+"metal": "",
+"july": 12.5
+},
+"9405.31.00": {
+"what": "Designed for use solely with light-emitting diode (LED) light sources",
+"duty": "8%",
+"old": 25,
+"how": "by its old number, 9405.30",
+"metal": "",
+"july": 12.5
+},
+"9405.39.00": {
+"what": "Other",
+"duty": "8%",
+"old": 25,
+"how": "by its old number, 9405.30",
+"metal": "",
+"july": 12.5
+},
+"9405.41.40": {
+"what": "Of brass",
+"duty": "4.7%",
+"old": 25,
+"how": "by its old number, 9405.40",
+"metal": "",
+"july": 12.5
+},
+"9405.41.60": {
+"what": "Other",
+"duty": "6%",
+"old": 25,
+"how": "by its old number, 9405.40",
+"metal": "",
+"july": 12.5
+},
+"9405.41.82": {
+"what": "Light-emitting diode (LED) backlights modules, the foregoing which are lighting ",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9405.40",
+"metal": "",
+"july": 12.5
+},
+"9405.41.84": {
+"what": "Other",
+"duty": "3.9%",
+"old": 25,
+"how": "by its old number, 9405.40",
+"metal": "",
+"july": 12.5
+},
+"9405.42.40": {
+"what": "Of brass",
+"duty": "4.7%",
+"old": 25,
+"how": "by its old number, 9405.40",
+"metal": "",
+"july": 12.5
+},
+"9405.42.60": {
+"what": "Other",
+"duty": "6%",
+"old": 25,
+"how": "by its old number, 9405.40",
+"metal": "",
+"july": 12.5
+},
+"9405.42.82": {
+"what": "Light-emitting diode (LED) backlights modules, the foregoing which are lighting ",
+"duty": "Free",
+"old": 25,
+"how": "by its old number, 9405.40",
+"metal": "",
+"july": 12.5
+},
+"9405.42.84": {
+"what": "Other",
+"duty": "3.9%",
+"old": 25,
+"how": "by its old number, 9405.40",
+"metal": "",
+"july": 12.5
+},
+"9405.49.00": {
+"what": "Other",
+"duty": "3.9%",
+"old": 25,
+"how": "by its old number, 9405.40",
+"metal": "",
+"july": 12.5
+},
+"9405.50.20": {
+"what": "Incandescent luminaires designed to be operated by propane or other gas, or by c",
+"duty": "2.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9405.50.30": {
+"what": "Of brass",
+"duty": "5.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9405.50.40": {
+"what": "Other",
+"duty": "6%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9405.61.20": {
+"what": "Of brass",
+"duty": "5.7%",
+"old": 25,
+"how": "by its old number, 9405.60",
+"metal": "",
+"july": 12.5
+},
+"9405.61.40": {
+"what": "Other",
+"duty": "6%",
+"old": 25,
+"how": "by its old number, 9405.60",
+"metal": "",
+"july": 12.5
+},
+"9405.61.60": {
+"what": "Other",
+"duty": "5.3%",
+"old": 25,
+"how": "by its old number, 9405.60",
+"metal": "",
+"july": 12.5
+},
+"9405.69.20": {
+"what": "Of brass",
+"duty": "5.7%",
+"old": 25,
+"how": "by its old number, 9405.60",
+"metal": "",
+"july": 12.5
+},
+"9405.69.40": {
+"what": "Other",
+"duty": "6%",
+"old": 25,
+"how": "by its old number, 9405.60",
+"metal": "",
+"july": 12.5
+},
+"9405.69.60": {
+"what": "Other",
+"duty": "5.3%",
+"old": 25,
+"how": "by its old number, 9405.60",
+"metal": "",
+"july": 12.5
+},
+"9405.91.10": {
+"what": "Of lead crystal",
+"duty": "12%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9405.91.30": {
+"what": "Other",
+"duty": "12%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9405.91.40": {
+"what": "Chimneys",
+"duty": "7.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9405.91.60": {
+"what": "Other",
+"duty": "4.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9405.92.00": {
+"what": "Of plastics",
+"duty": "3.7%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9503.00.00": {
+"what": "Tricycles, scooters, pedal cars and similar wheeled toys; dollsʼ carriages; doll",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9506.11.20": {
+"what": "Cross-country skis",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.11.40": {
+"what": "Other skis",
+"duty": "2.6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.11.60": {
+"what": "Parts and accessories",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.12.40": {
+"what": "Cross-country",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.12.80": {
+"what": "Other",
+"duty": "2.8%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.19.40": {
+"what": "Cross-country",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.19.80": {
+"what": "Other",
+"duty": "2.8%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.21.40": {
+"what": "Sailboards",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.21.80": {
+"what": "Parts and accessories",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.29.00": {
+"what": "Other",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.31.00": {
+"what": "Golf clubs, complete",
+"duty": "4.4%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.32.00": {
+"what": "Balls",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.39.00": {
+"what": "Other",
+"duty": "4.9%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.40.00": {
+"what": "Articles and equipment for table-tennis, and parts and accessories thereof",
+"duty": "5.1%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9506.51.20": {
+"what": "Rackets, strung",
+"duty": "5.3%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9506.51.40": {
+"what": "Rackets, not strung",
+"duty": "3.9%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9506.51.60": {
+"what": "Parts and accessories",
+"duty": "3.1%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.59.40": {
+"what": "Badminton rackets and parts and accessories thereof",
+"duty": "5.6%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9506.59.80": {
+"what": "Other",
+"duty": "4%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.61.00": {
+"what": "Lawn-tennis balls",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.62.40": {
+"what": "Footballs and soccer balls",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.62.80": {
+"what": "Other",
+"duty": "4.8%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.69.20": {
+"what": "Baseballs and softballs",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.69.40": {
+"what": "Noninflatable hollow balls not over 19 cm in diameter",
+"duty": "5.4%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.69.60": {
+"what": "Other",
+"duty": "4.9%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.70.20": {
+"what": "Roller skates and parts and accessories thereof",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9506.70.40": {
+"what": "Ice skates with footwear permanently attached",
+"duty": "2.9%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.70.60": {
+"what": "Other, including parts and accessories for ice skates with footwear permanently ",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.91.00": {
+"what": "Articles and equipment for general physical exercise, gymnastics or athletics; p",
+"duty": "4.6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.05": {
+"what": "Of plastics",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.11": {
+"what": "Of paper pulp",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.15": {
+"what": "Of paper, cellulose wadding or webs of cellulose fibers",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.21": {
+"what": "Of cotton (369)",
+"duty": "3.6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.25": {
+"what": "Other (669)",
+"duty": "6.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.31": {
+"what": "Of knitted or crocheted textile fabric (239)",
+"duty": "8.1%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9619.00.33": {
+"what": "Other (239)",
+"duty": "9.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.41": {
+"what": "Of synthetic fibers (239)",
+"duty": "16%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9619.00.43": {
+"what": "Of artificial fibers (239)",
+"duty": "14.9%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.46": {
+"what": "Of knitted or crocheted textile fabric (839)",
+"duty": "5.6%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9619.00.48": {
+"what": "Other (839)",
+"duty": "2.8%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.61": {
+"what": "Of cotton",
+"duty": "10.8%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9619.00.64": {
+"what": "Of man-made fibers",
+"duty": "14.9%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.68": {
+"what": "Other",
+"duty": "5.6%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9619.00.71": {
+"what": "Of cotton",
+"duty": "8.1%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.74": {
+"what": "Of man-made fibers",
+"duty": "16%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.78": {
+"what": "Menʼs or boysʼ",
+"duty": "2.8%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9619.00.79": {
+"what": "Womenʼs or girlsʼ",
+"duty": "7.3%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9619.00.90": {
+"what": "Other",
+"duty": "7%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7010.10.00": {
+"what": "Ampoules",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7010.20.20": {
+"what": "Produced by automatic machine",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7010.20.30": {
+"what": "Other",
+"duty": "5.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7010.90.05": {
+"what": "Serum bottles, vials and other pharmaceutical containers",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7010.90.20": {
+"what": "Produced by automatic machine",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7010.90.30": {
+"what": "Other",
+"duty": "5.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7010.90.50": {
+"what": "Other containers (with or without their closures)",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"7013.10.10": {
+"what": "Kitchenware, non-glazed, greater than 75 percent by volume crystalline, of lithi",
+"duty": "6.9%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.10.50": {
+"what": "Other",
+"duty": "26%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.22.10": {
+"what": "Valued not over $1 each",
+"duty": "15%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.22.20": {
+"what": "Valued over $1 but not over $3 each",
+"duty": "14%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.22.30": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "7.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.22.50": {
+"what": "Valued over $5 each",
+"duty": "3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.28.05": {
+"what": "Pressed and toughened (specially tempered)",
+"duty": "12.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.28.10": {
+"what": "Valued not over $0.30 each",
+"duty": "28.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.28.20": {
+"what": "Valued over $0.30 but not over $3 each",
+"duty": "22.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.28.30": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "11.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.28.40": {
+"what": "Valued over $5 each",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.28.50": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "7.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.28.60": {
+"what": "Valued over $5 each",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.33.10": {
+"what": "Valued not over $1 each",
+"duty": "15%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.33.20": {
+"what": "Valued over $1 but not over $3 each",
+"duty": "14%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.33.30": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "7.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.33.50": {
+"what": "Valued over $5 each",
+"duty": "3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.37.05": {
+"what": "Pressed and toughened (specially tempered)",
+"duty": "12.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.37.10": {
+"what": "Valued not over $0.30 each",
+"duty": "28.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.37.20": {
+"what": "Valued over $0.30 but not over $3 each",
+"duty": "22.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.37.30": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "11.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.37.40": {
+"what": "Valued over $5 each",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.37.50": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "7.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.37.60": {
+"what": "Valued over $5 each",
+"duty": "5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.41.10": {
+"what": "Valued not over $1 each",
+"duty": "15%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.41.20": {
+"what": "Valued over $1 but not over $3 each",
+"duty": "14%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.41.30": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "10.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.41.50": {
+"what": "Valued over $5 each",
+"duty": "3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.42.10": {
+"what": "Pressed and toughened (specially tempered)",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7013.42.20": {
+"what": "Valued not over $3 each",
+"duty": "22.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.42.30": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "11.3%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7013.42.40": {
+"what": "Valued over $5 each",
+"duty": "7.2%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.49.10": {
+"what": "Pressed and toughened (specially tempered)",
+"duty": "12.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.49.20": {
+"what": "Valued not over $3 each",
+"duty": "22.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.49.30": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "11.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.49.40": {
+"what": "Valued over $5 each",
+"duty": "7.2%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.49.50": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "15%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7013.49.60": {
+"what": "Valued over $5 each",
+"duty": "7.2%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.91.10": {
+"what": "Valued not over $1 each",
+"duty": "20%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7013.91.20": {
+"what": "Valued over $1 but not over $3 each",
+"duty": "14%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7013.91.30": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "10.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.91.50": {
+"what": "Valued over $5 each",
+"duty": "6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"4823.20.10": {
+"what": "Paint filters and strainers",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.20.90": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.40.00": {
+"what": "Rolls, sheets and dials, printed for self-recording apparatus",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.61.00": {
+"what": "Of bamboo",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.69.00": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.70.00": {
+"what": "Molded or pressed articles of paper pulp",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.90.10": {
+"what": "Of paper pulp",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.90.20": {
+"what": "Of papier-mâché",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.90.31": {
+"what": "Cards, not punched, for punchcard machines, whether or not in strips",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.90.40": {
+"what": "Frames or mounts for photographic slides",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.90.50": {
+"what": "Hand fans",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.90.60": {
+"what": "Gaskets, washers and other seals",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.90.67": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.90.70": {
+"what": "Of cellulose wadding",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.90.80": {
+"what": "Gaskets, washers and other seals",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"4823.90.86": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3922.10.00": {
+"what": "Baths, shower baths, sinks and washbasins",
+"duty": "6.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3922.20.00": {
+"what": "Lavatory seats and covers",
+"duty": "6.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3922.90.00": {
+"what": "Other",
+"duty": "6.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3925.10.00": {
+"what": "Reservoirs, tanks, vats and similar containers, of a capacity exceeding 300 lite",
+"duty": "6.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3925.20.00": {
+"what": "Doors, windows and their frames and thresholds for doors",
+"duty": "5.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3925.30.10": {
+"what": "Blinds (including venetian blinds)",
+"duty": "3.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3925.30.50": {
+"what": "Other",
+"duty": "5.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3925.90.00": {
+"what": "Other",
+"duty": "5.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.10.00": {
+"what": "Office or school supplies",
+"duty": "5.3%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3926.20.10": {
+"what": "Seamless",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged; it was on the July 2018 draft of the 25% list and was taken off",
+"metal": "",
+"july": 12.5
+},
+"3926.20.20": {
+"what": "Baseball and softball gloves and mitts",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.20.30": {
+"what": "Other",
+"duty": "3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.20.40": {
+"what": "Other",
+"duty": "6.5%",
+"old": 0,
+"how": "list 4B, never charged; it was on the July 2018 draft of the 25% list and was taken off",
+"metal": "",
+"july": 12.5
+},
+"3926.20.60": {
+"what": "Plastic rainwear, including jackets, coats, ponchos, parkas and slickers, featur",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.20.90": {
+"what": "Other",
+"duty": "5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.30.10": {
+"what": "Handles and knobs",
+"duty": "6.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3926.30.50": {
+"what": "Other",
+"duty": "5.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3926.40.00": {
+"what": "Statuettes and other ornamental articles",
+"duty": "5.3%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3926.90.10": {
+"what": "Buckets and pails",
+"duty": "3.4%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3926.90.16": {
+"what": "Pacifiers",
+"duty": "3.1%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3926.90.21": {
+"what": "Ice bags; douche bags, enema bags, hot water bottles, and fittings therefor; inv",
+"duty": "4.2%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3926.90.25": {
+"what": "Handles and knobs, not elsewhere specified or included, of plastics",
+"duty": "6.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3926.90.30": {
+"what": "Parts for yachts or pleasure boats of heading 8903; parts of canoes, racing shel",
+"duty": "4.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.33": {
+"what": "Handbags",
+"duty": "6.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3926.90.35": {
+"what": "Other",
+"duty": "6.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3926.90.40": {
+"what": "Imitation gemstones",
+"duty": "2.8%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3926.90.45": {
+"what": "Gaskets, washers and other seals",
+"duty": "3.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.48": {
+"what": "Photo albums",
+"duty": "3.4%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3926.90.50": {
+"what": "Frames or mounts for photographic slides",
+"duty": "3.8%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3926.90.55": {
+"what": "V-belts",
+"duty": "5.1%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.56": {
+"what": "With textile components in which vegetable fibers predominate by weight over any",
+"duty": "5.1%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.57": {
+"what": "With textile components in which man-made fibers predominate by weight over any ",
+"duty": "6.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.59": {
+"what": "Other",
+"duty": "2.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.60": {
+"what": "Other",
+"duty": "4.2%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.65": {
+"what": "Spring type",
+"duty": "4.2%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3926.90.70": {
+"what": "Other",
+"duty": "5.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3926.90.75": {
+"what": "Pneumatic mattresses and other inflatable articles, not elsewhere specified or i",
+"duty": "4.2%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3926.90.77": {
+"what": "Waterbed mattresses and liners, and parts of the foregoing",
+"duty": "2.4%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"3926.90.83": {
+"what": "Empty cartridges and cassettes for typewriter and machine ribbons",
+"duty": "5.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.85": {
+"what": "Fasteners, in clips suitable for use in a mechanical attaching device",
+"duty": "6.5%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"3926.90.87": {
+"what": "Flexible plastic document binders with tabs, rolled or flat",
+"duty": "5.3%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.94": {
+"what": "Cards, not punched, suitable for use as, or in making, jacquard cards; Jacquard ",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.96": {
+"what": "Casing for bicycle derailleur cables; and casing for cable or inner wire for cal",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"3926.90.99": {
+"what": "Other",
+"duty": "5.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.99.10": {
+"what": "Glassware decorated with metal flecking, glass pictorial scenes or glass thread-",
+"duty": "15%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.99.20": {
+"what": "Pressed and toughened (specially tempered)",
+"duty": "12.5%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7013.99.30": {
+"what": "Smokers' articles; perfume bottles fitted with ground glass stoppers",
+"duty": "9%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.99.35": {
+"what": "Votive-candle holders",
+"duty": "6.6%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.99.40": {
+"what": "Valued not over $0.30 each",
+"duty": "38%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7013.99.50": {
+"what": "Valued over $0.30 but not over $3 each",
+"duty": "30%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7013.99.60": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "15%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7013.99.70": {
+"what": "Valued over $5 each",
+"duty": "7.2%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7013.99.80": {
+"what": "Valued over $3 but not over $5 each",
+"duty": "11.3%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"7013.99.90": {
+"what": "Valued over $5 each",
+"duty": "7.2%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"7323.99.10": {
+"what": "Coated or plated with silver",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "all",
+"july": 12.5
+},
+"7323.99.30": {
+"what": "Other",
+"duty": "8.2%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "all",
+"july": 12.5
+},
+"7323.99.50": {
+"what": "Of tinplate",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "all",
+"july": 12.5
+},
+"7323.99.70": {
+"what": "Cookingware",
+"duty": "5.3%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "all",
+"july": 12.5
+},
+"7323.99.90": {
+"what": "Other",
+"duty": "3.4%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8418.99.40": {
+"what": "Door assemblies incorporating more than one of the following: inner panel; outer",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"8418.99.80": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "05 50 60",
+"july": 12.5
+},
+"8708.99.03": {
+"what": "Vibration control goods containing rubber",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.06": {
+"what": "Double flanged wheel hub units incorporating ball bearings",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.16": {
+"what": "Other parts for power trains",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.23": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.27": {
+"what": "Vibration control goods containing rubber",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.31": {
+"what": "Double flanged wheel hub units incorporating ball bearings",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.41": {
+"what": "Other parts for power trains",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.48": {
+"what": "Other",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.53": {
+"what": "Of cast-iron",
+"duty": "Free",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.55": {
+"what": "Vibration control goods containing rubber",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.58": {
+"what": "Double flanged wheel hub units incorporating ball bearings",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"8708.99.68": {
+"what": "Other parts for power trains",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "90",
+"july": 12.5
+},
+"8708.99.81": {
+"what": "Other",
+"duty": "2.5%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "all",
+"july": 12.5
+},
+"9405.99.20": {
+"what": "Of brass",
+"duty": "3.9%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9405.99.40": {
+"what": "Other",
+"duty": "6%",
+"old": 25,
+"how": "July 2018 draft of the third list",
+"metal": "",
+"july": 12.5
+},
+"9506.99.05": {
+"what": "Archery articles and equipment and parts and accessories thereof",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.99.08": {
+"what": "Nets of cotton",
+"duty": "2.8%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9506.99.12": {
+"what": "Other",
+"duty": "5.6%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9506.99.15": {
+"what": "Baseball articles and equipment, except balls, and parts and accessories thereof",
+"duty": "Free",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9506.99.20": {
+"what": "Football, soccer and polo articles and equip- ment, except balls, and parts and ",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.99.25": {
+"what": "Ice-hockey and field-hockey articles and equipment, except balls and skates, and",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.99.28": {
+"what": "Lacrosse sticks",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.99.30": {
+"what": "Lawn-tennis articles and equipment, except balls and rackets, and parts and acce",
+"duty": "3.1%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.99.35": {
+"what": "Skeet targets",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.99.40": {
+"what": "Toboggans; bobsleds and luges of a kind used in international competition",
+"duty": "Free",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.99.45": {
+"what": "Other, including parts and accessories",
+"duty": "2.8%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.99.50": {
+"what": "Snowshoes and parts and accessories thereof",
+"duty": "2.6%",
+"old": 0,
+"how": "list 4B, never charged",
+"metal": "",
+"july": 12.5
+},
+"9506.99.55": {
+"what": "Swimming pools and wading pools and parts and accessories thereof",
+"duty": "5.3%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+},
+"9506.99.60": {
+"what": "Other",
+"duty": "4%",
+"old": 7.5,
+"how": "list 4A, August 2019",
+"metal": "",
+"july": 12.5
+}
+}
+}

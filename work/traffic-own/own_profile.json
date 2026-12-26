@@ -1,0 +1,146 @@
+{
+ "as own_land.py lays it": {
+  "pieces_miss_each_other_ft": [
+   {
+    "mile": 7.7,
+    "miss_ft": 49.4
+   },
+   {
+    "mile": 9.6,
+    "miss_ft": 41.4
+   },
+   {
+    "mile": 68.3,
+    "miss_ft": -4.6
+   },
+   {
+    "mile": 134.8,
+    "miss_ft": 70.0
+   },
+   {
+    "mile": 213.7,
+    "miss_ft": -120.4
+   }
+  ],
+  "slopes_counted_in_I71_miles": {
+   "steepest": 1.99,
+   "miles_over_2": 0.0,
+   "at_mile": 0.0
+  },
+  "slopes_along_the_line_itself": {
+   "steepest": 3.8,
+   "miles_over_2": 28.1,
+   "at_mile": 134.9
+  },
+  "shorter_than_I71_by_miles": 2.5
+ },
+ "price, $ million": {
+  "as_own_land_lays_it": [
+   2128,
+   2689,
+   4462
+  ],
+  "ends tied": {
+   "total": [
+    2109,
+    2662,
+    4407
+   ],
+   "more": [
+    -19,
+    -28,
+    -55
+   ]
+  },
+  "and 2% along the line itself": {
+   "total": [
+    2147,
+    2711,
+    4509
+   ],
+   "more": [
+    20,
+    22,
+    47
+   ]
+  },
+  "and junctions on 1%": {
+   "total": [
+    2162,
+    2732,
+    4559
+   ],
+   "more": [
+    34,
+    43,
+    97
+   ]
+  }
+ },
+ "profile": {
+  "points": 2271,
+  "steepest_by_part": {
+   "own land": {
+    "miles": 145.3,
+    "steepest": 2.0,
+    "miles_over_2": 0.0,
+    "at_mile": 187.0
+   },
+   "river bridge": {
+    "miles": 1.9,
+    "steepest": 2.8,
+    "miles_over_2": 0.6,
+    "at_mile": 8.2
+   },
+   "farmland round Columbus": {
+    "miles": 66.5,
+    "steepest": 2.05,
+    "miles_over_2": 0.5,
+    "at_mile": 76.5
+   },
+   "in the middle, near Cleveland": {
+    "miles": 13.4,
+    "steepest": 2.98,
+    "miles_over_2": 1.4,
+    "at_mile": 217.2
+   }
+  },
+  "steepest_step_into_or_out_of_own_land": 1.77,
+  "slope_within_0_3_miles_of_each_stop": {
+   "South end": 0.98,
+   "Jeffersonville": 0.61,
+   "Columbus South": 0.31,
+   "Columbus North": 0.99,
+   "Mansfield": 0.99,
+   "North end": 2.24,
+   "Wilmington": 0.95,
+   "Ashland": 0.98,
+   "Lodi and Seville": 0.95,
+   "Clinton County": 0.61,
+   "Morrow County": 0.99,
+   "Ashland and Medina Counties": 0.99
+  },
+  "own_land": {
+   "miles": 145.3,
+   "cut_million_cy": 19.3,
+   "fill_million_cy": 10.7,
+   "deepest_cut_ft": 137,
+   "highest_bank_ft": 134,
+   "long_bridge_ft": 2112
+  },
+  "real_length_of_the_line_miles": 226.2,
+  "climbs_ft": {
+   "north": 5974,
+   "south": 5767
+  },
+  "climbs_ft_in_the_middle_of_I71": {
+   "north": 4281,
+   "south": 4069
+  }
+ },
+ "guesses": [
+  "3 miles to move a mile sideways",
+  "the ground on those moves, blended from the two measured lines",
+  "1% or less for 0.3 mile each side of a stop"
+ ]
+}

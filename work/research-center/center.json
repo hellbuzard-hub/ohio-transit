@@ -1,0 +1,266 @@
+{
+ "sites": {
+  "Jeffersonville": {
+   "minutes": {
+    "Ohio_State": 59,
+    "Wright_Patterson": 57,
+    "NASA_Glenn": 207,
+    "Columbus_airport": 63
+   },
+   "open_land": {
+    "homes_in_box": 1736,
+    "spots_within_a_mile_of_the_line": 275
+   },
+   "next_to": [
+    "superconducting mile",
+    "steel mill",
+    "first factory park",
+    "battery plant",
+    "water used again"
+   ]
+  },
+  "New Albany": {
+   "minutes": {
+    "Ohio_State": 35,
+    "Wright_Patterson": 109,
+    "NASA_Glenn": 157,
+    "Columbus_airport": 28
+   },
+   "open_land": {
+    "homes_in_box": 4421,
+    "spots_within_a_mile_of_the_line": 0,
+    "nearest_ft": 10450
+   },
+   "next_to": [
+    "chip plants",
+    "water used again"
+   ]
+  },
+  "Rickenbacker": {
+   "minutes": {
+    "Ohio_State": 36,
+    "Wright_Patterson": 98,
+    "NASA_Glenn": 184,
+    "Columbus_airport": 35
+   },
+   "open_land": {
+    "homes_in_box": 3407,
+    "spots_within_a_mile_of_the_line": 263
+   },
+   "next_to": [
+    "sea trains"
+   ]
+  },
+  "East Liberty": {
+   "minutes": {
+    "Ohio_State": 68,
+    "Wright_Patterson": 91,
+    "NASA_Glenn": 188,
+    "Columbus_airport": 75
+   },
+   "open_land": null,
+   "next_to": [
+    "road-car test tracks"
+   ]
+  }
+ },
+ "floor_sqft": [
+  280413.87178474345,
+  319574.4033554661,
+  361525.3046147998
+ ],
+ "people": [
+  264.3147032640285,
+  390.1779789118737,
+  532.2116577068567
+ ],
+ "build_musd": [
+  539.724308164055,
+  640.0713306265063,
+  761.7981497098978
+ ],
+ "run_musd": [
+  52.93442467428666,
+  86.3324622812961,
+  116.86814028299652
+ ],
+ "run_by_person_musd": 55.17899552946378,
+ "run_by_sqft_musd": 116.28311631074101,
+ "build_parts_musd": {
+  "buildings": 303,
+  "machines": 123,
+  "loop": 18,
+  "port_track_and_road_bridge": 18,
+  "land": 16,
+  "fire_cell": 11,
+  "roads_water_wires": 35,
+  "spare": 113
+ },
+ "loop_port_cell_land_musd": [
+  66.55184471395143,
+  78.32721281620599,
+  91.510996307325
+ ],
+ "small_version": {
+  "build_musd": [
+   93.68494437441404,
+   110.55502671804105,
+   129.31320215802748
+  ],
+  "year_musd": [
+   13.602700481334658,
+   19.88954300818348,
+   27.9607386498418
+  ]
+ },
+ "first_building": {
+  "sqft": [
+   36994.42027897935,
+   52641.40419766895,
+   71405.06289616699
+  ],
+  "people": [
+   38.90473082025914,
+   63.56670240965845,
+   98.14801536051145
+  ],
+  "open_musd": [
+   20.74262701129699,
+   31.638386450548975,
+   46.20062543468705
+  ],
+  "run_musd": [
+   7.943570396250104,
+   13.977207965655339,
+   21.848160829074644
+  ]
+ },
+ "pays": {
+  "Washington": {
+   "share_pct": 50,
+   "build_musd": [
+    270,
+    320,
+    381
+   ],
+   "year_musd": [
+    26,
+    43,
+    58
+   ]
+  },
+  "Ohio": {
+   "share_pct": 25,
+   "build_musd": [
+    135,
+    160,
+    190
+   ],
+   "year_musd": [
+    13,
+    22,
+    29
+   ]
+  },
+  "companies": {
+   "share_pct": 25,
+   "build_musd": [
+    135,
+    160,
+    190
+   ],
+   "year_musd": [
+    13,
+    22,
+    29
+   ]
+  }
+ },
+ "already_priced_musd": {
+  "two proving factories": 276,
+  "first superconducting mile": 60,
+  "stage 1: rigs, siding at Conesville, 12 cars": 106
+ },
+ "opens": {
+  "first_building": [
+   2028.0,
+   2028.5,
+   2029.0
+  ],
+  "whole": [
+   2033.212620460106,
+   2033.6855538080413,
+   2034.9255239444242
+  ]
+ },
+ "loop_proof": {
+  "stage1_can_show_at_best_one_in": 40000,
+  "goal_one_in": 300000,
+  "clean_car_miles_needed": 900000,
+  "loop_car_miles_a_year": 2073600,
+  "months": 5.2,
+  "chance_the_answer_comes_after_digging_starts_pct": 11,
+  "a_car_that_just_meets_the_goal_passes_pct": 5,
+  "to_pass_3_in_4_one_breakdown_in": 3100000.0,
+  "times_better": 10.4,
+  "years_if_it_only_just_meets_it": 2.8
+ },
+ "joins_days_on_two_rigs": 35,
+ "worth": {
+  "first_exam_saves_musd": 276.0,
+  "first_exam_pays_if_a_fail_is_over_pct": 49,
+  "sofa_plants_musd": 2161,
+  "sofa_exam_pays_if_over_pct": 6.3,
+  "plants_that_only_break_even_musd": [
+   1857,
+   3122,
+   4812
+  ],
+  "lead_over_china_at_60pct": {
+   "Sofas and padded chairs": [
+    -7.3,
+    0.3,
+    7.6
+   ],
+   "Plastic boxes, bottles and bags": [
+    -7.7,
+    0.1,
+    7.3
+   ]
+  },
+  "first_building_till_first_gate_musd": 68,
+  "it_pays_if_the_chance_of_weak_robots_is_over_pct": 4.3,
+  "whole_center_till_the_sofa_gate_musd": 836,
+  "it_pays_on_robots_alone_only_if_over_pct": 54,
+  "first_line_stands_idle_a_year_musd": 305,
+  "loop_part_pays_if_it_saves_that_year_more_often_than_pct": 26,
+  "a_year_against_the_risk_pct": 2.8
+ },
+ "needs": {
+  "boxes_a_day": [
+   3.209392131712764,
+   6.047440635516987,
+   10.08193275828294
+  ],
+  "mw_average": [
+   4.180544150198958,
+   5.493691699182884,
+   6.9435634202456535
+  ],
+  "mw_peak": [
+   9.385899784543499,
+   12.8857779939359,
+   17.33179785519425
+  ],
+  "water_mgd": [
+   0.03771758439017917,
+   0.05522098461524388,
+   0.07767468808502859
+  ],
+  "builders_at_the_peak": [
+   478.5097113796914,
+   572.9222701099161,
+   689.3769130571444
+  ]
+ }
+}
