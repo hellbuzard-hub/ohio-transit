@@ -3,17 +3,17 @@
  "avg_mw": [
   73,
   89,
-  126
+  125
  ],
- "avg_mw_first_line": 75,
- "avg_mw_branches": 14,
+ "avg_mw_first_line": 74,
+ "avg_mw_branches": 15,
  "kwh_a_car_mile": 1.5,
  "peak_mw_first_line_coldest_day": 214,
- "peak_mw": 253,
+ "peak_mw": 258,
  "january_average_mw_first_line": 124,
  "strips": {
   "first line": 45,
-  "branches": 22
+  "branches": 24
  },
  "strip_station_mw": 10.0,
  "grid_connections": {

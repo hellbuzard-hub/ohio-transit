@@ -10,6 +10,7 @@ Changed on December 26, 2026, when two branches took the loop's place. Every box
   boxes to or from a town without our track: Lima, Findlay, Sidney, Springfield, Middletown, Lordstown, and the four on the state's own line, which no bill of ours holds;
   boxes that would leave nothing over, because our way is long or a truck has to finish the trip;
   boxes that start and end under 40 miles apart (the traffic model's rule).
+Changed again that day: the first line ends at Cleveland's yard, and the last 7.6 miles of I-71 come with the branch to Toledo. Two things on the list feel it while only the first line is there: Lorain's iron goes 32 road miles by truck, not 25, and the boxes of the site in North Royalton change to a truck at the yard (ROY1).
 The ports at Dayton and Toledo stop 15.6 and 10.4 miles short of downtown. A box with an end there pays a truck for the last stretch, at the price of a short swap-yard trip (work/inventor/report.md)."""
 from flows import *
 sys.path.insert(0, os.path.join(H, "..", "legs")); import net as NT
@@ -39,14 +40,18 @@ r5 = json.load(open(os.path.join(H, "road.json")))["Clyde"]
 STEEL_IN = round(16e6 * 90 / 2000 / 300 / 29.2)            # the washers' steel, 90 lb each (guess, mega2.py): it is the mill's own coil, already counted there
 everywhere("Whirlpool, parts and goods", "parts without the steel, motors and other goods", 146 - STEEL_IN + 34 + 120, True, "Clyde"); want("Whirlpool, washers", "to Columbus: Ohio's own buyers and the far West by train", "Clyde", "Columbus South", G5["washers_with_two_ends"], r5["Columbus South"], "ordinary", True)
 SITES = {f["properties"]["name"]: f["properties"] for f in J("work", "mega-5000", "sites.geojson")["features"]}; sp_ = lambda n: SITES[n]["spur_miles"] if n in SITES else 0
-rng = np.random.default_rng(26); TRUCK_IN = rng.triangular(200, 265, 360, len(np.ravel(D["rate"])))  # $ a box of iron, Lorain to our north end: 25.3 road miles, about 1.9 hours a turn at $95 an hour, 24 tons a load, 29.2 a box, then $1.50 a ton to load the boxes. Guess
-ROAD_LOR, FIRST_LOR = 176.2, 186.5; NEWF, IRON1 = [], []                                            # IRON1: Lorain's iron by truck to our north end, while only the first line is there
+rng = np.random.default_rng(26); TRUCK_IN = rng.triangular(220, 294, 400, len(np.ravel(D["rate"])))  # $ a box of iron, Lorain to Cleveland's yard: 31.8 road miles (router.project-osrm.org), about 2.16 hours a turn at $95 an hour, 24 tons a load, 29.2 a box, then $1.50 a ton to load the boxes. Guess. To the Turnpike it was 25.3 miles, 1.9 hours, $265
+ROAD_LOR, FIRST_LOR = 176.2, round(186.5 - NT.TAIL_MI, 1); ROY, ROY1, ROY2 = "North Royalton 118 acres", [], []      # ROY: the one site of ours on the last 7.6 miles, with 170 boxes a day. ROY1: until those miles are built, its boxes change to a truck at Cleveland's yard, 10.4 road miles away (router.project-osrm.org), at the price of a swap-yard trip. ROY2: after that, over its own side track
+NEWF, IRON1 = [], []                                            # IRON1: Lorain's iron by truck to our north end, while only the first line is there
 def iron_(group, what, n): IRON1.append(Flow(group, what, n, FIRST_LOR, 0, ROAD_LOR, "heavy", extra=TRUCK_IN)); return Flow(group, what, n, NT.on_first("Elyria-Lorain", "Jeffersonville"), NT.STEPS[0][2] + NT.SIDE_LORAIN, ROAD_LOR, "heavy", extra=1.50 * 29.2)      # and filled at Lorain once the branch is there
 for q in rd("work", "mega-5000", "flows.csv"):
     n3 = [q["boxes_low"], q["boxes_likely"], q["boxes_high"]]
     if q["project"] == "Lake iron plant": NEWF.append(iron_(q["project"], q["what"], n3)); continue
     sp = min(float(q["loop_miles"]), sp_(q["from"]) + sp_(q["to"]))
     if float(q["loop_miles"]) - sp > .5: assert q["project"] == "Data center gear", q; want(q["project"], q["what"], "Lordstown", "Columbus North", n3, float(q["road_miles"]), q["weight_class"], q["box_ft"] == "53"); continue
+    if ROY in (q["from"], q["to"]) and q["project"] != "Four makers of bulky goods":
+        a_ = lambda branch, legs, spur: Flow(q["project"], q["what"], n3, round(float(q["first_line_miles"]) - NT.TAIL_MI, 1), branch, float(q["road_miles"]), q["weight_class"], q["box_ft"] == "53", float(q["city_ends"]) + legs, spur=spur)
+        ROY1.append(a_(0, 1, sp - sp_(ROY))); ROY2.append(a_(NT.TAIL_MI, 0, sp)); NEWF.append(ROY2[-1]); continue
     NEWF.append(Flow(q["project"], q["what"], n3, float(q["first_line_miles"]), 0, float(q["road_miles"]), q["weight_class"], q["box_ft"] == "53", float(q["city_ends"]), spur=sp))
 # side tracks: work/line-engineer/costs.py's price a mile at 5% over 40 years, and half the main line's upkeep (guess, one track). Each site's track is charged to the project that needs it most
 SPUR_OF = {"Commerce Park 71, Lodi": "Steel users' park", "5669 Greenwich Road, Seville": "Car plant and its parts makers", "North Nelson Avenue, Wilmington": "Car plant and its parts makers", "Tolliver Fields, Wilmington": "Food and drinks campus", "North Royalton 118 acres": "Import warehouses at both ends",
@@ -98,11 +103,12 @@ EXIT = spread([5.5, 6.8, 11.6], False) * 1e6 * (crf(D["rate"], 40) + .01)      #
 def fac_paid(fs, parks): return parks * 1.0 * A_MILE + min(parks, 3) * EXIT + YARD_BOX * sum(f.n[1] for f in fs if "trains" in f.what and f.pays)       # what the factories' freight costs the line on top: a mile of side track in each park, a new exit for three of the four (the fourth sits at the mill's own stop), and their share of a bigger train yard at Rickenbacker, priced like the second one (the auditor's point)
 PAID[flows24.GROUP] = fac_paid(FAC, len(flows24.PARKS)); EXTRA += FAC      # Boxes a truck moves for less stay on trucks and are not counted
 LEFT_OUT = [f for f in NEWF if f.group == "Four makers of bulky goods"]; NEWF = [f for f in NEWF if f not in LEFT_OUT]
-ALONE = [f for f in F + NEWF + EXTRA if f.branch == 0] + IRON1                                       # what rides while only the first line is there
+# ALONE: what rides while only the first line is there
+ALONE = [f for f in F + NEWF + EXTRA if f.branch == 0] + IRON1 + ROY1; ROY_TRACK = sp_(ROY) * A_MILE; ROY_GAIN = sum(f.n[1] * 300 * f.g for f in ROY2 if f.pays) - sum(f.n[1] * 300 * f.g for f in ROY1 if f.pays) - ROY_TRACK; assert round(sum(f.n[1] for f in ROY1)) == 170      # ROY_TRACK: a year of its side track, not built before the last miles are. ROY_GAIN: what that site brings more once they are
 PAID_BR = {"Lorain's iron: 10 miles of side track and an exit": NT.SIDE_LORAIN * A_MILE + EXIT, "Whirlpool: 3 miles of side track": NT.SIDE_CLYDE * A_MILE}      # side costs that belong to the branch to Toledo; the port exits themselves are in the branch's price
 def total(fs, i=1):
     """Dollars a year for the first line: its share of the miles, after the side tracks and the yard those projects need."""
-    gs = {f.group for f in fs}; return sum(f.year(i) for f in fs if f.pays) - sum(v for k_, v in PAID.items() if k_ in gs)
+    gs = {f.group for f in fs}; return sum(f.year(i) for f in fs if f.pays) - sum(v for k_, v in PAID.items() if k_ in gs) + (ROY_TRACK if any(f in ROY1 for f in fs) else 0)
 if __name__ == "__main__":
     P = lambda z: [round(float(v), 4) for v in np.percentile(z, (5, 50, 95))]; OUT = {}; RISE = need71(rise=.02); HALF = need71(grant=.5); BOTH = need71(grant=.5, rise=.02); trips5 = lambda fs, i=1: sum(f.n[i] * f.first for f in fs) / 135.1
     groups = {}
@@ -130,4 +136,4 @@ if __name__ == "__main__":
     z = total(F + NEWF + EXTRA[:1] + FAC); OUT["the mill at 40% by box, factories in"] = dict(boxes=round(like(F + NEWF + EXTRA[:1] + FAC)), covers=P(z / NEED), covers_ohios_half=P(z / HALF)); print("steel at 40% by box, factories in:", OUT["the mill at 40% by box, factories in"])
     OUT["without the automated factories"] = OUT["sum: and the mill at full size"]; MILL = ("The steel mill", "The mill at full size, all by box", "Scrap yards at the ports", "Lake iron plant", "Steel users' park"); fs = [f for f in F + NEWF + EXTRA if f.group not in MILL]; z = total(fs)
     OUT["without the mill"] = dict(boxes=round(like(fs)), covers=P(z / NEED), covers_ohios_half=P(z / HALF)); print(f"without the steel mill and what hangs on it: {like(fs):.0f} boxes, covers {np.median(z / NEED):.0%}, or {np.median(z / HALF):.0%} of Ohio's half")
-    OUT["need_half_musd"] = round(float(np.median(HALF)) / 1e6); OUT["need_musd"] = round(float(np.median(NEED)) / 1e6); OUT["need_rise_musd"] = round(float(np.median(RISE)) / 1e6); json.dump(OUT, open(os.path.join(H, "total.json"), "w"), indent=1)
+    OUT["need_half_musd"] = round(float(np.median(HALF)) / 1e6); OUT["need_musd"] = round(float(np.median(NEED)) / 1e6); OUT["need_rise_musd"] = round(float(np.median(RISE)) / 1e6); OUT["lake iron by truck"] = dict(road_miles=J("work", "lead", "north_yard", "road_miles.json")["Lorain's iron to the yard"], usd_a_box=[round(float(x)) for x in np.percentile(TRUCK_IN, [5, 50, 95])]); json.dump(OUT, open(os.path.join(H, "total.json"), "w"), indent=1)

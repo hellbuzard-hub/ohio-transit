@@ -57,7 +57,7 @@
       if (k === 'ports') { cx.arc(p[0], p[1], z, 0, 7); cx.stroke(); cx.fillStyle = q.yes ? css.string : css.soft; cx.fill(); }
       else { cx.rect(p[0] - z, p[1] - z, 2 * z, 2 * z); cx.stroke(); cx.fillStyle = css.ink; cx.fill(); cx.fillStyle = css.lone; cx.fillRect(p[0] - z * .45, p[1] - z * .45, z * .9, z * .9); }
     }
-    for (const q of L[k]) if (q.label && (W >= 520 || !q.wide)) write(q, q.tag, ...q.label);
+    for (const q of L[k]) if (q.label && (W >= 520 || !q.wide)) write(q, q.tag, ...(W >= 520 && q.room || q.label));          // room: where the name goes when the map is wide
   }
   function mega() {
     const quiet = shows.fresh || shows.ports;
@@ -90,8 +90,9 @@
       if (list.length === 1) dot(on(c.e, mid, c.way), 2.1, css.string);
     }
     cx.font = `600 ${W < 520 ? 12.5 : 14}px Overpass, "Segoe UI", sans-serif`; cx.lineWidth = 3.5; cx.strokeStyle = css.field;
-    const say = { Cleveland: [-8, -10, 'right'], Toledo: [0, -12, 'center'], Cincinnati: [4, 21, 'left'], Dayton: [0, -12, 'center'], 'Columbus North': [-10, -3, 'right'], 'Columbus South': [11, 15, 'left'], Mansfield: [11, 5, 'left'], 'Elyria-Lorain': [0, 21, 'center'], 'Sandusky-Norwalk': [0, 21, 'center'], Clyde: [-4, -12, 'center'], Jeffersonville: [11, 17, 'left'] };
-    const moved = { ...(shows.fresh ? { Cleveland: [6, -12, 'left'], Cincinnati: [0, 23, 'center'], Mansfield: null, 'Columbus South': null } : {}), ...(shows.ports ? { Toledo: null, Cleveland: null, Cincinnati: null, 'Columbus South': null } : {}) };
+    const say = { Cleveland: [11, 5, 'left'], Toledo: [0, -12, 'center'], Cincinnati: [4, 21, 'left'], Dayton: [0, -12, 'center'], 'Columbus North': [-10, -3, 'right'], 'Columbus South': [11, 15, 'left'], Mansfield: [11, 5, 'left'], 'Elyria-Lorain': [0, -12, 'center'], 'Sandusky-Norwalk': [0, 21, 'center'], Clyde: [-4, -12, 'center'], Jeffersonville: [11, 17, 'left'] };
+    const city = XY([-81.694, 41.499]), yard = XY(O.hubs[at.Cleveland].at);          // with the new projects on, Cleveland's name stands at the city, not at its yard
+    const moved = { ...(shows.fresh ? { Cleveland: [city[0] - yard[0] + 6, city[1] - yard[1] + 4, 'left'], Cincinnati: [0, 23, 'center'], Mansfield: null, 'Columbus South': null, 'Elyria-Lorain': null } : {}), ...(shows.ports ? { Toledo: null, Cleveland: null, Cincinnati: null, 'Columbus South': null, 'Elyria-Lorain': null, 'Sandusky-Norwalk': null } : {}) };
     O.hubs.forEach((h, i) => { if (h.quiet) return; const p = XY(h.at), big = i === hub; dot(p, big ? 7 : 4.6, css.bg); dot(p, big ? 5 : 3, css.ink); const n = h.name in moved ? moved[h.name] : say[h.name]; if (!n && !big) return; if ((W < 520 || shows.mega) && !big && ['Jeffersonville', 'Elyria-Lorain', 'Sandusky-Norwalk', 'Clyde', ...(W < 340 ? ['Mansfield'] : [])].includes(h.name)) return; const [dx, dy, al] = n || [10, 5, 'left']; cx.textAlign = al; cx.strokeText(h.name, p[0] + dx, p[1] + dy); cx.fillStyle = css.ink; cx.fillText(h.name, p[0] + dx, p[1] + dy); });
     if (shows.mega) mega();
     for (const k of ['fresh', 'ports']) if (shows[k]) extra(k);

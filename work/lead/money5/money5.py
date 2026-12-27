@@ -15,7 +15,7 @@ def say(name, z, fmt="{:,.0f}", like=None): z = q(z) if not isinstance(z, list) 
 
 print("THE BILL, $ million, 2026 dollars: middle (5% to 95%)")
 public = [v * 1e3 for v in m3["public"]]; public_ = spread([public[1], public[0], public[2]], False)
-i71 = [a + b for a, b in zip(B["once_I71_musd"], fx["fix_i71_musd"])]; once = list(g["ONCE"]); tests = [a + b for a, b in zip(B["stage1_musd"], B["stage2_musd"])]
+i71 = [a - t + b for a, t, b in zip(B["once_I71_musd"], PL.TAIL_LINE, fx["fix_i71_musd"])]; once = list(g["ONCE"]); tests = [a + b for a, b in zip(B["stage1_musd"], B["stage2_musd"])]
 X10 = vol(10000); bought = [a + s for a, s in zip(PL.bought(X10["cars"], X10["stands"]), fx["sensors_musd"])]
 parts = [spread(z, False) for z in (once, bought, tests)]                              # one draw moves them all together, as in the money engineer's model
 say("the whole line, ready for 10,000 a day", sum(parts), like=once[1] + bought[1] + tests[1]); say("  the line itself: track, bridges, cable, strips, fixes", parts[0], like=once[1])
@@ -25,7 +25,7 @@ half = public_ / 2 * crf(D["rate"], 30); say("Ohio's half, $ million a year for 
 say("no federal help, for each Ohioan, $ a year", 2 * half * 1e6 / 11901242, "{:,.1f}")
 
 print("A BOX, $")
-RW = X10["road"]; T = truck(RW, D)["own"]; b = swarm(10000, D); yard = b["ap"] + b["ends"] * D["leg_yard"]; plain = b["ap"] + b["ends"] * D["leg_plain"]
+RW = X10["road"]; T = truck(RW, D)["own"]; b = swarm(10000, D); yard = b["ap"] + b["yards"]; plain = b["ap"] + b["plains"]
 R["by_part"] = {k: float(np.median(z)) for k, z in b["parts"].items()}; say("by truck", T); say("ours, a port at both doors", b["ap"]); say("ours, swap yards at the city ends", yard); say("ours, boxes pay for everything", b["b"])
 say("cheaper than a truck, swap yards, %", 100 * (1 - yard / T)); say("cheaper, a port at both doors, %", 100 * (1 - b["ap"] / T)); say("cheaper, ordinary truck legs, %", 100 * (1 - plain / T))
 say("public money in a box", b["pay"]); say("saved a box, swap yards", T - yard); say("saved a box, a port at both doors", T - b["ap"])
@@ -34,10 +34,10 @@ print(f"  the saving covers {R['cover_yard']:.0%} of the public money with swap 
 
 print("BOXES A DAY THAT PAY IT BACK, 5% over 40 years")
 def payback(net, legs, P=D, grant=0.0, build_yr=0.0, rise=0.0):                                             # method: the blind checker's trace.py, which matches the money engineer's on the most likely guesses
-    like = P is K; mi = 227 if net == "I-71" else PL.ALL_MI; net = "I-71" if net == "I-71" else "whole"; base = swarm(10000, P, net); st = spread([vol(10000)["station"] * k for k in (.35, 1, 2.2)], like) * 1e6 * mi / PL.WAS_MI + (spread(PL.more_power(10000), like) * 1e6 if net == "whole" else 0); c40 = crf((1 + P["rate"]) / (1 + rise) - 1, 40)
+    like = P is K; mi = PL.FIRST_MI if net == "I-71" else PL.ALL_MI; net = "I-71" if net == "I-71" else "whole"; base = swarm(10000, P, net); st = spread([vol(10000)["station"] * k for k in (.35, 1, 2.2)], like) * 1e6 * mi / PL.WAS_MI + (spread(PL.more_power(10000), like) * 1e6 if net == "whole" else 0); c40 = crf((1 + P["rate"]) / (1 + rise) - 1, 40)
     o = spread(g["ONCE71"] if net == "I-71" else g["ONCE"], like) * 1e6 * (1 - grant) * (1 + P["rate"]) ** (build_yr / 2); pw = spread(g["POW71"] if net == "I-71" else g["POWONCE"], like) * 1e6 + st
     fixed = (P["track_upkeep"] + P["control_mile"]) * mi + P["power_upkeep"] * pw; var = sum(z for n, z in base["parts"].items() if "upkeep" not in n) + base["ports"]
-    gain = truck(vol(10000, net)["road"], P)["own"] - var - (base["ends"] * P["leg_yard"] if legs else 0); full = gain - st * c40 / ((6000 if net == "I-71" else 10000) * 300); f = lambda n, d: np.where(d > 0, n / np.maximum(d, 1e-9) / 300, np.inf)
+    gain = truck(vol(10000, net)["road"], P)["own"] - var - (base["yards"] if legs else 0); full = gain - st * c40 / ((6000 if net == "I-71" else 10000) * 300); f = lambda n, d: np.where(d > 0, n / np.maximum(d, 1e-9) / 300, np.inf)
     return f(fixed + o * c40, full), f(fixed, gain)
 for net in ("I-71", "whole line"):
     for legs, tag in ((False, "a port at both doors"), (True, "swap yards at the city ends")):
@@ -50,7 +50,7 @@ for legs, tag in ((False, "a port at both doors"), (True, "swap yards")):
     z = payback("I-71", legs, build_yr=4, rise=.02)[0]; say(f"both at once, {tag}", z); R[f"chance 5,000 pays, both at once, {tag}"] = float((z <= 5000).mean()); print(f"    chance that 5,000 a day is enough: {(z <= 5000).mean():.0%}")
 def first(P, line=60):                                                              # the first piece, 94 miles, 60-mile trips: fixes.py's sum on the draws
     like = P is K; b1 = swarm(6000, P, "I-71", line=line); st = spread([vol(6000, "I-71")["station"] * k for k in (.35, 1, 2.2)], like) * 1e6 * 94 / PL.WAS_MI; c40 = crf(P["rate"], 40)
-    fix94 = fx["wave3_i71_musd"][1] * 94 / 227; piece = 2326 + fix94 + fx["route_musd"][1] * F.PIECE; f94 = [v / g["ONCE71"][1] * piece for v in g["ONCE71"]]      # the move off the highway touches 28 of these 94 miles, the rest was farmland already
+    fix94 = fx["wave3_i71_musd"][1] * 94 / PL.FIRST_MI; piece = 2326 + fix94 + fx["route_musd"][1] * F.PIECE; f94 = [v / g["ONCE71"][1] * piece for v in g["ONCE71"]]      # the move off the highway touches 28 of these 94 miles, the rest was farmland already
     build = spread(f94, like) * 1e6; var = sum(z for n, z in b1["parts"].items() if "upkeep" not in n) + b1["ports"]; gain = truck(line / 1.11, P)["own"] - var
     n = (P["track_upkeep"] + P["control_mile"]) * 94 + P["power_upkeep"] * (st + fix94 * 1e6) + (build + st) * c40; return np.where(gain > 0, n / np.maximum(gain, 1e-9) / 300, np.inf)
 z = first(D); say("the first 94 miles, Jeffersonville to Intel, a port at both doors", [min(v, 1e6) for v in q(z)], like=one(first(K)))

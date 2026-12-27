@@ -1,0 +1,554 @@
+{
+ "nine": {
+  "connections": [
+   1.8,
+   20.4,
+   40.6,
+   75.7,
+   104.9,
+   116.3,
+   140.1,
+   170.3,
+   205.6
+  ],
+  "boxes": 6000,
+  "strips": 43,
+  "cars_a_day": 7466,
+  "near_the_yard": {
+   "route_mile": 216.2,
+   "miles_off": 2.54,
+   "name": "Granger Substation",
+   "kv": 138,
+   "link": "https://www.openstreetmap.org/way/86822239"
+  },
+  "amps_allowed": 550.0,
+  "cases": {
+   "all on": {
+    "lowest_battery": 0.392,
+    "amps": 372,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 2 out": {
+    "lowest_battery": 0.392,
+    "amps": 372,
+    "volts_lost_pct": 5.9,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 20 out": {
+    "lowest_battery": 0.392,
+    "amps": 386,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 41 out": {
+    "lowest_battery": 0.392,
+    "amps": 475,
+    "volts_lost_pct": 6.9,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 76 out": {
+    "lowest_battery": 0.392,
+    "amps": 467,
+    "volts_lost_pct": 8.1,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 105 out": {
+    "lowest_battery": 0.392,
+    "amps": 372,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 116 out": {
+    "lowest_battery": 0.392,
+    "amps": 372,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 140 out": {
+    "lowest_battery": 0.392,
+    "amps": 442,
+    "volts_lost_pct": 6.3,
+    "busiest_connection_mw": 39.6,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 170 out": {
+    "lowest_battery": 0.392,
+    "amps": 622,
+    "volts_lost_pct": 15.1,
+    "busiest_connection_mw": 37.3,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 206 out": {
+    "lowest_battery": 0.392,
+    "amps": 594,
+    "volts_lost_pct": 18.4,
+    "busiest_connection_mw": 36.8,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 2": {
+    "lowest_battery": 0.392,
+    "amps": 372,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 20": {
+    "lowest_battery": 0.37,
+    "amps": 372,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 148.9,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 41": {
+    "lowest_battery": 0.392,
+    "amps": 548,
+    "volts_lost_pct": 8.4,
+    "busiest_connection_mw": 34.5,
+    "peak_mw": 149.7,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 76": {
+    "lowest_battery": 0.392,
+    "amps": 409,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.4,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 105": {
+    "lowest_battery": 0.392,
+    "amps": 372,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 116": {
+    "lowest_battery": 0.392,
+    "amps": 372,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 140": {
+    "lowest_battery": 0.392,
+    "amps": 482,
+    "volts_lost_pct": 6.7,
+    "busiest_connection_mw": 42.8,
+    "peak_mw": 149.4,
+    "mean_mw": 81.9
+   },
+   "cable cut north of mile 170": {
+    "lowest_battery": 0.392,
+    "amps": 562,
+    "volts_lost_pct": 9.6,
+    "busiest_connection_mw": 31.3,
+    "peak_mw": 149.4,
+    "mean_mw": 81.9
+   },
+   "strip at mile 205 dead": {
+    "lowest_battery": 0.392,
+    "amps": 407,
+    "volts_lost_pct": 6.2,
+    "busiest_connection_mw": 32.1,
+    "peak_mw": 147.0,
+    "mean_mw": 81.2
+   },
+   "strip at mile 210 dead": {
+    "lowest_battery": 0.275,
+    "amps": 375,
+    "volts_lost_pct": 5.1,
+    "busiest_connection_mw": 30.8,
+    "peak_mw": 148.0,
+    "mean_mw": 81.4
+   },
+   "strip at mile 216 dead": {
+    "lowest_battery": 0.211,
+    "amps": 446,
+    "volts_lost_pct": 5.5,
+    "busiest_connection_mw": 33.8,
+    "peak_mw": 155.8,
+    "mean_mw": 84.3
+   }
+  }
+ },
+ "yard": {
+  "connections": [
+   1.8,
+   20.4,
+   40.6,
+   75.7,
+   104.9,
+   116.3,
+   140.1,
+   170.3,
+   205.6,
+   216.2
+  ],
+  "boxes": 6000,
+  "strips": 43,
+  "cars_a_day": 7466,
+  "near_the_yard": {
+   "route_mile": 216.2,
+   "miles_off": 2.54,
+   "name": "Granger Substation",
+   "kv": 138,
+   "link": "https://www.openstreetmap.org/way/86822239"
+  },
+  "amps_allowed": 550.0,
+  "cases": {
+   "all on": {
+    "lowest_battery": 0.392,
+    "amps": 320,
+    "volts_lost_pct": 2.9,
+    "busiest_connection_mw": 27.9,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 2 out": {
+    "lowest_battery": 0.392,
+    "amps": 361,
+    "volts_lost_pct": 5.9,
+    "busiest_connection_mw": 27.9,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 20 out": {
+    "lowest_battery": 0.392,
+    "amps": 386,
+    "volts_lost_pct": 5.2,
+    "busiest_connection_mw": 28.8,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 41 out": {
+    "lowest_battery": 0.392,
+    "amps": 475,
+    "volts_lost_pct": 6.9,
+    "busiest_connection_mw": 28.8,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 76 out": {
+    "lowest_battery": 0.392,
+    "amps": 467,
+    "volts_lost_pct": 8.1,
+    "busiest_connection_mw": 30.8,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 105 out": {
+    "lowest_battery": 0.392,
+    "amps": 335,
+    "volts_lost_pct": 3.8,
+    "busiest_connection_mw": 27.9,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 116 out": {
+    "lowest_battery": 0.392,
+    "amps": 320,
+    "volts_lost_pct": 2.9,
+    "busiest_connection_mw": 27.9,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 140 out": {
+    "lowest_battery": 0.392,
+    "amps": 442,
+    "volts_lost_pct": 6.3,
+    "busiest_connection_mw": 36.1,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 170 out": {
+    "lowest_battery": 0.392,
+    "amps": 554,
+    "volts_lost_pct": 10.0,
+    "busiest_connection_mw": 34.0,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 206 out": {
+    "lowest_battery": 0.392,
+    "amps": 379,
+    "volts_lost_pct": 4.8,
+    "busiest_connection_mw": 31.2,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 216 out": {
+    "lowest_battery": 0.392,
+    "amps": 372,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 2": {
+    "lowest_battery": 0.392,
+    "amps": 320,
+    "volts_lost_pct": 2.9,
+    "busiest_connection_mw": 27.9,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 20": {
+    "lowest_battery": 0.37,
+    "amps": 336,
+    "volts_lost_pct": 3.4,
+    "busiest_connection_mw": 29.9,
+    "peak_mw": 148.9,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 41": {
+    "lowest_battery": 0.392,
+    "amps": 548,
+    "volts_lost_pct": 8.4,
+    "busiest_connection_mw": 34.5,
+    "peak_mw": 149.7,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 76": {
+    "lowest_battery": 0.392,
+    "amps": 409,
+    "volts_lost_pct": 5.5,
+    "busiest_connection_mw": 27.9,
+    "peak_mw": 149.4,
+    "mean_mw": 82.0
+   }
+  }
+ },
+ "early": {
+  "connections": [
+   1.8,
+   20.4,
+   40.6,
+   75.7,
+   104.9,
+   116.3,
+   140.1,
+   170.3,
+   181.8,
+   205.6
+  ],
+  "boxes": 6000,
+  "strips": 43,
+  "cars_a_day": 7466,
+  "near_the_yard": {
+   "route_mile": 216.2,
+   "miles_off": 2.54,
+   "name": "Granger Substation",
+   "kv": 138,
+   "link": "https://www.openstreetmap.org/way/86822239"
+  },
+  "amps_allowed": 550.0,
+  "cases": {
+   "all on": {
+    "lowest_battery": 0.392,
+    "amps": 290,
+    "volts_lost_pct": 4.0,
+    "busiest_connection_mw": 21.8,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 2 out": {
+    "lowest_battery": 0.392,
+    "amps": 361,
+    "volts_lost_pct": 5.9,
+    "busiest_connection_mw": 27.6,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 20 out": {
+    "lowest_battery": 0.392,
+    "amps": 386,
+    "volts_lost_pct": 5.2,
+    "busiest_connection_mw": 28.8,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 41 out": {
+    "lowest_battery": 0.392,
+    "amps": 475,
+    "volts_lost_pct": 6.9,
+    "busiest_connection_mw": 28.8,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 76 out": {
+    "lowest_battery": 0.392,
+    "amps": 467,
+    "volts_lost_pct": 8.1,
+    "busiest_connection_mw": 30.8,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 105 out": {
+    "lowest_battery": 0.392,
+    "amps": 335,
+    "volts_lost_pct": 4.0,
+    "busiest_connection_mw": 24.0,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 116 out": {
+    "lowest_battery": 0.392,
+    "amps": 297,
+    "volts_lost_pct": 4.0,
+    "busiest_connection_mw": 22.3,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 140 out": {
+    "lowest_battery": 0.392,
+    "amps": 442,
+    "volts_lost_pct": 6.3,
+    "busiest_connection_mw": 28.0,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 170 out": {
+    "lowest_battery": 0.392,
+    "amps": 399,
+    "volts_lost_pct": 4.7,
+    "busiest_connection_mw": 30.0,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 182 out": {
+    "lowest_battery": 0.392,
+    "amps": 372,
+    "volts_lost_pct": 5.8,
+    "busiest_connection_mw": 31.5,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "connection at mile 206 out": {
+    "lowest_battery": 0.392,
+    "amps": 374,
+    "volts_lost_pct": 7.3,
+    "busiest_connection_mw": 31.2,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 2": {
+    "lowest_battery": 0.392,
+    "amps": 292,
+    "volts_lost_pct": 4.0,
+    "busiest_connection_mw": 21.8,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 20": {
+    "lowest_battery": 0.37,
+    "amps": 336,
+    "volts_lost_pct": 4.0,
+    "busiest_connection_mw": 29.9,
+    "peak_mw": 148.9,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 41": {
+    "lowest_battery": 0.392,
+    "amps": 548,
+    "volts_lost_pct": 8.4,
+    "busiest_connection_mw": 34.5,
+    "peak_mw": 149.7,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 76": {
+    "lowest_battery": 0.392,
+    "amps": 409,
+    "volts_lost_pct": 5.5,
+    "busiest_connection_mw": 24.7,
+    "peak_mw": 149.4,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 105": {
+    "lowest_battery": 0.392,
+    "amps": 290,
+    "volts_lost_pct": 4.0,
+    "busiest_connection_mw": 21.8,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 116": {
+    "lowest_battery": 0.392,
+    "amps": 312,
+    "volts_lost_pct": 4.0,
+    "busiest_connection_mw": 25.4,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 140": {
+    "lowest_battery": 0.392,
+    "amps": 482,
+    "volts_lost_pct": 6.7,
+    "busiest_connection_mw": 31.3,
+    "peak_mw": 149.4,
+    "mean_mw": 81.9
+   },
+   "cable cut north of mile 170": {
+    "lowest_battery": 0.392,
+    "amps": 295,
+    "volts_lost_pct": 4.0,
+    "busiest_connection_mw": 22.0,
+    "peak_mw": 149.5,
+    "mean_mw": 82.0
+   },
+   "cable cut north of mile 182": {
+    "lowest_battery": 0.392,
+    "amps": 354,
+    "volts_lost_pct": 3.4,
+    "busiest_connection_mw": 21.8,
+    "peak_mw": 149.4,
+    "mean_mw": 82.0
+   },
+   "strip at mile 205 dead": {
+    "lowest_battery": 0.392,
+    "amps": 304,
+    "volts_lost_pct": 3.9,
+    "busiest_connection_mw": 21.8,
+    "peak_mw": 147.0,
+    "mean_mw": 81.2
+   },
+   "strip at mile 210 dead": {
+    "lowest_battery": 0.275,
+    "amps": 313,
+    "volts_lost_pct": 3.0,
+    "busiest_connection_mw": 21.8,
+    "peak_mw": 148.0,
+    "mean_mw": 81.4
+   },
+   "strip at mile 216 dead": {
+    "lowest_battery": 0.211,
+    "amps": 321,
+    "volts_lost_pct": 3.2,
+    "busiest_connection_mw": 21.8,
+    "peak_mw": 155.8,
+    "mean_mw": 84.3
+   }
+  }
+ }
+}

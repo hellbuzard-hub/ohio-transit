@@ -1,38 +1,38 @@
 {
  "1": {
-  "average": 0.9883,
-  "worst": 0.9831,
-  "place": "Lodi and Seville to North end",
+  "average": 0.9877,
+  "worst": 0.9839,
+  "place": "Columbus North to Mansfield",
   "shut_from": 10,
-  "from_8": 0.9913,
-  "from_10": 0.9883,
-  "best_place": 0.9988
+  "from_8": 0.9931,
+  "from_10": 0.9877,
+  "best_place": 0.9985
  },
  "2": {
-  "average": 0.9304,
-  "worst": 0.9268,
-  "place": "Lodi and Seville to North end",
+  "average": 0.9287,
+  "worst": 0.9214,
+  "place": "Columbus North to Mansfield",
   "shut_from": 10,
-  "from_8": 0.9401,
-  "from_10": 0.9304,
-  "best_place": 0.9871
+  "from_8": 0.9424,
+  "from_10": 0.9287,
+  "best_place": 0.9866
  },
  "6": {
-  "average": 0.6536,
-  "worst": 0.6347,
+  "average": 0.6416,
+  "worst": 0.6262,
   "place": "Columbus North to Mansfield",
   "shut_from": 8,
-  "from_8": 0.6536,
-  "from_10": 0.6746,
-  "best_place": 0.9413
+  "from_8": 0.6416,
+  "from_10": 0.6615,
+  "best_place": 0.9403
  },
  "14.5": {
-  "average": 0.4223,
-  "worst": 0.4089,
+  "average": 0.4145,
+  "worst": 0.4016,
   "place": "Columbus North to Mansfield",
   "shut_from": 8,
-  "from_8": 0.4223,
-  "from_10": 0.5326,
-  "best_place": 0.89
+  "from_8": 0.4145,
+  "from_10": 0.5206,
+  "best_place": 0.8897
  }
 }

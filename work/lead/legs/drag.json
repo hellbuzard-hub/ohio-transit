@@ -2,24 +2,24 @@
  "the plan, 16.5% of boxes out of the rush": {
   "days": 6,
   "drag": [
-   0.4946,
-   0.4982,
-   0.5011
+   0.4951,
+   0.4985,
+   0.5012
   ],
-  "string": 6.41,
-  "empty": 0.029,
-  "locked": 0.908
+  "string": 6.4,
+  "empty": 0.032,
+  "locked": 0.907
  },
  "the plan, no box moved": {
   "days": 6,
   "drag": [
    0.4814,
-   0.4833,
-   0.4847
+   0.4828,
+   0.4848
   ],
-  "string": 7.01,
-  "empty": 0.037,
-  "locked": 0.911
+  "string": 7.03,
+  "empty": 0.047,
+  "locked": 0.912
  },
  "the first line and the loop, 9.9% of boxes out of the rush (history)": {
   "days": 6,

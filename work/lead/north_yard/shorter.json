@@ -1,0 +1,31 @@
+{
+ "miles": 7.6,
+ "years": 8.1,
+ "can_wait_musd": [
+  189,
+  250,
+  359
+ ],
+ "worth_of_waiting_musd": [
+  60,
+  81,
+  118
+ ],
+ "upkeep_saved_musd_a_year": [
+  1.6,
+  2.2,
+  2.9
+ ],
+ "boxes_at_north_royalton": 170,
+ "their_trucks_musd_a_year": [
+  5.2,
+  6.4,
+  7.6
+ ],
+ "better_by_musd": [
+  29,
+  55,
+  94
+ ],
+ "chance_it_is_better": 1.0
+}

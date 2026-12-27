@@ -14,10 +14,10 @@
  "share_of_the_old_pattern_that_rides": 0.576,
  "scaled_up_by": 1.169,
  "boxes": 7000.0,
- "line_mi": 137.57,
- "link_mi": 6.77,
+ "line_mi": 135.56,
+ "link_mi": 10.15,
  "road_mi": 123.43,
- "on_the_first_line": 0.8422,
+ "on_the_first_line": 0.8253,
  "truck_trips_a_box": 0.3093,
  "boxes_with_an_end_in": {
   "Elyria-Lorain": 428.1,

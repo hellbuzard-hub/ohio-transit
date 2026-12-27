@@ -1,23 +1,23 @@
 {
  "_status": "December 25, 2026. The order to build in, for the 24 factories of flows24.py. Three numbers in a row are low, likely, high. Dates are years with decimals. Everything here is a guess unless a link or another agent's file stands beside it in factories_first.py. Nobody named has agreed to anything.",
  "inputs_copied": {
-  "lead/china/beat.json": "04:28",
+  "lead/china/beat.json": "22:13",
   "lead/china/beat.py": "18:13",
   "lead/china/canada.json": "19:33",
   "lead/china/canada.py": "19:32",
-  "lead/china/chain.json": "19:29",
-  "lead/china/chain.py": "19:28",
-  "lead/china/factories.json": "19:29",
+  "lead/china/chain.json": "21:38",
+  "lead/china/chain.py": "21:34",
+  "lead/china/factories.json": "21:37",
   "lead/china/factories.py": "17:45",
   "lead/china/fetch_costs.py": "17:35",
   "lead/china/fetch_rivals.py": "17:51",
   "lead/china/fetch_six.py": "17:39",
-  "lead/china/flows24.py": "18:57",
-  "lead/china/mill.json": "04:28",
+  "lead/china/flows24.py": "21:34",
+  "lead/china/mill.json": "22:13",
   "lead/china/mill.py": "19:31",
-  "lead/china/power.json": "19:29",
+  "lead/china/power.json": "21:37",
   "lead/china/power.py": "04:28",
-  "lead/china/reach.json": "04:29",
+  "lead/china/reach.json": "22:14",
   "lead/china/reach.py": "17:52",
   "lead/china/rivals.json": "17:51",
   "lead/china/sheet.py": "19:28",
@@ -29,7 +29,7 @@
   "law-and-permits/own_land_sums.json": "17:37",
   "law-and-permits/sources/us_from_china_2025_hs6.json": "17:32",
   "law-and-permits/sources/tax_lines_by_code.json": "17:37",
-  "lead/route/route.json": "19:28"
+  "lead/route/route.json": "21:41"
  },
  "real_plants": [
   {
@@ -1876,16 +1876,16 @@
    "words": "late 2035 (mid 2034 to late 2037)"
   },
   "first line opens": {
-   "low": 2037.61,
-   "likely": 2040.78,
-   "high": 2045.83,
-   "words": "late 2040 (mid 2037 to late 2045)"
+   "low": 2037.53,
+   "likely": 2040.66,
+   "high": 2045.62,
+   "words": "mid 2040 (mid 2037 to mid 2045)"
   },
   "whole line open": {
-   "low": 2043.2,
-   "likely": 2048.6,
-   "high": 2055.9,
-   "words": "mid 2048 (early 2043 to late 2055)"
+   "low": 2043.28,
+   "likely": 2048.72,
+   "high": 2056.12,
+   "words": "late 2048 (early 2043 to early 2056)"
   }
  },
  "plants_open": {
@@ -2005,9 +2005,9 @@
  "line_on_its_own_land": {
   "note": "the dates above are for our own land beside I-71. In the middle of the highway the line could be sooner by this many years (low, likely, high). Its date for the whole line there still had the loop in it, which was dropped on December 26, 2026",
   "years_later": [
-   1.01,
-   1.47,
-   1.84
+   0.93,
+   1.35,
+   1.63
   ],
   "middle_of_the_highway": {
    "digging": 2034.78,
@@ -2016,7 +2016,7 @@
   }
  },
  "factories_and_the_line": {
-  "line_must_earn_musd": 81,
+  "line_must_earn_musd": 79,
   "all_24_pay_musd": 23,
   "all_24_pay_musd_range": [
    8,
@@ -2024,20 +2024,20 @@
    38
   ],
   "all_but_the_sofas_pay_musd": 16,
-  "all_24_share_pct": 28,
+  "all_24_share_pct": 29,
   "boxes_a_day_all_24": 746
  },
  "before_the_line": {
   "factory_years": [
-   44.0,
-   86.0,
-   136.0
+   42.0,
+   83.0,
+   132.0
   ],
   "trucks_cost_musd_a_factory_year": 4.5,
   "trucks_cost_musd": [
-   198.0,
-   389.0,
-   612.0
+   191.0,
+   376.0,
+   596.0
   ],
   "idle_factory_costs_musd_a_year": 35.9
  },
@@ -2578,12 +2578,12 @@
    "2040": {
     "24 factories": 100.0,
     "Steel mill": 0.0,
-    "First line": 3260.0,
+    "First line": 2760.0,
     "Branches": 0.0,
     "Reactors": 13100.0,
     "Chip plants": 7000.0,
     "Older projects": 870.0,
-    "all": 24340.0
+    "all": 23840.0
    },
    "2041": {
     "24 factories": 0.0,
@@ -2639,21 +2639,21 @@
     "24 factories": 0.0,
     "Steel mill": 100.0,
     "First line": 0.0,
-    "Branches": 3450.0,
+    "Branches": 3500.0,
     "Reactors": 0.0,
     "Chip plants": 0.0,
     "Older projects": 0.0,
-    "all": 3550.0
+    "all": 3600.0
    },
    "2047": {
     "24 factories": 0.0,
     "Steel mill": 0.0,
     "First line": 0.0,
-    "Branches": 3430.0,
+    "Branches": 3950.0,
     "Reactors": 0.0,
     "Chip plants": 0.0,
     "Older projects": 0.0,
-    "all": 3430.0
+    "all": 3950.0
    }
   },
   "peak": {
@@ -3025,24 +3025,24 @@
      "words": "late 2035 (mid 2034 to late 2037)"
     },
     "first line opens": {
-     "low": 2037.61,
-     "likely": 2040.78,
-     "high": 2045.83,
-     "words": "late 2040 (mid 2037 to late 2045)"
+     "low": 2037.53,
+     "likely": 2040.66,
+     "high": 2045.62,
+     "words": "mid 2040 (mid 2037 to mid 2045)"
     },
     "whole line open": {
-     "low": 2043.2,
-     "likely": 2048.6,
-     "high": 2055.9,
-     "words": "mid 2048 (early 2043 to late 2055)"
+     "low": 2043.28,
+     "likely": 2048.72,
+     "high": 2056.12,
+     "words": "late 2048 (early 2043 to early 2056)"
     }
    },
    "cost_busd": [
-    4.5,
-    6.1,
-    8.4
+    4.3,
+    5.8,
+    8.1
    ],
-   "gate": "Tests passed and $81 million a year signed as yearly minimum payments, tied to the siding money and not to the leases. The 24 factories bring about $23 million of it",
+   "gate": "Tests passed and $79 million a year signed as yearly minimum payments, tied to the siding money and not to the leases. The 24 factories bring about $23 million of it",
    "stop": "No digging until both are true",
    "runs_on_meanwhile": "Trucks, $247 more a box"
   },

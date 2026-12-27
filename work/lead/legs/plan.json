@@ -1,9 +1,12 @@
 {
  "miles": {
-  "first_line": 227,
-  "Cleveland to Toledo": 92.7,
+  "first_line": 219.4,
+  "first_line_drawn": 219.7,
+  "last_miles_of_i71": 7.6,
+  "beside_the_turnpike": 92.7,
+  "Cleveland to Toledo": 100.3,
   "Jeffersonville to Dayton": 17.8,
-  "new": 110.5,
+  "new": 118.1,
   "all_in_the_sums": 337.5,
   "all_drawn": 337.8
  },
@@ -44,6 +47,11 @@
     9.1,
     18.3,
     35.4
+   ],
+   "the last 7.6 miles of I-71, from Cleveland's yard to the Turnpike": [
+    165.1,
+    227.6,
+    410.0
    ]
   },
   "Jeffersonville to Dayton": {
@@ -86,9 +94,9 @@
  },
  "once_musd": {
   "Cleveland to Toledo": [
-   1583,
-   2347,
-   4007
+   1748,
+   2574,
+   4417
   ],
   "Jeffersonville to Dayton": [
    278,
@@ -96,15 +104,15 @@
    692
   ],
   "both": [
-   1861,
-   2754,
-   4699
+   2026,
+   2981,
+   5109
   ]
  },
  "stations_musd": [
-  99,
-  284,
-  625
+  106,
+  304,
+  668
  ],
  "more_connections_on_the_first_line_musd": [
   50,
@@ -112,8 +120,8 @@
   235
  ],
  "by_the_route_reports_recipe_musd": [
-  2117,
-  3000,
-  4799
+  2281,
+  3226,
+  5206
  ]
 }

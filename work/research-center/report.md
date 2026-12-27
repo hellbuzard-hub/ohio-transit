@@ -69,7 +69,7 @@ Federal auditors [found](https://www.gao.gov/products/gao-25-107369) long, uncer
 
 - **Three answers get surer:** robots a year sooner (guess), cars that stop when someone attacks the radio, and a breakdown rate proven before digging. A car that only just meets the goal would need 2.8 years to pass, and then digging waits. In 11% of my draws the loop's answer comes after digging starts; then digging waits.
 - **Robots.** If they stall at 60% of the work, 11 plants that make sofas and plastic boxes, $3,120 million (1,860 to 4,810), only break even. Say half is lost (guess). The hall costs $68 million up to the first gate. Its first exam can stop only the two small factories, $276 million, and pays on that alone if a fail is over 49%. The sofa plants, $2,161 million, are the ones no early factory tries: on them it pays if the chance is over 6%. On all 11 plants it would be 4%, but the plastic-box plants wait for the first factory's year of real costs anyway. The whole center costs $836 million up to the sofa gate: 54%.
-- **The line.** A fault found after it is built would leave $6.1 billion standing idle, worth $305 million a year at 5%. The loop, port, fire cell and land cost $78 million, so they pay if they save one such year more than about 1 time in 4 (26%).
+- **The line.** A fault found after it is built would leave $5.9 billion standing idle, worth $295 million a year at 5%. The loop, port, fire cell and land cost $78 million, so they pay if they save one such year more than about 1 time in 4 (27%).
 - **Not counted twice:** $442 million of tests the plan already prices.
 - **Needs (guesses):** 6 boxes a day (3 to 10), 0.06 million gallons of water a day (0.04 to 0.08), 570 builders at the peak (480 to 690).
 

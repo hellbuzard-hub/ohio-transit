@@ -2,7 +2,8 @@
 Every box on the list goes from its own town to its own town by the shortest track that is built, on the measured network (net.py). A box rides only if it leaves something over, after our cost and after a truck for the last stretch where a port stops short of town.
 Same money model and the same 60,000 draws as work/lead/ramp/ramp.py; with both branches this must give ramp.py's own total, and with none the first line's. Prices and miles of the branches: plan.py. Run: python3 work/lead/legs/legs.py     Writes legs.json.
 Before December 26, 2026 this script tried every mix of the loop's pieces, with guessed miles (163.5 for the two branches). The loop's own result is kept in loop_was.json.
-Kept from the auditor's check (work/auditor/audit8_branches.py): measured road miles; no boxes to Newark, Coshocton, Dennison and Mingo Junction, whose track no bill of ours holds; Lorain's iron goes 25 miles by truck to our north end until the branch passes the plant, and is loaded at Lorain from then on."""
+Kept from the auditor's check (work/auditor/audit8_branches.py): measured road miles; no boxes to Newark, Coshocton, Dennison and Mingo Junction, whose track no bill of ours holds; Lorain's iron goes 32 miles by truck to Cleveland's yard until the branch passes the plant, and is loaded at Lorain from then on.
+The first line ends at Cleveland's yard. The branch to Toledo brings the last 7.6 miles of I-71 with it, and with them the side track to the site in North Royalton (ROY1 and ROY2, total.py)."""
 import contextlib, io, json, os, sys
 sys.dont_write_bytecode = True; HL = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HL, "..", "settle6"))
 with contextlib.redirect_stdout(io.StringIO()): from total import *
@@ -18,7 +19,9 @@ def run(pieces, mill3=False, keep=1.0, straight=99, fe=True, d=None, trip=None):
     """what rides and what it leaves in a year. trip(a, b): what the trucks at the ends of a trip cost, in place of the plan's rule (a swap-yard trip for each end in Dayton or Toledo). mill3: the mill at 3 of 10 million tons. keep: the share of the boxes to and from the branch towns that really shows up. straight: boxes off the first line ride only if our way is under this many times the road's miles. fe: Lorain's iron is loaded at Lorain. d: another table of miles"""
     d = ways(pieces) if d is None else d; tot, n, lm, rows = -SUNK, 0.0, [0.0, 0.0], []
     for f in ON1: k = w3(f.group, mill3); tot = tot + (k * f.n[1] * 300 * f.g if f.pays else 0); n += k * f.n[1]; lm[0] += k * f.n[1] * f.first; lm[1] += k * f.n[1] * f.road
-    at_lorain = fe and "Turnpike" in pieces
+    at_lorain, last = fe and "Turnpike" in pieces, "Turnpike" in pieces
+    for f in ROY2 if last else ROY1: k = w3(f.group, mill3); tot = tot + (k * f.n[1] * 300 * f.g if f.pays else 0); n += k * f.n[1]; lm[0] += k * f.n[1] * (f.first + f.branch); lm[1] += k * f.n[1] * f.road
+    if not last: tot = tot + ROY_TRACK
     for f in IRON2 if at_lorain else IRON1: k = w3(f.group, mill3) * (keep if at_lorain else 1); tot = tot + k * f.n[1] * 300 * f.g; n += k * f.n[1]; lm[0] += k * f.n[1] * (f.first + f.branch); lm[1] += k * f.n[1] * f.road
     if at_lorain and keep < 1:                                       # the iron that doesn't come to the branch's port still comes by truck to the north end
         for f in IRON1: k = w3(f.group, mill3) * (1 - keep); tot = tot + k * f.n[1] * 300 * f.g; n += k * f.n[1]; lm[0] += k * f.n[1] * f.first; lm[1] += k * f.n[1] * f.road

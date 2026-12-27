@@ -16,6 +16,7 @@ def hills():
     with contextlib.redirect_stdout(io.StringIO()): import traffic_new as T
     rows = list(csv.DictReader(open(os.path.join(HD, "..", "..", "route-branches", "profile_branches.csv"), encoding="utf-8"))); own = [float(r["grade_pct"]) / 100 for r in csv.DictReader(open(os.path.join(FN, "own_grade.csv"), encoding="utf-8"))]; G = {b: [float(r["grade_pct"]) / 100 for r in rows if r["branch"] == b] for b in ("Cleveland to Toledo", "Jeffersonville to Dayton")}      # a slope every 0.05 mile; up is plus, away from the first line
     a = int(round((41.6 - X.SHARED) * 10)); lead = [-s for s in own[a:416] for _ in (0, 1)][::-1]; G["Jeffersonville to Dayton"] = lead + G["Jeffersonville to Dayton"]                              # the stretch it shares with the first line, from the Jeffersonville port backwards
+    G["Cleveland to Toledo"] = [s for s in own[-int(round(X.TAIL_MI * 10)):] for _ in (0, 1)] + G["Cleveland to Toledo"]                                   # and the last 7.6 miles of I-71, from Cleveland's yard to the Turnpike
     out = {}
     for b, S in G.items():
         S = np.array(S); n = len(S); at = np.arange(n) * 264.0; cum = 0.0
@@ -26,13 +27,25 @@ def hills():
             cum += m
     return out
 HF = os.path.join(D.NETS, "hills.json")
-if not os.path.exists(HF): json.dump(hills(), open(HF, "w", encoding="utf-8", newline="\n"), indent=1)
+NEW = "anew" in sys.argv                                                     # rebuild the network files after a change of the plan
+if NEW or not os.path.exists(HF): json.dump(hills(), open(HF, "w", encoding="utf-8", newline="\n"), indent=1)
 HILL = json.load(open(HF, encoding="utf-8")); assert max(q["nose_to_nose_s_for_ten"] for q in HILL.values()) <= 60, "a slow spot is needed"       # over 60 seconds the first line's rule asks for 30 mph there
 def build(src, dst, total):
     """the plan's network file: the first line's own stops, tracks and hills as they are, the five new ports, the boxes"""
     sys.path.insert(0, os.path.join(HD, "..", "settle6"))
     with contextlib.redirect_stdout(io.StringIO()): from flows import earns, np
-    L = [l.split() for l in open(os.path.join(FN, "nets", src + ".net"), encoding="utf-8")]; H = [r for r in L if r[0] == "H"]; name = [" ".join(r[4:]) for r in H]; legs = [r for r in L if r[0] == "L"]; first = [i for i, r in enumerate(legs) if X.piece(int(r[1]), int(r[2])) == "first line"]
+    L = [l.split() for l in open(os.path.join(FN, "nets", src + ".net"), encoding="utf-8")]; H = [r for r in L if r[0] == "H"]; name = [" ".join(r[4:]) for r in H]; legs = [r for r in L if r[0] == "L"]
+    for r in legs:                                                       # Cleveland's yard stands 7.6 miles before the Turnpike (net.py)
+        t = {name[int(r[1])], name[int(r[2])]}
+        if t == {"North end", "Lodi and Seville"}: r[3] = str(float(r[3]) - X.TAIL_MI)
+        if t == {"North end", "Cleveland"}: r[4] = str(round(float(r[4]) + X.TAIL_MI, 1))
+    for r in (r for r in L if r[0] == "G"):                              # the tight spot between the yard and Lodi, counted from the yard
+        a, b = (name[int(v)] for v in legs[int(r[1])][1:3])
+        if {a, b} == {"North end", "Lodi and Seville"} and (a if r[2] == "0" else b) == "North end": r[4] = str(round(float(r[4]) - X.TAIL_MI, 2)); assert float(r[4]) > 0
+    yard = next(q for q in json.load(open(os.path.join(HD, "..", "north_yard", "yards_check.json"), encoding="utf-8")) if q["yard"] == "North end")["lon_lat"]
+    for r, n in zip(H, name):
+        if n == "North end": r[1], r[2] = str(yard[0]), str(yard[1])
+    first = [i for i, r in enumerate(legs) if X.piece(int(r[1]), int(r[2])) == "first line"]
     on = [n for n in name if n in X.FIRST_TOWNS] + [b for _, b, _ in X.STEPS]; new = {n: i for i, n in enumerate(on)}; pos = {n: r[1:4] for n, r in zip(name, H)}; pos.update({n: [f"{X.PORT[n][0]}", f"{X.PORT[n][1]}", "0"] for n in X.PORT}); lost = [n for n in name if n not in new]; d = X.ways()
     out = [" ".join(["H", *pos[n], n]) for n in on] + [" ".join(["L", str(new[name[int(legs[i][1])]]), str(new[name[int(legs[i][2])]]), *legs[i][3:]]) for i in first] + [f"L {new[a]} {new[b]} {m} 0.0 0 0" for a, b, m in X.STEPS]
     pays = lambda a, b, long=False: float(np.median(earns(d[X.ix[a], X.ix[b]], X.road(a, b), "ordinary", long, X.trucks(a, b)))) > 0; F, dropped, was = [], 0.0, 0.0
@@ -43,12 +56,12 @@ def build(src, dst, total):
     P = {k[1]: v for k, v in X.pattern("Clyde").items() if k[1] in new and pays(*k, True)}; s = sum(P.values()); W = [("Clyde", t, WHIRL["out"] * v / s) for t, v in P.items()] + [(t, "Clyde", WHIRL["in"] * v / s) for t, v in P.items()] + [("Clyde", "Columbus South", float(WHIRL["washers"]))]; k = (total - sum(v for *_, v in W)) / sum(f[2] for f in F)
     out += [f"F {new[a]} {new[b]} {v * k} " + " ".join(q) for a, b, v, q in F] + [f"F {new[a]} {new[b]} {v} 0 2 2 0" for a, b, v in W]; at = {o: n for n, o in enumerate(first)}; out += [" ".join(["G", str(at[int(r[1])]), *r[2:]]) for r in L if r[0] == "G"]
     for i, (a, b, _) in enumerate(X.STEPS): out += [f"G {len(first) + i} {w} {HILL[q]['gap_s']} {HILL[q]['at']} 45.00 0" for w, q in ((0, f"{a} > {b}"), (1, f"{b} > {a}"))]
-    open(os.path.join(D.NETS, dst + ".net"), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n"); T = [(a, b, v * k) for a, b, v, _ in F] + W; tot = sum(v for *_, v in T); mi = lambda f: sum(v * f(a, b) for a, b, v in T); dd = lambda a, b: d[X.ix[a], X.ix[b]]; END = {name[i]: float(r[4]) for r in legs if float(r[4]) > 0 for i in (int(r[1]), int(r[2])) if name[i] in ("Cleveland", "Cincinnati")}; link = lambda a, b: END.get(a, 0) + END.get(b, 0)      # past the line's last ports, on roads that are there: 4.4 miles at Cleveland, 11.9 at Cincinnati. As before, an average trip on our line is counted without them
+    open(os.path.join(D.NETS, dst + ".net"), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n"); T = [(a, b, v * k) for a, b, v, _ in F] + W; tot = sum(v for *_, v in T); mi = lambda f: sum(v * f(a, b) for a, b, v in T); dd = lambda a, b: d[X.ix[a], X.ix[b]]; END = {name[i]: float(r[4]) for r in legs if float(r[4]) > 0 for i in (int(r[1]), int(r[2])) if name[i] in ("Cleveland", "Cincinnati")}; link = lambda a, b: END.get(a, 0) + END.get(b, 0)      # past the line's last ports, on roads that are there: 12.0 miles at Cleveland, 11.9 at Cincinnati. As before, an average trip on our line is counted without them
     return dict(towns_without_track=lost, share_of_the_old_pattern_that_rides=round(1 - dropped / was, 3), scaled_up_by=round(k, 3), boxes=round(tot, 1), line_mi=round((mi(dd) - mi(link)) / tot, 2), link_mi=round(mi(link) / tot, 2), road_mi=round(mi(X.road) / tot, 2), on_the_first_line=round((mi(X.on_first) - mi(link)) / (mi(dd) - mi(link)), 4), truck_trips_a_box=round(mi(X.trucks) / tot, 4), boxes_with_an_end_in={t: round(sum(v for a, b, v in T if t in (a, b)), 1) for t in (*(b for _, b, _ in X.STEPS), "Cleveland", "Cincinnati")})
 SIZES = (5000, 6000, 7000, 8000, 10000, 15000); INFO = {}
 for n in SIZES:
     f = os.path.join(D.NETS, f"plan_{n}.json")
-    if not os.path.exists(f): json.dump(build("own_15000" if n == 15000 else "own_10000", f"plan_{n}", n), open(f, "w", encoding="utf-8", newline="\n"), indent=1)
+    if NEW or not os.path.exists(f): json.dump(build("own_15000" if n == 15000 else "own_10000", f"plan_{n}", n), open(f, "w", encoding="utf-8", newline="\n"), indent=1)
     INFO[n] = json.load(open(f, encoding="utf-8"))
 _read = D.read
 def read(net):
@@ -82,10 +95,10 @@ def wet():
     import numpy as np; sys.path.insert(0, FN)
     with contextlib.redirect_stdout(io.StringIO()): import rules as RU
     rows = list(csv.DictReader(open(os.path.join(HD, "..", "..", "route-branches", "profile_branches.csv"), encoding="utf-8"))); out = {"first line": json.load(open(os.path.join(FN, "rules.json"), encoding="utf-8"))["wet"]["new_factor"]}
-    for b in ("Cleveland to Toledo", "Jeffersonville to Dayton"): s = np.array([float(r["grade_pct"]) / 100 for r in rows if r["branch"] == b]); s = s[:len(s) // 2 * 2].reshape(-1, 2).mean(1); w = RU.wet_minutes(s); out[b] = round(1 + (w["north"] + w["south"]) / 2 / (len(s) / 10 / 45 * 60), 4)      # a slope every 0.05 mile, two by two
+    for b in ("Cleveland to Toledo", "Jeffersonville to Dayton"): s = np.array([float(r["grade_pct"]) / 100 for r in rows if r["branch"] == b]); s = s[:len(s) // 2 * 2].reshape(-1, 2).mean(1); s = np.concatenate(([float(r["grade_pct"]) / 100 for r in csv.DictReader(open(os.path.join(FN, "own_grade.csv"), encoding="utf-8"))][-int(round(X.TAIL_MI * 10)):], s)) if b == "Cleveland to Toledo" else s; w = RU.wet_minutes(s); out[b] = round(1 + (w["north"] + w["south"]) / 2 / (len(s) / 10 / 45 * 60), 4)      # a slope every 0.05 mile, two by two
     return out
 WF = os.path.join(D.NETS, "wet.json")
-if not os.path.exists(WF): json.dump(wet(), open(WF, "w", encoding="utf-8", newline="\n"), indent=1)
+if NEW or not os.path.exists(WF): json.dump(wet(), open(WF, "w", encoding="utf-8", newline="\n"), indent=1)
 WET = json.load(open(WF, encoding="utf-8"))
 def wet_net(name):
     out, slow, hub = [], [], []
@@ -95,7 +108,7 @@ def wet_net(name):
         elif p and p[0] == "G": p[4] = str(float(p[4]) * slow[int(p[1])])
         out.append(" ".join(p))
     open(os.path.join(D.NETS, name + "_wet.net"), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
-if not os.path.exists(os.path.join(D.NETS, "plan_10000_wet.net")): wet_net("plan_10000")
+if NEW or not os.path.exists(os.path.join(D.NETS, "plan_10000_wet.net")): wet_net("plan_10000")
 for at in (8, 10): S[f"wet rail, 10,000 a day, 3,900 cars, 16.5% out of the rush, shut at {at}"] = ("plan_10000_wet", 3900, RULE(.5), False, at)
 NOBODY = "no box moved, ordinary days only"                                    # how many loading stands the ports need if no shipper agrees to wait: that is what the bill pays for, as before
 for n in SIZES: S[f"{n:,} a day, {FLEET[n]:,} cars, {NOBODY}"] = (f"plan_{n}", FLEET[n], RULE(1), False, 10)
@@ -111,7 +124,7 @@ def load_file(runs):
     q = {}
     for n in SIZES:
         a = next(v for k, v in runs.items() if k.startswith(f"{n:,} a day, {FLEET[n]:,} cars, {NOBODY}")); i = INFO[n]
-        q[str(n)] = dict(working=FLEET[n], owned=round(FLEET[n] / .9), stands=a["stands"], empty=a["empty_miles_for_each_full_mile"], line_mi=i["line_mi"], link_mi=i["link_mi"], road_mi=i["road_mi"], on_the_first_line=i["on_the_first_line"], truck_trips_a_box=i["truck_trips_a_box"], city_ends_a_box=round(sum(i["boxes_with_an_end_in"][c] for c in ("Cleveland", "Cincinnati")) / i["boxes"], 4))
+        q[str(n)] = dict(working=FLEET[n], owned=round(FLEET[n] / .9), stands=a["stands"], empty=a["empty_miles_for_each_full_mile"], line_mi=i["line_mi"], link_mi=i["link_mi"], road_mi=i["road_mi"], on_the_first_line=i["on_the_first_line"], truck_trips_a_box=i["truck_trips_a_box"], city_ends_a_box=round(sum(i["boxes_with_an_end_in"][c] for c in ("Cleveland", "Cincinnati")) / i["boxes"], 4), cleveland_ends_a_box=round(i["boxes_with_an_end_in"]["Cleveland"] / i["boxes"], 4))
     json.dump(q, open(os.path.join(HD, "plan_load.json"), "w", encoding="utf-8", newline="\n"), indent=1); print("plan_load.json:", json.dumps(q["10000"]))
 if __name__ == "__main__":
     want = sys.argv[2] if len(sys.argv) > 2 else ""; names = sorted((n for n in S if want in n), key=lambda n: NOBODY not in n); D.load(); left = D.work([j for n in names for j in jobs(n)], float(sys.argv[1]) if len(sys.argv) > 1 else 50); out = {}

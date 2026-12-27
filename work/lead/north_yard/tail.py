@@ -1,0 +1,13 @@
+"""The price of the last 7.6 miles of I-71's line, from Cleveland's yard at mile 219.7 to the Turnpike, part by part, $ million (low, likely, high). Since December 26, 2026 they are built with the branch to Toledo, not with the first line (work/lead/legs/plan.py reads tail.json).
+Track, walls and road work: the measured price of the 13.4 miles in the middle of I-71 (work/route-own/total.py), by the mile. Cables, strips and pipe: the first line's own price a mile. Small things: a rescue shed every 33 miles, a generator at each strip, the wall alarm, heaters on switches, by the mile.
+No side track lies on them: the last one stands beside the yard, at mile 219.4 (work/route-own/spurs.py). Two power strips do. Run: python3 work/lead/north_yard/tail.py"""
+import json, os, sys
+sys.dont_write_bytecode = True; H = os.path.dirname(os.path.abspath(__file__)); W = os.path.join(H, "..", ".."); J = lambda *p: json.load(open(os.path.join(W, *p), encoding="utf-8")); K3 = ("low", "value", "high"); mul = lambda t, n: [x * n for x in t]; add = lambda *t: [sum(z) for z in zip(*t)]
+YARD, END = next(q for q in J("lead", "north_yard", "yards_check.json") if q["yard"] == "North end")["true_mile"], 227.317; MI = round(END - YARD, 1)
+mid = J("route-own", "data", "total.json")["parts"]["last 13.4 miles, in the middle of I-71"]
+B, L, own, was = J("build-planner", "results.json")["once_I71_musd"], J("line-engineer", "numbers.json")["i71_line_cost_musd"], J("lead", "power_own", "numbers.json"), J("lead", "power_route", "numbers.json")
+cables = mul([b - L[k] + own["mix_musd"][k] - was["mix_musd"][k] for b, k in zip(B, K3)], 1 / 227); strips = own["strips"] / 227; small = add(mul((1, 2, 4), 1 / (2 * 50 * 20 / 60)), mul((.045, .085, .110), strips), mul((3.5, 7, 14), 1 / 66.5), mul((3, 7, 14), 1 / 468))
+sp = [q for q in J("lead", "power_own", "strips.geojson")["features"] if q["properties"].get("kind") == "power strip" and q["properties"]["route_mile"] > 227 - MI]; assert not [q for q in J("route-own", "data", "spurs.json")["spurs"] if q["mile"] > 227 - MI + .1]
+P = {"track, walls and road work in the middle of I-71": mul(mid, MI / 13.4), "cables, power strips and empty pipe": mul(cables, MI), "sheds, generators, wall alarm, switch heaters": mul(small, MI)}
+R = dict(miles=MI, yard_true_mile=YARD, power_strips_there=len(sp), parts_musd={k: [round(x, 2) for x in v] for k, v in P.items()}, line_musd=[round(x, 2) for x in add(*list(P.values())[:2])], more_musd=[round(x, 2) for x in add(*list(P.values())[2:])], all_musd=[round(x, 1) for x in add(*P.values())])
+if __name__ == "__main__": json.dump(R, open(os.path.join(H, "tail.json"), "w", encoding="utf-8", newline="\n"), indent=1); [print(f"  {k:32s} {v}") for k, v in R.items()]

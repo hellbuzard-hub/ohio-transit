@@ -48,56 +48,56 @@
   "trucks run a third of their miles empty, our guess": {
    "left_a_load": 36,
    "loads_a_day_that_pay_for_the_desk": 91,
-   "cheaper_on_our_line": 27
+   "cheaper_on_our_line": 26
   },
   "trucks run a sixth empty, the U.S. average": {
    "left_a_load": -41,
    "loads_a_day_that_pay_for_the_desk": null,
-   "cheaper_on_our_line": 11
+   "cheaper_on_our_line": 10
   }
  },
  "the truck's price falls": {
   "0%": {
    "truck": 523,
-   "upkeep_ports": 820,
-   "upkeep_yards": 1110,
-   "all_ports": 4760,
-   "all_yards": 6590
+   "upkeep_ports": 790,
+   "upkeep_yards": 1090,
+   "all_ports": 4560,
+   "all_yards": 6430
   },
   "5%": {
    "truck": 497,
-   "upkeep_ports": 890,
-   "upkeep_yards": 1240,
-   "all_ports": 5170,
-   "all_yards": 7370
+   "upkeep_ports": 850,
+   "upkeep_yards": 1220,
+   "all_ports": 4960,
+   "all_yards": 7200
   },
   "10%": {
    "truck": 471,
-   "upkeep_ports": 970,
-   "upkeep_yards": 1420,
-   "all_ports": 5650,
-   "all_yards": 8360
+   "upkeep_ports": 930,
+   "upkeep_yards": 1380,
+   "all_ports": 5420,
+   "all_yards": 8200
   },
   "20%": {
    "truck": 418,
-   "upkeep_ports": 1190,
-   "upkeep_yards": 1930,
-   "all_ports": 6960,
-   "all_yards": 11440
+   "upkeep_ports": 1150,
+   "upkeep_yards": 1910,
+   "all_ports": 6660,
+   "all_yards": 11300
   },
   "30%": {
    "truck": 366,
-   "upkeep_ports": 1560,
-   "upkeep_yards": 3040,
-   "all_ports": 9020,
-   "all_yards": 18060
+   "upkeep_ports": 1490,
+   "upkeep_yards": 3070,
+   "all_ports": 8650,
+   "all_yards": 18150
   },
   "40%": {
    "truck": 314,
-   "upkeep_ports": 2210,
-   "upkeep_yards": 7150,
-   "all_ports": 12850,
-   "all_yards": 42420
+   "upkeep_ports": 2110,
+   "upkeep_yards": 7690,
+   "all_ports": 12320,
+   "all_yards": 45650
   }
  },
  "driverless trucks cut a truck's cost by, %": {
@@ -112,14 +112,14 @@
     0.0
    ],
    "first line, the tax pays to build it": [
-    -109.0,
-    -81.2,
-    -58.4
+    -105.5,
+    -78.6,
+    -56.5
    ],
    "first line on a loan": [
-    -663.5,
-    -476.8,
-    -345.5
+    -637.1,
+    -458.3,
+    -331.9
    ]
   },
   "92": {
@@ -129,48 +129,48 @@
     2.5
    ],
    "first line, the tax pays to build it": [
-    -99.9,
-    -71.9,
-    -48.9
+    -96.3,
+    -69.3,
+    -47.0
    ],
    "first line on a loan": [
-    -654.4,
-    -467.4,
-    -336.1
+    -627.9,
+    -448.9,
+    -322.5
    ]
   },
-  "820": {
+  "790": {
    "hired trucks": [
-    -8.9,
-    6.8,
-    29.2
+    -8.6,
+    6.5,
+    28.2
    ],
    "first line, the tax pays to build it": [
-    -34.5,
-    0.8,
-    35.7
+    -33.7,
+    0.4,
+    34.1
    ],
    "first line on a loan": [
-    -582.3,
-    -394.2,
-    -259.9
+    -558.8,
+    -378.7,
+    -249.4
    ]
   },
-  "1110": {
+  "1090": {
    "hired trucks": [
-    -12.0,
-    9.2,
-    39.6
+    -11.8,
+    9.0,
+    38.9
    ],
    "first line, the tax pays to build it": [
-    -10.7,
-    29.7,
-    72.2
+    -9.1,
+    30.3,
+    71.9
    ],
    "first line on a loan": [
-    -554.1,
-    -365.1,
-    -229.1
+    -529.7,
+    -348.5,
+    -217.4
    ]
   },
   "2150": {
@@ -180,14 +180,14 @@
     76.7
    ],
    "first line, the tax pays to build it": [
-    70.1,
-    133.4,
-    206.4
+    73.1,
+    136.0,
+    208.9
    ],
    "first line on a loan": [
-    -456.8,
-    -261.4,
-    -112.6
+    -430.7,
+    -243.0,
+    -98.4
    ]
   },
   "3970": {
@@ -197,14 +197,14 @@
     141.6
    ],
    "first line, the tax pays to build it": [
-    206.0,
-    315.2,
-    445.6
+    208.9,
+    317.9,
+    448.2
    ],
    "first line on a loan": [
-    -293.9,
-    -81.4,
-    104.2
+    -268.3,
+    -62.7,
+    119.1
    ]
   },
   "4520": {
@@ -214,14 +214,14 @@
     161.2
    ],
    "first line, the tax pays to build it": [
-    246.7,
-    370.3,
-    517.9
+    249.5,
+    372.9,
+    520.6
    ],
    "first line on a loan": [
-    -246.1,
-    -26.9,
-    172.0
+    -221.1,
+    -8.4,
+    187.5
    ]
   },
   "10000": {
@@ -231,23 +231,27 @@
     356.6
    ],
    "first line, the tax pays to build it": [
-    649.5,
-    918.1,
-    1241.5
+    652.2,
+    920.6,
+    1244.2
    ],
    "first line on a loan": [
-    196.2,
-    517.5,
-    870.0
+    219.3,
+    536.3,
+    886.6
    ]
   }
  },
+ "upkeep is paid at": {
+  "ports": 790,
+  "yards": 1090
+ },
  "for the page": {
   "port_a_box": 333,
-  "yard_a_box": 248,
+  "yard_a_box": 243,
   "truck": 523,
-  "upkeep_musd": 81.2,
-  "all_musd": 477,
+  "upkeep_musd": 78.6,
+  "all_musd": 458,
   "hired_a_box": 36,
   "desk_a_day": 3266
  },
@@ -255,142 +259,142 @@
   "everything built": {
    "boxes": 3326,
    "earns_musd": [
-    172,
-    255,
-    353
+    164,
+    247,
+    345
    ],
    "left_musd": [
-    86,
-    174,
-    275
+    80,
+    168,
+    268
    ],
    "chance": 1.0
   },
   "no automated factories": {
    "boxes": 2456,
    "earns_musd": [
-    163,
-    232,
-    316
+    154,
+    224,
+    308
    ],
    "left_musd": [
-    76,
-    151,
-    238
+    70,
+    145,
+    232
    ],
    "chance": 1.0
   },
   "no steel mill": {
    "boxes": 2245,
    "earns_musd": [
-    97,
-    148,
-    206
+    91,
+    142,
+    200
    ],
    "left_musd": [
-    8,
-    66,
-    130
+    5,
+    63,
+    126
    ],
-   "chance": 0.97
+   "chance": 0.96
   },
   "no factories and no mill": {
    "boxes": 1375,
    "earns_musd": [
-    88,
-    125,
-    169
+    82,
+    118,
+    163
    ],
    "left_musd": [
-    -3,
-    43,
-    94
+    -7,
+    40,
+    90
    ],
-   "chance": 0.94
+   "chance": 0.92
   }
  },
  "shocks, the first line, the tax has paid to build it": {
   "trucks get 20% cheaper": {
    "boxes": 3326,
    "earns_musd": [
-    77,
-    160,
-    258
+    69,
+    152,
+    250
    ],
    "left_musd": [
-    -9,
-    79,
-    180
+    -15,
+    73,
+    173
    ],
-   "chance": 0.93
+   "chance": 0.91
   },
   "the biggest customer, the mill, never comes": {
    "boxes": 2245,
    "earns_musd": [
-    97,
-    148,
-    206
+    91,
+    142,
+    200
    ],
    "left_musd": [
-    8,
-    66,
-    130
+    5,
+    63,
+    126
    ],
-   "chance": 0.97
+   "chance": 0.96
   },
   "the taxes go, rivals copy, no factories": {
    "boxes": 2456,
    "earns_musd": [
-    163,
-    232,
-    316
+    154,
+    224,
+    308
    ],
    "left_musd": [
-    76,
-    151,
-    238
+    70,
+    145,
+    232
    ],
    "chance": 1.0
   },
   "all three": {
    "boxes": 1375,
    "earns_musd": [
-    45,
-    82,
-    126
+    39,
+    75,
+    120
    ],
    "left_musd": [
-    -46,
-    0,
-    51
+    -50,
+    -3,
+    47
    ],
-   "chance": 0.5
+   "chance": 0.45
   },
   "all three, trucks 30% cheaper": {
    "boxes": 1375,
    "earns_musd": [
-    23,
-    60,
-    104
+    17,
+    54,
+    98
    ],
    "left_musd": [
-    -68,
-    -21,
-    29
+    -71,
+    -25,
+    25
    ],
-   "chance": 0.24
+   "chance": 0.2
   }
  },
  "trucks can get this much cheaper before the first line loses money, %": {
   "everything built": [
-   18,
-   37,
-   58
+   17,
+   35,
+   57
   ],
   "no factories and no mill": [
-   -2,
-   20,
-   44
+   -3,
+   18,
+   42
   ]
  },
  "goods that buy their steel on the market": {
@@ -430,7 +434,7 @@
   "truck_hours_each": 7.8,
   "trucks_for_all": 2310.0,
   "trucks_for_one_in_ten": 230.0,
-  "late_that_day": 5780.0
+  "late_that_day": 5860.0
  },
  "45% over": {
   "likely_busd": 12.995,
@@ -452,7 +456,7 @@
    "places_at_12000": 500
   },
   "boxes_we_count": 3970,
-  "share_of_the_box_price_pct": 0.52,
+  "share_of_the_box_price_pct": 0.51,
   "jobs_at_stake": 6400,
   "years_to_train_them_all_at_10000": 12.8
  }

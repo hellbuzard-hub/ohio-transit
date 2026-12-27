@@ -1,12 +1,12 @@
 stage,against,upkeep_only,half_grant,all_paid_back,all_cheap_build,all_dear_build
-"I-71 base plan, 227 miles",trucker's own cost,505,2503,4410,3215,7467
-"I-71 base plan, 227 miles",shipper's price,368,1739,3063,2233,5186
-"I-71 base plan, 227 miles","driverless, $0.85 fee",600,3080,5425,3956,9187
-"I-71 base plan, 227 miles","driverless, $0.25 fee",908,5276,9293,6775,15736
-"whole line, 338 miles",trucker's own cost,833,3904,6811,4933,11331
-"whole line, 338 miles",shipper's price,594,2636,4598,3331,7650
-"whole line, 338 miles","driverless, $0.85 fee",1009,4937,8611,6238,14326
-"whole line, 338 miles","driverless, $0.25 fee",1638,9505,16579,12010,27583
+"I-71 base plan, 219 miles",trucker's own cost,488,2410,4245,3093,7183
+"I-71 base plan, 219 miles",shipper's price,356,1675,2950,2150,4992
+"I-71 base plan, 219 miles","driverless, $0.85 fee",579,2964,5220,3804,8833
+"I-71 base plan, 219 miles","driverless, $0.25 fee",877,5069,8926,6505,15104
+"whole line, 338 miles",trucker's own cost,836,3922,6842,4956,11382
+"whole line, 338 miles",shipper's price,596,2644,4612,3341,7673
+"whole line, 338 miles","driverless, $0.85 fee",1013,4965,8661,6274,14408
+"whole line, 338 miles","driverless, $0.25 fee",1650,9611,16764,12144,27890
 "stage 2, 53 cars on borrowed track",own,,,241,108,863
 "stage 2, 53 cars on borrowed track",price,,,109,54,265
 "stage 1, 12 test cars, $106M",any,,,never,never,never

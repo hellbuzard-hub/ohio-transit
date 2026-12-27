@@ -4,58 +4,58 @@ TRUCK, one box, 123.7 road miles, December 2026: middle (5% to 95%)
   driverless, $0.85 fee        $478 (405 to 575)
   driverless, $0.25 fee        $364 (301 to 443)
 
-SWARM, one box, 137.4 line miles, a port at both doors, the first line and its two branches (338 miles)
+SWARM, one box, 138.7 line miles, a port at both doors, the first line and its two branches (338 miles)
   boxes a day              (a) running           (a+) and ports            (b) all paid back   (a),(a+),(b) against the trucker's own cost
-           92  $4,051 (3,005 to 5,269)  $4,127 (3,082 to 5,346)   $23,707 (17,681 to 32,326)   8 times, 8 times, 45 times
-        1,000        $520 (417 to 639)        $580 (475 to 702)      $2,411 (1,837 to 3,231)   1% cheaper, 11% dearer, 5 times
-        6,000        $255 (222 to 292)        $297 (261 to 337)            $617 (507 to 768)   52% cheaper, 44% cheaper, 16% dearer
-       10,000        $231 (201 to 265)        $273 (239 to 310)            $472 (397 to 573)   56% cheaper, 49% cheaper, 11% cheaper
-       15,000        $227 (196 to 262)        $267 (233 to 306)            $410 (348 to 488)   57% cheaper, 50% cheaper, 23% cheaper
-  I-71 only, 227 miles
-           92  $2,784 (2,081 to 3,604)  $2,862 (2,158 to 3,680)   $16,000 (11,971 to 21,796)   5 times, 5 times, 31 times
-        1,000        $401 (328 to 484)        $461 (385 to 547)      $1,690 (1,304 to 2,242)   24% cheaper, 12% cheaper, 3 times
-        6,000        $189 (161 to 222)        $233 (201 to 269)            $448 (371 to 553)   64% cheaper, 55% cheaper, 14% cheaper
+           92  $4,056 (3,009 to 5,276)  $4,132 (3,086 to 5,352)   $23,712 (17,685 to 32,335)   8 times, 8 times, 45 times
+        1,000        $520 (417 to 640)        $581 (475 to 703)      $2,411 (1,837 to 3,232)   1% cheaper, 11% dearer, 5 times
+        6,000        $257 (223 to 294)        $299 (262 to 339)            $618 (508 to 770)   52% cheaper, 44% cheaper, 17% dearer
+       10,000        $233 (202 to 267)        $274 (241 to 311)            $474 (398 to 574)   56% cheaper, 48% cheaper, 11% cheaper
+       15,000        $228 (197 to 263)        $268 (234 to 307)            $411 (349 to 489)   57% cheaper, 49% cheaper, 23% cheaper
+  I-71 only, 219 miles
+           92  $2,701 (2,020 to 3,494)  $2,778 (2,097 to 3,570)   $15,381 (11,502 to 20,921)   5 times, 5 times, 29 times
+        1,000        $393 (322 to 474)        $453 (380 to 537)      $1,632 (1,260 to 2,160)   25% cheaper, 13% cheaper, 3 times
+        6,000        $188 (160 to 220)        $232 (200 to 268)            $438 (363 to 538)   64% cheaper, 56% cheaper, 16% cheaper
 
 WHERE (a) GOES at 10,000 a day: cars $57, repairs $40, power $27, insurance $11, line and power upkeep, control room $41, ports, running $10, a truck for the last stretch at Dayton and Toledo $42; ports paid back $41; line and power paid back $198
 
-DOOR TO DOOR at 10,000 a day, (a+), when a trip ends inside Cleveland or Cincinnati: port at both doors $273 (239 to 310); last leg by swap yard $408 (364 to 455); by ordinary truck $535 (469 to 605). Averaged over all trips (0.85 city legs a box): $388 (346 to 433) and $497 (438 to 559)
+DOOR TO DOOR at 10,000 a day, (a+), when a trip ends inside Cleveland or Cincinnati: port at both doors $274 (241 to 311); last leg by swap yard $410 (366 to 457); by ordinary truck $536 (471 to 606). Averaged over all trips (0.85 city legs a box): $395 (353 to 440) and $504 (445 to 566), with 7.6 miles more by truck for each box to or from Cleveland
 
 CHEAPER THAN A TRUCK at 10,000 a day, percent: low, likely, high (5%, 50%, 95%). Minus = dearer
-  (a) port at both doors, average trip                       46    56    65   25% or better in 100% of draws
+  (a) port at both doors, average trip                       45    56    65   25% or better in 100% of draws
   (a) same, against a shipper's price                        59    67    74   25% or better in 100% of draws
-  (a+) ports paid back too                                   36    49    59   25% or better in 100% of draws
-  (a+) and city ends by truck, swap yards                    10    27    41   25% or better in 58% of draws
-  (a+) and city ends by ordinary truck                      -15     6    25   25% or better in 5% of draws
-  (a+) and every box has one truck leg                      -24    -1    19   25% or better in 1% of draws
+  (a+) ports paid back too                                   36    48    59   25% or better in 100% of draws
+  (a+) and city ends by truck, swap yards                     9    26    40   25% or better in 52% of draws
+  (a+) and city ends by ordinary truck                      -17     5    24   25% or better in 4% of draws
+  (a+) and every box has one truck leg                      -25    -1    19   25% or better in 1% of draws
   (b) boxes pay back everything                             -15    11    31   25% or better in 13% of draws
-  (b) same, against a shipper's price                        13    32    48   25% or better in 75% of draws
-  (a+) against a driverless truck, $0.85 fee                 30    43    55   25% or better in 99% of draws
-  (a+) against a driverless truck, $0.25 fee                  6    25    41   25% or better in 50% of draws
-  (b) against a driverless truck, $0.25 fee                 -70   -30     0   25% or better in 0% of draws
-  (a+) and swap yards, against driverless, $0.25            -33    -7    15   25% or better in 0% of draws
-  (a+) and one plain truck leg, against driverless, $0.25   -84   -47   -16   25% or better in 0% of draws
-  (a+) a pallet: our 20 against a truck's 26                 17    33    47   25% or better in 81% of draws
+  (b) same, against a shipper's price                        13    32    47   25% or better in 74% of draws
+  (a+) against a driverless truck, $0.85 fee                 29    43    54   25% or better in 98% of draws
+  (a+) against a driverless truck, $0.25 fee                  5    25    41   25% or better in 49% of draws
+  (b) against a driverless truck, $0.25 fee                 -71   -31    -0   25% or better in 0% of draws
+  (a+) and swap yards, against driverless, $0.25            -35    -9    13   25% or better in 0% of draws
+  (a+) and one plain truck leg, against driverless, $0.25   -85   -48   -16   25% or better in 0% of draws
+  (a+) a pallet: our 20 against a truck's 26                 17    33    46   25% or better in 80% of draws
   (a) the 3 named flows with track, 142 line miles, 135 by road    57    66    73   25% or better in 100% of draws
   (a+) the 3 named flows with track                          48    59    67   25% or better in 100% of draws
   (a+) named flows, one truck leg each                       -8    13    31   25% or better in 14% of draws
 
-SHORT TRIPS, (a+) at 10,000: 30 mi 45%, 50 mi 51%, 75 mi 54%, 100 mi 56%, 150 mi 58%, 200 mi 59% cheaper than the trucker's own cost
-SUPERCONDUCTING ALL THE WAY on 338 miles adds $222 a box at 10,000, before its cooling power
-SAVED A YEAR against the trucker's cost, (a+), $M: 1,000 a day -17, 6,000 a day 420, 10,000 a day 773, 15,000 a day 1,183
+SHORT TRIPS, (a+) at 10,000: 30 mi 46%, 50 mi 51%, 75 mi 54%, 100 mi 56%, 150 mi 58%, 200 mi 59% cheaper than the trucker's own cost
+SUPERCONDUCTING ALL THE WAY on 338 miles adds $229 a box at 10,000, before its cooling power
+SAVED A YEAR against the trucker's cost, (a+), $M: 1,000 a day -17, 6,000 a day 417, 10,000 a day 769, 15,000 a day 1,179
 
 BREAK-EVEN, boxes a day, likely values [cheap build to dear build]
-  I-71 base plan, 227 miles  against trucker's own cost       upkeep only    588 | half paid by grants   2,391 | all paid back   4,086 [2,891 to 6,654]
-  I-71 base plan, 227 miles  against shipper's price          upkeep only    428 | half paid by grants   1,660 | all paid back   2,837 [2,007 to 4,620]
-  I-71 base plan, 227 miles  against driverless, $0.85 fee    upkeep only    698 | half paid by grants   2,942 | all paid back   5,028 [3,557 to 8,188]
-  I-71 base plan, 227 miles  against driverless, $0.25 fee    upkeep only  1,057 | half paid by grants   5,043 | all paid back   8,618 [6,098 to 14,036]
-  whole line, 338 miles      against trucker's own cost       upkeep only    967 | half paid by grants   3,953 | all paid back   6,747 [4,765 to 10,973]
-  whole line, 338 miles      against shipper's price          upkeep only    690 | half paid by grants   2,668 | all paid back   4,554 [3,216 to 7,406]
-  whole line, 338 miles      against driverless, $0.85 fee    upkeep only  1,172 | half paid by grants   4,999 | all paid back   8,532 [6,026 to 13,877]
-  whole line, 338 miles      against driverless, $0.25 fee    upkeep only  1,904 | half paid by grants   9,636 | all paid back  16,446 [11,615 to 26,748]
-  boxes a day to be 25% cheaper than the trucker's cost, line given, ports paid back (a+): I-71 1,055, whole line 1,882
-  at 3% interest, all paid back, trucker's own cost: I-71 3,029, whole line 4,978; (b) at 10,000 a day $366
-  at 4% interest, all paid back, trucker's own cost: I-71 3,525, whole line 5,807; (b) at 10,000 a day $395
-  at 5% interest, all paid back, trucker's own cost: I-71 4,086, whole line 6,747; (b) at 10,000 a day $427
+  I-71 base plan, 219 miles  against trucker's own cost       upkeep only    569 | half paid by grants   2,295 | all paid back   3,918 [2,767 to 6,366]
+  I-71 base plan, 219 miles  against shipper's price          upkeep only    414 | half paid by grants   1,595 | all paid back   2,722 [1,923 to 4,424]
+  I-71 base plan, 219 miles  against driverless, $0.85 fee    upkeep only    675 | half paid by grants   2,823 | all paid back   4,819 [3,404 to 7,831]
+  I-71 base plan, 219 miles  against driverless, $0.25 fee    upkeep only  1,023 | half paid by grants   4,830 | all paid back   8,247 [5,824 to 13,400]
+  whole line, 338 miles      against trucker's own cost       upkeep only    972 | half paid by grants   3,973 | all paid back   6,779 [4,788 to 11,026]
+  whole line, 338 miles      against shipper's price          upkeep only    693 | half paid by grants   2,677 | all paid back   4,569 [3,227 to 7,431]
+  whole line, 338 miles      against driverless, $0.85 fee    upkeep only  1,179 | half paid by grants   5,030 | all paid back   8,583 [6,062 to 13,961]
+  whole line, 338 miles      against driverless, $0.25 fee    upkeep only  1,921 | half paid by grants   9,748 | all paid back  16,634 [11,747 to 27,054]
+  boxes a day to be 25% cheaper than the trucker's cost, line given, ports paid back (a+): I-71 1,021, whole line 1,898
+  at 3% interest, all paid back, trucker's own cost: I-71 2,907, whole line 5,001; (b) at 10,000 a day $367
+  at 4% interest, all paid back, trucker's own cost: I-71 3,382, whole line 5,834; (b) at 10,000 a day $397
+  at 5% interest, all paid back, trucker's own cost: I-71 3,918, whole line 6,779; (b) at 10,000 a day $428
   stage 2, borrowed track, 94 mile trips, against the own: 241 [108 to 863]; named today 92
   stage 2, borrowed track, 94 mile trips, against the price: 109 [54 to 265]; named today 92
   stage 1, 12 test cars on 2 miles of siding, $106M (54 to 220): never, it carries no paid freight. It is a test
@@ -77,10 +77,10 @@ THE BILL to 10,000 a day, tests included: $13.0B (8.3 to 22.9). That is $1,092 f
 
 MEGA PROJECTS, a hypothetical plan, never named shippers: 548 boxes a day (147 to 1,124, guess) on top of 10,000 move the all-paid-back price -$3, -$9, -$18 a box
 
-IS IT WORTH IT AT 10,000 A DAY? Saved $773M a year against the trucker's cost. The public part costs $560M a year at 5% over 40 years. Savings cover 138%; at 15,000 a day about 202%
+IS IT WORTH IT AT 10,000 A DAY? Saved $769M a year against the trucker's cost. The public part costs $560M a year at 5% over 40 years. Savings cover 137%; at 15,000 a day about 202%
   Ohio's own debt limit: debt payments may take 5% of the general fund and lottery money; they take 2.23% now. Room left: $1,276M a year of about $46.1B. Half-federal bonds would use 24% of it, no federal grant 49%
 
 BEYOND FREIGHT at 10,000 a day: 554 million truck-miles a year off the roads; pavement wear at 12.7 cents a mile on rural interstate, 2000 dollars: $70M; crashes 0.88 cents: $5M; noise and jams 2.42 cents: $13M
   lost to the road fund: $40M a year of Ohio diesel tax (6.5 miles a gallon, guess; 47 cents). Truck-driving jobs at stake: about 6,439 (86,000 miles a truck a year), against 1,250 to run the line
 
-WHICH GUESS MATTERS MOST, (a+) percent cheaper, one guess moved at a time from 53%: truck_empty 43 to 64; car_with_engine 57 to 45; truck_dwell 47 to 58; car_repairs 56 to 47; port_stand 56 to 48; truck_mile 50 to 57; track_upkeep 54 to 50
+WHICH GUESS MATTERS MOST, (a+) percent cheaper, one guess moved at a time from 53%: truck_empty 43 to 64; car_with_engine 57 to 45; truck_dwell 47 to 58; car_repairs 55 to 47; port_stand 56 to 48; truck_mile 50 to 57; track_upkeep 54 to 50

@@ -6,7 +6,7 @@ sys.dont_write_bytecode = True
 H = os.path.dirname(os.path.abspath(__file__)); W = os.path.abspath(os.path.join(H, "..", "..")); ROOT = os.path.dirname(W)
 J = lambda p: json.load(open(os.path.join(W, p), encoding="utf-8")); R = {}
 sys.path.insert(0, os.path.join(W, "lead", "legs")); import plan as PL          # the plan since December 26, 2026: the first line and two branches
-CARS, STRIPS, I71, ALL = PL.LOAD["10000"]["owned"], 43, 227, PL.WAS_MI                   # ALL: the old 695 miles, only because the rescue crews and the power stations were counted for them; both are used by the mile
+CARS, STRIPS, I71, ALL = PL.LOAD["10000"]["owned"], 43, PL.FIRST_MI, PL.WAS_MI                   # ALL: the old 695 miles, only because the rescue crews and the power stations were counted for them; both are used by the mile
 MIDDLE = os.environ.get("ROUTE") == "middle"; TAG = "_middle" if MIDDLE else ""; RP = os.path.join(W, "lead", "route", "route.json")       # the first line on its own land, or, with ROUTE=middle, in the middle of I-71 as before December 25
 PWR = lambda d: json.load(open(os.path.join(W, "lead", d, "numbers.json"), encoding="utf-8"))
 WIRE = (0, 0, 0) if MIDDLE else tuple(PWR("power_own")["mix_musd"][k] - PWR("power_route")["mix_musd"][k] for k in ("low", "value", "high")); STRIPS = STRIPS if MIDDLE else PWR("power_own")["strips"]      # the new route's hills need more power strips
@@ -26,8 +26,8 @@ i71 = {"rescue tracks, one every 10 miles": (add(mul(mid, n71m), mul(farm, n71f)
        "wall alarm on the farmland too": ((3.5, 7.0, 14.0), "work/break-safety/safety_sums.py, $5 to $20 a foot, guess"),
        "wheel shop: two wheel lathes, spare axles": ((4, 9, 18), "guess"), "two plow cars and two rerailing trucks": ((2, 4, 8), "guess"),
        "second motor and heater on each busy Columbus switch": ((1, 3, 6), "guess"), "wind gauges, dip checks, rail greasers": ((1, 2, 4), "guess"),
-       "rescue bases, one every 33 miles": (mul(base, BASES * I71 / ALL), "$1 to $4 million each, guess")}
-once71 = add(*[v[0] for v in i71.values()])
+       "rescue bases, one every 33 miles": (mul(base, BASES * PL.TO_TURNPIKE / ALL), "$1 to $4 million each, guess")}
+once71 = tuple(a - b for a, b in zip(add(*[v[0] for v in i71.values()]), PL.TAIL_MORE))      # the list above is for all the miles to the Turnpike; the last 7.6 are built with the branch to Toledo
 whole = add(once71, PL.MORE_BR)                                                        # the branches' homes, side tracks, land extras, sheds, generators and alarm are priced in work/lead/legs/plan.py
 sensors = (500, 2000, 5000); w71, wwhole = once71, whole
 print("FIXES ON I-71 AND ITS FARMLAND, $ million")
@@ -44,8 +44,8 @@ def rerun(fix, watch=0):
     s = src.replace('H = os.path.dirname(os.path.abspath(__file__)); W = os.path.join(H, "..")', f"H = {H!r}; W = {W!r}"); assert s != src
     s = s.replace('open(os.path.join(H, "', f'open(os.path.join(H, "tmp_{os.getpid()}_')
     if fix:
-        a = 'ONCE71 = B["once_I71_musd"]; ONCE = [a + b for a, b in zip(ONCE71, PL.LINE_BR)]'; assert a in s
-        s = s.replace(a, f"ONCE71 = [x+y for x,y in zip(B['once_I71_musd'],{list(once71)})]; ONCE = [x+y+z for x,y,z in zip(B['once_I71_musd'],PL.LINE_BR,{list(whole)})]")
+        a = 'ONCE71 = [a - t for a, t in zip(B["once_I71_musd"], PL.TAIL_LINE)]; ONCE = [a + b for a, b in zip(ONCE71, PL.LINE_BR)]'; assert a in s
+        s = s.replace(a, f"ONCE71 = [x-t+y for x,t,y in zip(B['once_I71_musd'],PL.TAIL_LINE,{list(once71)})]; ONCE = [x-t+y+z for x,t,y,z in zip(B['once_I71_musd'],PL.TAIL_LINE,PL.LINE_BR,{list(whole)})]")
         a = 'POW71 = tuple(a - b for a, b in zip(ONCE71, LINE71))'; assert a in s; s = s.replace(a, f"LINE71 = [x+y for x,y in zip(LINE71,{list(MOVE)})]; " + a)      # the move changes the track's price, not the cables'
         x = (RESCUE + watch) * PAY / ALL; o = '"control_mile":  (20e3, 35e3, 80e3,'; assert o in s; s = s.replace(o, f'"control_mile":  ({20e3 + x*.6}, {35e3 + x}, {80e3 + x*1.6},').replace("(155e3 * mi", f"({155e3 + x} * mi")
         o = '"car_with_engine": (250e3, 400e3, 700e3,'; assert o in s; s = s.replace(o, f'"car_with_engine": ({250e3+sensors[0]}, {400e3+sensors[1]}, {700e3+sensors[2]},')
@@ -61,13 +61,13 @@ def rerun(fix, watch=0):
     D, K = g["D"], g["LIKE"]; every = lambda b: sum(one(z) for n, z in b["parts"].items() if "upkeep" not in n) + one(b["ports"])
     SHOW = {}
     def gate(legs):                                                                   # boxes a day that pay I-71 back; the method is work/break-money/broke.py's
-        b = g["swarm"](10000, K, "I-71"); st = g["vol"](10000, "I-71")["station"] * 1e6 * I71 / ALL; leg = one(b["ends"]) if legs else 0
-        keep, back = (155e3 + x) * I71 + .015 * (g["POW71"][1] * 1e6 + st), g["ONCE71"][1] * 1e6 * crf; box = one(g["truck"](121.7, K)["own"]) - every(b) - leg * one(K["leg_yard"]) - st * crf / (6000 * 300)
+        b = g["swarm"](10000, K, "I-71"); st = g["vol"](10000, "I-71")["station"] * 1e6 * I71 / ALL; leg = one(b["yards"]) if legs else 0
+        keep, back = (155e3 + x) * I71 + .015 * (g["POW71"][1] * 1e6 + st), g["ONCE71"][1] * 1e6 * crf; box = one(g["truck"](121.7, K)["own"]) - every(b) - leg - st * crf / (6000 * 300)
         SHOW[legs] = dict(upkeep_musd=keep / 1e6, payback_musd=back / 1e6, left_a_box=box); return (keep + back) / box / 300      # SHOW: the pieces, for the report
     def first(line=60):                                                               # the first piece, Jeffersonville to Intel: 94 miles, $2.326 billion before the fixes, 60-mile trips (guess)
         b = g["swarm"](6000, K, "I-71", line=line); st = g["vol"](6000, "I-71")["station"] * 1e6 * 94 / ALL; ex = (w71[1] * 94 / I71 + MOVE[1] * PIECE) * 1e6 if fix else 0
         return ((155e3 + x) * 94 + .015 * (st + ex) + (2.326e9 + ex + st) * crf) / (one(g["truck"](line / 1.11, K)["own"]) - every(b)) / 300
-    s10 = g["swarm"](10000, D); own = g["truck"](g["vol"](10000)["road"], D)["own"]; yard = s10["ap"] + s10["ends"] * D["leg_yard"]; lp = g["ONCE"][1] / 1e3 + g["vol"](10000)["station"] * PL.ALL_MI / ALL / 1e3 + PL.more_power(10000)[1] / 1e3
+    s10 = g["swarm"](10000, D); own = g["truck"](g["vol"](10000)["road"], D)["own"]; yard = s10["ap"] + s10["yards"]; lp = g["ONCE"][1] / 1e3 + g["vol"](10000)["station"] * PL.ALL_MI / ALL / 1e3 + PL.more_power(10000)[1] / 1e3
     more = dict(truck=med(own), yard=med(yard), save_yard=med(own) - med(yard), save_port=med(own) - med(s10["ap"]), gate_ports=gate(False), gate_yards=gate(True), gate_first=first(), line_power=lp, gate_parts={"port": SHOW[False], "yard": SHOW[True]}, parts={k_: med(z) for k_, z in s10["parts"].items()}, ports_back=med(s10["ports"]), line_back=med(s10["pay"]), ends=float(np.ravel(s10["ends"])[0]))
     sw = g["swarm"](10000, g["D"]); q = lambda x: [float(z) for z in g["np"].percentile(x, (5, 50, 95))]; pub = g["OUT"]; t = b.getvalue()
     be = [l for l in t.splitlines() if "against trucker's own cost" in l]; num = lambda l, w: float(re.search(w + r"\s+([\d,]+)", l).group(1).replace(",", ""))

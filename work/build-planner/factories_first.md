@@ -2,7 +2,7 @@
 
 *December 25, 2026. Written by `factories_first.py`; every date and count is in `factories_first.json`. Dates, crews and shares are guesses unless linked, and the dates take every gate as passed the first time. Nobody named has agreed to anything. "Points" = % cheaper than a rival's box at the same door, by the lead's sums of 18:13. (3) = three plants.*
 
-**Answer.** Start with two half-size factories in standing buildings in Ashland and Medina Counties (none is picked): one makes wood tables, desks and shelves, the other plastic boxes, bottles and bags. Run them for a year on robots sold today, grid power and trucks. What the goods then really cost is the gate for everything after it. The first park sells goods in early 2033. All but the sofas are open by early 2039, all 24 by mid 2040. About 24 already ship by truck when the first line opens in late 2040. **No plant waits for the mill, the line or the reactors.** The sofas come last: they lean on today's import taxes and on robots from Texas.
+**Answer.** Start with two half-size factories in standing buildings in Ashland and Medina Counties (none is picked): one makes wood tables, desks and shelves, the other plastic boxes, bottles and bags. Run them for a year on robots sold today, grid power and trucks. What the goods then really cost is the gate for everything after it. The first park sells goods in early 2033. All but the sofas are open by early 2039, all 24 by mid 2040. About 24 already ship by truck when the first line opens in mid 2040. **No plant waits for the mill, the line or the reactors.** The sofas come last: they lean on today's import taxes and on robots from Texas.
 
 | Step | First goods: likely (9 times in 10 inside) | $ billion | Gate before its money |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@
 | **Seven sofa plants,** Clinton (5) and Ashland and Medina (2) | all open mid 2040 (2037–2044) | 2.2 | Two years of China's answer, robots from Texas at work, today's import taxes still standing |
 | **Mill, half of one line,** 1.5 million tons a year | mid 2033 (2031–2035) | 2.6 | 1.05 million tons a year sold to outsiders at $1,070 a ton or more |
 | **Mill at 3 million tons,** then 10 | early 2038 (2035–2041), then early 2046 (2041–2051) | 1.4, 9.3 | Last piece 80% busy for a year, next one 70% sold |
-| **The line, on its own land:** first test late 2029, digging late 2035 | late 2040 (2037–2045), all of it mid 2048 (2043–2055) | 6.1 for the first | Tests passed, $81 million a year signed. The 24 factories bring about $23 million |
+| **The line, on its own land:** first test late 2029, digging late 2035 | mid 2040 (2037–2045), all of it late 2048 (2043–2056) | 5.8 for the first | Tests passed, $79 million a year signed. The 24 factories bring about $23 million |
 | **Four reactors** | first mid 2041 (2039–2043), last early 2044 (2041–2047) | 41.6 | Before concrete, chip plants sign for the power |
 
 | Until this exists | the goods run on | and lose, in points |

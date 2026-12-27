@@ -13,13 +13,13 @@
   17.0
  ],
  "an_average_box": [
-  3.5,
-  5.4,
-  7.7
+  3.4,
+  5.2,
+  7.5
  ],
  "door_to_door": [
-  388,
-  394
+  390,
+  395
  ],
  "cheaper_pct": [
   [
@@ -34,17 +34,17 @@
   ]
  ],
  "cheaper_pct_exact": [
-  26.9,
-  25.8
+  26.6,
+  25.6
  ],
  "straight_miles_to_public_square": {
   "end": 14.2,
   "yard": 21.0
  },
  "what_can_wait_musd": [
-  156,
-  194,
-  345
+  165,
+  228,
+  410
  ],
  "the_way_out_musd": [
   15.6,

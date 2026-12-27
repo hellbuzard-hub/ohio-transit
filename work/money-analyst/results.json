@@ -2,7 +2,7 @@
  "cheaper_pct": {
   "(a) port at both doors, average trip": [
    47,
-   58,
+   57,
    66
   ],
   "(a) same, against a shipper's price": [
@@ -11,27 +11,27 @@
    74
   ],
   "(a+) ports paid back too": [
-   38,
-   50,
+   37,
+   49,
    60
   ],
   "(a+) and city ends by truck, swap yards": [
-   12,
-   28,
-   42
+   10,
+   27,
+   41
   ],
   "(a+) and city ends by ordinary truck": [
-   -14,
-   7,
-   26
+   -15,
+   6,
+   25
   ],
   "(a+) and every box has one truck leg": [
-   -23,
+   -24,
    0,
    20
   ],
   "(b) boxes pay back everything": [
-   -16,
+   -17,
    10,
    30
   ],
@@ -46,29 +46,29 @@
    55
   ],
   "(a+) against a driverless truck, $0.25 fee": [
-   8,
-   27,
+   7,
+   26,
    42
   ],
   "(b) against a driverless truck, $0.25 fee": [
    -72,
-   -31,
-   0
+   -32,
+   -1
   ],
   "(a+) and swap yards, against driverless, $0.25": [
-   -31,
-   -5,
-   16
+   -33,
+   -7,
+   15
   ],
   "(a+) and one plain truck leg, against driverless, $0.25": [
-   -82,
+   -83,
    -46,
    -15
   ],
   "(a+) a pallet: our 20 against a truck's 26": [
    19,
-   35,
-   48
+   34,
+   47
   ],
   "(a) the 3 named flows with track, 142 line miles, 135 by road": [
    58,

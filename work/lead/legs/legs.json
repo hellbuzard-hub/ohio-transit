@@ -1,7 +1,7 @@
 {
  "what": "the first line, and each branch beside it; before December 26, 2026 this file held every mix of the loop's pieces",
  "miles": {
-  "Cleveland to Toledo": 92.7,
+  "Cleveland to Toledo": 100.3,
   "Jeffersonville to Dayton": 17.8
  },
  "rows": [
@@ -62,34 +62,34 @@
     "Turnpike"
    ],
    "name": "Cleveland to Toledo",
-   "miles": 92.7,
+   "miles": 100.3,
    "boxes": 3812,
    "joins_all_five": false,
    "brings_in_musd": [
-    37,
-    53,
-    71
+    44,
+    60,
+    79
    ],
    "upkeep_musd": [
-    24,
-    33,
-    45
+    26,
+    36,
+    48
    ],
    "left_musd": [
-    0,
-    19,
-    40
+    3,
+    24,
+    45
    ],
-   "chance_it_pays_its_way": 0.947,
+   "chance_it_pays_its_way": 0.972,
    "price_musd": [
-    2015,
-    2827,
-    3991
+    2215,
+    3099,
+    4387
    ],
    "price_before_power_stations_musd": [
-    1872,
-    2553,
-    3546
+    2061,
+    2803,
+    3905
    ],
    "boxes_with_an_end_in": {
     "Elyria-Lorain": 22.2,
@@ -134,7 +134,7 @@
     -2,
     2
    ],
-   "chance_it_pays_its_way": 0.247,
+   "chance_it_pays_its_way": 0.246,
    "price_musd": [
     354,
     495,
@@ -171,34 +171,34 @@
     "US-35"
    ],
    "name": "Cleveland to Toledo and Jeffersonville to Dayton",
-   "miles": 110.5,
+   "miles": 118.1,
    "boxes": 3970,
    "joins_all_five": true,
    "brings_in_musd": [
-    39,
-    58,
-    81
+    46,
+    66,
+    88
    ],
    "upkeep_musd": [
-    28,
-    40,
-    53
+    30,
+    42,
+    57
    ],
    "left_musd": [
-    -5,
-    19,
-    44
+    -1,
+    23,
+    49
    ],
-   "chance_it_pays_its_way": 0.903,
+   "chance_it_pays_its_way": 0.94,
    "price_musd": [
-    2368,
-    3322,
-    4689
+    2569,
+    3594,
+    5085
    ],
    "price_before_power_stations_musd": [
-    2199,
-    2995,
-    4159
+    2388,
+    3245,
+    4518
    ],
    "boxes_with_an_end_in": {
     "Elyria-Lorain": 24.9,

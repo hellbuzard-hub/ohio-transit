@@ -1,4 +1,4 @@
-"""The plan's track, town by town. Decided on December 26, 2026: the first line and two branches, Cleveland to Toledo and Jeffersonville to Dayton. The loop is dropped (loop_was.json holds what it came to).
+"""The plan's track, town by town. Decided on December 26, 2026: the first line and two branches, Cleveland to Toledo and Jeffersonville to Dayton. The first line ends at Cleveland's yard, 7.6 miles before the Turnpike; those miles are built with the branch to Toledo (TAIL_MI). The loop is dropped (loop_was.json holds what it came to).
 One place for the network. Read by plan.py, legs.py, branches.py, branch_day.py and settle6/total.py. Numbers only, no money. Run: python3 work/lead/legs/net.py     It prints the miles and writes nothing.
 Two sets of miles live here:
   WERE    the old 20-town network with the loop, from the traffic model's own file. It is used for one thing: how many boxes each pair of towns asks for. The same boxes are asked for as before, so old and new can be compared.
@@ -24,12 +24,14 @@ _sn, _tl = ix["Sandusky-Norwalk"], ix["Toledo"]; WERE = [e for e in _ALL if {e[0
 NOBILL = {"Newark", "Coshocton", "Dennison", "Mingo Junction"}                                    # they ride the state's own 147 miles, and no bill of ours holds that track
 # ---- the plan's track: miles between ports, from the measured line
 _G = _j("route-branches", "route_branches.geojson")["features"]; _stop = {(f["properties"]["branch"], f["properties"]["name"]): f["properties"]["miles"] for f in _G if f["properties"].get("kind") == "stop"}; _join = {f["properties"]["branch"]: f["properties"]["first_line_mile"] for f in _G if f["properties"].get("kind") == "join"}
+TAIL_MI = _j("lead", "north_yard", "tail.json")["miles"]                                          # the town "North end" is Cleveland's yard. The old network file has it at the Turnpike, 7.6 miles on
 PORT = {f["properties"]["name"]: tuple(f["geometry"]["coordinates"]) for f in _G if f["properties"].get("kind") == "stop"}      # where the five new ports stand
 _t = lambda n: _stop["Cleveland to Toledo", n]
 SHARED = _j("route-branches", "numbers.json")["branch_port_to_port_mi"]["value"]["Jeffersonville to Dayton"] - _stop["Jeffersonville to Dayton", "Dayton"]      # the branch to Dayton leaves the first line at mile 38.38, south-west of the Jeffersonville port at 41.6, so its cars share that stretch
-STEPS = [("North end", "Elyria-Lorain", _t("Elyria-Lorain")), ("Elyria-Lorain", "Sandusky-Norwalk", _t("Sandusky-Norwalk") - _t("Elyria-Lorain")), ("Sandusky-Norwalk", "Clyde", _t("Clyde") - _t("Sandusky-Norwalk")), ("Clyde", "Toledo", _t("Toledo") - _t("Clyde")), ("Jeffersonville", "Dayton", SHARED + _stop["Jeffersonville to Dayton", "Dayton"])]
-EDGE = [e for e in _ALL if e[3] in ("first line", "state's own line")] + [(ix[a], ix[b], m, "US-35" if b == "Dayton" else "Turnpike") for a, b, m in STEPS]
-MILES = {"Turnpike": _t("Toledo"), "US-35": _stop["Jeffersonville to Dayton", "Dayton"]}; PLAN = ("Turnpike", "US-35"); NAME = {"Turnpike": "Cleveland to Toledo", "US-35": "Jeffersonville to Dayton"}      # new track only: this is what is built and kept up
+STEPS = [("North end", "Elyria-Lorain", TAIL_MI + _t("Elyria-Lorain")), ("Elyria-Lorain", "Sandusky-Norwalk", _t("Sandusky-Norwalk") - _t("Elyria-Lorain")), ("Sandusky-Norwalk", "Clyde", _t("Clyde") - _t("Sandusky-Norwalk")), ("Clyde", "Toledo", _t("Toledo") - _t("Clyde")), ("Jeffersonville", "Dayton", SHARED + _stop["Jeffersonville to Dayton", "Dayton"])]
+_n, _c, _l = ix["North end"], ix["Cleveland"], ix["Lodi and Seville"]; ENDS_AT_THE_YARD = lambda a, b, m: m + TAIL_MI if {a, b} == {_n, _c} else m - TAIL_MI if {a, b} == {_n, _l} else m      # our track to the yard is 7.6 miles shorter, the way on into the city that much longer
+EDGE = [(a, b, ENDS_AT_THE_YARD(a, b, m), p) for a, b, m, p in _ALL if p in ("first line", "state's own line")] + [(ix[a], ix[b], m, "US-35" if b == "Dayton" else "Turnpike") for a, b, m in STEPS]
+MILES = {"Turnpike": TAIL_MI + _t("Toledo"), "US-35": _stop["Jeffersonville to Dayton", "Dayton"]}; PLAN = ("Turnpike", "US-35"); NAME = {"Turnpike": "Cleveland to Toledo", "US-35": "Jeffersonville to Dayton"}      # new track only: this is what is built and kept up
 LEG_TOWNS = {"Dayton": 15.6, "Toledo": 10.4}                                                        # the port stops this many miles short of downtown, as the crow flies (work/route-branches/numbers.json); a truck does the rest
 SIDE_LORAIN, SIDE_CLYDE = 10.0, 3.0                                                                 # miles of side track from the port to the plant: Lorain's iron works and Whirlpool's washer plant ("about", work/route-branches/stops.py)
 def ways(pieces=PLAN, edges=None):

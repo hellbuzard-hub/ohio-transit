@@ -1,0 +1,37 @@
+{
+ "miles": 7.6,
+ "yard_true_mile": 219.74,
+ "power_strips_there": 2,
+ "parts_musd": {
+  "track, walls and road work in the middle of I-71": [
+   156.72,
+   194.52,
+   345.67
+  ],
+  "cables, power strips and empty pipe": [
+   7.67,
+   31.57,
+   61.46
+  ],
+  "sheds, generators, wall alarm, switch heaters": [
+   0.74,
+   1.5,
+   2.91
+  ]
+ },
+ "line_musd": [
+  164.39,
+  226.09,
+  407.13
+ ],
+ "more_musd": [
+  0.74,
+  1.5,
+  2.91
+ ],
+ "all_musd": [
+  165.1,
+  227.6,
+  410.0
+ ]
+}

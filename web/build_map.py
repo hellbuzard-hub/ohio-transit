@@ -3,7 +3,7 @@
 The first line comes from work/route-own, the two branches from work/route-branches: all three are laid on real land.
 Towns and legs are numbered as in the traffic model's network file, each leg drawn from its first town to its second.
 """
-import json, math, os
+import json, math, os, sys
 from shapely.geometry import LineString, Point
 from shapely.ops import substring
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -11,7 +11,7 @@ G = json.load(open(os.path.join(ROOT, "map", "geo.json"), encoding="utf-8"))
 R = json.load(open(os.path.join(ROOT, "work", "line-engineer", "route.geojson"), encoding="utf-8"))["features"]
 flat = lambda pts: [(x * math.cos(math.radians(40.2)), y) for x, y in pts]          # so lengths come out even
 back = lambda line: [(round(x / math.cos(math.radians(40.2)), 4), round(y, 4)) for x, y in line.simplify(0.002).coords]
-# the first line: its own land beside I-71, the farmland round Columbus and the last 13 miles in the middle of I-71 (work/route-own/route_own.geojson, in order from the south end)
+# the first line: its own land beside I-71, the farmland round Columbus and the last miles in the middle of I-71 (work/route-own/route_own.geojson, in order from the south end). It ends at Cleveland's yard; the 7.6 miles after it, to the Turnpike, are the first part of the branch to Toledo (work/lead/north_yard/split.py)
 OWN = json.load(open(os.path.join(ROOT, "work", "route-own", "route_own.geojson"), encoding="utf-8"))["features"]
 runs = sorted((f for f in OWN if f["geometry"]["type"] == "LineString"), key=lambda f: f["properties"]["miles_from_south_end"][0]); stop = {f["properties"]["name"]: f["properties"]["miles_from_south_end"] for f in OWN if f["properties"].get("layer") == "point"}
 assert all(abs(x["properties"]["miles_from_south_end"][1] - y["properties"]["miles_from_south_end"][0]) < .11 and Point(x["geometry"]["coordinates"][-1]).distance(Point(y["geometry"]["coordinates"][0])) < .002 for x, y in zip(runs, runs[1:])), "the pieces of the first line don't join"
@@ -33,7 +33,8 @@ def highway(m0, m1):
 # the plan's towns and tracks, in the order of the traffic model's own file: the first line and the two branches (work/lead/legs/net.py writes it)
 NET = [l.split() for l in open(os.environ.get("NET") or os.path.join(ROOT, "work", "lead", "legs", "nets", "plan_10000.net"), encoding="utf-8")]
 NAMES = [" ".join(r[4:]) for r in NET if r[0] == "H"]; TRACK = [(int(r[1]), int(r[2]), float(r[3]), float(r[4])) for r in NET if r[0] == "L"]
-LAST = runs[-1]["properties"]["miles_from_south_end"][1]; MILE = {"South end": 0.0, "Cincinnati": 0.0, "North end": LAST, "Cleveland": LAST}      # Cleveland and Cincinnati: their boxes come by truck to the port at the line's end
+sys.path.insert(0, os.path.join(ROOT, "work", "lead", "north_yard")); import split
+PIKE, LAST = runs[-1]["properties"]["miles_from_south_end"][1], split.YARD_MILE; MILE = {"South end": 0.0, "Cincinnati": 0.0, "North end": LAST, "Cleveland": LAST}      # Cleveland and Cincinnati: their boxes come by truck to the port at the line's end
 _m = 0.0; _on = NAMES.index("South end")
 for a, b, own, link in TRACK:                                   # the stops along the first line, one after the other from the south
     if own and a == _on: _m += own; MILE[NAMES[b]] = _m; _on = b
@@ -57,7 +58,7 @@ for a, b, own, link in TRACK:
         name, m1 = on_branch[B]; road = "branch"
         if A in on_branch: pts = branch(name, on_branch[A][1], m1)
         else:
-            j = join[name]; pts = (first(j, MILE[A])[::-1] if j < MILE[A] - .05 else []) + branch(name, 0, m1)      # the cars to Dayton share a few miles of the first line
+            j = join[name]; pts = (first(j, MILE[A])[::-1] if j < MILE[A] - .05 else first(MILE[A], PIKE) if A == "North end" else []) + branch(name, 0, m1)      # the cars to Dayton share a few miles of the first line; those to Toledo start at Cleveland's yard
     legs.append({"a": a, "b": b, "mi": round(own, 2), "road": road, "pts": back(LineString(pts))})
 HUB = {n: back(LineString([place[n], place[n]]))[0] for n in NAMES}
 city = [back(LineString(p)) for p in (highway(0, 26.5), highway(231.4, 248.0))]        # not in the base plan

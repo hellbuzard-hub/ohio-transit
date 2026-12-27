@@ -15,7 +15,7 @@ day = lambda n: n * each - desk; R["trial"] = dict(road_miles=round(MI), days=DA
 third, sixth = (np.abs(now - 1 / 3) < .03), (np.abs(now - 1 / 6) < .03); n_ = lambda k: int(np.ceil(m1(desk[k]) / m1(each[k]))) if m1(each[k]) > 0 else None
 R["what the trial tells us"] = {nm: dict(left_a_load=round(m1(each[k])), loads_a_day_that_pay_for_the_desk=n_(k), cheaper_on_our_line=ch) for nm, k, ch in (("trucks run a third of their miles empty, our guess", third, round(M5["cheaper than a truck, swap yards, %"][1])), ("trucks run a sixth empty, the U.S. average", sixth, round(M5["empty 0.167"]["yard"])))}
 # ---- 2. the price of a truck falls. Boxes a day that pay the upkeep, or everything, on the first line
-T = truck(MI, D)["own"]; ends = RP.swarm(6000, D, "I-71")["ends"]; port, yard = left(*AVG), left(*AVG, ends); NEED = RP.need71() if hasattr(RP, "need71") else None; TK = m1(T); fall = {}
+T = truck(MI, D)["own"]; _s6 = RP.swarm(6000, D, "I-71"); ends = _s6["ends"]; port, yard = left(*AVG), left(*AVG, ends, cle=_s6["cle"]); NEED = RP.need71() if hasattr(RP, "need71") else None; TK = m1(T); fall = {}
 def boxes(need, z): z = np.where(z > 0, z, np.nan); k = need / 300 / z; k = np.where(np.isnan(k), 1e9, k); v = m1(k); return None if v > 5e4 else int(round(v, -1))
 S = J("spec", "numbers.json"); import re
 BASE = dict(upkeep_ports=int(re.search(r"Upkeep alone needs ([\d,]+)", S["break_even_i71"]["note"])[1].replace(",", "")), upkeep_yards=S["dig_gate_tax"]["value"], all_ports=S["break_even_i71"]["value"], all_yards=S["break_even_i71_yards"]["value"])          # the sheet's own numbers with today's truck; the middle of a ratio and the ratio of two middles differ by up to 2%, so the others are scaled to these
@@ -24,8 +24,8 @@ for f in (0, .05, .10, .20, .30, .40): z_ = dict(upkeep_ports=boxes(UP1, port - 
 R["the truck's price falls"] = fall; TR = truck(MI, D); R["driverless trucks cut a truck's cost by, %"] = dict(at_todays_fee=round(100 * (1 - m1(TR["robot_today"] / T))), once_common=round(100 * (1 - m1(TR["robot_later"] / T))))
 # ---- 3. a year's account at 0 to 10,000 average boxes a day: hired trucks, the first line paid by the tax, the first line on a loan
 upd = lambda n: n * 300; acc = {}
-for n in (0, 92, 820, 1110, SIGHT, LIST, 4520, 10000): acc[str(n)] = {"hired trucks": P3((upd(n) * each - (desk * 300 * max(1, n / 400) if n else 0)) / 1e6, 1), "first line, the tax pays to build it": P3((upd(n) * port - UP1) / 1e6, 1), "first line on a loan": P3((upd(n) * port - NEED) / 1e6, 1)}
-R["a year, $ million, by boxes a day"] = acc
+for n in (0, 92, BASE["upkeep_ports"], BASE["upkeep_yards"], SIGHT, LIST, 4520, 10000): acc[str(n)] = {"hired trucks": P3((upd(n) * each - (desk * 300 * max(1, n / 400) if n else 0)) / 1e6, 1), "first line, the tax pays to build it": P3((upd(n) * port - UP1) / 1e6, 1), "first line on a loan": P3((upd(n) * port - NEED) / 1e6, 1)}
+R["a year, $ million, by boxes a day"] = acc; R["upkeep is paid at"] = dict(ports=BASE["upkeep_ports"], yards=BASE["upkeep_yards"])
 R["for the page"] = dict(port_a_box=round(m1(port)), yard_a_box=round(m1(yard)), truck=round(TK), upkeep_musd=round(m1(UP1) / 1e6, 1), all_musd=round(m1(NEED) / 1e6), hired_a_box=round(m1(each)), desk_a_day=round(m1(desk)))
 # ---- 4. does each part stand on its own?
 part = {}; ALONE, total = RP.ALONE, RP.total; FAC = RP.flows24.GROUP; keep = lambda no: [f for f in ALONE if f.group not in no]; MILL = RP.MG

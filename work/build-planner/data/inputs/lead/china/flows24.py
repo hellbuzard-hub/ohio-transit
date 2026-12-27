@@ -11,7 +11,8 @@ CAP = {g: SIX_ * 1e6 * REACH[g][T2]["people"] / 3 / (ONE * GOODS[g]["declared"])
 for g_, n_ in MIX.items(): assert passes(g_) and n_ <= CAP[g_] + .05, (g_, n_, PASS[g_], round(CAP[g_], 2))
 COUNT, NF = sum(int(n + .5) for n in MIX.values()), sum(MIX.values()); STEEL = sum(n * ONE * GOODS[k]["steel_kg"] for k, n in MIX.items()) / 907.185; assert COUNT == 24      # short tons a year
 PARKS = {"Clinton County": 25.0, "Fayette County, beside the mill": 40.5, "Morrow County": 146.0, "Ashland and Medina Counties": 189.0}; PLAN, PLANTS = (5, 4, 10, 3.5), (5, 4, 10, 5); assert sum(PLAN) == NF and sum(PLANTS) == COUNT      # miles from the south end of the first line; full-size factories in each, and how many buildings that is (the three half-size ones stand near Cleveland). Most stand in Morrow County: it is far from every train yard, so our cars save the most there. Near Cleveland a truck to the city train yards is almost as cheap
-YARD_, NORTH_, MILL_ = 79.8, 227.0, 40.5; PARTS_IN = .30; OHIO = 11.8 / 329; BY_TRAIN = sum(n * REACH[k]["by train"] for k, n in MIX.items()) / NF       # 0.3 boxes of plastic, foam, board and parts in for each box out, off the trains (guess)
+YARD_, NORTH_, MILL_ = 79.8, 227.0, 40.5;      # NORTH_: the Turnpike, for the truck trip to Cleveland's own train yards; our line ends 7.6 miles before it
+PARTS_IN = .30; OHIO = 11.8 / 329; BY_TRAIN = sum(n * REACH[k]["by train"] for k, n in MIX.items()) / NF       # 0.3 boxes of plastic, foam, board and parts in for each box out, off the trains (guess)
 def freight(Flow, n_by_park=PLAN):
     """Each box pays what the cheapest truck would cost. For the park near Cleveland that is a short truck trip to Cleveland's train yards, though our cars take the box the other way, to Rickenbacker."""
     fs = []; per = ONE / LONG / DAYS                                                                # 53 ft boxes a day from one factory

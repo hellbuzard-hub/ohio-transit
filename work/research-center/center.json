@@ -232,8 +232,8 @@
   "it_pays_if_the_chance_of_weak_robots_is_over_pct": 4.3,
   "whole_center_till_the_sofa_gate_musd": 836,
   "it_pays_on_robots_alone_only_if_over_pct": 54,
-  "first_line_stands_idle_a_year_musd": 305,
-  "loop_part_pays_if_it_saves_that_year_more_often_than_pct": 26,
+  "first_line_stands_idle_a_year_musd": 295,
+  "loop_part_pays_if_it_saves_that_year_more_often_than_pct": 27,
   "a_year_against_the_risk_pct": 2.8
  },
  "needs": {

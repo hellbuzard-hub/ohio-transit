@@ -42,121 +42,121 @@
  "cents a truck mile, 80,000 lb, today": 31.2,
  "worth, $M a year": 24,
  "own land": {
-  "chance": 0.779,
+  "chance": 0.802,
   "covers": [
-   0.7698,
-   1.263,
-   1.9986
-  ],
-  "gap_90": 39
- },
- "own land with ChatGPT's extra costs and a spur every 8 miles": {
-  "chance": 0.742,
-  "covers": [
-   0.7412,
-   1.2185,
-   1.9338
-  ],
-  "gap_90": 50
- },
- "  and a share of the new plants' tax": {
-  "chance": 0.832,
-  "covers": [
-   0.8241,
-   1.3223,
-   2.0695
-  ],
-  "gap_90": 25
- },
- "  and the state pays for the truck miles at their federal worth": {
-  "chance": 0.896,
-  "covers": [
-   0.9021,
-   1.421,
-   2.1955
-  ],
-  "gap_90": 2
- },
- "in the middle of I-71": {
-  "chance": 0.633,
-  "covers": [
-   0.671,
-   1.1104,
-   1.759
-  ],
-  "gap_90": 80
- },
- "in the middle of I-71, with both": {
-  "chance": 0.816,
-  "covers": [
-   0.8157,
-   1.2951,
-   1.9954
+   0.7883,
+   1.294,
+   2.0488
   ],
   "gap_90": 32
  },
- "own land with extras, level payments": {
-  "chance": 0.478,
+ "own land with ChatGPT's extra costs and a spur every 8 miles": {
+  "chance": 0.766,
   "covers": [
-   0.596,
-   0.9837,
-   1.5674
+   0.758,
+   1.2468,
+   1.9798
   ],
-  "gap_90": 122
+  "gap_90": 42
  },
- "own land with extras, level payments, and both": {
-  "chance": 0.683,
+ "  and a share of the new plants' tax": {
+  "chance": 0.851,
   "covers": [
-   0.7254,
-   1.1463,
-   1.7788
+   0.8439,
+   1.3546,
+   2.1209
+  ],
+  "gap_90": 18
+ },
+ "  and the state pays for the truck miles at their federal worth": {
+  "chance": 0.913,
+  "covers": [
+   0.9252,
+   1.4571,
+   2.2521
+  ],
+  "gap_90": -5
+ },
+ "in the middle of I-71": {
+  "chance": 0.656,
+  "covers": [
+   0.6835,
+   1.1323,
+   1.7943
   ],
   "gap_90": 73
  },
+ "in the middle of I-71, with both": {
+  "chance": 0.837,
+  "covers": [
+   0.8335,
+   1.3234,
+   2.039
+  ],
+  "gap_90": 25
+ },
+ "own land with extras, level payments": {
+  "chance": 0.509,
+  "covers": [
+   0.6097,
+   1.0068,
+   1.6057
+  ],
+  "gap_90": 111
+ },
+ "own land with extras, level payments, and both": {
+  "chance": 0.715,
+  "covers": [
+   0.7443,
+   1.176,
+   1.8253
+  ],
+  "gap_90": 63
+ },
  "gate": {
-  "k": 1.07,
-  "we_dig": 0.99,
-  "then_it_pays": 0.9
+  "k": 1.6,
+  "we_dig": 1.0,
+  "then_it_pays": 0.91
  },
  "gate, freight alone": {
-  "k": 0.87,
-  "we_dig": 0.61
+  "k": 0.88,
+  "we_dig": 0.67
  },
  "built, own land with extras, $M": [
-  4511,
-  6112,
-  8496
+  4323,
+  5862,
+  8137
  ],
  "must earn": {
   "full": [
-   346,
-   477,
-   664
+   332,
+   458,
+   637
   ],
   "half": [
-   215,
-   299,
-   414
+   207,
+   288,
+   398
   ],
   "both": [
-   174,
-   241,
-   333
+   168,
+   233,
+   320
   ]
  },
  "washington must give": [
-  0.0294,
-  0.5137,
-  0.8375
+  -0.004,
+  0.4942,
+  0.8272
  ],
  "covers half": [
-  0.596,
-  0.9837,
-  1.5674
+  0.6097,
+  1.0068,
+  1.6057
  ],
  "boxes a day": [
-  3107,
-  4792,
-  7506
+  2985,
+  4605,
+  7209
  ]
 }

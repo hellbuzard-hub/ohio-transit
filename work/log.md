@@ -431,3 +431,47 @@ Every trip in a cart's life is a play made with the plan's numbers. It is not a 
 - *The first and the last cart* (1001 and 5333) were run through every moment of their lives without an error. 300 carts were checked by script: no moment out of order, none on a branch before it opens.
 
 **Score.** `python3 spec/check.py`: 11 of 12. The one that fails is still 1,000 boxes a day from shippers we can name; we have 92. The stricter tests: 24 of 35, with every proof script run again.
+
+## December 26, 2026, evening: the first line ends at Cleveland's yard
+
+I had asked whether the plan should change so the first line ends at Cleveland's yard. The answer was one word, "Continue". I took it as a yes and said so. Commit db2ce9b holds the plan as it was before.
+
+**What changed.** The first line stops at mile 219.7, in Medina County. The last 7.6 miles in the middle of I-71, up to the Turnpike, are now the first piece of the branch to Toledo. In the end the same track lies there; only the order is different.
+
+**Why it is better.** `work/lead/north_yard/tail.py`, `shorter.py`
+- Those 7.6 miles cost about $228 million (165 to 410), and until the branch opens almost nothing would ride on them. Every Cleveland box but 170 a day changes to a truck at the yard anyway.
+- The money can wait about 8 years. Trucks for the 170 boxes cost about $6 million a year. All in all we come out ahead by about $55 million (29 to 94), in every one of our draws.
+
+**The numbers before and after:**
+
+| | Before | Now |
+| --- | --- | --- |
+| First line | 227 miles, $6.1 billion | 220 miles, $5.9 billion (4.3 to 8.1) |
+| Its upkeep a year | $81 million | $79 million |
+| Boxes a day that pay it back: port at both doors, swap yards | 4,760, 6,590 | 4,560, 6,430 |
+| Branches | 110.5 miles | 118.1 miles |
+| Branches pay their own upkeep | in 90 of 100 draws | in 94 of 100 |
+| A box door to door, swap yards | $388, 27% under a truck | $395, 26% under |
+| The same with the boxes we can count | 16% under | 15% under |
+| The whole bill | $14.2 billion | $14.2 billion |
+
+The box costs more because every Cleveland box now has its truck trip from the yard, not from the Turnpike. That was only a side note before. The branches look better because they are measured against a shorter first line: the 7.6 miles cost little to keep up, and the boxes for North Royalton now ride with the branch.
+
+**Checks run again.**
+- *Traffic:* 3,744 days at 10,000 boxes with one box in six out of the rush. The worst day is 95.2% on time. No day falls under 95%.
+- *Power:* the plan had ten grid connections for the opening, and one of them stands at mile 226, past the yard. With the nine others the cable would carry 622 amps in the worst case; 550 are allowed. So one of the later connections, at mile 182, is built at the start. Then the most is 548 amps. `work/lead/legs/power/first_alone.py`
+- *One track from I-71 to the yard* is enough up to about 6,500 boxes a day on the whole line. The bridge is priced wide enough for two. `work/lead/north_yard/ramp_room.py`
+
+**The 3D.**
+- *Truck roads.* All 14 yards now have a gate and a road to the nearest public road, 4.2 miles in all, found over the real ground and away from houses. They would cost about $27 million, which is not in the bill. `work/lead/world/truck_roads.py`
+- *Roads across I-71 near Cleveland.* The 3D had all of them crossing on the level. Now six roads and a river pass under the highway and our tracks, and seven old bridges go over, as on Ohio's own bridge list. How deep the low roads lie is a guess. `work/lead/world/i71_crossings.py`
+- *The ramp to the yard* bends more gently: 1,361 ft at its sharpest. We want 1,350 for 45 mph; it was 1,312.
+- *A new moment in the film*, "Over the highway": the string leaves the middle of I-71 and crosses the southbound lanes on its bridge.
+- The 3D shows the whole plan finished, so the track north of the yard is there. The text says it comes later.
+
+**Small faults found on the way.**
+- The page and report said trucks bring Lorain's iron 25 miles until the branch opens. That was to the old end. To the yard it is 32 road miles, about $300 a box (guess). The sums already used it; the words didn't.
+- On the page's map the name Cleveland lay on the Toledo branch, and on wide screens two town names ran into each other. The small map of the branches seemed to cut the first line at Jeffersonville.
+- The number sheet took 10 am as the worst hour to shut a track. With the new network 10 and 11 am are about as bad (95.78 and 95.77%). The sheet now looks up the worst hour by itself.
+
+**Score.** `python3 spec/check.py`: 11 of 12, as before. The stricter tests: 25 of 35, one more than before, with every proof script run again. The new one is close to a coin toss: if Washington paid the other half, the freight on our list would pay back Ohio's half of the first line in 51 of 100 draws. It was 48.

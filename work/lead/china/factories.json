@@ -334,67 +334,67 @@
  "with_list_boxes": 3969.922299083197,
  "covers all of it": {
   "list": [
-   0.354,
-   0.568,
-   0.891
+   0.362,
+   0.581,
+   0.913
   ],
-  "list_chance": 0.01665,
+  "list_chance": 0.021883333333333334,
   "both": [
-   0.373,
-   0.615,
-   0.978
+   0.382,
+   0.631,
+   1.003
   ],
-  "both_chance": 0.04198333333333333
+  "both_chance": 0.05103333333333333
  },
  "covers half": {
   "list": [
-   0.565,
-   0.908,
-   1.428
+   0.578,
+   0.928,
+   1.461
   ],
-  "list_chance": 0.3663166666666667,
+  "list_chance": 0.39608333333333334,
   "both": [
-   0.596,
-   0.984,
-   1.567
+   0.61,
+   1.007,
+   1.606
   ],
-  "both_chance": 0.4781
+  "both_chance": 0.50895
  },
  "covers half, payments rise 2%": {
   "list": [
-   0.703,
-   1.125,
-   1.762
+   0.718,
+   1.149,
+   1.801
   ],
-  "list_chance": 0.65645,
+  "list_chance": 0.68365,
   "both": [
-   0.741,
-   1.219,
-   1.934
+   0.758,
+   1.247,
+   1.98
   ],
-  "both_chance": 0.7417333333333334
+  "both_chance": 0.7657166666666667
  },
- "upkeep_musd": 120.89553749491799,
+ "upkeep_musd": 116.9421138781384,
  "covers upkeep": {
   "factories": [
-   0.065,
-   0.189,
-   0.366
+   0.067,
+   0.196,
+   0.379
   ],
   "both": [
-   1.479,
-   2.448,
-   4.017
+   1.504,
+   2.493,
+   4.091
   ],
-  "chance": 0.99815
+  "chance": 0.9984333333333333
  },
  "one_factory_earns_musd": 1.0245599432405725,
- "factories to cover Ohio's half": 26.783370641744675,
- "factories to cover all of it": 203.96279679963897,
+ "factories to cover Ohio's half": 19.99589432533699,
+ "factories to cover all of it": 189.86546847007054,
  "factories to cover Ohio's half, payments rise 2%": 0.0,
  "like these": {
-  "Ohio's half": 28.6,
-  "all of it": 217.6,
+  "Ohio's half": 21.3,
+  "all of it": 202.5,
   "Ohio's half, payments rise 2%": 0.0,
   "5,000 a day": 52.4
  },
@@ -407,9 +407,9 @@
    "robots": 0.0,
    "busd": 0.0,
    "earns": 0,
-   "covers": 0.908,
-   "chance": 0.366,
-   "all": 0.568
+   "covers": 0.928,
+   "chance": 0.396,
+   "all": 0.581
   },
   {
    "n": 2,
@@ -419,9 +419,9 @@
    "robots": 1100.0,
    "busd": 0.6,
    "earns": 2,
-   "covers": 0.914,
-   "chance": 0.376,
-   "all": 0.572
+   "covers": 0.935,
+   "chance": 0.407,
+   "all": 0.586
   },
   {
    "n": 4,
@@ -431,9 +431,9 @@
    "robots": 2200.0,
    "busd": 1.2,
    "earns": 4,
-   "covers": 0.921,
-   "chance": 0.385,
-   "all": 0.576
+   "covers": 0.941,
+   "chance": 0.417,
+   "all": 0.59
   },
   {
    "n": 6,
@@ -443,9 +443,9 @@
    "robots": 3200.0,
    "busd": 1.7,
    "earns": 6,
-   "covers": 0.927,
-   "chance": 0.395,
-   "all": 0.58
+   "covers": 0.948,
+   "chance": 0.426,
+   "all": 0.594
   },
   {
    "n": 8,
@@ -455,9 +455,9 @@
    "robots": 4300.0,
    "busd": 2.3,
    "earns": 8,
-   "covers": 0.933,
-   "chance": 0.405,
-   "all": 0.584
+   "covers": 0.954,
+   "chance": 0.436,
+   "all": 0.598
   },
   {
    "n": 10,
@@ -467,9 +467,9 @@
    "robots": 5400.0,
    "busd": 2.9,
    "earns": 10,
-   "covers": 0.939,
-   "chance": 0.415,
-   "all": 0.588
+   "covers": 0.961,
+   "chance": 0.446,
+   "all": 0.602
   },
   {
    "n": 12,
@@ -479,9 +479,9 @@
    "robots": 6500.0,
    "busd": 3.5,
    "earns": 12,
-   "covers": 0.946,
-   "chance": 0.424,
-   "all": 0.592
+   "covers": 0.967,
+   "chance": 0.456,
+   "all": 0.606
   },
   {
    "n": 14,
@@ -491,9 +491,9 @@
    "robots": 7600.0,
    "busd": 4.0,
    "earns": 13,
-   "covers": 0.952,
-   "chance": 0.433,
-   "all": 0.596
+   "covers": 0.974,
+   "chance": 0.465,
+   "all": 0.61
   },
   {
    "n": 16,
@@ -503,9 +503,9 @@
    "robots": 8600.0,
    "busd": 4.6,
    "earns": 15,
-   "covers": 0.958,
-   "chance": 0.443,
-   "all": 0.6
+   "covers": 0.981,
+   "chance": 0.474,
+   "all": 0.614
   },
   {
    "n": 18,
@@ -515,9 +515,9 @@
    "robots": 9700.0,
    "busd": 5.2,
    "earns": 17,
-   "covers": 0.965,
-   "chance": 0.452,
-   "all": 0.603
+   "covers": 0.987,
+   "chance": 0.483,
+   "all": 0.618
   },
   {
    "n": 20,
@@ -527,9 +527,9 @@
    "robots": 10800.0,
    "busd": 5.8,
    "earns": 19,
-   "covers": 0.971,
-   "chance": 0.461,
-   "all": 0.607
+   "covers": 0.994,
+   "chance": 0.491,
+   "all": 0.622
   },
   {
    "n": 22,
@@ -539,9 +539,9 @@
    "robots": 11900.0,
    "busd": 6.3,
    "earns": 21,
-   "covers": 0.977,
-   "chance": 0.47,
-   "all": 0.611
+   "covers": 1.0,
+   "chance": 0.5,
+   "all": 0.627
   },
   {
    "n": 24,
@@ -551,9 +551,9 @@
    "robots": 12900.0,
    "busd": 6.9,
    "earns": 23,
-   "covers": 0.984,
-   "chance": 0.478,
-   "all": 0.615
+   "covers": 1.007,
+   "chance": 0.509,
+   "all": 0.631
   },
   {
    "n": 26,
@@ -563,9 +563,9 @@
    "robots": 14000.0,
    "busd": 7.5,
    "earns": 25,
-   "covers": 0.99,
-   "chance": 0.487,
-   "all": 0.619
+   "covers": 1.014,
+   "chance": 0.517,
+   "all": 0.635
   },
   {
    "n": 28,
@@ -575,9 +575,9 @@
    "robots": 15100.0,
    "busd": 8.1,
    "earns": 27,
-   "covers": 0.996,
-   "chance": 0.495,
-   "all": 0.623
+   "covers": 1.02,
+   "chance": 0.525,
+   "all": 0.639
   },
   {
    "n": 30,
@@ -587,9 +587,9 @@
    "robots": 16200.0,
    "busd": 8.6,
    "earns": 29,
-   "covers": 1.003,
-   "chance": 0.504,
-   "all": 0.627
+   "covers": 1.026,
+   "chance": 0.534,
+   "all": 0.643
   },
   {
    "n": 32,
@@ -599,9 +599,9 @@
    "robots": 17300.0,
    "busd": 9.2,
    "earns": 31,
-   "covers": 1.009,
-   "chance": 0.512,
-   "all": 0.631
+   "covers": 1.033,
+   "chance": 0.542,
+   "all": 0.647
   },
   {
    "n": 34,
@@ -611,9 +611,9 @@
    "robots": 18300.0,
    "busd": 9.8,
    "earns": 33,
-   "covers": 1.015,
-   "chance": 0.519,
-   "all": 0.635
+   "covers": 1.04,
+   "chance": 0.55,
+   "all": 0.651
   },
   {
    "n": 36,
@@ -623,9 +623,9 @@
    "robots": 19400.0,
    "busd": 10.4,
    "earns": 35,
-   "covers": 1.022,
-   "chance": 0.527,
-   "all": 0.639
+   "covers": 1.046,
+   "chance": 0.558,
+   "all": 0.655
   },
   {
    "n": 38,
@@ -635,9 +635,9 @@
    "robots": 20500.0,
    "busd": 10.9,
    "earns": 36,
-   "covers": 1.028,
-   "chance": 0.535,
-   "all": 0.643
+   "covers": 1.053,
+   "chance": 0.566,
+   "all": 0.66
   },
   {
    "n": 40,
@@ -647,9 +647,9 @@
    "robots": 21600.0,
    "busd": 11.5,
    "earns": 38,
-   "covers": 1.034,
-   "chance": 0.543,
-   "all": 0.647
+   "covers": 1.059,
+   "chance": 0.574,
+   "all": 0.664
   },
   {
    "n": 42,
@@ -659,9 +659,9 @@
    "robots": 22700.0,
    "busd": 12.1,
    "earns": 40,
-   "covers": 1.041,
-   "chance": 0.55,
-   "all": 0.651
+   "covers": 1.066,
+   "chance": 0.58,
+   "all": 0.668
   },
   {
    "n": 44,
@@ -671,9 +671,9 @@
    "robots": 23700.0,
    "busd": 12.7,
    "earns": 42,
-   "covers": 1.047,
-   "chance": 0.558,
-   "all": 0.655
+   "covers": 1.072,
+   "chance": 0.587,
+   "all": 0.672
   },
   {
    "n": 46,
@@ -683,9 +683,9 @@
    "robots": 24800.0,
    "busd": 13.2,
    "earns": 44,
-   "covers": 1.053,
-   "chance": 0.565,
-   "all": 0.659
+   "covers": 1.079,
+   "chance": 0.594,
+   "all": 0.676
   },
   {
    "n": 48,
@@ -695,9 +695,9 @@
    "robots": 25900.0,
    "busd": 13.8,
    "earns": 46,
-   "covers": 1.059,
-   "chance": 0.573,
-   "all": 0.663
+   "covers": 1.086,
+   "chance": 0.602,
+   "all": 0.68
   },
   {
    "n": 50,
@@ -707,9 +707,9 @@
    "robots": 27000.0,
    "busd": 14.4,
    "earns": 48,
-   "covers": 1.066,
-   "chance": 0.579,
-   "all": 0.667
+   "covers": 1.092,
+   "chance": 0.609,
+   "all": 0.684
   },
   {
    "n": 52,
@@ -719,9 +719,9 @@
    "robots": 28000.0,
    "busd": 15.0,
    "earns": 50,
-   "covers": 1.072,
-   "chance": 0.586,
-   "all": 0.671
+   "covers": 1.099,
+   "chance": 0.616,
+   "all": 0.688
   },
   {
    "n": 54,
@@ -731,9 +731,9 @@
    "robots": 29100.0,
    "busd": 15.5,
    "earns": 52,
-   "covers": 1.078,
-   "chance": 0.593,
-   "all": 0.675
+   "covers": 1.105,
+   "chance": 0.623,
+   "all": 0.692
   },
   {
    "n": 56,
@@ -743,9 +743,9 @@
    "robots": 30200.0,
    "busd": 16.1,
    "earns": 54,
-   "covers": 1.084,
-   "chance": 0.6,
-   "all": 0.679
+   "covers": 1.112,
+   "chance": 0.63,
+   "all": 0.697
   },
   {
    "n": 58,
@@ -755,9 +755,9 @@
    "robots": 31300.0,
    "busd": 16.7,
    "earns": 56,
-   "covers": 1.091,
-   "chance": 0.607,
-   "all": 0.683
+   "covers": 1.119,
+   "chance": 0.636,
+   "all": 0.701
   },
   {
    "n": 60,
@@ -767,9 +767,9 @@
    "robots": 32400.0,
    "busd": 17.3,
    "earns": 58,
-   "covers": 1.097,
-   "chance": 0.613,
-   "all": 0.687
+   "covers": 1.125,
+   "chance": 0.642,
+   "all": 0.705
   },
   {
    "n": 62,
@@ -779,9 +779,9 @@
    "robots": 33400.0,
    "busd": 17.8,
    "earns": 60,
-   "covers": 1.104,
-   "chance": 0.62,
-   "all": 0.691
+   "covers": 1.132,
+   "chance": 0.648,
+   "all": 0.709
   },
   {
    "n": 64,
@@ -791,9 +791,9 @@
    "robots": 34500.0,
    "busd": 18.4,
    "earns": 61,
-   "covers": 1.11,
-   "chance": 0.626,
-   "all": 0.695
+   "covers": 1.139,
+   "chance": 0.655,
+   "all": 0.713
   },
   {
    "n": 66,
@@ -803,9 +803,9 @@
    "robots": 35600.0,
    "busd": 19.0,
    "earns": 63,
-   "covers": 1.117,
-   "chance": 0.632,
-   "all": 0.699
+   "covers": 1.145,
+   "chance": 0.661,
+   "all": 0.717
   },
   {
    "n": 68,
@@ -815,9 +815,9 @@
    "robots": 36700.0,
    "busd": 19.6,
    "earns": 65,
-   "covers": 1.123,
-   "chance": 0.639,
-   "all": 0.703
+   "covers": 1.151,
+   "chance": 0.667,
+   "all": 0.721
   },
   {
    "n": 70,
@@ -827,9 +827,9 @@
    "robots": 37800.0,
    "busd": 20.2,
    "earns": 67,
-   "covers": 1.129,
-   "chance": 0.644,
-   "all": 0.706
+   "covers": 1.158,
+   "chance": 0.673,
+   "all": 0.726
   },
   {
    "n": 72,
@@ -839,9 +839,9 @@
    "robots": 38800.0,
    "busd": 20.7,
    "earns": 69,
-   "covers": 1.135,
-   "chance": 0.65,
-   "all": 0.71
+   "covers": 1.164,
+   "chance": 0.679,
+   "all": 0.73
   },
   {
    "n": 74,
@@ -851,9 +851,9 @@
    "robots": 39900.0,
    "busd": 21.3,
    "earns": 71,
-   "covers": 1.142,
-   "chance": 0.657,
-   "all": 0.714
+   "covers": 1.171,
+   "chance": 0.685,
+   "all": 0.734
   },
   {
    "n": 76,
@@ -863,9 +863,9 @@
    "robots": 41000.0,
    "busd": 21.9,
    "earns": 73,
-   "covers": 1.148,
-   "chance": 0.662,
-   "all": 0.718
+   "covers": 1.178,
+   "chance": 0.691,
+   "all": 0.738
   },
   {
    "n": 78,
@@ -875,9 +875,9 @@
    "robots": 42100.0,
    "busd": 22.5,
    "earns": 75,
-   "covers": 1.154,
-   "chance": 0.668,
-   "all": 0.722
+   "covers": 1.184,
+   "chance": 0.696,
+   "all": 0.742
   },
   {
    "n": 80,
@@ -887,9 +887,9 @@
    "robots": 43200.0,
    "busd": 23.0,
    "earns": 77,
-   "covers": 1.161,
-   "chance": 0.673,
-   "all": 0.726
+   "covers": 1.191,
+   "chance": 0.701,
+   "all": 0.746
   },
   {
    "n": 82,
@@ -899,9 +899,9 @@
    "robots": 44200.0,
    "busd": 23.6,
    "earns": 79,
-   "covers": 1.167,
-   "chance": 0.679,
-   "all": 0.73
+   "covers": 1.198,
+   "chance": 0.707,
+   "all": 0.75
   },
   {
    "n": 84,
@@ -911,9 +911,9 @@
    "robots": 45300.0,
    "busd": 24.2,
    "earns": 81,
-   "covers": 1.173,
-   "chance": 0.685,
-   "all": 0.734
+   "covers": 1.204,
+   "chance": 0.712,
+   "all": 0.754
   },
   {
    "n": 86,
@@ -923,9 +923,9 @@
    "robots": 46400.0,
    "busd": 24.8,
    "earns": 83,
-   "covers": 1.18,
-   "chance": 0.69,
-   "all": 0.738
+   "covers": 1.211,
+   "chance": 0.717,
+   "all": 0.758
   },
   {
    "n": 88,
@@ -935,9 +935,9 @@
    "robots": 47500.0,
    "busd": 25.3,
    "earns": 85,
-   "covers": 1.186,
-   "chance": 0.695,
-   "all": 0.742
+   "covers": 1.217,
+   "chance": 0.722,
+   "all": 0.763
   },
   {
    "n": 90,
@@ -947,9 +947,9 @@
    "robots": 48500.0,
    "busd": 25.9,
    "earns": 86,
-   "covers": 1.193,
-   "chance": 0.701,
-   "all": 0.746
+   "covers": 1.224,
+   "chance": 0.726,
+   "all": 0.767
   },
   {
    "n": 92,
@@ -959,9 +959,9 @@
    "robots": 49600.0,
    "busd": 26.5,
    "earns": 88,
-   "covers": 1.199,
-   "chance": 0.706,
-   "all": 0.75
+   "covers": 1.231,
+   "chance": 0.731,
+   "all": 0.771
   },
   {
    "n": 94,
@@ -971,9 +971,9 @@
    "robots": 50700.0,
    "busd": 27.1,
    "earns": 90,
-   "covers": 1.205,
-   "chance": 0.711,
-   "all": 0.754
+   "covers": 1.237,
+   "chance": 0.736,
+   "all": 0.775
   },
   {
    "n": 96,
@@ -983,9 +983,9 @@
    "robots": 51800.0,
    "busd": 27.6,
    "earns": 92,
-   "covers": 1.211,
-   "chance": 0.715,
-   "all": 0.758
+   "covers": 1.243,
+   "chance": 0.741,
+   "all": 0.779
   },
   {
    "n": 98,
@@ -995,9 +995,9 @@
    "robots": 52900.0,
    "busd": 28.2,
    "earns": 94,
-   "covers": 1.217,
-   "chance": 0.72,
-   "all": 0.762
+   "covers": 1.25,
+   "chance": 0.745,
+   "all": 0.783
   },
   {
    "n": 100,
@@ -1007,9 +1007,9 @@
    "robots": 53900.0,
    "busd": 28.8,
    "earns": 96,
-   "covers": 1.224,
-   "chance": 0.725,
-   "all": 0.766
+   "covers": 1.256,
+   "chance": 0.749,
+   "all": 0.787
   }
  ],
  "line_adds_points": 0.9,

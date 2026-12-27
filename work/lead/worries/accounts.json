@@ -1,9 +1,9 @@
 {
  "parts of our $276, $ a box": {
   "cars": 57.3,
-  "repairs": 39.5,
-  "power": 26.8,
-  "insurance": 10.9,
+  "repairs": 40.3,
+  "power": 27.3,
+  "insurance": 11.1,
   "line and power upkeep, control room": 40.9,
   "ports, running": 10.4,
   "a truck for the last stretch at Dayton and Toledo": 41.9,
@@ -11,31 +11,31 @@
  },
  "line upkeep inside the $276": 40.9,
  "what a box leaves for the line, upkeep not taken out twice": 330.2,
- "what a box leaves if the full $276 is taken off": 250.3,
+ "what a box leaves if the full $276 is taken off": 248.7,
  "boxes a day, our sum": [
-  3028,
-  4755,
-  7809
+  2905,
+  4558,
+  7461
  ],
  "must earn, $M a year, full price": [
-  345.5,
-  476.8,
-  663.5
+  331.9,
+  458.3,
+  637.1
  ],
  "must earn, $M a year, half": [
-  214.9,
-  298.8,
-  414.3
+  206.7,
+  287.6,
+  398.4
  ],
  "must earn, $M a year, half, rising 2%": [
-  174.3,
-  241.5,
-  332.6
+  167.8,
+  232.5,
+  320.0
  ],
  "must earn, $M a year, no building money at all: upkeep and power stations": [
-  82.3,
-  120.9,
-  167.7
+  79.6,
+  116.9,
+  162.2
  ],
  "the rate, 5/50/95": [
   0.0431,
@@ -43,10 +43,10 @@
   0.0568
  ],
  "once, 5/50/95": [
-  4511,
-  6112,
-  8496
+  4323,
+  5862,
+  8137
  ],
- "first-year payment on half, today's dollars": 131.0,
- "first-year payment on half, in the first year's own dollars": 133.6
+ "first-year payment on half, today's dollars": 125.6,
+ "first-year payment on half, in the first year's own dollars": 128.1
 }

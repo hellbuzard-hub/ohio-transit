@@ -1,22 +1,22 @@
 {
  "the branches' own account": {
-  "miles": 110.5,
+  "miles": 118.1,
   "brings_in_musd": [
-   39,
-   58,
-   81
+   46,
+   66,
+   88
   ],
   "upkeep_musd": [
-   28,
-   40,
-   53
+   30,
+   42,
+   57
   ],
   "left_musd": [
-   -5,
-   19,
-   44
+   -1,
+   23,
+   49
   ],
-  "chance_it_pays_its_way": 0.903,
+  "chance_it_pays_its_way": 0.94,
   "of_that_truck_trips_musd": {
    "Dayton": [
     5.4,
@@ -52,27 +52,27 @@
  },
  "each alone": {
   "Turnpike": {
-   "miles": 92.7,
+   "miles": 100.3,
    "brings_in_musd": [
-    37,
-    53,
-    71
+    44,
+    60,
+    79
    ],
    "upkeep_musd": [
-    24,
-    33,
-    45
+    26,
+    36,
+    48
    ],
    "left_musd": [
-    0,
-    19,
-    40
+    3,
+    24,
+    45
    ],
-   "chance": 0.947,
+   "chance": 0.972,
    "price_musd": [
-    2015,
-    2827,
-    3991
+    2215,
+    3099,
+    4387
    ],
    "truck_trips_musd": {
     "Toledo": [
@@ -99,7 +99,7 @@
     -2,
     2
    ],
-   "chance": 0.247,
+   "chance": 0.246,
    "price_musd": [
     354,
     495,
@@ -120,7 +120,7 @@
    -1,
    4
   ],
-  "chance_it_helps": 0.405,
+  "chance_it_helps": 0.404,
   "price_musd": [
    354,
    495,
@@ -130,24 +130,24 @@
  "first line and branches": {
   "boxes": 3970,
   "earns_musd": [
-   213,
-   314,
-   433
+   212,
+   313,
+   432
   ],
   "upkeep_musd": [
    87,
    121,
    162
   ],
-  "times_upkeep": 2.6,
+  "times_upkeep": 2.59,
   "chance_pays_upkeep": 0.999,
-  "line_mi_a_box": 122,
+  "line_mi_a_box": 123,
   "road_mi_a_box": 104
  },
  "first line and branches, the mill at 3 million tons": {
   "boxes": 3069,
   "earns_musd": [
-   140,
+   139,
    213,
    299
   ],
@@ -156,9 +156,9 @@
    121,
    162
   ],
-  "times_upkeep": 1.77,
-  "chance_pays_upkeep": 0.963,
-  "line_mi_a_box": 115,
+  "times_upkeep": 1.76,
+  "chance_pays_upkeep": 0.962,
+  "line_mi_a_box": 116,
   "road_mi_a_box": 98
  },
  "first line and the whole loop": {
@@ -181,14 +181,14 @@
  },
  "to build, before cars and ports, $M": {
   "first_line": [
-   4860,
-   6783,
-   9586
+   4659,
+   6510,
+   9190
   ],
   "branches": [
-   2368,
-   3322,
-   4689
+   2569,
+   3594,
+   5085
   ],
   "both": [
    7550,
@@ -224,7 +224,7 @@
   "branches": [
    163,
    397,
-   695
+   696
   ],
   "loop": [
    758,
@@ -234,38 +234,38 @@
  },
  "a box": {
   "first line alone, its own average trip": {
-   "yard": 335,
+   "yard": 336,
    "cheaper_yard": [
     6,
     24,
     39
    ],
-   "port": 250,
+   "port": 246,
    "cheaper_port": [
-    29,
+    30,
     44,
-    55
+    56
    ],
    "truck": 443,
-   "upkeep_a_box": 81,
+   "upkeep_a_box": 79,
    "boxes": 3326,
    "truck_trips_a_box": 0.0
   },
   "first line and branches, its own average trip": {
-   "yard": 380,
+   "yard": 385,
    "cheaper_yard": [
-    -3,
-    16,
-    33
+    -5,
+    15,
+    32
    ],
    "port": 295,
    "cheaper_port": [
-    19,
+    18,
     35,
     49
    ],
    "truck": 455,
-   "upkeep_a_box": 101,
+   "upkeep_a_box": 102,
    "boxes": 3970,
    "truck_trips_a_box": 0.096
   },
@@ -288,19 +288,19 @@
    "history": "history: the loop was dropped on December 26, 2026"
   },
   "first line and branches, the plan's average trip": {
-   "yard": 449,
-   "port": 334,
+   "yard": 456,
+   "port": 335,
    "cheaper_yard": [
-    -4,
-    15,
-    32
+    -5,
+    14,
+    31
    ],
    "cheaper_port": [
     22,
     37,
     50
    ],
-   "upkeep_a_box": 101,
+   "upkeep_a_box": 102,
    "boxes": 3970
   },
   "first line and the whole loop, the plan's average trip": {
@@ -323,22 +323,22 @@
  },
  "rule": {
   "the_branches_own_boxes_must_pay_musd": [
-   28,
-   40,
-   53
+   30,
+   42,
+   57
   ],
   "they_bring_with_the_mill_at_3_musd": [
-   20,
-   34,
-   50
+   26,
+   39,
+   56
   ],
   "they_bring_with_the_full_mill_musd": [
-   39,
-   58,
-   81
+   46,
+   66,
+   88
   ],
-  "share_of_their_list": 0.68,
-  "share_of_their_list_with_the_mill_at_3": 1.17,
+  "share_of_their_list": 0.65,
+  "share_of_their_list_with_the_mill_at_3": 1.07,
   "needs_musd": [
    87,
    121,
@@ -347,9 +347,9 @@
   "share_of_list": 0.39,
   "share_with_the_mill_at_3": 0.57,
   "first_line_earns_then_musd": [
-   120,
-   180,
-   250
+   114,
+   174,
+   244
   ]
  },
  "dates": {
@@ -359,22 +359,22 @@
    2051.83
   ],
   "open": [
-   2043.2,
-   2048.6,
-   2055.9
+   2043.3,
+   2048.7,
+   2056.1
   ],
   "loop_open": [
    2042.3,
    2047.6,
    2057.3
   ],
-  "open_if_their_own_boxes_must_pay_first": 2048.6,
+  "open_if_their_own_boxes_must_pay_first": 2048.7,
   "if_nobody_waits_for_the_freight": [
    2039.4,
    2043.3,
    2050.2
   ],
-  "sign_by": 2041.0,
+  "sign_by": 2040.9,
   "full_mill": 2046.0
  },
  "one track first": {
@@ -384,121 +384,121 @@
    581
   ],
   "branches_then_musd": [
-   2016,
-   2887,
-   4109
+   2216,
+   3159,
+   4504
   ],
   "line_cheaper": 0.21,
-  "chance_it_pays_its_way": 0.96,
+  "chance_it_pays_its_way": 0.978,
   "left_musd": [
-   1,
-   24,
-   49
+   5,
+   29,
+   54
   ]
  },
  "if a guess is off": {
   "only 90% of the boxes to the other towns": {
    "left_musd": [
-    -10,
-    12,
-    36
+    -6,
+    17,
+    41
    ],
-   "chance": 0.821
+   "chance": 0.882
   },
   "only 80% of the boxes to the other towns": {
    "left_musd": [
-    -15,
-    6,
-    28
+    -11,
+    10,
+    32
    ],
-   "chance": 0.689
+   "chance": 0.784
   },
   "only 70% of the boxes to the other towns": {
    "left_musd": [
-    -19,
-    0,
-    19
+    -17,
+    4,
+    24
    ],
-   "chance": 0.496
+   "chance": 0.622
   },
   "the mill at 3 million tons": {
    "left_musd": [
-    -25,
-    -6,
-    14
+    -23,
+    -3,
+    18
    ],
-   "chance": 0.315
+   "chance": 0.407
   },
   "no box goes more than 1.5 times the road's miles": {
    "boxes": 308,
    "left_musd": [
-    -26,
-    -9,
-    7
+    -22,
+    -4,
+    12
    ],
-   "chance": 0.185
+   "chance": 0.34
   },
   "no box goes more than 2 times the road's miles": {
    "boxes": 0,
    "left_musd": [
-    -5,
-    19,
-    44
+    -1,
+    23,
+    49
    ],
-   "chance": 0.903
+   "chance": 0.94
   },
   "Lorain's iron stays on trucks to our north end": {
    "left_musd": [
-    -20,
-    3,
-    27
+    -18,
+    5,
+    29
    ],
-   "chance": 0.573
+   "chance": 0.631
   },
   "no truck trip at Toledo, only at Dayton": {
    "boxes": 8,
    "left_musd": [
-    4,
-    28,
-    54
+    8,
+    33,
+    59
    ],
-   "chance": 0.975
+   "chance": 0.986
   },
   "no truck trips at all": {
    "boxes": 59,
    "left_musd": [
-    12,
-    36,
-    62
+    15,
+    40,
+    67
    ],
-   "chance": 0.993
+   "chance": 0.996
   },
   "the truck trips cost what an ordinary truck charges": {
    "boxes": -127,
    "left_musd": [
-    -15,
-    8,
-    31
+    -12,
+    12,
+    36
    ],
-   "chance": 0.707
+   "chance": 0.796
   },
   "a truck trip at Cleveland and Cincinnati too": {
-   "boxes": 0,
+   "boxes": -5,
    "left_musd": [
-    -12,
-    11,
-    37
+    -9,
+    16,
+    42
    ],
-   "chance": 0.779
+   "chance": 0.851
   },
   "one track with passing places": {
    "line_cheaper": 0.21,
    "left_musd": [
-    1,
-    24,
-    49
+    5,
+    29,
+    54
    ],
-   "chance": 0.96
+   "chance": 0.978
   },
   "the whole loop with one track": {
    "left_musd": [
@@ -511,9 +511,9 @@
   },
   "no land fights, drains, streams, noise or cut-off farmland": {
    "price_musd": [
-    2221,
-    3083,
-    4325
+    2422,
+    3356,
+    4721
    ],
    "saves_musd": [
     147,
@@ -559,10 +559,10 @@
    "truck_hours": 3.5
   },
   "Cleveland to Toledo": {
-   "ours": 97,
+   "ours": 112,
    "on_the_loop": null,
    "by_road": 105,
-   "hours": 2.2,
+   "hours": 2.5,
    "truck_hours": 1.9
   }
  },
@@ -593,18 +593,18 @@
  "how much it can carry": {
   "5,000 a day, 2,400 cars, 9.9% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9605,
-   "worst_day": 0.9565,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9609,
+   "worst_day": 0.9558,
    "days_under_95": 0,
    "days": 312,
-   "both_tracks_14_5_h": 0.4693
+   "both_tracks_14_5_h": 0.465
   },
   "6,000 a day, 2,800 cars, 9.9% out of the rush, shut at 10": {
    "boxes": null,
    "ordinary": 1.0,
-   "worst_track_shut": 0.9591,
-   "worst_day": 0.9508,
+   "worst_track_shut": 0.9589,
+   "worst_day": 0.9552,
    "days_under_95": 0,
    "days": 312,
    "both_tracks_14_5_h": null
@@ -612,215 +612,215 @@
   "7,000 a day, 3,300 cars, 9.9% out of the rush, shut at 10": {
    "boxes": null,
    "ordinary": 1.0,
-   "worst_track_shut": 0.9567,
-   "worst_day": 0.9506,
+   "worst_track_shut": 0.9562,
+   "worst_day": 0.9517,
    "days_under_95": 0,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "8,000 a day, 3,900 cars, 9.9% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9541,
-   "worst_day": 0.9486,
+   "ordinary": 0.9999,
+   "worst_track_shut": 0.9535,
+   "worst_day": 0.9496,
    "days_under_95": 1,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 9.9% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9487,
-   "worst_day": 0.9421,
-   "days_under_95": 17,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9476,
+   "worst_day": 0.9414,
+   "days_under_95": 21,
    "days": 624,
-   "both_tracks_14_5_h": 0.424
+   "both_tracks_14_5_h": 0.417
   },
   "15,000 a day, 6,600 cars, 9.9% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9286,
-   "worst_day": 0.9147,
-   "days_under_95": 118,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9256,
+   "worst_day": 0.9145,
+   "days_under_95": 123,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 9.9% out of the rush, shut at 8": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9532,
-   "worst_day": 0.9476,
-   "days_under_95": 3,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9559,
+   "worst_day": 0.9509,
+   "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 9.9% out of the rush, shut at 9": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9522,
-   "worst_day": 0.9444,
-   "days_under_95": 7,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9518,
+   "worst_day": 0.9468,
+   "days_under_95": 8,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 9.9% out of the rush, shut at 11": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.951,
-   "worst_day": 0.9437,
-   "days_under_95": 24,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9482,
+   "worst_day": 0.9397,
+   "days_under_95": 35,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 9.9% out of the rush, shut at 12": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9527,
-   "worst_day": 0.945,
-   "days_under_95": 10,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.951,
+   "worst_day": 0.9444,
+   "days_under_95": 18,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 9.9% out of the rush, shut at 13": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9522,
-   "worst_day": 0.9463,
-   "days_under_95": 8,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9528,
+   "worst_day": 0.9445,
+   "days_under_95": 7,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 3,700 cars, 9.9% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 0.9998,
-   "worst_track_shut": 0.9476,
-   "worst_day": 0.9162,
-   "days_under_95": 60,
+   "ordinary": 0.9997,
+   "worst_track_shut": 0.9393,
+   "worst_day": 0.9013,
+   "days_under_95": 83,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 3,900 cars, 9.9% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.9486,
-   "worst_day": 0.9303,
-   "days_under_95": 36,
+   "ordinary": 0.9997,
+   "worst_track_shut": 0.9474,
+   "worst_day": 0.9142,
+   "days_under_95": 53,
    "days": 624,
-   "both_tracks_14_5_h": 0.3853
+   "both_tracks_14_5_h": 0.3795
   },
   "10,000 a day, 4,100 cars, 9.9% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.9487,
-   "worst_day": 0.9395,
-   "days_under_95": 20,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9476,
+   "worst_day": 0.9353,
+   "days_under_95": 35,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "15,000 a day, 6,600 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9444,
-   "worst_day": 0.9353,
-   "days_under_95": 29,
+   "ordinary": 0.9996,
+   "worst_track_shut": 0.9422,
+   "worst_day": 0.9371,
+   "days_under_95": 27,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.959,
-   "worst_day": 0.952,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9579,
+   "worst_day": 0.9533,
    "days_under_95": 0,
    "days": 624,
-   "both_tracks_14_5_h": 0.4693
+   "both_tracks_14_5_h": 0.4619
   },
   "10,000 a day, 4,300 cars, 13.2% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.9533,
-   "worst_day": 0.9463,
-   "days_under_95": 4,
+   "ordinary": 0.9997,
+   "worst_track_shut": 0.9523,
+   "worst_day": 0.9456,
+   "days_under_95": 6,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 13.2% out of the rush, shut at 11": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.9549,
-   "worst_day": 0.948,
-   "days_under_95": 5,
+   "ordinary": 0.9997,
+   "worst_track_shut": 0.9527,
+   "worst_day": 0.944,
+   "days_under_95": 10,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 3,900 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.9588,
-   "worst_day": 0.952,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9578,
+   "worst_day": 0.9529,
    "days_under_95": 0,
    "days": 624,
-   "both_tracks_14_5_h": 0.4223
+   "both_tracks_14_5_h": 0.4145
   },
   "10,000 a day, 4,100 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9589,
-   "worst_day": 0.952,
+   "ordinary": 0.9997,
+   "worst_track_shut": 0.9578,
+   "worst_day": 0.9538,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,500 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9589,
-   "worst_day": 0.952,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9577,
+   "worst_day": 0.9536,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 16.5% out of the rush, shut at 8": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9623,
-   "worst_day": 0.9576,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9643,
+   "worst_day": 0.96,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 16.5% out of the rush, shut at 9": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9611,
-   "worst_day": 0.955,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9609,
+   "worst_day": 0.9548,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 16.5% out of the rush, shut at 11": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9597,
-   "worst_day": 0.9535,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9577,
+   "worst_day": 0.9515,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 16.5% out of the rush, shut at 12": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9618,
-   "worst_day": 0.9539,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9596,
+   "worst_day": 0.9535,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 4,300 cars, 16.5% out of the rush, shut at 13": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.961,
-   "worst_day": 0.957,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9618,
+   "worst_day": 0.9574,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
@@ -828,8 +828,8 @@
   "7,000 a day, 3,300 cars, 9.9% out of the rush, shut at 8": {
    "boxes": null,
    "ordinary": 1.0,
-   "worst_track_shut": 0.9609,
-   "worst_day": 0.9557,
+   "worst_track_shut": 0.9647,
+   "worst_day": 0.9587,
    "days_under_95": 0,
    "days": 312,
    "both_tracks_14_5_h": null
@@ -837,17 +837,17 @@
   "7,000 a day, 3,300 cars, 9.9% out of the rush, shut at 9": {
    "boxes": null,
    "ordinary": 1.0,
-   "worst_track_shut": 0.9579,
-   "worst_day": 0.9499,
-   "days_under_95": 1,
+   "worst_track_shut": 0.9592,
+   "worst_day": 0.9538,
+   "days_under_95": 0,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "7,000 a day, 3,300 cars, 9.9% out of the rush, shut at 11": {
    "boxes": null,
    "ordinary": 1.0,
-   "worst_track_shut": 0.9571,
-   "worst_day": 0.9484,
+   "worst_track_shut": 0.9554,
+   "worst_day": 0.947,
    "days_under_95": 1,
    "days": 312,
    "both_tracks_14_5_h": null
@@ -855,8 +855,8 @@
   "7,000 a day, 3,300 cars, 9.9% out of the rush, shut at 12": {
    "boxes": null,
    "ordinary": 1.0,
-   "worst_track_shut": 0.9598,
-   "worst_day": 0.9542,
+   "worst_track_shut": 0.9581,
+   "worst_day": 0.953,
    "days_under_95": 0,
    "days": 312,
    "both_tracks_14_5_h": null
@@ -864,135 +864,135 @@
   "7,000 a day, 3,300 cars, 9.9% out of the rush, shut at 13": {
    "boxes": null,
    "ordinary": 1.0,
-   "worst_track_shut": 0.9615,
-   "worst_day": 0.9538,
+   "worst_track_shut": 0.9619,
+   "worst_day": 0.9564,
    "days_under_95": 0,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 3,700 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9588,
-   "worst_day": 0.9502,
-   "days_under_95": 0,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9578,
+   "worst_day": 0.9378,
+   "days_under_95": 9,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 3,500 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9584,
-   "worst_day": 0.9331,
-   "days_under_95": 16,
+   "ordinary": 0.9997,
+   "worst_track_shut": 0.9505,
+   "worst_day": 0.9189,
+   "days_under_95": 39,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 3,900 cars, 16.5% out of the rush, shut at 8": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.9622,
-   "worst_day": 0.9576,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9642,
+   "worst_day": 0.9601,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 3,900 cars, 16.5% out of the rush, shut at 9": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.961,
-   "worst_day": 0.9546,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9608,
+   "worst_day": 0.9535,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 3,900 cars, 16.5% out of the rush, shut at 11": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.9597,
-   "worst_day": 0.9531,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9577,
+   "worst_day": 0.9515,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 3,900 cars, 16.5% out of the rush, shut at 12": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.9611,
-   "worst_day": 0.9522,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9595,
+   "worst_day": 0.9526,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "10,000 a day, 3,900 cars, 16.5% out of the rush, shut at 13": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.9607,
-   "worst_day": 0.9569,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9615,
+   "worst_day": 0.957,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "5,000 a day, 2,000 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9665,
-   "worst_day": 0.963,
+   "ordinary": 0.9996,
+   "worst_track_shut": 0.967,
+   "worst_day": 0.9541,
    "days_under_95": 0,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "6,000 a day, 2,300 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.966,
-   "worst_day": 0.9528,
-   "days_under_95": 0,
+   "ordinary": 0.9997,
+   "worst_track_shut": 0.9661,
+   "worst_day": 0.9478,
+   "days_under_95": 2,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "7,000 a day, 2,700 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
+   "ordinary": 0.9999,
    "worst_track_shut": 0.9643,
-   "worst_day": 0.9549,
-   "days_under_95": 0,
+   "worst_day": 0.9448,
+   "days_under_95": 2,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "8,000 a day, 3,100 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9628,
-   "worst_day": 0.9571,
+   "ordinary": 0.9998,
+   "worst_track_shut": 0.9622,
+   "worst_day": 0.9516,
    "days_under_95": 0,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "15,000 a day, 6,600 cars, 23.1% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 1.0,
-   "worst_track_shut": 0.9571,
-   "worst_day": 0.9532,
+   "ordinary": 0.9999,
+   "worst_track_shut": 0.9566,
+   "worst_day": 0.9527,
    "days_under_95": 0,
    "days": 312,
    "both_tracks_14_5_h": null
   },
   "wet rail, 10,000 a day, 3,900 cars, 16.5% out of the rush, shut at 8": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.963,
-   "worst_day": 0.9581,
+   "ordinary": 0.9996,
+   "worst_track_shut": 0.9649,
+   "worst_day": 0.96,
    "days_under_95": 0,
    "days": 624,
    "both_tracks_14_5_h": null
   },
   "wet rail, 10,000 a day, 3,900 cars, 16.5% out of the rush, shut at 10": {
    "boxes": null,
-   "ordinary": 0.9999,
-   "worst_track_shut": 0.9603,
-   "worst_day": 0.9547,
-   "days_under_95": 0,
+   "ordinary": 0.9996,
+   "worst_track_shut": 0.959,
+   "worst_day": 0.9459,
+   "days_under_95": 2,
    "days": 624,
    "both_tracks_14_5_h": null
   }

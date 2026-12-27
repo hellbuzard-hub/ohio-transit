@@ -19,12 +19,13 @@ def leave(land):
     for i, x in P.items(): f[i] = (f[x["after"]] if x["after"] else 0) + g.triangular(*(land if i == "LAND" else [float(x[c]) for c in ("low_yr", "likely_yr", "high_yr")]), 20000)
     return [float(v) for v in np.percentile(np.maximum.reduce([f[i] for i in ALL]), [10, 50, 90])]
 assert [round(v, 1) for v in leave((1.5, 2.5, 4.5))] == LAW["whole_line"][0], "should repeat the law helper's own sum"
-def dates(one, two=None):
+def dates(one, two=None, line=I71):
+    """line: miles of the first line. It ends at Cleveland's yard since December 26, 2026; the old dates were for 227 miles, to the Turnpike"""
     b3 = [TODAY + x for x in one]; free = OLD["nobody aboard"]; two = two or one
-    o3 = [max(max(b + FIRST / (3 * r), TODAY + l2) + (I71 - FIRST) / (3 * r) + t, f) for b, l2, r, t, f in zip(b3, two, rate, (.5, .75, 1.5), free)]                 # the second lot must be ours before anyone digs there
+    o3 = [max(max(b + FIRST / (3 * r), TODAY + l2) + (line - FIRST) / (3 * r) + t, f) for b, l2, r, t, f in zip(b3, two, rate, (.5, .75, 1.5), free)]                 # the second lot must be ours before anyone digs there
     b4 = [max(a + g, o + .25) for a, o, g in zip(b3, o3, (1, 2, 4))]; o4 = [a + (LOOP + ENDS) / (4 * r) + t for a, r, t in zip(b4, rate, (.5, .75, 1.5))]      # the loop, kept because the old dates must come out again
     return {**{k: OLD[k] for k in ("first test", "stage 1 ends", "nobody aboard")}, "I-71 starts": b3, "I-71 opens": o3, "loop starts": b4, "loop opens, 10,000 a day possible": o4}
-was = dates(LAW["before"][0]); assert all(abs(a - b) < .01 for k in OLD for a, b in zip(was[k], OLD[k])), "the old leave no longer gives the build planner's dates"
+was = dates(LAW["before"][0], line=227); assert all(abs(a - b) < .01 for k in OLD for a, b in zip(was[k], OLD[k])), "the old leave no longer gives the build planner's dates"
 A, B = leave(LOT1), leave(LOT2); new, whole = dates(A, B), dates(B)
 dropped = {k: new.pop(k) for k in ("loop starts", "loop opens, 10,000 a day possible")}; dig = [max(PL.MI[b] / (n * r) for b, n in CREWS.items()) for r in rate]; M_ = J("build-planner", "factories_first.json")["dates"]["mill, all three lines (10 million tons)"]; MILL = [M_[k] for k in ("low", "likely", "high")]; early = dropped["loop starts"]; done = lambda s: [a + d + t for a, d, t in zip(s, dig, (.5, .75, 1.5))]
 new["branches start"] = [max(a, m + .25) for a, m in zip(early, MILL)]; new["branches open, 10,000 a day possible"] = done(new["branches start"]); ahead = [max(a, m) for a, m in zip(done(early), MILL)]          # ahead: the mill signs before it runs, and the branches open on the day it runs in full

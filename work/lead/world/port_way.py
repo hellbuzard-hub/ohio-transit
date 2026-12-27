@@ -4,14 +4,14 @@ Follows the plan's port exit (work/line-engineer/costs.py, exit_ramp): one middl
 
 TO MOVE THE PORT change SPOT and nothing else, then run, from work/lead/world:
     python3 port_way.py            prints the whole way; stops with an error if a slope, a height or a gap is wrong
-    python3 build_world.py first <the pieces it names>  &&  python3 build_world.py index  &&  python3 find_yards.py first  (then toledo, dayton)  &&  python3 ../../../web/build_life.py
+    python3 build_world.py first <the pieces it names>  &&  python3 build_world.py index  &&  python3 find_yards.py first  (then toledo, dayton)  &&  python3 truck_roads.py  &&  python3 i71_crossings.py  &&  python3 ../../../web/build_life.py
 t: meters along the middle of I-71 (the first line's own marks). m: meters along the port's way. In the yard's middle both are the same; at the start of the way m is some meters less, because a bend is longer than the straight."""
 import json, os
 import numpy as np
 FT = .3048
 SPOT = dict(name="North end", yard=353806, side=-1, off=120.0,      # the yard's middle, its side of I-71 (1 right, which is east; -1 left) and how far its main tracks lie from the middle of I-71
     level=None, fall=-.002,                                         # rail height in the yard's middle (None: as the ground lies) and the slope down toward the end of the track (less than 0: it climbs)
-    bends=[(352908, 415, None)],                                    # bends out of the middle: where each starts, its radius, how far off the middle the track lies after it (None: the yard's own). 1,350 ft is what 45 miles an hour needs (spec/numbers.json, sharpest_main_curve_ft)
+    bends=[(352908, 432, None)],                                    # bends out of the middle: where each starts, its radius, how far off the middle the track lies after it (None: the yard's own). 1,350 ft is what 45 miles an hour needs (spec/numbers.json, sharpest_main_curve_ft)
     roads=[])                                                       # roads the way has to pass over beside I-71: where, half the width kept free, level of the road, name
 UNDER = [dict(m=352453, half=35.4, name="SR 3 and Plum Creek")]     # roads and brooks that go through below I-71 close to the way (work/line-engineer/bridges_carrying_i71.csv: a bridge 232 ft long at mile 222.92 of I-71)
 STEEP, OVER = .03, 23.4 * FT                                        # steepest slope; rail over rail where it crosses: 17 ft clear, 5 of beams, 2 of deck and rail (costs.py)

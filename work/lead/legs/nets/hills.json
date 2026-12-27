@@ -1,8 +1,8 @@
 {
  "North end > Elyria-Lorain": {
-  "gap_s": 38.24,
-  "at": 17.1,
-  "nose_to_nose_s_for_ten": 44.9
+  "gap_s": 48.3,
+  "at": 6.8,
+  "nose_to_nose_s_for_ten": 54.9
  },
  "Elyria-Lorain > North end": {
   "gap_s": 41.83,

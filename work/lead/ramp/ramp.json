@@ -1,9 +1,9 @@
 {
  "upkeep_musd": {
   "first_line": [
-   58,
-   81,
-   109
+   56,
+   79,
+   106
   ],
   "whole_line": [
    87,
@@ -14,108 +14,108 @@
  "first line alone, everything built": {
   "boxes": 3326,
   "earns_musd": [
-   172,
-   255,
-   353
+   164,
+   247,
+   346
   ],
-  "times_upkeep": 3.14,
+  "times_upkeep": 3.15,
   "chance_pays_upkeep": 1.0,
   "left_musd": [
-   86,
-   174,
-   275
+   81,
+   169,
+   269
   ]
  },
  "first line alone, the mill at 3 million tons": {
   "boxes": 2570,
   "earns_musd": [
-   120,
-   180,
-   250
+   114,
+   174,
+   244
   ],
-  "times_upkeep": 2.22,
-  "chance_pays_upkeep": 0.994,
+  "times_upkeep": 2.21,
+  "chance_pays_upkeep": 0.992,
   "left_musd": [
-   32,
-   99,
-   173
+   29,
+   95,
+   169
   ]
  },
  "whole line, everything built": {
   "boxes": 3970,
   "earns_musd": [
-   213,
-   314,
-   433
+   212,
+   313,
+   432
   ],
-  "times_upkeep": 2.6,
+  "times_upkeep": 2.59,
   "chance_pays_upkeep": 0.999,
   "left_musd": [
-   83,
+   82,
    192,
-   317
+   316
   ]
  },
  "whole line, the mill at 3 million tons": {
   "boxes": 3069,
   "earns_musd": [
    140,
-   214,
-   300
+   213,
+   299
   ],
-  "times_upkeep": 1.77,
-  "chance_pays_upkeep": 0.964,
+  "times_upkeep": 1.76,
+  "chance_pays_upkeep": 0.963,
   "left_musd": [
    7,
-   93,
+   92,
    186
   ]
  },
  "the branches' own account": {
   "upkeep_musd": [
-   28,
-   40,
-   53
+   30,
+   42,
+   57
   ],
   "brings_in_musd": [
-   39,
-   58,
-   81
+   46,
+   66,
+   88
   ],
   "short_musd": [
-   -44,
-   -19,
-   5
+   -49,
+   -23,
+   1
   ],
   "left_musd": [
-   -5,
-   19,
-   44
+   -1,
+   23,
+   49
   ],
-  "chance_it_pays_its_way": 0.903
+  "chance_it_pays_its_way": 0.94
  },
  "the branches' own account, the mill at 3 million tons": {
   "upkeep_musd": [
-   28,
-   40,
-   53
+   30,
+   42,
+   57
   ],
   "brings_in_musd": [
-   20,
-   34,
-   50
+   26,
+   39,
+   56
   ],
   "short_musd": [
-   -14,
-   6,
-   25
+   -18,
+   3,
+   23
   ],
   "left_musd": [
-   -25,
-   -6,
-   14
+   -23,
+   -3,
+   18
   ],
-  "chance_it_pays_its_way": 0.316
+  "chance_it_pays_its_way": 0.407
  },
  "the loop's own account": {
   "upkeep_musd": [
@@ -138,164 +138,164 @@
  },
  "short of paying back, $M a year": {
   "first_line_alone": [
-   55,
-   222,
-   429
+   48,
+   212,
+   411
   ],
   "first_line": [
-   9,
-   182,
-   392
+   -1,
+   168,
+   370
   ],
   "whole_line": [
    163,
    397,
-   695
+   696
   ]
  },
  "the list on the first line once the branches feed it": {
   "earns_musd": [
-   203,
-   295,
-   404
+   200,
+   291,
+   398
   ],
-  "times_upkeep": 3.63
+  "times_upkeep": 3.7
  },
  "gates": {
   "dig_musd": [
-   58,
-   81,
-   109
+   56,
+   79,
+   106
   ],
-  "an_average_box_leaves": 248,
+  "an_average_box_leaves": 243,
   "a_factory_box_leaves": 88,
   "factory_boxes": 870,
-  "factory_boxes_that_would_pay_it": 3077,
+  "factory_boxes_that_would_pay_it": 2977,
   "first_line_can_carry": 3326,
   "first_line_can_carry_when_it_opens": 2570,
   "branches_musd": [
-   28,
-   40,
-   53
+   30,
+   42,
+   57
   ],
   "branches_list_boxes": 974,
-  "a_branch_box_adds": 200,
-  "branches_share_of_their_list": 0.68,
-  "branches_share_with_the_mill_at_3": 1.17,
-  "branches_boxes_of_their_list_mix": 660,
+  "a_branch_box_adds": 206,
+  "branches_share_of_their_list": 0.65,
+  "branches_share_with_the_mill_at_3": 1.07,
+  "branches_boxes_of_their_list_mix": 628,
   "branches_boxes_of_their_list_range": [
-   413,
-   660,
-   1085
+   401,
+   628,
+   1000
   ],
-  "branches_open_if_they_wait_for_the_full_mill": 2048.6,
+  "branches_open_if_they_wait_for_the_full_mill": 2048.7,
   "dig_boxes_if_shippers_keep": {
-   "10%": 1386,
-   "25%": 2315
+   "10%": 1371,
+   "25%": 2326
   }
  },
  "a box": {
   "truck": 523,
   "truck, the whole line's average trip": 530,
   "10,000 a day on the whole line": {
-   "yard": 388,
-   "port": 272,
+   "yard": 394,
+   "port": 274,
    "cheaper_yard": [
-    11,
-    27,
-    41
+    9,
+    26,
+    40
    ],
    "cheaper_port": [
-    37,
-    49,
+    36,
+    48,
     59
    ],
    "upkeep_a_box": 40,
    "boxes": 10000
   },
   "the list on the whole line": {
-   "yard": 449,
-   "port": 334,
+   "yard": 456,
+   "port": 335,
    "cheaper_yard": [
-    -4,
-    15,
-    32
+    -5,
+    14,
+    31
    ],
    "cheaper_port": [
     22,
     37,
     50
    ],
-   "upkeep_a_box": 101,
+   "upkeep_a_box": 102,
    "boxes": 3970
   },
   "the list on the first line alone": {
-   "yard": 360,
-   "port": 275,
+   "yard": 361,
+   "port": 272,
    "cheaper_yard": [
     15,
     31,
-    45
+    44
    ],
    "cheaper_port": [
-    34,
+    35,
     48,
     59
    ],
-   "upkeep_a_box": 81,
+   "upkeep_a_box": 79,
    "boxes": 3326
   },
   "the first line when it opens": {
-   "yard": 384,
-   "port": 299,
+   "yard": 385,
+   "port": 295,
    "cheaper_yard": [
     9,
     27,
     41
    ],
    "cheaper_port": [
-    28,
-    43,
-    55
+    29,
+    44,
+    56
    ],
-   "upkeep_a_box": 105,
+   "upkeep_a_box": 102,
    "boxes": 2570
   },
   "the loop's trips that kept their track, on the whole line": {
-   "yard": 418,
-   "port": 302,
+   "yard": 424,
+   "port": 303,
    "cheaper_yard": [
-    4,
-    21,
-    36
+    2,
+    20,
+    35
    ],
    "cheaper_port": [
-    30,
+    29,
     43,
     54
    ],
    "upkeep_a_box": 70,
    "boxes": 5760
   },
-  "boxes a day on the whole line for 25% cheaper": 7930,
-  "boxes a day on the whole line for 25% cheaper, ports": 2430,
-  "boxes a day on the whole line for 20% cheaper": 5210,
-  "boxes a day on the whole line for 20% cheaper, ports": 2100,
-  "boxes a day on the first line alone for 25% cheaper": 2380
+  "boxes a day on the whole line for 25% cheaper": 9180,
+  "boxes a day on the whole line for 25% cheaper, ports": 2450,
+  "boxes a day on the whole line for 20% cheaper": 5730,
+  "boxes a day on the whole line for 20% cheaper, ports": 2110,
+  "boxes a day on the first line alone for 25% cheaper": 2390
  },
  "against a driverless truck": {
   "at the fee of today, 85 cents a mile": {
    "truck": 478,
-   "ours_yard_less_theirs": -91,
-   "ours_port_less_theirs": -206,
-   "chance_ours_is_cheaper_yard": 0.96,
+   "ours_yard_less_theirs": -84,
+   "ours_port_less_theirs": -205,
+   "chance_ours_is_cheaper_yard": 0.95,
    "chance_ours_is_cheaper_port": 1.0
   },
   "at 25 cents a mile, a guess": {
    "truck": 364,
-   "ours_yard_less_theirs": 24,
-   "ours_port_less_theirs": -92,
-   "chance_ours_is_cheaper_yard": 0.32,
+   "ours_yard_less_theirs": 31,
+   "ours_port_less_theirs": -90,
+   "chance_ours_is_cheaper_yard": 0.28,
    "chance_ours_is_cheaper_port": 0.98
   }
  },
@@ -303,100 +303,100 @@
   "0%": {
    "first_line": {
     "musd": [
-     172,
-     255,
-     353
+     164,
+     247,
+     346
     ],
     "chance": 1.0,
-    "times": 3.14
+    "times": 3.15
    },
    "whole_line": {
     "musd": [
-     213,
-     314,
-     433
+     212,
+     313,
+     432
     ],
     "chance": 0.999,
-    "times": 2.6
+    "times": 2.59
    }
   },
   "10%": {
    "first_line": {
     "musd": [
-     125,
-     208,
-     306
+     117,
+     200,
+     298
     ],
-    "chance": 0.993,
-    "times": 2.56
+    "chance": 0.991,
+    "times": 2.54
    },
    "whole_line": {
     "musd": [
      155,
      256,
-     375
+     374
     ],
-    "chance": 0.981,
-    "times": 2.12
+    "chance": 0.98,
+    "times": 2.11
    }
   },
   "20%": {
    "first_line": {
     "musd": [
-     77,
-     160,
-     258
+     70,
+     153,
+     251
     ],
-    "chance": 0.927,
-    "times": 1.97
+    "chance": 0.913,
+    "times": 1.94
    },
    "whole_line": {
     "musd": [
-     98,
+     97,
      198,
      317
     ],
-    "chance": 0.87,
-    "times": 1.64
+    "chance": 0.868,
+    "times": 1.63
    }
   },
   "25%": {
    "first_line": {
     "musd": [
-     54,
-     137,
-     235
+     46,
+     129,
+     227
     ],
-    "chance": 0.842,
-    "times": 1.68
+    "chance": 0.817,
+    "times": 1.64
    },
    "whole_line": {
     "musd": [
-     69,
-     170,
-     289
+     68,
+     169,
+     288
     ],
-    "chance": 0.755,
-    "times": 1.4
+    "chance": 0.752,
+    "times": 1.39
    }
   },
   "31%": {
    "first_line": {
     "musd": [
-     25,
-     108,
-     206
+     17,
+     101,
+     199
     ],
-    "chance": 0.681,
-    "times": 1.33
+    "chance": 0.648,
+    "times": 1.28
    },
    "whole_line": {
     "musd": [
      34,
-     135,
-     254
+     134,
+     253
     ],
-    "chance": 0.577,
+    "chance": 0.573,
     "times": 1.11
    }
   }

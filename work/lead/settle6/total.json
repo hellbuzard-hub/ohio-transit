@@ -1,13 +1,13 @@
 {
  "The steel mill": {
   "boxes": 464,
-  "trips": 358,
-  "musd": 35.2,
+  "trips": 353,
+  "musd": 34.9,
   "dearer_than_truck": 0
  },
  "The chip plants": {
   "boxes": 84,
-  "trips": 67,
+  "trips": 65,
   "musd": 5.8,
   "dearer_than_truck": 0
  },
@@ -19,32 +19,32 @@
  },
  "Freight that moves today": {
   "boxes": 178,
-  "trips": 161,
-  "musd": 13.9,
+  "trips": 160,
+  "musd": 13.8,
   "dearer_than_truck": 0
  },
  "Amazon": {
   "boxes": 228,
-  "trips": 208,
-  "musd": 17.5,
+  "trips": 207,
+  "musd": 17.4,
   "dearer_than_truck": 0
  },
  "Whirlpool, parts and goods": {
   "boxes": 187,
   "trips": 109,
-  "musd": 6.1,
+  "musd": 5.6,
   "dearer_than_truck": 0
  },
  "Whirlpool, washers": {
   "boxes": 52,
-  "trips": 57,
-  "musd": 2.7,
+  "trips": 54,
+  "musd": 2.6,
   "dearer_than_truck": 0
  },
  "Lake iron plant": {
   "boxes": 239,
-  "trips": 330,
-  "musd": 35.5,
+  "trips": 317,
+  "musd": 34.1,
   "dearer_than_truck": 0
  },
  "Scrap yards at the ports": {
@@ -67,8 +67,8 @@
  },
  "Import warehouses at both ends": {
   "boxes": 91,
-  "trips": 83,
-  "musd": 6.9,
+  "trips": 79,
+  "musd": 6.6,
   "dearer_than_truck": 0
  },
  "Farm goods in the boxes going back": {
@@ -79,14 +79,14 @@
  },
  "Food and drinks campus": {
   "boxes": 154,
-  "trips": 161,
-  "musd": 19.0,
+  "trips": 156,
+  "musd": 18.4,
   "dearer_than_truck": 0
  },
  "Recycled paper mill": {
   "boxes": 57,
-  "trips": 44,
-  "musd": 1.9,
+  "trips": 43,
+  "musd": 1.8,
   "dearer_than_truck": 0
  },
  "A second train yard at Rickenbacker": {
@@ -97,8 +97,8 @@
  },
  "The mill at full size, all by box": {
   "boxes": 419,
-  "trips": 372,
-  "musd": 40.9,
+  "trips": 364,
+  "musd": 40.2,
   "dearer_than_truck": 0
  },
  "24 automated factories": {
@@ -109,208 +109,208 @@
  },
  "average boxes a day needed": {
   "all of it": [
-   3107.2022,
-   4792.1686,
-   7506.2666
+   2984.8819,
+   4604.9736,
+   7209.0251
   ],
   "prices rise": [
-   2430.9374,
-   3738.8599,
-   5839.851
+   2336.3864,
+   3594.5732,
+   5610.4873
   ],
   "Washington gives half": [
-   1939.4062,
-   2998.2506,
-   4689.0674
+   1866.2716,
+   2885.2805,
+   4510.8279
   ],
   "both": [
-   1573.2704,
-   2421.0849,
-   3769.3645
+   1514.6354,
+   2330.6732,
+   3627.5692
   ]
  },
  "sum: in sight": {
   "boxes": 1228,
-  "trips": 995,
+  "trips": 984,
   "covers": [
-   0.1094,
-   0.1779,
-   0.2807
+   0.1123,
+   0.1825,
+   0.288
   ],
   "covers_if_prices_rise": [
-   0.1406,
-   0.228,
-   0.3589
+   0.1442,
+   0.2337,
+   0.368
   ],
   "chance": 0.0,
   "covers_ohios_half": [
-   0.1753,
-   0.2842,
-   0.4497
+   0.1796,
+   0.2911,
+   0.4608
   ],
   "chance_ohios_half": 0.0,
   "covers_both": [
-   0.2178,
-   0.3522,
-   0.5549
+   0.223,
+   0.3605,
+   0.5681
   ],
   "chance_both": 1.6666666666666667e-05,
   "chance_if_prices_rise": 0.0,
-  "musd": 85
+  "musd": 84
  },
  "sum: and the new projects": {
   "boxes": 2050,
-  "trips": 1916,
+  "trips": 1882,
   "covers": [
-   0.2335,
-   0.3761,
-   0.5914
+   0.2379,
+   0.3833,
+   0.6029
   ],
   "covers_if_prices_rise": [
-   0.2995,
-   0.4819,
-   0.7561
+   0.305,
+   0.4909,
+   0.7705
   ],
-  "chance": 0.0,
+  "chance": 1.6666666666666667e-05,
   "covers_ohios_half": [
-   0.3734,
-   0.601,
-   0.9476
+   0.3797,
+   0.6115,
+   0.9651
   ],
-  "chance_ohios_half": 0.031683333333333334,
+  "chance_ohios_half": 0.03691666666666667,
   "covers_both": [
-   0.4641,
-   0.7448,
-   1.1693
+   0.472,
+   0.7576,
+   1.1897
   ],
-  "chance_both": 0.14608333333333334,
-  "chance_if_prices_rise": 0.0022166666666666667,
-  "musd": 180
+  "chance_both": 0.15975,
+  "chance_if_prices_rise": 0.0029833333333333335,
+  "musd": 176
  },
  "sum: and the train yard": {
   "boxes": 2680,
-  "trips": 2447,
+  "trips": 2413,
   "covers": [
-   0.299,
-   0.4826,
-   0.7599
+   0.306,
+   0.494,
+   0.7782
   ],
   "covers_if_prices_rise": [
-   0.3835,
-   0.6185,
-   0.9713
+   0.3924,
+   0.633,
+   0.9944
   ],
-  "chance": 0.0023166666666666665,
+  "chance": 0.003416666666666667,
   "covers_ohios_half": [
-   0.4778,
-   0.7712,
-   1.2176
+   0.4884,
+   0.7885,
+   1.2455
   ],
-  "chance_ohios_half": 0.17901666666666666,
+  "chance_ohios_half": 0.20138333333333333,
   "covers_both": [
-   0.5943,
-   0.9556,
-   1.5018
+   0.607,
+   0.9764,
+   1.5354
   ],
-  "chance_both": 0.4372333333333333,
-  "chance_if_prices_rise": 0.039233333333333335,
-  "musd": 231
+  "chance_both": 0.4672,
+  "chance_if_prices_rise": 0.04783333333333333,
+  "musd": 228
  },
  "sum: and the mill at full size": {
   "boxes": 3099,
-  "trips": 2819,
+  "trips": 2777,
   "covers": [
-   0.3536,
-   0.5679,
-   0.8913
+   0.362,
+   0.5814,
+   0.9127
   ],
   "covers_if_prices_rise": [
-   0.4535,
-   0.7279,
-   1.1392
+   0.4641,
+   0.7449,
+   1.1661
   ],
-  "chance": 0.01665,
+  "chance": 0.021883333333333334,
   "covers_ohios_half": [
-   0.5651,
-   0.9077,
-   1.4285
+   0.5777,
+   0.9281,
+   1.4606
   ],
-  "chance_ohios_half": 0.3663166666666667,
+  "chance_ohios_half": 0.39608333333333334,
   "covers_both": [
-   0.7028,
-   1.1247,
-   1.7616
+   0.7182,
+   1.1493,
+   1.8006
   ],
-  "chance_both": 0.65645,
-  "chance_if_prices_rise": 0.1267,
-  "musd": 272
+  "chance_both": 0.68365,
+  "chance_if_prices_rise": 0.14465,
+  "musd": 268
  },
  "sum: and the automated factories": {
   "boxes": 3970,
-  "trips": 3233,
+  "trips": 3191,
   "covers": [
-   0.3729,
-   0.6155,
-   0.978
+   0.382,
+   0.6309,
+   1.003
   ],
   "covers_if_prices_rise": [
-   0.4786,
-   0.7887,
-   1.2509
+   0.4901,
+   0.8081,
+   1.2825
   ],
-  "chance": 0.04198333333333333,
+  "chance": 0.05103333333333333,
   "covers_ohios_half": [
-   0.596,
-   0.9837,
-   1.5673
+   0.6097,
+   1.0068,
+   1.6057
   ],
-  "chance_ohios_half": 0.4781,
+  "chance_ohios_half": 0.50895,
   "covers_both": [
-   0.7412,
-   1.2185,
-   1.9338
+   0.758,
+   1.2468,
+   1.9798
   ],
-  "chance_both": 0.7417333333333334,
-  "chance_if_prices_rise": 0.20536666666666667,
-  "musd": 295
+  "chance_both": 0.7657166666666667,
+  "chance_if_prices_rise": 0.23083333333333333,
+  "musd": 291
  },
  "ceiling: all of today's freight switches": {
   "boxes": 4504,
-  "musd": 337,
+  "musd": 332,
   "covers": [
-   0.4269,
-   0.7024,
-   1.115
+   0.4378,
+   0.7206,
+   1.1443
   ],
   "covers_ohios_half": [
-   0.6824,
-   1.1229,
-   1.7877
+   0.6988,
+   1.1503,
+   1.8325
   ],
-  "chance_ohios_half": 0.64725
+  "chance_ohios_half": 0.6772833333333333
  },
  "share Washington must give": [
-  0.0294,
-  0.5137,
-  0.8375
+  -0.004,
+  0.4942,
+  0.8272
  ],
  "share Washington must give, payments rising with prices": [
-  -0.3684,
-  0.3116,
-  0.7691
+  -0.4162,
+  0.2834,
+  0.7546
  ],
  "first line alone, before the branches": {
   "boxes": 3326,
-  "musd": 255,
+  "musd": 247,
   "covers": [
-   0.3167,
-   0.5317,
-   0.8521
+   0.3161,
+   0.5367,
+   0.8647
   ],
   "covers_ohios_half": [
-   0.5064,
-   0.85,
-   1.3669
+   0.5052,
+   0.8565,
+   1.3849
   ]
  },
  "stay on trucks, boxes a day": {
@@ -326,90 +326,98 @@
  "all low": {
   "boxes": 3136,
   "covers": [
-   0.2516,
-   0.4274,
-   0.6881
+   0.2582,
+   0.4388,
+   0.7071
   ]
  },
  "a truck does one end": {
   "new_boxes_lost": 140,
   "new_boxes": 821,
   "covers": [
-   -0.0211,
-   0.1273,
-   0.3305
+   -0.0235,
+   0.129,
+   0.3373
   ],
   "covers_ohios_half": [
-   -0.0339,
-   0.2038,
-   0.5295
+   -0.0376,
+   0.2062,
+   0.5396
   ]
  },
- "upkeep musd": 121,
+ "upkeep musd": 117,
  "all high": {
   "boxes": 6023,
   "covers": [
-   0.6319,
-   1.0228,
-   1.6096
+   0.6476,
+   1.0487,
+   1.6512
   ]
  },
  "the mill at 40% by box, factories in": {
   "boxes": 3551,
   "covers": [
-   0.3181,
-   0.5302,
-   0.8469
+   0.3259,
+   0.5436,
+   0.8688
   ],
   "covers_ohios_half": [
-   0.5085,
-   0.8471,
-   1.3568
+   0.5203,
+   0.8675,
+   1.3906
   ]
  },
  "without the automated factories": {
   "boxes": 3099,
-  "trips": 2819,
+  "trips": 2777,
   "covers": [
-   0.3536,
-   0.5679,
-   0.8913
+   0.362,
+   0.5814,
+   0.9127
   ],
   "covers_if_prices_rise": [
-   0.4535,
-   0.7279,
-   1.1392
+   0.4641,
+   0.7449,
+   1.1661
   ],
-  "chance": 0.01665,
+  "chance": 0.021883333333333334,
   "covers_ohios_half": [
-   0.5651,
-   0.9077,
-   1.4285
+   0.5777,
+   0.9281,
+   1.4606
   ],
-  "chance_ohios_half": 0.3663166666666667,
+  "chance_ohios_half": 0.39608333333333334,
   "covers_both": [
-   0.7028,
-   1.1247,
-   1.7616
+   0.7182,
+   1.1493,
+   1.8006
   ],
-  "chance_both": 0.65645,
-  "chance_if_prices_rise": 0.1267,
-  "musd": 272
+  "chance_both": 0.68365,
+  "chance_if_prices_rise": 0.14465,
+  "musd": 268
  },
  "without the mill": {
   "boxes": 2683,
   "covers": [
-   0.1986,
-   0.3442,
-   0.5605
+   0.2039,
+   0.3539,
+   0.5767
   ],
   "covers_ohios_half": [
-   0.3181,
-   0.5501,
-   0.898
+   0.3261,
+   0.5648,
+   0.9227
   ]
  },
- "need_half_musd": 299,
- "need_musd": 477,
- "need_rise_musd": 372
+ "need_half_musd": 288,
+ "need_musd": 458,
+ "need_rise_musd": 358,
+ "lake iron by truck": {
+  "road_miles": 31.8,
+  "usd_a_box": [
+   246,
+   302,
+   369
+  ]
+ }
 }

@@ -8,7 +8,7 @@
   function draw() {
     const W = Math.min(host.clientWidth, 620), small = W < 480, tiny = W < 320, left = tiny ? 34 : small ? 22 : 78, f = (W - left - (tiny ? 24 : 12)) / ((x1 - x0) * k), H = Math.round((y1 - y0) * f + 22), X = p => (left + (p[0] - x0) * k * f).toFixed(1), Y = p => (14 + (y1 - p[1]) * f).toFixed(1), path = (p, z = '') => 'M' + p.map(q => X(q) + ' ' + Y(q)).join('L') + z;
     const line = (ls, c) => ls.map(l => `<path class="${c}" d="${path(l.pts || l)}"/>`).join(''), name = (p, t, dx, dy, an, c) => `<text class="${c}" x="${+X(p) + dx}" y="${+Y(p) + dy}" text-anchor="${an || 'start'}">${t}</text>`;
-    let b = `<path class="st" d="${path(out, 'Z')}"/>` + line(rest, 'rest') + line(first, 'casing') + line(first, 'first') + line(branch, 'casing') + line(branch, 'branch');
+    let b = `<path class="st" d="${path(out, 'Z')}"/>` + line(rest, 'rest') + line([...first, ...branch], 'casing') + line(branch, 'branch') + line(first, 'first');
     if (!small) b += O.wait.map(([t, p]) => { const [dx, dy, an] = SIDE[t]; return `<circle class="wait" cx="${X(p)}" cy="${Y(p)}" r="3.5"/>` + name(p, t, dx, dy, an, 'soft'); }).join('');
     b += CITY.map(([t, p, dx, dy, an]) => `<rect class="city" x="${+X(p) - 4.5}" y="${+Y(p) - 4.5}" width="9" height="9"/>` + name(p, t, dx, dy, an, 'big')).join('');
     host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Map of Ohio. The first line runs from Cincinnati past Columbus to Cleveland. One branch runs from Cleveland to Toledo, the other from Jeffersonville to Dayton. The loop they replaced is dashed.">${b}</svg>`;

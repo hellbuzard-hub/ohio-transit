@@ -2,9 +2,9 @@
 
 **One picture machine.** The page runs one 3D picture at a time. The film (`web/real/life.js`) owns it and lends it to "Every place up close" (`web/real/spots.js`), with `lend` and `home`. Scroll back to the film and it goes on by itself, unless it was paused.
 
-**The film.** `makeLife(host, {quality, dpr, debug, play, keep, base})`. `story()` picks about 25 moments out of one cart's life, `atDay(t)` gives the moment for any date, `after(p)` the next one in order. The life itself comes from `web/real/record.js`: one number in, the same life out every time. `node web/real/record-test.js` draws 300 lives and compares them with the plan.
+**The film.** `makeLife(host, {quality, dpr, debug, play, keep, base})`. `story()` picks about 26 moments out of one cart's life, `atDay(t)` gives the moment for any date, `after(p)` the next one in order. The life itself comes from `web/real/record.js`: one number in, the same life out every time. `node web/real/record-test.js` draws 300 lives and compares them with the plan.
 
-**The land.** `build_world.py` packs heights every 50 m, fields, woods, roads, streams and houses from public maps for all 338 miles into `web/data/land/`, a piece at a time. After `python3 work/lead/world/build_world.py index`, always run `find_yards.py first`, `find_yards.py toledo` and `find_yards.py dayton`, because the index step drops the yards.
+**The land.** `build_world.py` packs heights every 50 m, fields, woods, roads, streams and houses from public maps for all 338 miles into `web/data/land/`, a piece at a time. After `python3 work/lead/world/build_world.py index`, always run `find_yards.py first`, `find_yards.py toledo` and `find_yards.py dayton`, then `truck_roads.py` (the road from every yard's gate to the nearest public road) and `i71_crossings.py` (which roads pass under I-71 near Cleveland and which go over it), because the index step drops all of these.
 
 **Two mile scales on the first line. Mind this.** In `work/route-own/profile_own.csv` the column `mile` is the plan's fixed 227-mile scale. The true distance along the drawn line differs from it by up to 1.4 miles. Its longitude and latitude are true. We once read heights by that column as if it were the true distance, and the track lay up to 89 feet under or above the ground. `node work/lead/world/check_heights.js` now checks every 40 m of all three lines.
 
@@ -16,7 +16,11 @@
 - `web/realland.html`, `web/realride.html`, `web/realtest.html`: a piece of land, one scene of a trip, one model.
 - Take pictures with `bash work/lead/world/shot.sh <folder> "<name>|<url>|<width>|<height>[|@script.js]"`. One hidden browser at a time.
 
-**Cleveland's yard** stands at true mile 219.7, west of I-71, in Medina County, not at the end of the line: every strip nearer the end is a park or has homes close by. `work/lead/north_yard/find.py` (search), `parks.py` (parks and protected land), `farther.py` (what it costs), `work/lead/world/port_way.py` (its way out of the middle of the highway).
+**Cleveland's yard** stands at true mile 219.7, west of I-71, in Medina County, not at the end of the line: every strip nearer the end is a park or has homes close by. `work/lead/north_yard/find.py` (search), `parks.py` (parks and protected land), `farther.py` (what it costs), `work/lead/world/port_way.py` (its way out of the middle of the highway). The first line ends there. The tracks that go on north in the middle of I-71 come with the branch to Toledo; the 3D shows the finished plan, so they are drawn, and the text says they come later.
+
+**Roads across I-71 near Cleveland.** Six roads and a river pass under the highway and our tracks, seven old bridges go over (`i71_crossings.py`, from Ohio's bridge list). The ground in `web/data/land/` doesn't know the openings, so `land.js` digs them (`roadLow`, `dug`) and `way.js` draws the bridges. How deep a road lies there is our guess: 16 ft of room.
+
+**Truck roads.** Every yard has a gate and a road to the nearest public road, 4.2 miles in all. `truck_roads.py` finds the cheapest way over the real ground and keeps away from houses. Nobody has walked them.
 
 **Rivers** lie on the ground that is drawn. A named river has a width set by eye (guess). **Grass** close to the track is drawn blade by blade and thins out with distance.
 
