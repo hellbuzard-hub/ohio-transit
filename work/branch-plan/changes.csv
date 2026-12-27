@@ -1,0 +1,83 @@
+key,old value,new value,low,high,reason,unit,old range,a number changed
+string_cars,10,10,,,only the note: strings hold 6.4 cars on average now (5.5 with the loop),cars,,no
+swarm_drag,0.604,0.498,0.464,0.541,"longer strings, so less air drag; measured in the same program for both plans",of solo drag,0.563 to 0.656,yes
+avg_trip_mi,135.1,137.4,97.0,156.0,"average trip on the first line and two branches; city-end links not counted, as before",mi,95 to 153,yes
+empty_run,0.082,0.039,0.02,0.12,"no far towns on a ring that run short of cars; days with no box moved, as before",extra miles run empty,0.04 to 0.26,yes
+new_line_mi,670,337.8,,,"first line 227.3 + Toledo branch 92.7 + Dayton branch 17.8, drawn on real land",mi,,yes
+i71_share,0.53,0.845,,,"a branch has no way round, so almost every trip uses the first line",of box-miles,,yes
+grid_connections,10,13,,,"the first line carries 1.6 times the car-miles; with ten and one part out, 876 A where 550 are allowed","on I-71, 50 MW each",,yes
+line_cost_musd_per_mile,23.8,23.8,19.0,41.4,value unchanged; unit and note say it is history: the loop was priced at it,$ million a mile in the middle of a highway,19.0 to 41.4,no
+i71_line_cost_musd,5403,5403,4303,9407,"value unchanged; note says it is the first plan, in the middle of I-71",$ million,4303 to 9407,no
+port_stands,3620,3530,,,"a stand for the boxes at each port's own busiest quarter hour, on the new network",stands,,yes
+port_machines,452,441,,,one pair of carts for each 8 stands,machines,,yes
+end_link_mi,4.48,6.82,4.7,7.6,"43% of all ends are now in Cleveland and Cincinnati, past the line's ends",mi,3.1 to 5.0,yes
+truck_trip_mi,121.7,123.7,91.0,137.0,road miles of the same trips on the new network,road mi,90 to 135,yes
+cars_owned,4333,4333,,,"same number, now for the plan with 16.5% of boxes out of the rush",cars,,no
+power_line_mix_musd,1477,1477,493,3242,"value unchanged; the note names the three extra grid connections ($94 million, priced in the 10,000-a-day bill)",$ million,493 to 3242,no
+truck_cost_box,523,530,447,636,the new average trip is 2 road miles longer,$ a box,441 to 627,yes
+swarm_cost_box,276,273,239,310,"shorter empty runs and less drag, but a truck trip at Dayton and Toledo","$ a box, public pays line and power, a port at both doors",237 to 319,yes
+swarm_cost_box_all_in,722,472,397,573,half the miles to pay back,"$ a box, boxes pay for everything, a port at both doors",575 to 940,yes
+break_even_whole_line,16930,7910,4910,13550,half the miles to pay back,"boxes a day, all paid back, a port at both doors",10490 to 29680,yes
+bill_10000_musd,27000,14200,10100,20200,337.5 miles priced instead of 695,"$ million, whole line at 10,000 a day",19500 to 38700,yes
+start_charge,0.75,0.75,,,value unchanged; note has the new battery test with the branches' boxes on the first line,"of full, least, to leave port",,no
+strip_generators,45,45,,,value unchanged; note adds about 22 on the branches,"100 kW each, one a strip",,no
+long_block_on_time,0.606,0.422,0.409,0.874,two branches have no way round; worst spot is now New Albany to Mansfield,"of boxes within an hour of plan, both tracks shut 14.5 hours at the worst spot",0.59 to 0.771,yes
+junction_wait_min,0.8,0.7,0,4.9,measured again on the new network,"minutes, average, at Columbus South, 10,000 a day",0 to 6.0,yes
+jobs_running,1600,1340,1250,1590,"same rules by the mile, the car and the stand; fewer miles","jobs at 10,000 a day",1407 to 1850,yes
+public_part_musd,23200,10500,7600,15100,337.5 miles priced instead of 695,$ million,17000 to 33600,yes
+ohio_half_musd_a_year,756,343,244,493,half of the smaller public part,$ million a year for 30 years,548 to 1098,yes
+public_usd_a_box,444,198,140,284,half the public money over the same boxes,"$ of public money a box at 10,000 a day",319 to 641,yes
+freight_in_sight,3090,3090,1330,3400,value unchanged; the note says it is a loose count,"boxes a day we can point to, all guesses",1330 to 3400,no
+driving_jobs_lost,6300,6400,,,same rule on the new average trip; the short trips at Dayton and Toledo give some back,"truck driving jobs at stake at 10,000 a day",,yes
+ready_10000,2047,2043,2039,2050,the branches open sooner than the loop did,"year the whole line can carry 10,000 boxes a day",2039 to 2057,yes
+save_usd_a_box,162,142,48,255,same terms as cheaper_pct,"$ a box below a truck, swap yards at city ends",68 to 273,yes
+line_itself_musd,20800,9100,6700,12700,337.5 miles priced instead of 695,"$ million, built once",15600 to 29400,yes
+bought_in_batches_musd,5900,4800,3200,7100,about the same cars and stands; fewer power stations,"$ million, cars, ports and power stations",3800 to 8900,yes
+cheaper_pct_sixth_empty,16,11,,,"same terms as cheaper_pct, trucks a sixth empty",% below a truck if trucks run only a sixth of their miles empty,,yes
+dead_strip_mph,35,35,,,value unchanged; note has the new battery test,"mph past dead power strips, from the strip before to the one after",,no
+worst_battery_left,0.169,0.201,,,tested again with the branches' boxes on the first line; the three extra grid connections help,"of full, the worst car on the worst day",,yes
+power_avg_mw,91,89,73,126,"power model on the new network: 75 MW first line, 14 branches","MW, whole line at 10,000 a day, average day",75 to 129,yes
+list_boxes_a_day,4522,3970,,,about 540 boxes a day have one end in a town the plan no longer reaches,boxes a day if everything on the list is built,,yes
+list_earns_musd,298,295,,,smaller car and port upkeep with the longer strings; a few boxes change their other end,$ million a year for the first line,,yes
+sea_line_musd,23488,23488,17499,33099,value unchanged; the note names the new whole bill,"$ million, track, power, stops, rescue",17499 to 33099,no
+sea_line_boxes_a_day,4349,4344,3081,6303,the port and car costs in its sum moved a little,boxes a day end to end to match a truck,3084 to 6311,yes
+cleveland_link_musd,445,445,348,558,"value unchanged; fewer Cleveland boxes in sight (349, was 408)","$ million, 16.7 miles from I-71 to Clark Yard",348 to 558,no
+toledo_spur_musd,165,165,133,207,"value unchanged; it now leaves the branch, not the loop","$ million, 11.7 miles to the docks",133 to 207,no
+on_time_normal,0.9971,0.9999,,,measured again on the new network,"of boxes within an hour of plan, 10,000 a day, ordinary day",,yes
+on_time_track_shut,0.9621,0.9588,0.952,0.9999,"measured again, every track shut in turn, the branches' too; needs one box in six out of the rush","of boxes within an hour of plan, 10,000 a day, the worst track shut 2 hours at the worst hour, 10 am",0.9529 to 0.9971,yes
+cars_for_worst_day,4333,4333,,,same number: enough once 16.5% of boxes leave the rush,"cars owned, to stay on time on the worst day too",,no
+rush_moved,0.099,0.165,0.099,0.231,"with 9.9%, 36 of 624 days fall under 95% on time; with 16.5% none of 3,744",of boxes moved out of the busiest hours,0.033 to 0.165,yes
+wet_mph,44,44,37,44,value unchanged; the note points to the new wet-day test in wet_extra_min,"mph on flat track when the rail is wet; 42 down 1%, 39 down 2%, 37 down 3%",37 to 44,no
+wet_extra_min,10.0,10.0,,,"same value, now worked out on the branches' own hills","minutes more on an average trip, only when the rail is wet",,no
+fire_reopen_goal_h,2,2,,,value unchanged; note has the new on-time numbers,"hours, both tracks open again after a fire",,no
+truck_miles_worth_musd,27,24,,,fewer truck miles leave the road: the list has fewer boxes,"$ million a year, what the truck miles we take off the road cost everybody else",,yes
+crew_usd_box,78,78,66,95,value unchanged; the saving in the note is new,$ a box with two people on every string,66 to 95,no
+megalopolis_tax_years,6.5,2.9,1.9,4.7,less public money to raise,"years at 6% to pay the whole public part in cash, no loan",4.3 to 10.4,yes
+upkeep_i71_musd,81,81,,,value unchanged; the note has the new freight list,$ million a year the first line must earn once the tax has paid for it,,no
+factories_mw,263,263,,,value unchanged; the note has the smaller line in Ohio's power sum,"megawatts, the 24 factories, average",,no
+loop_gate_tax,3390,3390,2070,5820,history: the loop was dropped,"average boxes a day riding the first line or signed for the loop, before the loop starts",2070 to 5820,no
+upkeep_whole_musd,249,121,87,162,"first line 81 + branches 40, was 81 + 167 for the loop","$ million a year to keep the whole line running, once the tax has paid for it",179 to 334,yes
+whole_line_earns_musd,374,314,213,433,"fewer boxes on the list have track at both ends, and truck trips at Dayton and Toledo are paid first",$ million a year the whole line earns with every project in the plan built,257 to 512,yes
+first_line_carries,3326,3326,,,value unchanged; unit and note say branches,"boxes a day the first line can carry before the branches exist, everything in the plan built",,no
+loop_short_musd,49,49,-13,115,history: the loop was dropped,$ million a year the loop falls short of its own upkeep,-13 to 115,no
+gift_whole_musd,1208,397,163,695,far less to pay back,$ million a year the freight falls short of paying back the whole line,758 to 1865,yes
+cheaper_pct_counted,0,16,-3,33,now the first line and two branches,"% below a truck on the whole line with the boxes we can count, swap yards at the city ends",-26 to 21,yes
+branches_mi,163.5,110.5,,,measured on real land; was a guess of 163.5,miles of new line in the two branches,,yes
+branches_public_musd,12800,10500,7600,15100,"measured price in place of the loop's price a mile, 110.5 miles in place of 163.5",$ million of public money for the first line and the two branches,9300 to 18500,yes
+branches_own_way_pct,81,90,,,fewer miles to keep up; truck trips at Dayton and Toledo now paid,% chance that the two branches pay their own upkeep with every project in the plan built,,yes
+branches_upkeep_musd,140,121,87,162,fewer miles to keep up,$ million a year to keep the first line and the two branches running,100 to 188,yes
+branches_earn_musd,330,314,213,433,truck trips at Dayton and Toledo are paid first; Lorain's iron goes round by Cleveland,$ million a year the first line and the two branches earn with every project in the plan built,228 to 450,yes
+branches_tax_years,3.6,2.9,1.9,4.7,less public money to raise,years of the megalopolis tax for the first line and the two branches,2.4 to 5.8,yes
+branches_cheaper_pct,15,16,-3,33,"smaller upkeep a box, less the new truck trips","% below a truck with the boxes we can count on the first line and two branches, swap yards at the city ends",-5 to 32,yes
+branches_open,2043,2043,2039,2050,"the middle year stays, the late end comes a year sooner",year all five cities are joined by the two branches,2039 to 2051,yes
+branches_carry,10000,10000,,,"tested on the measured network: 3,900 working cars, not 4,300, but one box in six out of the rush",boxes a day the first line and two branches carry inside our rule,,no
+trial_loads_a_day,91,91,,,value unchanged; the note has 27% and 11%,loads a day that pay for the trial's desk,,no
+bill_all_45_over_busd,35.6,18.8,,,45% on the smaller bill,$ billion if every price runs 45% over,,yes
+rush_nobody_waits_on_time,0.9489,0.9186,0.8873,0.9997,measured again on the new network,"of boxes within an hour of plan, worst track shut for 2 hours at 10 am, if no shipper agrees to wait",0.9347 to 0.9944,yes
+trucks_on_call,180,230,,,"with both tracks shut there is no way round, so more boxes stand still",hired trucks for the most urgent tenth of the boxes when both tracks are shut 14.5 hours,,yes
+driver_fund_usd_a_box,2,2,,,value unchanged; the note has the boxes we count now,$ a box for new training for truck drivers,,no
+branches_gate_musd,59,40,28,53,the measured branches cost less to keep up,$ million a year that signed boxes to and from the two branches must pay before anyone digs them,42 to 79,yes
+cheaper_pct_first_line,24,24,6,39,value unchanged; the note is new,"% below a truck on the first line alone with the boxes we can count, swap yards at the city ends",6 to 39,no
+branches_gate_boxes,,660,410,1080,new: the starting rule in boxes a day,"boxes a day to and from the two branches, signed before anyone digs them",,yes
+results.named_boxes,92,92,21,257,value unchanged; the note says only 35 of them still have track at both ends,boxes a day from named shippers,21 to 257,no
+results.cheaper_pct,31,27,0,41,"more boxes end in Cleveland or Cincinnati, and Dayton and Toledo boxes pay a truck for the last miles; that outweighs the smaller upkeep","% below a truck, door to door, when the public pays for line and power",0 to 45,yes

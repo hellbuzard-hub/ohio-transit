@@ -1,0 +1,184 @@
+[
+ {
+  "line": "dayton",
+  "yard": "Dayton",
+  "true_mile": 16.46,
+  "lon_lat": [
+   -83.91157,
+   39.64635
+  ],
+  "park_m": 9999,
+  "park": "none within a mile",
+  "buildings_150m": 4,
+  "buildings_300m": 21
+ },
+ {
+  "line": "first",
+  "yard": "South end",
+  "true_mile": 4.32,
+  "lon_lat": [
+   -84.1879,
+   39.40719
+  ],
+  "park_m": 1471,
+  "park": "Tecumseh Trails Park (Lebanon City Parks)",
+  "buildings_150m": 8,
+  "buildings_300m": 34
+ },
+ {
+  "line": "first",
+  "yard": "Clinton County park",
+  "true_mile": 25.77,
+  "lon_lat": [
+   -83.82182,
+   39.50845
+  ],
+  "park_m": 9999,
+  "park": "none within a mile",
+  "buildings_150m": 0,
+  "buildings_300m": 7
+ },
+ {
+  "line": "first",
+  "yard": "Jeffersonville",
+  "true_mile": 41.5,
+  "lon_lat": [
+   -83.56993,
+   39.61457
+  ],
+  "park_m": 9999,
+  "park": "none within a mile",
+  "buildings_150m": 0,
+  "buildings_300m": 10
+ },
+ {
+  "line": "first",
+  "yard": "Rickenbacker",
+  "true_mile": 80.62,
+  "lon_lat": [
+   -82.9345,
+   39.76883
+  ],
+  "park_m": 9999,
+  "park": "none within a mile",
+  "buildings_150m": 3,
+  "buildings_300m": 21
+ },
+ {
+  "line": "first",
+  "yard": "New Albany",
+  "true_mile": 114.3,
+  "lon_lat": [
+   -82.70653,
+   40.09004
+  ],
+  "park_m": 9999,
+  "park": "none within a mile",
+  "buildings_150m": 4,
+  "buildings_300m": 17
+ },
+ {
+  "line": "first",
+  "yard": "Morrow County park",
+  "true_mile": 145.42,
+  "lon_lat": [
+   -82.71648,
+   40.48823
+  ],
+  "park_m": 791,
+  "park": "protected land in private hands (private or not known)",
+  "buildings_150m": 8,
+  "buildings_300m": 14
+ },
+ {
+  "line": "first",
+  "yard": "Mansfield",
+  "true_mile": 165.42,
+  "lon_lat": [
+   -82.4771,
+   40.70051
+  ],
+  "park_m": 9999,
+  "park": "none within a mile",
+  "buildings_150m": 25,
+  "buildings_300m": 66
+ },
+ {
+  "line": "first",
+  "yard": "Medina County park",
+  "true_mile": 189.79,
+  "lon_lat": [
+   -82.12623,
+   40.90489
+  ],
+  "park_m": 454,
+  "park": "protected land in private hands (private or not known)",
+  "buildings_150m": 2,
+  "buildings_300m": 15
+ },
+ {
+  "line": "first",
+  "yard": "North end",
+  "true_mile": 219.74,
+  "lon_lat": [
+   -81.79518,
+   41.2057
+  ],
+  "park_m": 402,
+  "park": "protected land in private hands (private or not known)",
+  "buildings_150m": 3,
+  "buildings_300m": 13
+ },
+ {
+  "line": "toledo",
+  "yard": "Elyria-Lorain",
+  "true_mile": 20.84,
+  "lon_lat": [
+   -82.18569,
+   41.33137
+  ],
+  "park_m": 1771,
+  "park": "protected land in private hands (private or not known)",
+  "buildings_150m": 0,
+  "buildings_300m": 0
+ },
+ {
+  "line": "toledo",
+  "yard": "Sandusky-Norwalk",
+  "true_mile": 44.32,
+  "lon_lat": [
+   -82.61716,
+   41.31093
+  ],
+  "park_m": 203,
+  "park": "protected land in private hands (private or not known)",
+  "buildings_150m": 0,
+  "buildings_300m": 15
+ },
+ {
+  "line": "toledo",
+  "yard": "Clyde",
+  "true_mile": 63.59,
+  "lon_lat": [
+   -82.96242,
+   41.34758
+  ],
+  "park_m": 9999,
+  "park": "none within a mile",
+  "buildings_150m": 0,
+  "buildings_300m": 20
+ },
+ {
+  "line": "toledo",
+  "yard": "Toledo",
+  "true_mile": 91.93,
+  "lon_lat": [
+   -83.44702,
+   41.51166
+  ],
+  "park_m": 9999,
+  "park": "none within a mile",
+  "buildings_150m": 7,
+  "buildings_300m": 33
+ }
+]

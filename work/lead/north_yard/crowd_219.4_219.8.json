@@ -1,0 +1,50 @@
+{
+ "strips": 77,
+ "least_crowded": [
+  {
+   "mile": 219.8,
+   "side": "west",
+   "off_m": 400,
+   "buildings_taken": 0,
+   "falls_m": 6.6,
+   "buildings_150m": 0,
+   "buildings_300m": 2
+  },
+  {
+   "mile": 219.6,
+   "side": "west",
+   "off_m": 220,
+   "buildings_taken": 0,
+   "falls_m": 7.0,
+   "buildings_150m": 0,
+   "buildings_300m": 4
+  },
+  {
+   "mile": 219.65,
+   "side": "west",
+   "off_m": 220,
+   "buildings_taken": 0,
+   "falls_m": 4.5,
+   "buildings_150m": 0,
+   "buildings_300m": 4
+  },
+  {
+   "mile": 219.6,
+   "side": "west",
+   "off_m": 170,
+   "buildings_taken": 0,
+   "falls_m": 6.4,
+   "buildings_150m": 0,
+   "buildings_300m": 6
+  },
+  {
+   "mile": 219.65,
+   "side": "west",
+   "off_m": 270,
+   "buildings_taken": 0,
+   "falls_m": 4.1,
+   "buildings_150m": 0,
+   "buildings_300m": 6
+  }
+ ]
+}

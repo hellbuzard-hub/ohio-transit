@@ -1,0 +1,87 @@
+{
+"cut_off": [
+{
+"homes": 1,
+"from_mile": 0.66,
+"to_mile": 0.66,
+"side": "north",
+"streets_miles": 0.16
+},
+{
+"homes": 2,
+"from_mile": 5.27,
+"to_mile": 5.27,
+"side": "north",
+"streets_miles": 0.24
+},
+{
+"homes": 38,
+"from_mile": 3.01,
+"to_mile": 3.41,
+"side": "north",
+"streets_miles": 1.15
+},
+{
+"homes": 31,
+"from_mile": 169.34,
+"to_mile": 169.79,
+"side": "north",
+"streets_miles": 0.51
+},
+{
+"homes": 23,
+"from_mile": 165.95,
+"to_mile": 166.11,
+"side": "north",
+"streets_miles": 0.39
+},
+{
+"homes": 9,
+"from_mile": 172.52,
+"to_mile": 173.05,
+"side": "north",
+"streets_miles": 1.46
+},
+{
+"homes": 12,
+"from_mile": 108.77,
+"to_mile": 109.18,
+"side": "north",
+"streets_miles": 1.06
+}
+],
+"keep_open": [
+{
+"id": 16,
+"mile": 3.02,
+"name": "TR 16 LEBANON"
+},
+{
+"id": 219,
+"mile": 109.3,
+"name": "TR 148 WESLEYAN CHURCH"
+},
+{
+"id": 362,
+"mile": 165.88,
+"name": "TR 318 KEEFER"
+},
+{
+"id": 373,
+"mile": 169.33,
+"name": "TR 297 DAY"
+},
+{
+"id": 388,
+"mile": 173.64,
+"name": "CR 92 CRIDER"
+}
+],
+"closed": 51,
+"homes_saved": 113,
+"add_musd": [
+19.7,
+23.1,
+36.6
+]
+}

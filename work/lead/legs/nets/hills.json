@@ -1,0 +1,52 @@
+{
+ "North end > Elyria-Lorain": {
+  "gap_s": 38.24,
+  "at": 17.1,
+  "nose_to_nose_s_for_ten": 44.9
+ },
+ "Elyria-Lorain > North end": {
+  "gap_s": 41.83,
+  "at": 3.85,
+  "nose_to_nose_s_for_ten": 48.5
+ },
+ "Elyria-Lorain > Sandusky-Norwalk": {
+  "gap_s": 43.43,
+  "at": 11.2,
+  "nose_to_nose_s_for_ten": 50.0
+ },
+ "Sandusky-Norwalk > Elyria-Lorain": {
+  "gap_s": 43.43,
+  "at": 12.82,
+  "nose_to_nose_s_for_ten": 50.0
+ },
+ "Sandusky-Norwalk > Clyde": {
+  "gap_s": 38.54,
+  "at": 9.98,
+  "nose_to_nose_s_for_ten": 45.2
+ },
+ "Clyde > Sandusky-Norwalk": {
+  "gap_s": 38.29,
+  "at": 16.55,
+  "nose_to_nose_s_for_ten": 44.9
+ },
+ "Clyde > Toledo": {
+  "gap_s": 37.0,
+  "at": 26.05,
+  "nose_to_nose_s_for_ten": 43.6
+ },
+ "Toledo > Clyde": {
+  "gap_s": 37.49,
+  "at": 3.81,
+  "nose_to_nose_s_for_ten": 44.1
+ },
+ "Jeffersonville > Dayton": {
+  "gap_s": 39.55,
+  "at": 16.1,
+  "nose_to_nose_s_for_ten": 46.2
+ },
+ "Dayton > Jeffersonville": {
+  "gap_s": 42.86,
+  "at": 3.85,
+  "nose_to_nose_s_for_ten": 49.5
+ }
+}

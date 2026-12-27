@@ -31,26 +31,26 @@
    369
   ],
   "covers": [
-   0.326,
-   0.5472,
-   0.8711
+   0.3262,
+   0.5428,
+   0.8607
   ],
   "covers_half": [
-   0.5345,
-   0.8956,
-   1.4296
+   0.5348,
+   0.8885,
+   1.4118
   ],
-  "chance_half": 0.35565,
+  "chance_half": 0.3441666666666667,
   "covers_both": [
-   0.6701,
-   1.1192,
-   1.7819
+   0.671,
+   1.1104,
+   1.759
   ],
-  "chance_both": 0.6411333333333333,
+  "chance_both": 0.6326166666666667,
   "washington": [
-   0.1655,
-   0.5819,
-   0.8637
+   0.1787,
+   0.5875,
+   0.8632
   ],
   "boxes_a_day": [
    3535,
@@ -58,24 +58,24 @@
    8588
   ],
   "covers_half, 5% off the truck price": [
-   0.4675,
-   0.8132,
-   1.3258
+   0.4706,
+   0.8087,
+   1.3124
   ],
   "covers_both, 5% off the truck price": [
-   0.5871,
-   1.0156,
-   1.6523
+   0.5903,
+   1.0106,
+   1.6339
   ],
   "covers_half, 10% off the truck price": [
-   0.4,
-   0.7301,
-   1.2233
+   0.4058,
+   0.7291,
+   1.2116
   ],
   "covers_both, 10% off the truck price": [
-   0.5014,
-   0.9126,
-   1.5238
+   0.5088,
+   0.9113,
+   1.5101
   ]
  },
  "on its own land": {
@@ -100,26 +100,26 @@
    320
   ],
   "covers": [
-   0.3923,
-   0.6515,
-   1.0358
+   0.3929,
+   0.6465,
+   1.0236
   ],
   "covers_half": [
-   0.6204,
-   1.0311,
-   1.6463
+   0.6212,
+   1.0228,
+   1.6255
   ],
-  "chance_half": 0.5395,
+  "chance_half": 0.5291833333333333,
   "covers_both": [
-   0.769,
-   1.2728,
-   2.0259
+   0.7698,
+   1.263,
+   1.9986
   ],
-  "chance_both": 0.7841333333333333,
+  "chance_both": 0.77945,
   "washington": [
-   -0.0484,
-   0.4734,
-   0.8261
+   -0.0318,
+   0.4803,
+   0.8257
   ],
   "boxes_a_day": [
    2972,
@@ -127,33 +127,33 @@
    7119
   ],
   "covers_half, 5% off the truck price": [
-   0.5435,
-   0.936,
-   1.5259
+   0.5463,
+   0.9311,
+   1.5101
   ],
   "covers_both, 5% off the truck price": [
-   0.6734,
-   1.1559,
-   1.8785
+   0.6768,
+   1.1493,
+   1.8562
   ],
   "covers_half, 10% off the truck price": [
-   0.4642,
-   0.8411,
-   1.4086
+   0.4708,
+   0.8399,
+   1.3944
   ],
   "covers_both, 10% off the truck price": [
-   0.5744,
-   1.0379,
-   1.7329
+   0.5829,
+   1.0366,
+   1.7162
   ]
  },
  "gap, Washington gives half, $M a year": [
-  -114,
-  34,
+  -109,
+  37,
   198
  ],
  "acres on our ten sites": 1940,
- "rent an acre a year to close it": 17716,
+ "rent an acre a year to close it": 18929,
  "1 aboard": {
   "usd_a_box": [
    32.8176,
@@ -165,7 +165,7 @@
    6173,
    10105
   ],
-  "save_yard": 123
+  "save_yard": 103
  },
  "2 aboard": {
   "usd_a_box": [
@@ -178,12 +178,12 @@
    7148,
    12374
   ],
-  "save_yard": 84
+  "save_yard": 64
  },
  "most the first line may cost, Washington pays half, $M": [
-  2359,
-  6060,
-  10330
+  2371,
+  5972,
+  10126
  ],
  "drivers' fund, $M": 110,
  "drivers' fund, $ a box over ten years": 3.67

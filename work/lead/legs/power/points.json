@@ -1,0 +1,76 @@
+{
+ "price_musd": [
+  49.8,
+  93.8,
+  234.6
+ ],
+ "limit_amps": 550.0,
+ "ten": {
+  "most_amps": 876,
+  "most_volts_lost_pct": 14.2,
+  "over_the_limit": {
+   "connection at mile 41 out": 656,
+   "connection at mile 76 out": 735,
+   "connection at mile 140 out": 567,
+   "connection at mile 170 out": 696,
+   "connection at mile 206 out": 641,
+   "connection at mile 226 out": 625,
+   "cable cut north of mile 41": 876,
+   "cable cut north of mile 76": 553,
+   "cable cut north of mile 140": 680,
+   "cable cut north of mile 170": 755
+  },
+  "cases": 20
+ },
+ "added": [
+  {
+   "route_mile": 60.7,
+   "miles_off": 4.89,
+   "name": "no name on the map",
+   "kv": 345,
+   "operator": "not shown on the map",
+   "link": "https://www.openstreetmap.org/way/579986229",
+   "lon": -83.1769743,
+   "lat": 39.7123467
+  },
+  {
+   "route_mile": 181.8,
+   "miles_off": 2.79,
+   "name": "no name on the map",
+   "kv": 138,
+   "operator": "not shown on the map",
+   "link": "https://www.openstreetmap.org/way/90776897",
+   "lon": -82.2921677,
+   "lat": 40.8717858
+  },
+  {
+   "route_mile": 161.2,
+   "miles_off": 2.0,
+   "name": "no name on the map",
+   "kv": 138,
+   "operator": "not shown on the map",
+   "link": "https://www.openstreetmap.org/way/946166781",
+   "lon": -82.4953206,
+   "lat": 40.6336824
+  }
+ ],
+ "all_miles": [
+  1.8,
+  20.4,
+  40.6,
+  60.7,
+  75.7,
+  104.9,
+  116.3,
+  140.1,
+  161.2,
+  170.3,
+  181.8,
+  205.6,
+  226.4
+ ],
+ "with_them": {
+  "most_amps": 553,
+  "most_volts_lost_pct": 9.8
+ }
+}

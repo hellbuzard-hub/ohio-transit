@@ -1,7 +1,8 @@
 """Builds the demand table, adds it up, and says plainly whether 1,000 boxes a day from named shippers is met.
 
 Run: python3 work/factory-planner/make_demand.py        (no internet needed, about 10 seconds)
-Writes demand.csv      flows that count: both ends within 5 miles of the line, and cheaper than a truck
+Writes demand.csv      flows that count: both ends within 5 miles of the line as it was drawn with the loop, and cheaper than a truck.
+                       The loop was dropped on December 26, 2026. The last PROOF line on shippers says how much still has track at both ends
        not_counted.csv flows found but left out, with the reason and the sum
 A flow is "sourced" only if a page I opened proves BOTH how much moves AND both of its ends. Everything else is "guess".
 """
@@ -68,7 +69,7 @@ FLOWS = [
          how=f"{BEER_CROWD / 1e6:.1f} million people within 30 miles x 8 cases a person a year (g) x 36% Anheuser-Busch (g) x 80% from Columbus (g) x 20.5 lb a case (g) / 27 tons a box (g)",
          proven="The brewery is open and growing. House of LaRose is the 'Anheuser Busch distributor for the Cleveland and Akron areas', based in Brecksville.",
          guessed="Every number in the sum. Whether the warehouse stays open after its August 2024 sale to Columbus & Delmar Distributing.",
-         note="The brewery is 0.5 miles from I-71. Brecksville is 0.6 miles from the Turnpike, 10 miles east of I-71 on the Lordstown leg. Until that leg opens it takes a truck trip."),
+         note="The brewery is 0.5 miles from I-71. Brecksville is 0.6 miles from the Turnpike, 10 miles east of I-71. No track goes there since the loop was dropped, so it takes a truck trip."),
     dict(amount_proven=False, ends_proven=True, frm="Columbus South", to="Sidney-Anna", sum=paper, heavy=True, road=85,
          what="baled paper and cardboard for recycling",
          source=f"{RUMPKE_YEAR} (109,533 paper bales in a year) ; {RUMPKE_WHERE} ('paper mill partners in Wapakoneta, OH, and Maysville, KY')",
@@ -151,7 +152,7 @@ def main():
              "cheaper_than_truck_pct": "" if k is None else round(100 * saving(k))} for a, b, n, w, who, src, why, k in LEFT]
     write("not_counted.csv", left)
 
-    print("DEMAND TABLE (both ends within 5 miles of the line, and cheaper than a truck)")
+    print("DEMAND TABLE (both ends within 5 miles of the line as drawn with the loop, and cheaper than a truck)")
     for r in rows:
         print(f"  {r['from']:15s} to {r['to']:15s} {r['boxes_per_day']:5.1f} a day ({r['boxes_low']} to {r['boxes_high']})  "
               f"{r['line_miles']:3.0f} mi  {r['cheaper_than_truck_pct']:+3d}% vs truck  {r['shipper']}: {r['what']}")
@@ -162,6 +163,8 @@ def main():
     print(f"PROOF boxes a day resting on a source: {s[1]:.0f}")
     print(f"PROOF boxes a day resting on a guess:  {g[1]:.0f} (all lows {g[0]:.0f}, all highs {g[2]:.0f}), from {len(names)} named shippers: {', '.join(names)}")
     print(f"PROOF 1,000 boxes a day from named shippers: NOT MET (sourced {s[1]:.0f}, with guesses {s[1] + g[1]:.0f})")
+    towns = {" ".join(l.split()[4:]) for l in open(os.path.join(HERE, "..", "lead", "legs", "nets", "plan_10000.net"), encoding="utf-8") if l.startswith("H ")}      # the plan's own network
+    print(f"PROOF with track at both ends on the first line and its two branches: {sum(r['boxes_per_day'] for r in rows if {r['from'], r['to']} <= towns):.0f}. None in {', '.join(sorted({t for r in rows for t in (r['from'], r['to'])} - towns))}")
     truck_mi = sorted(d[0] for d in breakeven.D)[len(breakeven.D) // 2]         # dollars a loaded mile, half above, half below
     saved = sum(r["boxes_per_day"] * DAYS * r["cheaper_than_truck_pct"] / 100 * truck_mi * r["truck_road_miles_guess"] *
                 (breakeven.SWARM_TONS / breakeven.TRUCK_TONS if f["heavy"] else 1) for r, f in zip(rows, FLOWS))

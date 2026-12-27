@@ -1,7 +1,7 @@
 """Packs the map for the web page into web/data/map.js. Run: python3 web/build_map.py
 
-The first line comes from the line engineer's own-land route. The other lines are the first drawing's, in map/geo.json.
-Legs are numbered as in sim/swarm.c, each drawn from its first town to its second.
+The first line comes from work/route-own, the two branches from work/route-branches: all three are laid on real land.
+Towns and legs are numbered as in the traffic model's network file, each leg drawn from its first town to its second.
 """
 import json, math, os
 from shapely.geometry import LineString, Point
@@ -9,10 +9,6 @@ from shapely.ops import substring
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 G = json.load(open(os.path.join(ROOT, "map", "geo.json"), encoding="utf-8"))
 R = json.load(open(os.path.join(ROOT, "work", "line-engineer", "route.geojson"), encoding="utf-8"))["features"]
-same = {"New Albany": "Columbus North", "Columbus": "Columbus South", "Sidney, Anna": "Sidney-Anna", "Sandusky, Norwalk": "Sandusky-Norwalk", "Lorain, Elyria": "Elyria-Lorain"}
-HUB = {same.get(h["name"], h["name"]): (h["lon"], h["lat"]) for h in G["hubs"]}
-HUB["Coshocton"] = (-81.86, 40.27)
-
 flat = lambda pts: [(x * math.cos(math.radians(40.2)), y) for x, y in pts]          # so lengths come out even
 back = lambda line: [(round(x / math.cos(math.radians(40.2)), 4), round(y, 4)) for x, y in line.simplify(0.002).coords]
 # the first line: its own land beside I-71, the farmland round Columbus and the last 13 miles in the middle of I-71 (work/route-own/route_own.geojson, in order from the south end)
@@ -26,9 +22,6 @@ def first(m0, m1):
         (a, b), line = f["properties"]["miles_from_south_end"], LineString(flat(f["geometry"]["coordinates"])); lo, hi = max(m0, a), min(m1, b)
         if hi > lo: out += list(substring(line, (lo - a) / (b - a) * line.length, (hi - a) / (b - a) * line.length).coords)
     return out
-at = lambda word: next(m for n, m in stop.items() if n.startswith(word)); S = [0, at("Jeffersonville"), at("Rickenbacker"), at("Intel"), at("Mansfield"), runs[-1]["properties"]["miles_from_south_end"][1]]; assert S == sorted(S)
-# south to north, then turned round to match swarm.c, which runs Cleveland to Cincinnati
-i71 = {(5, 6): first(S[0], S[1]), (4, 5): first(S[1], S[2]), (3, 4): first(S[2], S[3]), (2, 3): first(S[3], S[4]), (0, 2): first(S[4], S[5])}
 # I-71 itself inside the two cities, where the line stops short: drawn thin, not in the plan
 old = sorted((f for f in R if f["properties"].get("layer") == "stretch" and f["properties"]["cross_section"] != "farmland"), key=lambda f: f["properties"]["from_i71_mile"])
 def highway(m0, m1):
@@ -37,20 +30,44 @@ def highway(m0, m1):
         a, b = f["properties"]["from_i71_mile"], f["properties"]["to_i71_mile"]; line = LineString(flat(f["geometry"]["coordinates"])); lo, hi = max(m0, a), min(m1, b)
         if hi > lo: out += list(substring(line, (lo - a) / (b - a) * line.length, (hi - a) / (b - a) * line.length).coords)
     return out
-NAMES = ["Cleveland", "Elyria-Lorain", "Mansfield", "Columbus North", "Columbus South", "Jeffersonville", "Cincinnati", "Middletown", "Dayton", "Springfield", "Sidney-Anna", "Lima", "Findlay", "Toledo", "Sandusky-Norwalk", "Lordstown", "Newark", "Coshocton", "Dennison", "Mingo Junction"]
-LEGS = [(0, 1, 24, "turnpike"), (1, 14, 32, "turnpike"), (14, 13, 55, "turnpike"), (0, 2, 72, "i71"), (2, 3, 55, "i71"), (3, 4, 16, "i71"), (4, 5, 38, "i71"), (5, 6, 62, "i71"), (6, 7, 33, "i75"), (7, 8, 24, "i75"), (8, 10, 38, "i75"), (10, 11, 34, "i75"), (11, 12, 33, "i75"), (12, 13, 45, "i75"), (4, 9, 44, "i70"), (9, 8, 26, "i70"), (0, 15, 55, "lordstown"), (4, 16, 33, "panhandle"), (16, 17, 36, "panhandle"), (17, 18, 33, "panhandle"), (18, 19, 45, "panhandle")]
-ends = {"Cleveland": i71[(0, 2)][-1], "Cincinnati": i71[(5, 6)][0], "Columbus South": i71[(3, 4)][0], "Columbus North": i71[(3, 4)][-1], "Mansfield": i71[(0, 2)][0], "Jeffersonville": i71[(4, 5)][0]}
-for name, q in ends.items(): HUB[name] = back(LineString([q, q]))[0]
+# the plan's towns and tracks, in the order of the traffic model's own file: the first line and the two branches (work/lead/legs/net.py writes it)
+NET = [l.split() for l in open(os.environ.get("NET") or os.path.join(ROOT, "work", "lead", "legs", "nets", "plan_10000.net"), encoding="utf-8")]
+NAMES = [" ".join(r[4:]) for r in NET if r[0] == "H"]; TRACK = [(int(r[1]), int(r[2]), float(r[3]), float(r[4])) for r in NET if r[0] == "L"]
+LAST = runs[-1]["properties"]["miles_from_south_end"][1]; MILE = {"South end": 0.0, "Cincinnati": 0.0, "North end": LAST, "Cleveland": LAST}      # Cleveland and Cincinnati: their boxes come by truck to the port at the line's end
+_m = 0.0; _on = NAMES.index("South end")
+for a, b, own, link in TRACK:                                   # the stops along the first line, one after the other from the south
+    if own and a == _on: _m += own; MILE[NAMES[b]] = _m; _on = b
+    if NAMES[_on] == "North end": break
+assert abs(_m - LAST) < .6, ("the first line's stops don't add up", _m, LAST)
+MILE["North end"] = LAST
+BRANCH = json.load(open(os.path.join(ROOT, "work", "route-branches", "route_branches.geojson"), encoding="utf-8"))["features"]
+line_of = {f["properties"]["branch"]: f for f in BRANCH if f["geometry"]["type"] == "LineString"}; on_branch = {f["properties"]["name"]: (f["properties"]["branch"], f["properties"]["miles"]) for f in BRANCH if f["properties"].get("kind") == "stop"}; join = {f["properties"]["branch"]: f["properties"]["first_line_mile"] for f in BRANCH if f["properties"].get("kind") == "join"}
+def branch(name, m0, m1):
+    f = line_of[name]; line = LineString(flat(f["geometry"]["coordinates"])); k = line.length / f["properties"]["miles"]
+    return list(substring(line, m0 * k, m1 * k).coords)
+place = {}
+for n, m in MILE.items(): place[n] = first(max(0, m - .02), min(LAST, m + .02))[0]
+for n, (b, m) in on_branch.items(): place[n] = branch(b, max(0, m - .02), m)[-1]
 legs = []
-for a, b, mi, where in LEGS:
-    if where == "i71": pts = i71[(a, b)][::-1]
+for a, b, own, link in TRACK:
+    A, B = NAMES[a], NAMES[b]
+    if link: pts, road = [place[A], place[B]], "truck"                                   # inside the two big cities a truck does the last miles
+    elif A in MILE and B in MILE: pts, road = first(MILE[A], MILE[B]), "first"
     else:
-        line = LineString(flat(G["lines"][where]["points"])); pa, pb = (line.project(Point(flat([HUB[NAMES[k]]])[0])) for k in (a, b))
-        pts = list(substring(line, pa, pb).coords)
-        pts[0], pts[-1] = flat([HUB[NAMES[a]]])[0], flat([HUB[NAMES[b]]])[0]
-    legs.append({"a": a, "b": b, "mi": mi, "road": where, "pts": back(LineString(pts))})
+        name, m1 = on_branch[B]; road = "branch"
+        if A in on_branch: pts = branch(name, on_branch[A][1], m1)
+        else:
+            j = join[name]; pts = (first(j, MILE[A])[::-1] if j < MILE[A] - .05 else []) + branch(name, 0, m1)      # the cars to Dayton share a few miles of the first line
+    legs.append({"a": a, "b": b, "mi": round(own, 2), "road": road, "pts": back(LineString(pts))})
+HUB = {n: back(LineString([place[n], place[n]]))[0] for n in NAMES}
 city = [back(LineString(p)) for p in (highway(0, 26.5), highway(231.4, 248.0))]        # not in the base plan
-out = {"outline": G["outline"], "hubs": [{"name": n, "at": HUB[n]} for n in NAMES], "legs": legs, "cityEnds": city}
+# the loop that was dropped on December 26, 2026, and the towns that wait: only for the small map that shows what changed. From the first drawing, map/geo.json
+at_ = {h["name"]: (h["lon"], h["lat"]) for h in G["hubs"]}; bits = {k: LineString(flat(G["lines"][k]["points"])) for k in ("i75", "i70", "lordstown")}
+piece = lambda k, a, b: back(substring(bits[k], *sorted(bits[k].project(Point(flat([at_[n]])[0])) for n in (a, b))))
+was = [piece("i75", "Cincinnati", "Toledo"), piece("i70", "Columbus", "Dayton"), piece("lordstown", "Cleveland", "Lordstown")]
+wait = [[n.split(",")[0], [round(v, 3) for v in at_[n]]] for n in ("Lima", "Findlay", "Sidney, Anna", "Springfield", "Middletown", "Lordstown")]
+BUSY = {NAMES[int(r[k])] for r in NET if r[0] == "F" for k in (1, 2)}          # towns that send or get boxes; the other stops are only places where strings pass
+out = {"outline": G["outline"], "hubs": [{"name": n, "at": HUB[n], **({} if n in BUSY else {"quiet": 1})} for n in NAMES], "legs": legs, "cityEnds": city, "was": was, "wait": wait}
 path = os.path.join(ROOT, "web", "data", "map.js")
 open(path, "w", encoding="utf-8", newline="\n").write("// made by web/build_map.py. Points are [longitude, latitude].\nwindow.OHIO=" + json.dumps(out, separators=(",", ":")) + ";\n")
 print("wrote web/data/map.js", os.path.getsize(path) // 1000, "kB,", len(legs), "legs,", sum(len(l["pts"]) for l in legs), "points")

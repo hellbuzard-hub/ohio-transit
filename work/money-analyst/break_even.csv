@@ -3,10 +3,10 @@ stage,against,upkeep_only,half_grant,all_paid_back,all_cheap_build,all_dear_buil
 "I-71 base plan, 227 miles",shipper's price,368,1739,3063,2233,5186
 "I-71 base plan, 227 miles","driverless, $0.85 fee",600,3080,5425,3956,9187
 "I-71 base plan, 227 miles","driverless, $0.25 fee",908,5276,9293,6775,15736
-"whole line, 695 miles",trucker's own cost,1545,8061,14198,10365,24030
-"whole line, 695 miles",shipper's price,1127,5512,9708,7088,16432
-"whole line, 695 miles","driverless, $0.85 fee",1836,10037,17679,12906,29922
-"whole line, 695 miles","driverless, $0.25 fee",2779,18017,31735,23168,53714
+"whole line, 338 miles",trucker's own cost,833,3904,6811,4933,11331
+"whole line, 338 miles",shipper's price,594,2636,4598,3331,7650
+"whole line, 338 miles","driverless, $0.85 fee",1009,4937,8611,6238,14326
+"whole line, 338 miles","driverless, $0.25 fee",1638,9505,16579,12010,27583
 "stage 2, 53 cars on borrowed track",own,,,241,108,863
 "stage 2, 53 cars on borrowed track",price,,,109,54,265
 "stage 1, 12 test cars, $106M",any,,,never,never,never

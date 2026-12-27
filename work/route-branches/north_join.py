@@ -1,0 +1,27 @@
+"""How should the Toledo branch get out of the middle of I-71 and through Strongsville? Tries the first 15 miles with the river park at its usual weight, dearer, and shut. A mile in the middle of the highway on walls or legs weighs 100 (about $100 million, from the price list).
+Run: python3 work/route-branches/north_join.py      After fine_run.py toledo. Writes data/north_join.json"""
+from fine import *
+MED = 100.0
+def ways(S, J, h, hx, hy, hk, bw, reach, L0s, Rs=(.27, .30, .34, .38, .45, .55, .7, .9), z0=880.3, park=None, park_w=PARK_W):
+    """every way out of the middle: straight on for L0 miles, then a curve of radius R (miles) to the left through some angle. The curve pays for parkland and for its height too: level until it is over the southbound lanes, then down at 2%"""
+    st = []; a0 = math.atan2(h[1], h[0]); park = park if park is not None else unary_union([g for _, _, g in S.L.parks if g.distance(Point(*J)) < 3]); shapely.prepare(park)
+    for L0 in L0s:
+        for R in Rs:
+            p0 = h * L0; cen = p0 + R * np.array([-math.sin(a0), math.cos(a0)])
+            for turn in np.radians(np.arange(35, 155, 5)):
+                a = a0 + turn
+                if math.cos(a) > -.62: continue
+                s_ = -math.tan(a); t = np.linspace(0, turn, 30); arc = cen + R * np.column_stack([np.sin(a0 + t), -np.cos(a0 + t)]); q = np.vstack([np.linspace((0, 0), p0, 8), arc]); X, Y = J[0] + arc[:, 0], J[1] + arc[:, 1]; lo_, la_ = S.L.F.ll(X, Y); gr = S.G.at(lo_, la_); along = R * t * 5280; rail = np.maximum(gr + 3, z0 - .0199 * np.maximum(0, along - 700)); more = (earth(rail - 2.5 - gr) + np.where(shapely.contains_xy(park, X, Y), park_w, 0)).mean() * R * turn; q = np.column_stack([-q[:, 0], q[:, 1]]); i = int(round(q[-1, 0] / DU)); k = int(round(s_ / .05))
+                if i < 1 or abs(k) > KM: continue
+                d = np.hypot(hx[:, None] - q[None, :, 0], hy[:, None] - q[None, :, 1]).min(1) * 5280; w = np.where(d <= reach, bw, np.where(hk & (d <= 250), HOME_250, np.where(hk & (d <= 500), HOME_500, 0))).sum() + LONG * (L0 + R * turn) + MED * L0 + 3 * max(0, .38 / R - 1) * turn + more; st.append((i, int(round((q[-1, 1] + s_ * (i * DU - q[-1, 0])) / DV)), k, float(w), (float(L0), float(R), float(turn))))
+    return st
+def lead_in(J, h, L0, R, turn): p0 = h * L0; a0 = math.atan2(h[1], h[0]); cen = p0 + R * np.array([-math.sin(a0), math.cos(a0)]); t = np.linspace(0, turn, 40)[:-1]; return J + np.vstack([np.linspace((0, 0), p0, 12)[:-1], cen + R * np.column_stack([np.sin(a0 + t), -np.cos(a0 + t)])])
+def counts(L, P):
+    ln = LineString(P); shapely.prepare(ln); d = shapely.distance(ln, shapely.points(L.hx, L.hy)) * 5280; c = lambda k, ft: int((d[k] <= ft).sum()); T = lambda G: [(n[:34], round(g.intersection(ln).length, 2)) for n, *_, g in G if g.intersects(ln) and g.intersection(ln).length > .01]; bw, re_, pub = buildings(L, 6.0); hit = np.flatnonzero((d <= re_) & ~L.home); return dict(miles=round(ln.length, 2), cut=[(str(L.kind[i])[:10], int(L.sq[i])) for i in hit[np.argsort(-L.sq[hit])][:9]], homes=[c(L.home, f) for f in (85, 250, 500)], others=c(~L.home, 85), towns=T(L.towns), parks=T(L.parks), lakes=T(L.lakes))
+def out_of(S, r, st):
+    i0, j0 = int(round(r[1][0] / DU)), int(round(r[2][0] / DV)); k0 = int(round((r[2][1] - r[2][0]) / DV)); return min((q for q in st if q[0] == i0 and abs(q[1] - j0) <= 1), key=lambda q: (abs(q[2] - k0), q[3]))
+if __name__ == "__main__":
+    b = "toledo"; F = Flat(b); P1 = F.pts(first_line()[0]); J = P1[-1]; h = P1[-1] - P1[-2]; h = h / np.hypot(*h); src = F.pts(json.load(open(D(f"fine_{b}.json")))["line"]); hw = F.pts(HWY["Turnpike"]); far = 15.0; u = np.arange(0, far + .3, DU); p = np.column_stack([J[0] - src[:, 0], src[:, 1] - J[1]]); p = p[np.argsort(p[:, 0])]; base = np.column_stack([u, np.interp(u, p[:, 0], p[:, 1])]); base[:, 1] = np.where(u < 3, base[:, 1] * .5 + .1, base[:, 1]); out = {}; L = Land(b); BW, RE_, _ = buildings(L); river = [g for n, a, g in L.parks if n.startswith("Mill Stream Run")]; box = LineString(src[:1700]).buffer(1.5); public = [g for n, a, g in L.parks if g.intersects(box) and "PVT" not in n and "PPRK" not in n]
+    for name, ng, x0 in (("park at its usual weight", [], 40), ("river park shut", river, 300), ("river park and ball park shut", river + [g for n, a, g in L.parks if n.startswith(("Rec Park #1", "Mill Stream Run"))], 300), ("every public park shut", public, 300)):
+        S = Strip(b, base, None, J, hw, no_go=ng, half=1.35, wedge_free=20.0); near = np.hypot(L.hx - J[0], L.hy - J[1]) < 2; st = ways(S, J, h, J[0] - L.hx[near], L.hy[near] - J[1], L.home[near], BW[near], RE_[near], np.arange(.15, .56, .05), park=unary_union(ng or river), park_w=x0); i = S.n; j = int(round(float(np.interp(i * DU, p[:, 0], p[:, 1])) / DV)); r = S.solve([q[:4] for q in st], [(i, j, None, 0)], say=name); c = out_of(S, r, st)[4]; P = np.vstack([lead_in(J, h, *c), np.column_stack([J[0] - r[1], J[1] + r[2]])]); print("   straight on", round(c[0], 2), "mile, radius", round(c[1] * 5280), "ft, through", round(math.degrees(c[2])), "degrees |", counts(L, P)); print("   rail above ground, every half mile:", [round(float(x)) for x in (r[4] - r[3])[::10]]); out[name] = dict(weight=r[0], way_out=c, line=[[round(float(x), 6), round(float(y), 6)] for x, y in zip(*F.ll(P[:, 0], P[:, 1]))])
+    json.dump(out, open(D("north_join.json"), "w"), separators=(",", ":")); json.dump(list(out.values()), open(D("parts/nj.json"), "w"))

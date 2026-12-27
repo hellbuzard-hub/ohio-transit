@@ -25,6 +25,18 @@
    2040.78,
    2045.83
   ],
+  "branches start": [
+   2041.67,
+   2046.3,
+   2051.83
+  ],
+  "branches open, 10,000 a day possible": [
+   2043.2,
+   2048.6,
+   2055.9
+  ]
+ },
+ "the_loop_dropped_on_december_26_2026": {
   "loop starts": [
    2037.86,
    2041.03,
@@ -34,6 +46,44 @@
    2042.26,
    2047.63,
    2057.33
+  ]
+ },
+ "if_nobody_waits_for_the_freight": {
+  "branches start": [
+   2037.86,
+   2041.03,
+   2046.08
+  ],
+  "branches open": [
+   2039.39,
+   2043.32,
+   2050.15
+  ]
+ },
+ "if_the_mill_signs_ahead": [
+  2041.42,
+  2046.05,
+  2051.58
+ ],
+ "full_mill": [
+  2041.42,
+  2046.05,
+  2051.58
+ ],
+ "crews": {
+  "Turnpike": 3,
+  "US-35": 1
+ },
+ "years_of_digging": {
+  "Turnpike": [
+   1.03,
+   1.55,
+   2.58
+  ],
+  "US-35": [
+   0.59,
+   0.89,
+   1.48
   ]
  },
  "was": {

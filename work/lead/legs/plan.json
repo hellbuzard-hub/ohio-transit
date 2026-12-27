@@ -1,0 +1,119 @@
+{
+ "miles": {
+  "first_line": 227,
+  "Cleveland to Toledo": 92.7,
+  "Jeffersonville to Dayton": 17.8,
+  "new": 110.5,
+  "all_in_the_sums": 337.5,
+  "all_drawn": 337.8
+ },
+ "own_land_extras_in": true,
+ "parts_musd": {
+  "Cleveland to Toledo": {
+   "track, land, bridges, exits and junctions, measured": [
+    1312.0,
+    1660.0,
+    2661.0
+   ],
+   "cables, power strips and empty pipe": [
+    93.6,
+    385.1,
+    749.6
+   ],
+   "homes to buy": [
+    2.8,
+    4.5,
+    31.8
+   ],
+   "12 rescue side tracks": [
+    62.4,
+    78.0,
+    121.2
+   ],
+   "dearer land in Strongsville": [
+    13.0,
+    23.0,
+    53.0
+   ],
+   "land fights, farm drains, streams, noise, cut-off farmland": [
+    90.1,
+    177.8,
+    354.8
+   ],
+   "sheds, generators, wall alarm, switch heaters": [
+    9.1,
+    18.3,
+    35.4
+   ]
+  },
+  "Jeffersonville to Dayton": {
+   "track, land, bridges, exits and junctions, measured": [
+    225.0,
+    276.0,
+    443.0
+   ],
+   "cables, power strips and empty pipe": [
+    18.0,
+    73.9,
+    143.9
+   ],
+   "homes to buy": [
+    0,
+    0,
+    0
+   ],
+   "3 rescue side tracks": [
+    15.6,
+    19.5,
+    30.3
+   ],
+   "dearer land in Strongsville": [
+    0,
+    0,
+    0
+   ],
+   "land fights, farm drains, streams, noise, cut-off farmland": [
+    17.3,
+    34.1,
+    68.1
+   ],
+   "sheds, generators, wall alarm, switch heaters": [
+    1.7,
+    3.5,
+    6.8
+   ]
+  }
+ },
+ "once_musd": {
+  "Cleveland to Toledo": [
+   1583,
+   2347,
+   4007
+  ],
+  "Jeffersonville to Dayton": [
+   278,
+   407,
+   692
+  ],
+  "both": [
+   1861,
+   2754,
+   4699
+  ]
+ },
+ "stations_musd": [
+  99,
+  284,
+  625
+ ],
+ "more_connections_on_the_first_line_musd": [
+  50,
+  94,
+  235
+ ],
+ "by_the_route_reports_recipe_musd": [
+  2117,
+  3000,
+  4799
+ ]
+}

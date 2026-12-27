@@ -23,9 +23,54 @@ OLD = {"31,445": "car, now 31,484", "31,616": "car, now 31,484", "30,841": "car,
        "$741": "box all in, now 722", "$154 million": "side tracks on the first line, now 190", "$219 million": "fixes on the first line, now 255", "$618 million": "fixes on the whole line, now 654", "$609 million": "the two test factories' goods, now 483 at China's prices", "$14.7 billion": "the loop, now 16.1 with its power stations", "$187": "upkeep in a box, now 183", "$24.6 billion": "likeliest bill, 24.5",
        "3,053": "power on average, now 3,204", "4,047": "power at the peak, now 4,375", "megawatts to spare": "three reactors are now about even with the average", "two spare gas": "now six", "two stay as spares": "now six", "five spare gas": "now six, sized for the high guess", "five gas plants kept": "now six", "five stay as spares": "now six", "5 of the 8": "now 6", "coldest day on record": "say: the coldest day in our weather data", "old batteries would run flat": "on the new route they fall to 1.4% at 45 mph", "walled in": "fenced; walls only on the last 13 miles", "can't run before": "the reactor's date is a guess: will likely not run before",
        # the saving on the boxes' own trips, and the branches after the auditor's changes
-       "it is 12%": "the countable saving, now 0 on the whole line and 24 on the first", "saving is 12%": "the same", "be 12% cheaper": "the same", "$12.4 billion": "branches, public money, now 12.8", "8,000 a day": "the branches pass at 10,000 a day now", "69 in 100": "branches pay, now 81", "$168 million": "the loop's upkeep, now 167", "4,750": "break-even with ports, now 4,760"}
+       "it is 12%": "the countable saving, now 0 on the whole line and 24 on the first", "saving is 12%": "the same", "be 12% cheaper": "the same", "$12.4 billion": "branches, public money, now 12.8", "8,000 a day": "the branches pass at 10,000 a day now", "69 in 100": "branches pay, now 81", "$168 million": "the loop's upkeep, now 167", "4,750": "break-even with ports, now 4,760",
+       # December 26, 2026: two branches took the loop's place
+       "$27.0 billion": "bill, now 14.2",
+       "$27 billion": "bill, now 14.2",
+       "$24.5 billion": "likeliest bill, now 13.0",
+       "$20.8 billion": "the line itself, now 9.1",
+       "$5.9 billion": "cars, ports and power stations, now 4.8",
+       "$33.9 billion": "45% over, now 17.2",
+       "$46.2 billion": "doubled, now 22.7",
+       "$35.6 billion": "45% over on everything, now 18.8",
+       '$756 million': "Ohio's half, now 343",
+       "$63 a person": "now 29",
+       "$444": "public money a box, now 198",
+       "$722": "box all in, now 472",
+       "$276": "box, now 273",
+       "$361": "box with swap yards, now 388",
+       "$523": "truck, now 530",
+       "$162": "saved a box, now 142",
+       "16,930": "whole line, now 7,910",
+       "24,090": "whole line with swap yards, now 13,630",
+       "31% cheaper": "now 27",
+       "47% cheaper": "now 49",
+       "4,522": "the list, now 3,970",
+       "4,520": "the list, now 3,970",
+       "3,620": "stands, now 3,530",
+       '$249 million': "whole line's upkeep, now 121",
+       "$374 million": "the whole line earns, now 314",
+       "$298 million": "the list on the first line, now 295",
+       "$1,208": "the gift, now 397",
+       "$1.2 billion": "the gift, now 0.4 (a tax office number too)",
+       "4.3 to 10.4": "tax years, now 1.9 to 4.7",
+       "2,304": "test days, now 3,744",
+       "ne box in ten": "out of the rush, now one in six",
+       "ne container in ten": "out of the rush, now one in six",
+       "121.7": "road miles, now 123.7",
+       "80.6 megawatts": "coldest day on the first line, now 124",
+       "139.9": "its peak, now 214",
+       "5.5 cars": "a string, now 6.4",
+       "5,571": "builders, now 4,690 at most",
+       "$12.8 billion": "branches, public money, now 10.5",
+       "81 of 100": "branches pay, now 90",
+       "163.5": "branches, now 110.5 miles",
+       "164 miles": "branches, now 110.5",
+       # the eleventh audit: freight counted on the track of the branches, the date by the plan's own rule
+       "3,090": "in sight, now 2,150", "3,100": "in sight, now 2,150", "157 people": "unfenced, now 129", "537 million": "car miles, now 521", "$471": "driverless truck today, now 478", "$358": "driverless truck later, now 364", "that is a tie": "ours is $24 dearer", "one in five of the trucks": "now one in three", "wouldn't fit": "it would take 54% of the room", "26% or less": "now below 31%",
+       "Thirteen of the twenty": "now ten", "track at both ends now": "say: go between two towns with a port of ours", "2043": "all five cities, now 2048 by the rule", "2047": "the loop's date", "4 miles south": "Whirlpool, now 2.6 miles from the branch"}
 # places where an old number is right: the old plan set beside the new one, the last 13 miles, Amazon's own list of goods, years that belong to something else
-FINE = {"in the middle of I-71": r"Left: on its own land|a longer list, 4,621 boxes a day|the old plan|last 13|last miles|except the last|needed 7,234|keep the gaps they use|not its middle|interstates we cross", "mattress": r"own.brand|own brands", "$7.1 billion": r"the plan now", "5,420": r"5,420 4,7\d0|needed 7,234", "6,960": r"20% \$418", "4,750": r"raise the 4,350", "7,520": r"The middle of all draws", "3,650": r"[Ww]ithout the automated factories", "980 boxes": r"Pays at about 980", "2,144": r"test loop|half circles", "in 2046": r"10 million tons", "$1,405": r"was", "2039 ": r".", "2039": r"\"year\":2039|\"low\":2039|\"ready_fast\":2039|2039 to 20\d\d|2039 20\d\d to 20\d\d|Whole line, 10,000 a day 2039"}
+FINE = {"in the middle of I-71": r"Left: on its own land|a longer list, 4,621 boxes a day|the old plan|last 13|last miles|except the last|needed 7,234|keep the gaps they use|not its middle|interstates we cross", "mattress": r"own.brand|own brands", "$7.1 billion": r"the plan now", "5,420": r"5,420 4,7\d0|needed 7,234", "6,960": r"20% \$418", "4,750": r"raise the 4,350", "7,520": r"The middle of all draws", "3,650": r"[Ww]ithout the automated factories", "980 boxes": r"Pays at about 980", "2,144": r"test loop|half circles", "in 2046": r"10 million tons", "$1,405": r"was", "2039 ": r".", "2039": r"\"year\":2039|\"low\":2039|\"ready_fast\":2039|2039 to 20\d\d|2039 20\d\d to 20\d\d|Whole line, 10,000 a day 2039|whole line in 2039", "$276": r"\$276 million", "$523": r"Nothing \$523", "4,522": r"falls from 4,522", "4,520": r"Morrow County", "$1.2 billion": r"[Tt]ax office expected", "4.3 to 10.4": r"Years of the megalopolis tax 6.5", "164 miles": r"first guessed 164", "163.5": r"first guessed", "3,100": r"With the loop we had counted|from the time of the loop|Without the automated factories", "$471": r"10% \$471", "2043": r"\"high\":2043|\"low\":2043|\"brsooner\":2043|2043 to 20\d\d|\(20\d\d to 2043\)|could be 2043|could open in 2043|We had said 2043|2047 2043|line in 2043|2043\)|20\d\d to 2043", "2047": r"\"loopopen\":2047|2047 2043|\"high\":2047|\"low\":2047|2047 to 20\d\d|to 2047"}
 def words(p):
     t = open(p, encoding="utf-8").read(); return re.sub(r"<[^>]+>", " ", t) if p.endswith(".html") else t
 bad = 0; files = [f for pat in ("web/*.html", "web/*.js", "web/data/facts.js", "web/data/china.js", "web/mega.json", "deliver/*.md", "deliver/*.html", "work/lead/public_readme.md", "work/lead/report/report.html", "work/lead/report/pitch.html") for f in glob.glob(os.path.join(ROOT, pat))]

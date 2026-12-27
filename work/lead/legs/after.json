@@ -1,0 +1,74 @@
+{
+ "freight in sight": {
+  "Shippers we can name": [
+   92,
+   35,
+   35
+  ],
+  "The steel mill": [
+   556,
+   464,
+   464
+  ],
+  "The chip plants": [
+   84,
+   84,
+   84
+  ],
+  "Whirlpool, washers": [
+   52,
+   52,
+   52
+  ],
+  "Freight that moves today": [
+   1240,
+   812,
+   711
+  ],
+  "Amazon": [
+   400,
+   262,
+   228
+  ],
+  "Whirlpool, everything else": [
+   671,
+   575,
+   575
+  ]
+ },
+ "freight in sight, all": {
+  "could_ride_on_the_loop": 3095,
+  "track_at_both_ends": 2285,
+  "beats_a_truck_too": 2150
+ },
+ "of the freight that moves today": [
+  195,
+  711,
+  2410
+ ],
+ "trucks on I-71": {
+  "trucks_a_day": 15462,
+  "boxes_on_an_average_mile": 5118,
+  "share": 0.331,
+  "of_those_whose_goods_fit_a_box": 0.79,
+  "why": "70% haul goods, 60% of those fit a box: guesses, work/inventor/ideas.py"
+ },
+ "10,000 a day": {
+  "trips_that_kept_their_track": 5760,
+  "filled_up_by": 1.689,
+  "why": "the loop plan's 10,000 trips a day, less those that lost their track or no longer beat a truck; the rest was scaled up to 10,000 to test how much the line can carry"
+ },
+ "a year at 10,000 a day": {
+  "car_miles_million": 521,
+  "cars_in_a_string": 6.4,
+  "string_miles_million": 81,
+  "fires": [
+   1.6,
+   4.8,
+   16.2
+  ],
+  "deaths_if_unfenced": 129,
+  "deaths_saved_off_the_road": 7.3,
+  "fence_must_stop": 0.944
+ }
+}

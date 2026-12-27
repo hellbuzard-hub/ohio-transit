@@ -1,0 +1,133 @@
+{
+ "the whole bill": [
+  10086.5,
+  14220.3,
+  20184.8
+ ],
+ "line + stations + more connections + tests": [
+  7487.4,
+  10499.5,
+  14896.5
+ ],
+ "the same without the tests": [
+  7295.3,
+  10210.1,
+  14475.0
+ ],
+ "the whole bill if every part goes its own way": [
+  12424.7,
+  14479.4,
+  17098.1
+ ],
+ "likely": {
+  "line": 8371.746497861866,
+  "bought": 4361.072014388489,
+  "tests": 262.358,
+  "all": 12995.176512250357,
+  "public": 9334.019879156831
+ },
+ "the tax brings in, $ billion a year": [
+  2.566,
+  3.689,
+  4.549
+ ],
+ "years of the tax for the public part": [
+  1.868,
+  2.846,
+  4.547
+ ],
+ "years with the tests in": [
+  1.918,
+  2.927,
+  4.678
+ ],
+ "whole line": [
+  84.1,
+  117.2,
+  157.1
+ ],
+ "first line": [
+  55.7,
+  77.6,
+  103.6
+ ],
+ "branches": [
+  27.1,
+  37.8,
+  50.4
+ ],
+ "truck": [
+  446.9,
+  530.1,
+  636.2
+ ],
+ "ours, a port at both doors": [
+  237.1,
+  270.4,
+  307.3
+ ],
+ "ours, swap yards at the city ends": [
+  344.3,
+  386.1,
+  430.9
+ ],
+ "cheaper, swap yards, %": [
+  10.8,
+  27.3,
+  41.2
+ ],
+ "cheaper, port at both doors, %": [
+  36.9,
+  49.1,
+  59.2
+ ],
+ "cheaper, ordinary truck legs, %": [
+  -14.7,
+  6.8,
+  25.1
+ ],
+ "chance 25% cheaper or more, 10,000 a day": 0.596525,
+ "empty 0.167": 11.9,
+ "empty 0.2": 15.0,
+ "empty 0.25": 19.6,
+ "empty 0.3": 24.4,
+ "empty 0.311": 25.5,
+ "empty 0.33": 27.3,
+ "empty 0.4": 34.2,
+ "empty needed for 25%": 0.3062,
+ "cheaper at 5000": [
+  1.2,
+  19.6,
+  35.0
+ ],
+ "cheaper at 5760": [
+  4.1,
+  21.8,
+  36.8
+ ],
+ "cheaper at 6000": [
+  4.8,
+  22.4,
+  37.2
+ ],
+ "cheaper at 7000": [
+  7.0,
+  24.2,
+  38.7
+ ],
+ "cheaper at 7930": [
+  8.5,
+  25.4,
+  39.7
+ ],
+ "cheaper at 8000": [
+  8.6,
+  25.5,
+  39.7
+ ],
+ "cheaper at 10000": [
+  10.8,
+  27.3,
+  41.2
+ ]
+}

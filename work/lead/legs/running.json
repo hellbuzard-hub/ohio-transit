@@ -1,0 +1,125 @@
+{
+ "read_me": "The plan since December 26, 2026: the first line and two branches, 3,900 working cars of 4,333 owned. Every track is shut in turn, the branches' too. Hours not listed were not run. The loop's own tests stay in work/traffic-final/results.json",
+ "cars_in_a_string": 6.4,
+ "worst_hour": "10 am",
+ "ordinary_day": 0.9999,
+ "minutes_a_box": 228.3,
+ "hour_a_track_shuts": {
+  "THE NEW RULES: 10,000 a day, 16.5% out of the rush, groups every 20 minutes only from 6 to 11 and while a track is shut": {
+   "8 am": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.9622,
+    "worst_day": 0.9576,
+    "days_under_95": 0,
+    "days": 624
+   },
+   "9 am": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.961,
+    "worst_day": 0.9546,
+    "days_under_95": 0,
+    "days": 624
+   },
+   "10 am": {
+    "worst_track": "Mansfield > Columbus North",
+    "average": 0.9588,
+    "worst_day": 0.952,
+    "days_under_95": 0,
+    "days": 624
+   },
+   "11 am": {
+    "worst_track": "Mansfield > Columbus North",
+    "average": 0.9597,
+    "worst_day": 0.9531,
+    "days_under_95": 0,
+    "days": 624
+   },
+   "12 noon": {
+    "worst_track": "Lodi and Seville > North end",
+    "average": 0.9611,
+    "worst_day": 0.9522,
+    "days_under_95": 0,
+    "days": 624
+   },
+   "1 pm": {
+    "worst_track": "Lodi and Seville > North end",
+    "average": 0.9607,
+    "worst_day": 0.9569,
+    "days_under_95": 0,
+    "days": 624
+   }
+  },
+  "the new rules, wet rail": {
+   "8 am": {
+    "worst_track": "North end > Lodi and Seville",
+    "average": 0.963,
+    "worst_day": 0.9581,
+    "days_under_95": 0,
+    "days": 624
+   },
+   "10 am": {
+    "worst_track": "Mansfield > Columbus North",
+    "average": 0.9603,
+    "worst_day": 0.9547,
+    "days_under_95": 0,
+    "days": 624
+   }
+  },
+  "10,000 a day, nobody waits": {
+   "10 am": {
+    "average": 0.9186,
+    "worst_day": 0.8873,
+    "days_under_95": 241,
+    "days": 624
+   }
+  },
+  "10,000 a day, 5% out of the rush": {
+   "10 am": {
+    "average": 0.938,
+    "worst_day": 0.9003,
+    "days_under_95": 118,
+    "days": 624
+   }
+  },
+  "10,000 a day, 9.9% out of the rush": {
+   "10 am": {
+    "worst_track": "Mansfield > Columbus North",
+    "average": 0.9486,
+    "worst_day": 0.9303,
+    "days_under_95": 36,
+    "days": 624
+   }
+  },
+  "15,000 a day, 16.5% out of the rush": {
+   "10 am": {
+    "worst_track": "Mansfield > Columbus North",
+    "average": 0.9444,
+    "worst_day": 0.9353,
+    "days_under_95": 29,
+    "days": 312
+   }
+  },
+  "15,000 a day, 23.1% out of the rush": {
+   "10 am": {
+    "worst_track": "Mansfield > Columbus North",
+    "average": 0.9571,
+    "worst_day": 0.9532,
+    "days_under_95": 0,
+    "days": 312
+   }
+  }
+ },
+ "one_track_14_5_h": {
+  "where": "Lodi and Seville > North end",
+  "shut_from": 8,
+  "average": 0.6014,
+  "worst": 0.579,
+  "best_place": 0.943
+ },
+ "both_tracks_14_5_h": {
+  "worst_place": "Columbus North to Mansfield",
+  "average": 0.4223,
+  "worst_day": 0.4089,
+  "best_place": 0.8736
+ }
+}

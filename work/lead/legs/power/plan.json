@@ -1,0 +1,135 @@
+{
+ "design": {
+  "station_mw": 10.0,
+  "grid_mw": 50.0,
+  "strips": 45,
+  "connections": [
+   1.8,
+   20.4,
+   40.6,
+   60.7,
+   75.7,
+   104.9,
+   116.3,
+   140.1,
+   161.2,
+   170.3,
+   181.8,
+   205.6,
+   226.4
+  ],
+  "cable_amps_allowed": 550.0
+ },
+ "traffic": {
+  "boxes_a_day": 10000,
+  "empty_trips_on_top": 0.25
+ },
+ "all": {
+  "everything on": {
+   "runs": 4,
+   "lowest_battery": 0.442,
+   "where": "January 30, 2019, coldest day, all on",
+   "engine_starts": 0,
+   "most_amps": 326,
+   "most_volts_lost_pct": 2.7,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 23.9,
+   "most_mw": 213.5,
+   "most_mean_mw": 123.8
+  },
+  "one grid connection out": {
+   "runs": 13,
+   "lowest_battery": 0.431,
+   "where": "coldest day, grid connection at mile 206 out",
+   "engine_starts": 0,
+   "most_amps": 537,
+   "most_volts_lost_pct": 9.8,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 35.7,
+   "most_mw": 213.7,
+   "most_mean_mw": 123.8
+  },
+  "one cable cut": {
+   "runs": 12,
+   "lowest_battery": 0.304,
+   "where": "coldest day, one cable cut at mile 206, all day",
+   "engine_starts": 0,
+   "most_amps": 444,
+   "most_volts_lost_pct": 6.1,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 31.7,
+   "most_mw": 213.5,
+   "most_mean_mw": 124.3
+  },
+  "one strip dead": {
+   "runs": 12,
+   "lowest_battery": 0.259,
+   "where": "coldest day, strip 9 (mile 43) dead all day",
+   "engine_starts": 0,
+   "most_amps": 327,
+   "most_volts_lost_pct": 2.8,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 24.3,
+   "most_mw": 212.4,
+   "most_mean_mw": 123.6
+  },
+  "two strips in a row dead, 120 kWh": {
+   "runs": 9,
+   "lowest_battery": 0.361,
+   "where": "coldest day, strips 7 and 8 (miles 32 and 38) dead all day, battery of 120 kWh",
+   "engine_starts": 0,
+   "most_amps": 329,
+   "most_volts_lost_pct": 3.0,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 25.1,
+   "most_mw": 212.6,
+   "most_mean_mw": 123.9
+  },
+  "everything on, 120 kWh": {
+   "runs": 1,
+   "lowest_battery": 0.521,
+   "where": "coldest day, all on, battery of 120 kWh",
+   "engine_starts": 0,
+   "most_amps": 321,
+   "most_volts_lost_pct": 2.6,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 23.6,
+   "most_mw": 217.2,
+   "most_mean_mw": 125.2
+  }
+ },
+ "january": [
+  {
+   "day": "January 29, 2021",
+   "mean_mw": 112.1,
+   "peak_mw": 189.8,
+   "kwh_per_mile": 1.83,
+   "car_miles": 1467959,
+   "lowest_level": 0.472
+  },
+  {
+   "day": "January 30, 2019",
+   "mean_mw": 123.8,
+   "peak_mw": 213.5,
+   "kwh_per_mile": 2.02,
+   "car_miles": 1467788,
+   "lowest_level": 0.442
+  },
+  {
+   "day": "January 13, 2024",
+   "mean_mw": 120.8,
+   "peak_mw": 204.1,
+   "kwh_per_mile": 1.98,
+   "car_miles": 1467644,
+   "lowest_level": 0.443
+  },
+  {
+   "day": "a mild day",
+   "mean_mw": 103.7,
+   "peak_mw": 174.9,
+   "kwh_per_mile": 1.7,
+   "car_miles": 1467924,
+   "lowest_level": 0.474
+  }
+ ]
+}

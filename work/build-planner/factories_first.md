@@ -13,7 +13,7 @@
 | **Seven sofa plants,** Clinton (5) and Ashland and Medina (2) | all open mid 2040 (2037–2044) | 2.2 | Two years of China's answer, robots from Texas at work, today's import taxes still standing |
 | **Mill, half of one line,** 1.5 million tons a year | mid 2033 (2031–2035) | 2.6 | 1.05 million tons a year sold to outsiders at $1,070 a ton or more |
 | **Mill at 3 million tons,** then 10 | early 2038 (2035–2041), then early 2046 (2041–2051) | 1.4, 9.3 | Last piece 80% busy for a year, next one 70% sold |
-| **The line, on its own land:** first test late 2029, digging late 2035 | late 2040 (2037–2045), all of it mid 2047 (2042–2057) | 6.1 for the first | Tests passed, $81 million a year signed. The 24 factories bring about $23 million |
+| **The line, on its own land:** first test late 2029, digging late 2035 | late 2040 (2037–2045), all of it mid 2048 (2043–2055) | 6.1 for the first | Tests passed, $81 million a year signed. The 24 factories bring about $23 million |
 | **Four reactors** | first mid 2041 (2039–2043), last early 2044 (2041–2047) | 41.6 | Before concrete, chip plants sign for the power |
 
 | Until this exists | the goods run on | and lose, in points |
@@ -42,14 +42,14 @@
 | **The 24 factories** | 0 | 10,180 | 34,790 the way plants run today |
 | **Total** | **45,000** | **34,500 (32,300 to 40,100)** | 17% of [Ohio's jobless](https://api.bls.gov/publicAPI/v1/timeseries/data/LASST390000000000004), was 22% |
 
-1,700 of the 10,180 mind robots. On top: 660 robot technicians (350 to 1,060), 390 toolmakers (200 to 640), 1,600 on the line and 660 building its cars. **All in: 37,800.** If robots from Texas never pass, the 24 need 20,900 people (15,500 to 27,700). **Training:** about 90 technicians and toolmakers a year, 3% of the 3,200 [apprentices Ohio finishes](https://dam.assets.ohio.gov/image/upload/v1768241145/jfs.ohio.gov/owd/ApprenticeOhio/AO-Newsletter-Winter-2026.pdf) (one quarter times four). BLS counts only [350 robot ("mechatronics") technicians](https://api.bls.gov/publicAPI/v1/timeseries/data/OEUS390000000000017302401) in Ohio, so classes start in 2028.
+1,700 of the 10,180 mind robots. On top: 660 robot technicians (350 to 1,060), 390 toolmakers (200 to 640), 1,340 on the line and 660 building its cars. **All in: 37,600.** If robots from Texas never pass, the 24 need 20,900 people (15,500 to 27,700). **Training:** about 90 technicians and toolmakers a year, 3% of the 3,200 [apprentices Ohio finishes](https://dam.assets.ohio.gov/image/upload/v1768241145/jfs.ohio.gov/owd/ApprenticeOhio/AO-Newsletter-Winter-2026.pdf) (one quarter times four). BLS counts only [350 robot ("mechatronics") technicians](https://api.bls.gov/publicAPI/v1/timeseries/data/OEUS390000000000017302401) in Ohio, so classes start in 2028.
 
 | Builders | 2032 | 2035 | 2038, the peak | 2042 | 2045 |
 | --- | --- | --- | --- | --- | --- |
-| Factories, mill and line | 2,250 | 710 | 6,440 | 6,670 | 7,570 |
+| Factories, mill and line | 2,250 | 710 | 6,440 | 1,100 | 2,000 |
 | Reactors | 0 | 6,000 | 15,000 | 6,680 | 0 |
 | Chip plants, older projects | 11,370 | 10,670 | 10,670 | 2,800 | 0 |
-| All, share of [Ohio's 282,100](https://api.bls.gov/publicAPI/v1/timeseries/data/SMS39000002000000001) (BLS) | 13,600, 5% | 17,400, 6% | 32,100, 11% | 16,200, 6% | 7,600, 3% |
+| All, share of [Ohio's 282,100](https://api.bls.gov/publicAPI/v1/timeseries/data/SMS39000002000000001) (BLS) | 13,600, 5% | 17,400, 6% | 32,100, 11% | 10,600, 4% | 2,000, 1% |
 
 **No year needs more builders than Ohio has.** The pinch is ironworkers: 2,130 needed in 2038, [2,290 structural ones](https://api.bls.gov/publicAPI/v1/timeseries/data/OEUS390000000000047222101) in the state. If the second pair of reactors waits for the first, the peak falls to 26,600 builders and 1,760 ironworkers.
 

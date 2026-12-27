@@ -164,7 +164,7 @@ D["mill, all three lines (10 million tons)"] = D["mill, second half (3 million t
 r0 = 2028.0 + dur(0, .3, 1.0) + dur(4, 5, 6); D["reactors, gate before concrete"] = r0; D["first reactor runs"] = r0 + dur(6.7, 7.4, 10.4); D["fourth reactor runs"] = D["first reactor runs"] + dur(.8, 2.5, 5.0)
 # the line, on its own land beside I-71: the lead's dates (work/lead/route/dates.py), which are my own formulas with the time to buy the land taken from two real jobs, and the land bought in two lots. The test isn't on that land, so it stays
 LD = J("lead", "route", "dates.json")["dates"]; LATER = [round(a - b, 2) for a, b in zip(LD["I-71 opens"], RS["dates"]["I-71 opens"])]
-GIVEN = {"line, first test": LD["first test"], "line, digging starts": LD["I-71 starts"], "first line opens": LD["I-71 opens"], "whole line open": LD["loop opens, 10,000 a day possible"]}
+GIVEN = {"line, first test": LD["first test"], "line, digging starts": LD["I-71 starts"], "first line opens": LD["I-71 opens"], "whole line open": LD["branches open, 10,000 a day possible"]}      # since December 26, 2026 the whole line is the first line and its two branches
 for k, v in GIVEN.items(): D[k] = dur(*v)
 OUT["dates"] = {k: dict(zip(("low", "likely", "high"), [round(x, 2) for x in GIVEN[k]] if k in GIVEN else q(v, 2))) for k, v in D.items()}
 for v in OUT["dates"].values(): v["words"] = f"{when(v['likely'])} ({when(v['low'])} to {when(v['high'])})"
@@ -175,7 +175,7 @@ at = lambda t: (opened <= t).sum(0); OUT["plants_open"] = {k: q(at(D[k]), 0) for
 OUT["plants_open"]["on the likely date of the first line"] = q(at(GIVEN["first line opens"][1]), 0)
 print("  plants open when:", OUT["plants_open"], "\n  by the middle of the year:", {y: v[1] for y, v in OUT["plants_open_by_year"].items()})
 wait = (np.maximum(0, D["first line opens"] - opened) * size_[:, None]).sum(0); truck = (T.TRUCK - T.OURS) * ONE / 1e6; pay = FA["cost_musd"][1] / F24.NF * crf(.08, 15)
-OUT["line_on_its_own_land"] = dict(note="the dates above are for our own land beside I-71. In the middle of the highway the line could be sooner by this many years (low, likely, high)", years_later=LATER, middle_of_the_highway=dict(digging=RS["dates"]["I-71 starts"][1], first_line_opens=RS["dates"]["I-71 opens"][1], whole_line_open=RS["dates"]["loop opens, 10,000 a day possible"][1])); print("  the line's own land:", OUT["line_on_its_own_land"])
+OUT["line_on_its_own_land"] = dict(note="the dates above are for our own land beside I-71. In the middle of the highway the line could be sooner by this many years (low, likely, high). Its date for the whole line there still had the loop in it, which was dropped on December 26, 2026", years_later=LATER, middle_of_the_highway=dict(digging=RS["dates"]["I-71 starts"][1], first_line_opens=RS["dates"]["I-71 opens"][1], whole_line_open=RS["dates"]["loop opens, 10,000 a day possible"][1])); print("  the line's own land:", OUT["line_on_its_own_land"])
 early_ = FS[0] + FS[1] + FS[2]; OUT["factories_and_the_line"] = dict(line_must_earn_musd=SHEET["upkeep_i71_musd"]["value"], all_24_pay_musd=round(FA["earns_musd"][1]), all_24_pay_musd_range=[round(v) for v in FA["earns_musd"]], all_but_the_sofas_pay_musd=round(FA["earns_musd"][1] * early_ / F24.NF), all_24_share_pct=round(100 * FA["earns_musd"][1] / SHEET["upkeep_i71_musd"]["value"]), boxes_a_day_all_24=round(FA["boxes_on_line"])); print("  for the line's gate:", OUT["factories_and_the_line"])
 OUT["before_the_line"] = dict(factory_years=q(wait, 0), trucks_cost_musd_a_factory_year=round(truck, 1), trucks_cost_musd=q(wait * truck, 0), idle_factory_costs_musd_a_year=round(pay, 1)); print("  years of running before the first line opens, full-size factories:", OUT["before_the_line"])
 
@@ -188,7 +188,7 @@ mill = dict(first_half_busd=round(line_busd * half1, 1), second_half_busd=round(
 OUT["mill"] = mill; say("MILL"); print(" ", mill)
 rate = tri(.05, .065, .09); nuke = (tri(6200, 9300, 11625) * 1.23 * crf(rate, 40) / (8760 * .92) * 1000 + tri(25, 32, 40)) ; grid = tri(80, 102.4, 140)     # $ a MWh. Reactors: MIT's price (mega_out.json), interest while building, 40 years, running cost (guess). Grid: Ohio factories paid $102.40 in 2026 to October (https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_b, opened by the money agent; range guess)
 mwh = PW["gwh"] * 1000 / (F24.NF * ONE); landed = np.average([goods[k]["china_landed"] for k in goods], weights=[goods[k]["full_size"] for k in goods]); gap = 100 * (nuke - grid) * mwh / landed
-line_mw = MO["all_mw_avg"][1] - MO["steel_mw_avg"][1] - MO["chip_mw_avg"][1]; unit = MO["nuclear_mw"] / MO["reactors"]; small = PW["avg_mw"] + .3 * MO["steel_mw_avg"][1] + line_mw; big = PW["avg_mw"] + MO["steel_mw_avg"][1] + line_mw
+line_mw = J("lead", "legs", "power", "line_power.json")["avg_mw"][1]; unit = MO["nuclear_mw"] / MO["reactors"]; small = PW["avg_mw"] + .3 * MO["steel_mw_avg"][1] + line_mw; big = PW["avg_mw"] + MO["steel_mw_avg"][1] + line_mw
 OUT["who_needs_the_reactors"] = dict(one_reactor_mw=round(unit), factories_line_and_3_million_ton_mill_mw=round(small), share_of_one_reactor=round(small / unit, 2), factories_line_and_whole_mill_mw=round(big), chip_plants_mw=round(MO["chip_mw_avg"][1]))
 MW = {k: PW["mw"][d["group"]] / d["full_size"] for k, d in goods.items()}; mw1 = part(1, lambda k: MW[k])      # the lead now has the power of each kind
 OUT["power"] = dict(reactor_usd_a_mwh=q(nuke, 0), grid_usd_a_mwh=q(grid, 0), mwh_a_box=round(mwh, 1), reactors_cost_the_goods_points=q(gap, 1), chance_reactor_power_is_dearer=round(float((nuke > grid).mean()), 2), factories_mw=[PW["avg_mw"], PW["peak_mw"]], factories_and_first_half_mill_mw=[PW["avg_mw"] + mill["mw_average_first_half"], PW["peak_mw"] + mill["mw_peak_first_half"]], proving_factories_mw=[round(part(0, lambda k: MW[k])), round(part(0, lambda k: MW[k]) * PW["peak_mw"] / PW["avg_mw"])], first_park_mw=[round(mw1), round(mw1 * PW["peak_mw"] / PW["avg_mw"])]); say("POWER"); print(" ", OUT["power"], OUT["who_needs_the_reactors"])
@@ -245,19 +245,20 @@ put("24 factories", L["proving factories, first goods"] - 1.4, L["proving factor
 for w, k, sz, o in OPEN[len(PROVE):]: mid = float(np.median(o)); c = B[goods[k]["group"]]["factory_musd"][1] * sz; put("24 factories", mid - digs(k), mid, c / 1000 * .5 * JY[1] / digs(k))      # half of a factory's price is building and fitting out, the rest is machines bought elsewhere (guess)
 f1, f2, f3 = L["mill, first coil (1.5 million tons)"], L["mill, second half (3 million tons)"], L["mill, all three lines (10 million tons)"]
 put("Steel mill", f1 - 2.4, f1, 1500); put("Steel mill", f2 - 2, f2, 900); put("Steel mill", f3 - 3.6, f3 - 1.2, 2000); put("Steel mill", f3 - 2.4, f3, 2000)      # Nucor said up to 2,000 for one 3-million-ton mill (opened)
-put("First line", L["line, digging starts"], L["first line opens"], RS["jobs_I71"][1]); put("Loop", L["first line opens"] + .25, L["whole line open"], RS["jobs_loop"][1])
+put("First line", L["line, digging starts"], L["first line opens"], RS["jobs_I71"][1]); BR_, DG_, at_ = J("lead", "legs", "plan.json")["once_musd"], J("lead", "route", "dates.json"), J("lead", "route", "dates.json")["dates"]["branches start"][1]
+for road_, name_ in (("Turnpike", "Cleveland to Toledo"), ("US-35", "Jeffersonville to Dayton")): yr = DG_["years_of_digging"][road_][1]; put("Branches", at_, at_ + yr, BR_[name_][1] / 1000 * JY[1] / yr)      # the two branches (work/lead/legs/plan.py) by the same rule; both start when the first line has run three months
 c0 = L["reactors, gate before concrete"]
 for d in (0, 3.0):                                                     # two pairs, three years apart (guess). Vogtle had over 9,000 at its peak on one pair (search text)
     for a, b, n in ((0, 1.5, 3000), (1.5, 3, 6000), (3, 6, 9000), (6, 7.4, 5000)): put("Reactors", c0 + d + a, c0 + d + b, n)
 for i in range(8): put("Chip plants", 2029 + 1.4 * i, 2029 + 1.4 * i + 4, 3500)            # eight plants, a new one every 17 months, 3,500 builders each for four years (guess)
 put("Older projects", 2031, 2041, (M5["cost_musd"][1] - 1000) / 1000 * .5 * JY[1] / 10)      # the ten projects without the bulky-goods makers, spread over ten years (guess)
-HAVE_B = 282100; tot = sum(crew.values()); chain = crew["24 factories"] + crew["Steel mill"] + crew["First line"] + crew["Loop"]
+HAVE_B = 282100; tot = sum(crew.values()); chain = crew["24 factories"] + crew["Steel mill"] + crew["First line"] + crew["Branches"]
 late = np.zeros(len(YEARS))
 for d in (0, 7.4):                                                     # the second pair only after the first is done
     for a, b, n in ((0, 1.5, 3000), (1.5, 3, 6000), (3, 6, 9000), (6, 7.4, 5000)): late += np.array([n * max(0, min(c0 + d + b, y + 1) - max(c0 + d + a, y)) for y in YEARS])
 tot2 = tot - crew["Reactors"] + late
 SHARES = {"plants": dict(electricians=.22, pipefitters=.10, ironworkers=.10), "line": dict(electricians=.14, pipefitters=0, ironworkers=.09), "reactors": dict(electricians=.18, pipefitters=.18, ironworkers=.07), "chips": dict(electricians=.25, pipefitters=.22, ironworkers=.04)}      # share of a crew (guess; the line's is my older one)
-WHO = {"24 factories": "plants", "Steel mill": "plants", "Older projects": "plants", "First line": "line", "Loop": "line", "Reactors": "reactors", "Chip plants": "chips"}; OHIO = dict(electricians=28950, pipefitters=16390, ironworkers=2290)      # Ohio, May 2025, BLS occupation counts (opened); ironworkers are the structural ones only. Links in OUT['sources'], section 8
+WHO = {"24 factories": "plants", "Steel mill": "plants", "Older projects": "plants", "First line": "line", "Branches": "line", "Reactors": "reactors", "Chip plants": "chips"}; OHIO = dict(electricians=28950, pipefitters=16390, ironworkers=2290)      # Ohio, May 2025, BLS occupation counts (opened); ironworkers are the structural ones only. Links in OUT['sources'], section 8
 trade = {t: sum(crew[k] * SHARES[WHO[k]][t] for k in crew) for t in OHIO}; pk = int(np.argmax(tot)); pc = int(np.argmax(chain))
 OUT["builders"] = dict(ohio_construction_jobs=HAVE_B, by_year={str(y): dict({k: round(float(crew[k][i]), -1) for k in crew}, all=round(float(tot[i]), -1)) for i, y in enumerate(YEARS)}, peak=dict(year=YEARS[pk], people=round(float(tot[pk]), -2), share_pct=round(100 * float(tot[pk]) / HAVE_B, 1)), chain_peak=dict(year=YEARS[pc], people=round(float(chain[pc]), -2), share_pct=round(100 * float(chain[pc]) / HAVE_B, 1)),
     peak_if_the_second_reactor_pair_waits_for_the_first=dict(year=YEARS[int(np.argmax(tot2))], people=round(float(tot2.max()), -2), share_pct=round(100 * float(tot2.max()) / HAVE_B, 1), ironworkers=round(float((sum(crew[k] * SHARES[WHO[k]]["ironworkers"] for k in crew if k != "Reactors") + late * SHARES["reactors"]["ironworkers"]).max()), -1)),
@@ -372,7 +373,7 @@ PAGE = f"""# Factories first: what to build, in which order
 
 | Builders | {' | '.join(f"{y}, the peak" if y == C['peak']['year'] else str(y) for y in YEARS_)} |
 | --- |{' --- |' * len(YEARS_)}
-| Factories, mill and line | {' | '.join(yr_(y, '24 factories', 'Steel mill', 'First line', 'Loop') for y in YEARS_)} |
+| Factories, mill and line | {' | '.join(yr_(y, '24 factories', 'Steel mill', 'First line', 'Branches') for y in YEARS_)} |
 | Reactors | {' | '.join(yr_(y, 'Reactors') for y in YEARS_)} |
 | Chip plants, older projects | {' | '.join(yr_(y, 'Chip plants', 'Older projects') for y in YEARS_)} |
 | All, share of [Ohio's {HAVE_B:,}]({lk('Ohio cons')}) (BLS) | {' | '.join(tot_(y) for y in YEARS_)} |

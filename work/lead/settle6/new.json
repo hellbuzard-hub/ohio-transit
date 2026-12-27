@@ -2,9 +2,9 @@
  "rows": [
   {
    "name": "The steel mill at Jeffersonville, most of its freight by box",
-   "n": 80,
-   "boxes": 1084,
-   "why": "1,084 containers a day. Seven tenths of its steel, all of its iron and a third of its scrap come and go by container. That is our high guess; the plan has four tenths of its steel."
+   "n": 82,
+   "boxes": 944,
+   "why": "944 containers a day. Seven tenths of its steel, all of its iron and a third of its scrap come and go by container. That is our high guess; the plan has four tenths of its steel."
   },
   {
    "name": "A second train yard at Rickenbacker, Columbus",
@@ -13,16 +13,16 @@
    "why": "749 containers a day. Half of the sea containers Ohio buys would come here by train and ride our line to Cleveland and Cincinnati."
   },
   {
-   "name": "Amazon, Whirlpool and the chip plants",
-   "n": 41,
-   "boxes": 754,
-   "why": "754 containers a day. The projects you already picked. Most washers leave Ohio by road, so few of them count here."
+   "name": "An iron plant at Lorain",
+   "n": 36,
+   "boxes": 239,
+   "why": "239 containers a day. On the idle Republic Steel land by the lake. It turns ore off the ships into iron for the mill. Trucks bring it 25 miles to the first line. Once the branch to Toledo is there, it is loaded beside the plant."
   },
   {
-   "name": "An iron plant at Lorain",
-   "n": 27,
-   "boxes": 239,
-   "why": "239 containers a day. On the idle Republic Steel land by the lake. It turns ore off the ships into iron for the mill. Trucks bring it the first 25 miles to our line."
+   "name": "Amazon, Whirlpool and the chip plants",
+   "n": 32,
+   "boxes": 551,
+   "why": "551 containers a day. The projects you already picked. Most washers leave Ohio by road, so few of them count here."
   },
   {
    "name": "24 automated factories, in four parks",
@@ -31,16 +31,16 @@
    "why": "870 containers a day. Sofas, wood tables, plastic boxes, vinyl floors, bottles, paper cups and safety glass. Only the containers that beat a truck count."
   },
   {
-   "name": "Freight that already moves",
-   "n": 20,
-   "boxes": 402,
-   "why": "402 containers a day. Trucks carry about 1,240 loads a day inside Ohio that could ride (guess). We count a quarter of them, and four shippers we can name."
-  },
-  {
    "name": "A food and drinks campus at Wilmington",
    "n": 19,
    "boxes": 154,
    "why": "154 containers a day. Bottled drinks and packaged food for Cleveland and Columbus."
+  },
+  {
+   "name": "Freight that already moves",
+   "n": 18,
+   "boxes": 213,
+   "why": "213 containers a day. Trucks carry about 1,240 loads a day inside Ohio that could ride (guess). We count a quarter of them, and four shippers we can name."
   },
   {
    "name": "A park for steel users at Lodi",
@@ -55,17 +55,17 @@
    "why": "88 containers a day. 300,000 cars a year, with parts coming down the line on time."
   },
   {
-   "name": "Paper mill at Mansfield, server racks",
-   "n": 4,
-   "boxes": 77,
-   "why": "77 containers a day. Two smaller ideas together."
+   "name": "Paper mill at Mansfield",
+   "n": 2,
+   "boxes": 57,
+   "why": "57 containers a day. Old boxes in, new cardboard out. The 20 containers a day of server racks we also looked at stay on trucks, because the towns they go to have no track."
   },
   {
    "name": "Everything on this list",
-   "n": 298,
-   "boxes": 4522,
+   "n": 295,
+   "boxes": 3970,
    "sum": 1,
-   "why": "4,522 containers a day. The first mark is what it costs a year to keep the first line running. The second would pay back its price as well."
+   "why": "3,970 containers a day. The first mark is what it costs a year to keep the first line running. The second would pay back its price as well."
   }
  ],
  "need": [
@@ -73,11 +73,11 @@
   477
  ],
  "say": {
-  "five": "We looked for real land near the first line and counted what each project would send on a working day. There are 300 of those a year. Everything together comes to about 4,520 containers a day, not 5,000. The bars show what each one earns the line in a year, in millions of dollars. These are ideas. No owner or company has agreed to any of them, and most counts are guesses.",
-  "fiveafter": "The megalopolis tax pays to build the line, so freight has to pay only to keep it running. For the first line that is about $81 million a year, and this list earns about $298 million there. Once the loop is built too, keeping both running costs about $249 million, and the list earns about $374 million on the whole line.",
-  "fivestop": "To pay back the price of the first line as well, freight would have to earn about $477 million a year. The list gets to 62% of that. All of this takes every project on the list, a loading spot at both ends of each trip, and shippers who pay what a truck costs now. If they keep a fifth of the truck’s price, the whole line only breaks even. The steel mill matters most. Without it and the plants that feed it, the first line earns about $177 million a year.",
+  "five": "We looked for real land near the first line and counted what each project would send on a working day. There are 300 of those a year. Everything together comes to about 3,970 containers a day, not 5,000. The bars show what each one earns the line in a year, in millions of dollars. These are ideas. No owner or company has agreed to any of them, and most counts are guesses.",
+  "fiveafter": "The megalopolis tax pays to build the line, so freight has to pay only to keep it running. For the first line that is about $81 million a year, and this list earns about $295 million there. With the branches to Toledo and Dayton, keeping it all running costs about $121 million, and the list earns about $314 million on the whole line.",
+  "fivestop": "To pay back the price of the first line as well, freight would have to earn about $477 million a year. The list gets to 62% of that. All of this takes every project on the list, a loading spot at both ends of each trip, and shippers who pay what a truck costs now. If they keep a fifth of the truck’s price, the whole line still earns 1.64 times what it costs to run. The steel mill matters most. Without it and the plants that feed it, the first line earns about $164 million a year.",
   "sea": "The best sea port for this is Port Newark, beside New York. The line would run 530 miles along I-70, the Pennsylvania Turnpike, I-81 and I-78, and take 12 hours.",
-  "seapay": "It doesn’t pay yet. It needs about 4,350 containers a day riding end to end to match a truck, and 8,800 to 24,000 to match a train. About 1,330 full trips a day on that route could fit in our boxes now, and we would likely win about 350 of them (guess). Four states would have to say yes.",
+  "seapay": "It doesn’t pay yet. It needs about 4,340 containers a day riding end to end to match a truck, and 8,800 to 24,000 to match a train. About 1,330 full trips a day on that route could fit in our boxes now, and we would likely win about 350 of them (guess). Four states would have to say yes.",
   "hub": "Trains already bring sea containers from New Jersey and Virginia to Rickenbacker, south of Columbus. A truck does the last miles today. When the first line opens, around 2040, our cars can. A box from New Jersey to a factory 60 miles from Columbus would then cost about $1,000 to $1,700, against about $1,900 by truck the whole way. The train does most of that saving, and we found no public price for that exact trip. The yard has room for about 125 more containers a day, in and back out. After that Ohio needs a second yard.",
   "ports": "We checked eleven. Only one handles many containers today: Rickenbacker, south of Columbus, where the sea trains stop. The lake and river ports move loose ore, stone, coal and salt. Cleveland’s docks landed about 80 full containers in all of 2025 (guess from its tons)."
  },
@@ -110,7 +110,7 @@
   ],
   [
    "Cleveland, second",
-   "17 miles of track, along I-71 and then a quiet railroad, about $445 million. It pays once about 980 containers a day go into the city. We count about 410 now, and 760 with everything on the list above."
+   "17 miles of track, along I-71 and then a quiet railroad, about $445 million. It pays once about 980 containers a day go into the city. We count about 350 now, and 700 with everything on the list above."
   ],
   [
    "Toledo, when a ship comes",

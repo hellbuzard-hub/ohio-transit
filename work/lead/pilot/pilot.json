@@ -48,12 +48,12 @@
   "trucks run a third of their miles empty, our guess": {
    "left_a_load": 36,
    "loads_a_day_that_pay_for_the_desk": 91,
-   "cheaper_on_our_line": 31
+   "cheaper_on_our_line": 27
   },
   "trucks run a sixth empty, the U.S. average": {
    "left_a_load": -41,
    "loads_a_day_that_pay_for_the_desk": null,
-   "cheaper_on_our_line": 16
+   "cheaper_on_our_line": 11
   }
  },
  "the truck's price falls": {
@@ -173,21 +173,38 @@
     -229.1
    ]
   },
-  "3090": {
+  "2150": {
    "hired trucks": [
-    -33.5,
-    25.6,
-    110.2
+    -23.3,
+    17.8,
+    76.7
    ],
    "first line, the tax pays to build it": [
-    140.7,
-    227.3,
-    329.8
+    70.1,
+    133.4,
+    206.4
    ],
    "first line on a loan": [
-    -371.5,
-    -168.5,
-    -2.0
+    -456.8,
+    -261.4,
+    -112.6
+   ]
+  },
+  "3970": {
+   "hired trucks": [
+    -43.1,
+    32.9,
+    141.6
+   ],
+   "first line, the tax pays to build it": [
+    206.0,
+    315.2,
+    445.6
+   ],
+   "first line on a loan": [
+    -293.9,
+    -81.4,
+    104.2
    ]
   },
   "4520": {
@@ -407,21 +424,25 @@
   }
  },
  "a 14.5 hour shutdown": {
-  "place": "Rickenbacker to New Albany",
-  "boxes_a_day_through_there": 3680.0,
-  "still_at_their_door": 2640.0,
-  "truck_hours_each": 8.2,
-  "trucks_for_all": 1750.0,
-  "trucks_for_one_in_ten": 180.0,
-  "late_that_day": 3940.0
+  "place": "New Albany to Mansfield",
+  "boxes_a_day_through_there": 5310.0,
+  "still_at_their_door": 3640.0,
+  "truck_hours_each": 7.8,
+  "trucks_for_all": 2310.0,
+  "trucks_for_one_in_ten": 230.0,
+  "late_that_day": 5780.0
  },
  "45% over": {
-  "likely_busd": 24.545,
-  "line_and_power_busd": 20.74,
-  "over_on_that_busd": 33.9,
-  "over_on_everything_busd": 35.6
+  "likely_busd": 12.995,
+  "line_and_power_busd": 9.34,
+  "over_on_that_busd": 17.2,
+  "over_on_everything_busd": 18.8
  },
  "$2 a box for drivers": {
+  "3970": {
+   "musd_a_year": 2.4,
+   "places_at_12000": 198
+  },
   "4520": {
    "musd_a_year": 2.7,
    "places_at_12000": 226
@@ -430,8 +451,9 @@
    "musd_a_year": 6.0,
    "places_at_12000": 500
   },
-  "share_of_the_box_price_pct": 0.55,
-  "jobs_at_stake": 6300,
-  "years_to_train_them_all_at_10000": 12.6
+  "boxes_we_count": 3970,
+  "share_of_the_box_price_pct": 0.52,
+  "jobs_at_stake": 6400,
+  "years_to_train_them_all_at_10000": 12.8
  }
 }

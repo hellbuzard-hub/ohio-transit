@@ -1,0 +1,54 @@
+{
+ "counts at their likely guess": {
+  "brings_in": [
+   39.4,
+   58.5,
+   80.8
+  ],
+  "left": [
+   -4.9,
+   18.8,
+   44.1
+  ],
+  "chance": 0.902
+ },
+ "counts vary too": {
+  "brings_in": [
+   39.7,
+   64.2,
+   96.9
+  ],
+  "left": [
+   -3.7,
+   24.6,
+   59.2
+  ],
+  "chance": 0.923
+ },
+ "counts vary, the mill at 3 of 10 million tons": {
+  "brings_in": [
+   22.1,
+   40.4,
+   66.9
+  ],
+  "left": [
+   -22.3,
+   0.9,
+   29.8
+  ],
+  "chance": 0.523
+ },
+ "the steel mill's part": {
+  "steel": [
+   22.8,
+   31.6,
+   41.2
+  ],
+  "without_it": [
+   15.5,
+   27.0,
+   40.6
+  ],
+  "chance_without": 0.12
+ }
+}

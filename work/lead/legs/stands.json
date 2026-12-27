@@ -1,0 +1,71 @@
+{
+ "towns": {
+  "Cleveland": {
+   "stands": 770,
+   "rows": 96,
+   "siding_miles": 8.5
+  },
+  "Cincinnati": {
+   "stands": 660,
+   "rows": 83,
+   "siding_miles": 7.3
+  },
+  "Columbus South": {
+   "stands": 550,
+   "rows": 69,
+   "siding_miles": 6.2
+  },
+  "Columbus North": {
+   "stands": 540,
+   "rows": 67,
+   "siding_miles": 6.0
+  },
+  "Dayton": {
+   "stands": 280,
+   "rows": 34,
+   "siding_miles": 3.1
+  },
+  "Toledo": {
+   "stands": 250,
+   "rows": 31,
+   "siding_miles": 2.8
+  },
+  "Elyria-Lorain": {
+   "stands": 120,
+   "rows": 15,
+   "siding_miles": 1.3
+  },
+  "Mansfield": {
+   "stands": 110,
+   "rows": 14,
+   "siding_miles": 1.3
+  },
+  "Jeffersonville": {
+   "stands": 110,
+   "rows": 13,
+   "siding_miles": 1.2
+  },
+  "Sandusky-Norwalk": {
+   "stands": 100,
+   "rows": 12,
+   "siding_miles": 1.1
+  },
+  "Clyde": {
+   "stands": 50,
+   "rows": 7,
+   "siding_miles": 0.6
+  }
+ },
+ "all": 3526,
+ "acres": [
+  710,
+  1050,
+  1430
+ ],
+ "land_musd": [
+  30,
+  130,
+  430
+ ],
+ "days": 24
+}

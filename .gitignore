@@ -22,3 +22,19 @@ work/lead/report/report_try.html
 work/lead/ge/
 work/model3d-ge/
 work/auditor/audit10_*
+# December 26, 2026: maps and pictures the new 3D was made from; the scripts beside them fetch or make them again
+work/lead/world/data/
+work/route-branches/data/
+work/branch-plan/tree/
+work/branch-plan/files/
+work/branch-plan/tmp_run/
+# every traffic and power day of the branches' tests; legs/branch_day.py and legs/power/day_plan.py make them again
+work/lead/legs/plan_days.jsonl
+work/lead/legs/power/loads.npy
+work/route-branches/look/
+work/model3d-cart/shots/
+work/model3d-halls/shots/
+work/model3d-places/shots/
+web/flat-test.html
+# the auditor's text copies of our own pages
+work/auditor/audit11/*.txt

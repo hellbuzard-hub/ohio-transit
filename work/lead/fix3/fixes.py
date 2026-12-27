@@ -5,7 +5,8 @@ import csv, json, os, re, sys, io, contextlib
 sys.dont_write_bytecode = True
 H = os.path.dirname(os.path.abspath(__file__)); W = os.path.abspath(os.path.join(H, "..", "..")); ROOT = os.path.dirname(W)
 J = lambda p: json.load(open(os.path.join(W, p), encoding="utf-8")); R = {}
-CARS, STRIPS, I71, ALL = 4333, 43, 227, 695
+sys.path.insert(0, os.path.join(W, "lead", "legs")); import plan as PL          # the plan since December 26, 2026: the first line and two branches
+CARS, STRIPS, I71, ALL = PL.LOAD["10000"]["owned"], 43, 227, PL.WAS_MI                   # ALL: the old 695 miles, only because the rescue crews and the power stations were counted for them; both are used by the mile
 MIDDLE = os.environ.get("ROUTE") == "middle"; TAG = "_middle" if MIDDLE else ""; RP = os.path.join(W, "lead", "route", "route.json")       # the first line on its own land, or, with ROUTE=middle, in the middle of I-71 as before December 25
 PWR = lambda d: json.load(open(os.path.join(W, "lead", d, "numbers.json"), encoding="utf-8"))
 WIRE = (0, 0, 0) if MIDDLE else tuple(PWR("power_own")["mix_musd"][k] - PWR("power_route")["mix_musd"][k] for k in ("low", "value", "high")); STRIPS = STRIPS if MIDDLE else PWR("power_own")["strips"]      # the new route's hills need more power strips
@@ -17,7 +18,7 @@ L = os.path.join(W, "line-engineer"); keep = os.getcwd(); os.chdir(L); sys.path.
 import costs as k                                                                     # the line engineer's own price sheet
 def side(v, farm): return .5 * v["track"] * v["slab"] + 4 * k.V20 * v["rise_2010"] + (0 if farm else (2 * (2000 + 840) * 6 + 2000 * 12) * v["lane_shift"])
 each = [tuple(x / 1e6 for x in k.three(lambda v, f=f: k.all_in(side(v, f), v))) for f in (False, True)]; os.chdir(keep)
-mid, farm = each; n71m, n71f = 160.5 / 10 - 2, 66.5 / 10; loop = (ALL - I71) / 10      # one every 10 miles; two are already at port exits
+mid, farm = each; n71m, n71f = 160.5 / 10 - 2, 66.5 / 10      # one every 10 miles; two are already at port exits
 BASES = 695 / (2 * 50 * 20 / 60); base = (1, 2, 4)                             # rescue bases, one per 33 miles (work/break-railroad/upkeep.py); $ million each for a shed, two trucks and tools (guess)
 mul = lambda t, n: tuple(x * n for x in t); add = lambda *t: tuple(map(sum, zip(*t)))
 i71 = {"rescue tracks, one every 10 miles": (add(mul(mid, n71m), mul(farm, n71f)), "line engineer's prices; the railroad attack counted the highway part only"),
@@ -27,12 +28,11 @@ i71 = {"rescue tracks, one every 10 miles": (add(mul(mid, n71m), mul(farm, n71f)
        "second motor and heater on each busy Columbus switch": ((1, 3, 6), "guess"), "wind gauges, dip checks, rail greasers": ((1, 2, 4), "guess"),
        "rescue bases, one every 33 miles": (mul(base, BASES * I71 / ALL), "$1 to $4 million each, guess")}
 once71 = add(*[v[0] for v in i71.values()])
-half = add(mul(mid, loop / 2), mul(farm, loop / 2))                                    # half of the loop in a highway, half on farmland (guess)
-whole = add(once71, half, mul(base, BASES * (ALL - I71) / ALL), mul((.045, .085, .110), STRIPS * (ALL - I71) / I71), (3.5 * 468 / 66.5 * .5, 7 * 468 / 66.5 * .5, 14 * 468 / 66.5 * .5), (3, 7, 14))
+whole = add(once71, PL.MORE_BR)                                                        # the branches' homes, side tracks, land extras, sheds, generators and alarm are priced in work/lead/legs/plan.py
 sensors = (500, 2000, 5000); w71, wwhole = once71, whole
 print("FIXES ON I-71 AND ITS FARMLAND, $ million")
 for a, (b, why) in i71.items(): print(f"  {a:55s} {b[1]:7.1f}  ({b[0]:.1f} to {b[2]:.1f})   {why}")
-print(f"  {'all of it':55s} {once71[1]:7.1f}  ({once71[0]:.1f} to {once71[2]:.1f})\n  the whole line, 695 miles: {whole[1]:.0f} ({whole[0]:.0f} to {whole[2]:.0f}); a rescue track costs ${mid[1]:.1f}M in the highway, ${farm[1]:.1f}M on farmland")
+print(f"  {'all of it':55s} {once71[1]:7.1f}  ({once71[0]:.1f} to {once71[2]:.1f})\n  the whole line, {PL.ALL_MI:.0f} miles, with what the branches need beyond track and cables: {whole[1]:.0f} ({whole[0]:.0f} to {whole[2]:.0f}); a rescue track costs ${mid[1]:.1f}M in the highway, ${farm[1]:.1f}M on farmland")
 print(f"  heat and smoke sensors: {CARS*sensors[1]/1e6:.1f} ({CARS*sensors[0]/1e6:.1f} to {CARS*sensors[2]/1e6:.1f}), in the price of the car (guess)")
 R["wave3_i71_musd"], R["wave3_whole_musd"], R["route_musd"], R["more_strips_musd"] = w71, wwhole, MOVE, WIRE; once71, whole = add(once71, MOVE, WIRE), add(whole, MOVE, WIRE)
 R["fix_i71_musd"], R["fix_whole_musd"], R["sensors_musd"], R["rescue_each_musd"] = once71, whole, [CARS * s / 1e6 for s in sensors], mid
@@ -44,13 +44,13 @@ def rerun(fix, watch=0):
     s = src.replace('H = os.path.dirname(os.path.abspath(__file__)); W = os.path.join(H, "..")', f"H = {H!r}; W = {W!r}"); assert s != src
     s = s.replace('open(os.path.join(H, "', f'open(os.path.join(H, "tmp_{os.getpid()}_')
     if fix:
-        a = 'ONCE, ONCE71 = B["once_musd"], B["once_I71_musd"]'; assert a in s
-        s = s.replace(a, f"ONCE, ONCE71 = [x+y for x,y in zip(B['once_musd'],{list(whole)})], [x+y for x,y in zip(B['once_I71_musd'],{list(once71)})]")
+        a = 'ONCE71 = B["once_I71_musd"]; ONCE = [a + b for a, b in zip(ONCE71, PL.LINE_BR)]'; assert a in s
+        s = s.replace(a, f"ONCE71 = [x+y for x,y in zip(B['once_I71_musd'],{list(once71)})]; ONCE = [x+y+z for x,y,z in zip(B['once_I71_musd'],PL.LINE_BR,{list(whole)})]")
         a = 'POW71 = tuple(a - b for a, b in zip(ONCE71, LINE71))'; assert a in s; s = s.replace(a, f"LINE71 = [x+y for x,y in zip(LINE71,{list(MOVE)})]; " + a)      # the move changes the track's price, not the cables'
         x = (RESCUE + watch) * PAY / ALL; o = '"control_mile":  (20e3, 35e3, 80e3,'; assert o in s; s = s.replace(o, f'"control_mile":  ({20e3 + x*.6}, {35e3 + x}, {80e3 + x*1.6},').replace("(155e3 * mi", f"({155e3 + x} * mi")
         o = '"car_with_engine": (250e3, 400e3, 700e3,'; assert o in s; s = s.replace(o, f'"car_with_engine": ({250e3+sensors[0]}, {400e3+sensors[1]}, {700e3+sensors[2]},')
-        o = 'bill = [TOT["total_low"] + test[0], TOT["total_musd"] + test[1], TOT["total_high"] + test[2]]'; assert o in s
-        s = s.replace(o, o.replace('test[0],', f'test[0] + {whole[0] + CARS*sensors[0]/1e6},').replace('test[1],', f'test[1] + {whole[1] + CARS*sensors[1]/1e6},').replace('test[2]]', f'test[2] + {whole[2] + CARS*sensors[2]/1e6}]'))
+        o = 'bill = [ONCE[0] + LATE[0] + test[0], ONCE[1] + LATE[1] + test[1], ONCE[2] + LATE[2] + test[2]]'; assert o in s
+        s = s.replace(o, o.replace('+ test[0]', f'+ test[0] + {CARS*sensors[0]/1e6}').replace('+ test[1]', f'+ test[1] + {CARS*sensors[1]/1e6}').replace('+ test[2]', f'+ test[2] + {CARS*sensors[2]/1e6}'))
     b = io.StringIO(); g = {"__name__": "money"}
     with contextlib.redirect_stdout(b): exec(compile(s, "costs.py with the fixes", "exec"), g)
     for f in [f"tmp_{os.getpid()}_{x}" for x in ("cases.csv", "break_even.csv", "sources.csv", "results.json", "result.txt")]:      # its own names, so two runs at once don't trip over each other
@@ -61,13 +61,13 @@ def rerun(fix, watch=0):
     D, K = g["D"], g["LIKE"]; every = lambda b: sum(one(z) for n, z in b["parts"].items() if "upkeep" not in n) + one(b["ports"])
     SHOW = {}
     def gate(legs):                                                                   # boxes a day that pay I-71 back; the method is work/break-money/broke.py's
-        b = g["swarm"](10000, K, "I-71"); st = g["vol"](10000)["station"] * 1e6 * I71 / ALL; leg = one(b["ends"]) if legs else 0
+        b = g["swarm"](10000, K, "I-71"); st = g["vol"](10000, "I-71")["station"] * 1e6 * I71 / ALL; leg = one(b["ends"]) if legs else 0
         keep, back = (155e3 + x) * I71 + .015 * (g["POW71"][1] * 1e6 + st), g["ONCE71"][1] * 1e6 * crf; box = one(g["truck"](121.7, K)["own"]) - every(b) - leg * one(K["leg_yard"]) - st * crf / (6000 * 300)
         SHOW[legs] = dict(upkeep_musd=keep / 1e6, payback_musd=back / 1e6, left_a_box=box); return (keep + back) / box / 300      # SHOW: the pieces, for the report
     def first(line=60):                                                               # the first piece, Jeffersonville to Intel: 94 miles, $2.326 billion before the fixes, 60-mile trips (guess)
-        b = g["swarm"](6000, K, "I-71", line=line); st = g["vol"](6000)["station"] * 1e6 * 94 / ALL; ex = (w71[1] * 94 / I71 + MOVE[1] * PIECE) * 1e6 if fix else 0
+        b = g["swarm"](6000, K, "I-71", line=line); st = g["vol"](6000, "I-71")["station"] * 1e6 * 94 / ALL; ex = (w71[1] * 94 / I71 + MOVE[1] * PIECE) * 1e6 if fix else 0
         return ((155e3 + x) * 94 + .015 * (st + ex) + (2.326e9 + ex + st) * crf) / (one(g["truck"](line / 1.11, K)["own"]) - every(b)) / 300
-    s10 = g["swarm"](10000, D); own = g["truck"](121.7, D)["own"]; yard = s10["ap"] + s10["ends"] * D["leg_yard"]; lp = g["ONCE"][1] / 1e3 + g["vol"](10000)["station"] / 1e3
+    s10 = g["swarm"](10000, D); own = g["truck"](g["vol"](10000)["road"], D)["own"]; yard = s10["ap"] + s10["ends"] * D["leg_yard"]; lp = g["ONCE"][1] / 1e3 + g["vol"](10000)["station"] * PL.ALL_MI / ALL / 1e3 + PL.more_power(10000)[1] / 1e3
     more = dict(truck=med(own), yard=med(yard), save_yard=med(own) - med(yard), save_port=med(own) - med(s10["ap"]), gate_ports=gate(False), gate_yards=gate(True), gate_first=first(), line_power=lp, gate_parts={"port": SHOW[False], "yard": SHOW[True]}, parts={k_: med(z) for k_, z in s10["parts"].items()}, ports_back=med(s10["ports"]), line_back=med(s10["pay"]), ends=float(np.ravel(s10["ends"])[0]))
     sw = g["swarm"](10000, g["D"]); q = lambda x: [float(z) for z in g["np"].percentile(x, (5, 50, 95))]; pub = g["OUT"]; t = b.getvalue()
     be = [l for l in t.splitlines() if "against trucker's own cost" in l]; num = lambda l, w: float(re.search(w + r"\s+([\d,]+)", l).group(1).replace(",", ""))
@@ -95,7 +95,7 @@ print(f"  line and power are ${new['line_power']:.1f} billion of the bill. If th
 # ---------------------------------------------------------------- 3. a dead car freed by hand
 push = lambda miles: miles / 20 * 60; free = 2 + 25 + 10                                # find, drive there, free the brakes: work/break-railroad/upkeep.py
 R["dead_car_min"] = [free + push(2.5), free + push(5), free + push(10)]
-print(f"\nDEAD CAR WITH STUCK BRAKES, a rescue track every 10 miles: clear in {free+push(5):.0f} minutes on average, {free+push(10):.0f} at worst. With four on the whole line it was 122 and 208. The goal was 30")
+print(f"\nDEAD CAR WITH STUCK BRAKES, a rescue track every 10 miles: clear in {free+push(5):.0f} minutes on average, {free+push(10):.0f} at worst. With four on the old whole line it was 122 and 208. The goal was 30")
 
 # ---------------------------------------------------------------- 5. dates if everyone is behind it
 P = {r["id"]: r for r in csv.DictReader(open(os.path.join(W, "law-and-permits", "permits.csv"), encoding="utf-8"))}; TODAY = 2026.98; SLOW71 = 6.6
@@ -112,12 +112,12 @@ lo, li = ends("low_yr"), ends("likely_yr"); RUNLIKE = float(P["RUN"]["likely_yr"
 full = ends("low_yr", {"RUN": (RUNLIKE + RUNLOW) / 2})                                # paper at its fastest; the safety proof halfway between fast and likely, because it needs miles, not votes (guess)
 leave, test, nobody = max(full[i] for i in BUILD), max(full[i] for i in ("HOST", "TEST")), full["RUN"]
 RATE = 750                                                                            # cars a year from the car plant, work/build-planner/build.py line 140; it starts a year before I-71 opens
-def dates(leave, nobody, rate=RATE):                                                  # five work fronts on I-71 and eight on the loop at the likely pace; the loop starts 1.5 years before I-71 opens (guesses)
-    o = max(TODAY + leave + I71 / (5 * 20) + .75, TODAY + nobody); track = max(TODAY + leave + 1, o - 1.5) + 468 / (8 * 20) + .75; return o, track, max(track, o - 1 + CARS / rate)
+def dates(leave, nobody, rate=RATE):                                                  # five work fronts on I-71; six on the branch to Toledo and two on the one to Dayton, at the likely pace; the branches start 1.5 years before I-71 opens (guesses)
+    o = max(TODAY + leave + I71 / (5 * 20) + .75, TODAY + nobody); track = max(TODAY + leave + 1, o - 1.5) + max(PL.MI["Turnpike"] / (6 * 20), PL.MI["US-35"] / (2 * 20)) + .75; return o, track, max(track, o - 1 + CARS / rate)
 o71, ol, cars = dates(leave, nobody); slow = dates(SLOW71, 5.9); need = CARS / (ol - o71 + 1)     # 7.2 (6.6 in the middle of I-71) and 5.9 years: the law engineer's own 1-in-10 fast case, work/law-and-permits
-print(f"\nDATES IF EVERYONE IS BEHIND IT (more crews, no waiting for freight before the loop)")
-print(f"  every agency at its fastest at once: first test {TODAY+test:.1f}; leave to dig I-71 {TODAY+leave:.1f} (likely case {TODAY+max(li[i] for i in BUILD):.1f}); nobody aboard {TODAY+nobody:.1f}; I-71 opens {o71:.1f} (likely 2040.0); loop track done {ol:.1f}; 4,333 cars done {cars:.1f} at {RATE} a year (was 2046.2). To have the cars by {ol:.1f} the car plant must make {need:,.0f} a year")
+print(f"\nDATES IF EVERYONE IS BEHIND IT (more crews, no waiting for freight before the branches)")
+print(f"  every agency at its fastest at once: first test {TODAY+test:.1f}; leave to dig I-71 {TODAY+leave:.1f} (likely case {TODAY+max(li[i] for i in BUILD):.1f}); nobody aboard {TODAY+nobody:.1f}; I-71 opens {o71:.1f} (likely 2040.0); branches' track done {ol:.1f}; {CARS:,} cars done {cars:.1f} at {RATE} a year. To have the cars by {ol:.1f} the car plant must make {need:,.0f} a year")
 print(f"  a fast but not perfect run, 1 chance in 10: leave to dig {TODAY+SLOW71:.1f}; I-71 opens {slow[0]:.1f}; whole line {slow[2]:.1f}")
 print("  Backing can't hurry these: the safety proof (car miles and joins, one by one), concrete, the reactors (about 14 years), the federal study (two years is the law's own limit, 42 USC 4336a), or a court")
-R["full_support"] = {"first test": TODAY + test, "leave to dig": TODAY + leave, "nobody aboard": TODAY + nobody, "I-71 opens": o71, "loop track": ol, "whole line": cars, "cars a year to match the track": need, "I-71, 1 in 10": slow[0], "whole line, 1 in 10": slow[2]}
+R["full_support"] = {"first test": TODAY + test, "leave to dig": TODAY + leave, "nobody aboard": TODAY + nobody, "I-71 opens": o71, "branches' track": ol, "whole line": cars, "cars a year to match the track": need, "I-71, 1 in 10": slow[0], "whole line, 1 in 10": slow[2]}
 json.dump(R, open(os.path.join(H, f"fixes{TAG}.json"), "w", encoding="utf-8"), indent=1)

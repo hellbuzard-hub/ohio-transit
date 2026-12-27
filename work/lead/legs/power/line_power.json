@@ -1,0 +1,147 @@
+{
+ "what": "electricity for the first line and its two branches at 10,000 boxes a day",
+ "avg_mw": [
+  73,
+  89,
+  126
+ ],
+ "avg_mw_first_line": 75,
+ "avg_mw_branches": 14,
+ "kwh_a_car_mile": 1.5,
+ "peak_mw_first_line_coldest_day": 214,
+ "peak_mw": 253,
+ "january_average_mw_first_line": 124,
+ "strips": {
+  "first line": 45,
+  "branches": 22
+ },
+ "strip_station_mw": 10.0,
+ "grid_connections": {
+  "first line": 13,
+  "branches": 5
+ },
+ "more_connections": [
+  {
+   "route_mile": 60.7,
+   "miles_off": 4.89,
+   "name": "no name on the map",
+   "kv": 345,
+   "operator": "not shown on the map",
+   "link": "https://www.openstreetmap.org/way/579986229"
+  },
+  {
+   "route_mile": 181.8,
+   "miles_off": 2.79,
+   "name": "no name on the map",
+   "kv": 138,
+   "operator": "not shown on the map",
+   "link": "https://www.openstreetmap.org/way/90776897"
+  },
+  {
+   "route_mile": 161.2,
+   "miles_off": 2.0,
+   "name": "no name on the map",
+   "kv": 138,
+   "operator": "not shown on the map",
+   "link": "https://www.openstreetmap.org/way/946166781"
+  }
+ ],
+ "more_connections_musd": [
+  49.8,
+  93.8,
+  234.6
+ ],
+ "with_ten_connections": {
+  "most_amps": 876,
+  "most_volts_lost_pct": 14.2,
+  "over_the_limit": {
+   "connection at mile 41 out": 656,
+   "connection at mile 76 out": 735,
+   "connection at mile 140 out": 567,
+   "connection at mile 170 out": 696,
+   "connection at mile 206 out": 641,
+   "connection at mile 226 out": 625,
+   "cable cut north of mile 41": 876,
+   "cable cut north of mile 76": 553,
+   "cable cut north of mile 140": 680,
+   "cable cut north of mile 170": 755
+  },
+  "cases": 20,
+  "limit_amps": 550.0
+ },
+ "test": {
+  "everything on": {
+   "runs": 4,
+   "lowest_battery": 0.442,
+   "where": "January 30, 2019, coldest day, all on",
+   "engine_starts": 0,
+   "most_amps": 326,
+   "most_volts_lost_pct": 2.7,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 23.9,
+   "most_mw": 213.5,
+   "most_mean_mw": 123.8
+  },
+  "one grid connection out": {
+   "runs": 13,
+   "lowest_battery": 0.431,
+   "where": "coldest day, grid connection at mile 206 out",
+   "engine_starts": 0,
+   "most_amps": 537,
+   "most_volts_lost_pct": 9.8,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 35.7,
+   "most_mw": 213.7,
+   "most_mean_mw": 123.8
+  },
+  "one cable cut": {
+   "runs": 12,
+   "lowest_battery": 0.304,
+   "where": "coldest day, one cable cut at mile 206, all day",
+   "engine_starts": 0,
+   "most_amps": 444,
+   "most_volts_lost_pct": 6.1,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 31.7,
+   "most_mw": 213.5,
+   "most_mean_mw": 124.3
+  },
+  "one strip dead": {
+   "runs": 12,
+   "lowest_battery": 0.259,
+   "where": "coldest day, strip 9 (mile 43) dead all day",
+   "engine_starts": 0,
+   "most_amps": 327,
+   "most_volts_lost_pct": 2.8,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 24.3,
+   "most_mw": 212.4,
+   "most_mean_mw": 123.6
+  },
+  "two strips in a row dead, 120 kWh": {
+   "runs": 9,
+   "lowest_battery": 0.361,
+   "where": "coldest day, strips 7 and 8 (miles 32 and 38) dead all day, battery of 120 kWh",
+   "engine_starts": 0,
+   "most_amps": 329,
+   "most_volts_lost_pct": 3.0,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 25.1,
+   "most_mw": 212.6,
+   "most_mean_mw": 123.9
+  },
+  "everything on, 120 kWh": {
+   "runs": 1,
+   "lowest_battery": 0.521,
+   "where": "coldest day, all on, battery of 120 kWh",
+   "engine_starts": 0,
+   "most_amps": 321,
+   "most_volts_lost_pct": 2.6,
+   "busiest_strip_mw": 10.0,
+   "busiest_connection_mw": 23.6,
+   "most_mw": 217.2,
+   "most_mean_mw": 125.2
+  }
+ },
+ "note": "branch strips, stations and connections are counted by the first line's number for each mile; nobody has placed them yet (guess). The peak: the coldest January day in eleven years, the first line's worst minute divided by its share of all car-miles"
+}

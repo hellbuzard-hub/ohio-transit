@@ -1,0 +1,74 @@
+{
+ "5000": {
+  "working": 2000,
+  "owned": 2222,
+  "stands": 1795,
+  "empty": 0.048,
+  "line_mi": 137.76,
+  "link_mi": 6.71,
+  "road_mi": 123.1,
+  "on_the_first_line": 0.8379,
+  "truck_trips_a_box": 0.307,
+  "city_ends_a_box": 0.8426
+ },
+ "6000": {
+  "working": 2300,
+  "owned": 2556,
+  "stands": 2146,
+  "empty": 0.053,
+  "line_mi": 137.65,
+  "link_mi": 6.75,
+  "road_mi": 123.3,
+  "on_the_first_line": 0.8404,
+  "truck_trips_a_box": 0.3084,
+  "city_ends_a_box": 0.8462
+ },
+ "7000": {
+  "working": 2700,
+  "owned": 3000,
+  "stands": 2492,
+  "empty": 0.048,
+  "line_mi": 137.57,
+  "link_mi": 6.77,
+  "road_mi": 123.43,
+  "on_the_first_line": 0.8422,
+  "truck_trips_a_box": 0.3093,
+  "city_ends_a_box": 0.8488
+ },
+ "8000": {
+  "working": 3100,
+  "owned": 3444,
+  "stands": 2824,
+  "empty": 0.046,
+  "line_mi": 137.51,
+  "link_mi": 6.79,
+  "road_mi": 123.54,
+  "on_the_first_line": 0.8435,
+  "truck_trips_a_box": 0.31,
+  "city_ends_a_box": 0.8508
+ },
+ "10000": {
+  "working": 3900,
+  "owned": 4333,
+  "stands": 3526,
+  "empty": 0.039,
+  "line_mi": 137.43,
+  "link_mi": 6.82,
+  "road_mi": 123.68,
+  "on_the_first_line": 0.8454,
+  "truck_trips_a_box": 0.311,
+  "city_ends_a_box": 0.8535
+ },
+ "15000": {
+  "working": 6600,
+  "owned": 7333,
+  "stands": 5231,
+  "empty": 0.028,
+  "line_mi": 137.32,
+  "link_mi": 6.86,
+  "road_mi": 123.88,
+  "on_the_first_line": 0.8479,
+  "truck_trips_a_box": 0.3123,
+  "city_ends_a_box": 0.8571
+ }
+}

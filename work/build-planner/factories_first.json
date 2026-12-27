@@ -1,26 +1,26 @@
 {
  "_status": "December 25, 2026. The order to build in, for the 24 factories of flows24.py. Three numbers in a row are low, likely, high. Dates are years with decimals. Everything here is a guess unless a link or another agent's file stands beside it in factories_first.py. Nobody named has agreed to anything.",
  "inputs_copied": {
-  "lead/china/beat.json": "19:41",
+  "lead/china/beat.json": "04:28",
   "lead/china/beat.py": "18:13",
   "lead/china/canada.json": "19:33",
   "lead/china/canada.py": "19:32",
-  "lead/china/chain.json": "21:49",
-  "lead/china/chain.py": "22:00",
-  "lead/china/factories.json": "19:43",
+  "lead/china/chain.json": "19:29",
+  "lead/china/chain.py": "19:28",
+  "lead/china/factories.json": "19:29",
   "lead/china/factories.py": "17:45",
   "lead/china/fetch_costs.py": "17:35",
   "lead/china/fetch_rivals.py": "17:51",
   "lead/china/fetch_six.py": "17:39",
   "lead/china/flows24.py": "18:57",
-  "lead/china/mill.json": "19:41",
+  "lead/china/mill.json": "04:28",
   "lead/china/mill.py": "19:31",
-  "lead/china/power.json": "22:00",
-  "lead/china/power.py": "22:00",
-  "lead/china/reach.json": "19:41",
+  "lead/china/power.json": "19:29",
+  "lead/china/power.py": "04:28",
+  "lead/china/reach.json": "04:29",
   "lead/china/reach.py": "17:52",
   "lead/china/rivals.json": "17:51",
-  "lead/china/sheet.py": "22:00",
+  "lead/china/sheet.py": "19:28",
   "lead/china/six.json": "17:39",
   "lead/china/try_gpt3.json": "18:15",
   "lead/china/try_gpt3.py": "18:15",
@@ -29,7 +29,7 @@
   "law-and-permits/own_land_sums.json": "17:37",
   "law-and-permits/sources/us_from_china_2025_hs6.json": "17:32",
   "law-and-permits/sources/tax_lines_by_code.json": "17:37",
-  "lead/route/route.json": "19:42"
+  "lead/route/route.json": "19:28"
  },
  "real_plants": [
   {
@@ -1882,10 +1882,10 @@
    "words": "late 2040 (mid 2037 to late 2045)"
   },
   "whole line open": {
-   "low": 2042.26,
-   "likely": 2047.63,
-   "high": 2057.33,
-   "words": "mid 2047 (early 2042 to early 2057)"
+   "low": 2043.2,
+   "likely": 2048.6,
+   "high": 2055.9,
+   "words": "mid 2048 (early 2043 to late 2055)"
   }
  },
  "plants_open": {
@@ -2003,7 +2003,7 @@
   ]
  },
  "line_on_its_own_land": {
-  "note": "the dates above are for our own land beside I-71. In the middle of the highway the line could be sooner by this many years (low, likely, high)",
+  "note": "the dates above are for our own land beside I-71. In the middle of the highway the line could be sooner by this many years (low, likely, high). Its date for the whole line there still had the loop in it, which was dropped on December 26, 2026",
   "years_later": [
    1.01,
    1.47,
@@ -2076,9 +2076,9 @@
  },
  "who_needs_the_reactors": {
   "one_reactor_mw": 1117,
-  "factories_line_and_3_million_ton_mill_mw": 567,
+  "factories_line_and_3_million_ton_mill_mw": 565,
   "share_of_one_reactor": 0.51,
-  "factories_line_and_whole_mill_mw": 1065,
+  "factories_line_and_whole_mill_mw": 1063,
   "chip_plants_mw": 1751
  },
  "power": {
@@ -2315,7 +2315,7 @@
    36104.0,
    40116.0
   ],
-  "line": 1600,
+  "line": 1340,
   "car_plant": 660,
   "minders_inside_the_24": 1695,
   "robot_technicians": [
@@ -2328,7 +2328,7 @@
    390,
    642
   ],
-  "everyone": 37841,
+  "everyone": 37581,
   "share_of_jobless_pct": 17,
   "older_share_of_jobless_pct": 22,
   "with_todays_robots": 54258,
@@ -2449,7 +2449,7 @@
     "24 factories": 0.0,
     "Steel mill": 0.0,
     "First line": 0.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 0.0,
     "Chip plants": 0.0,
     "Older projects": 0.0,
@@ -2459,7 +2459,7 @@
     "24 factories": 250.0,
     "Steel mill": 0.0,
     "First line": 0.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 0.0,
     "Chip plants": 0.0,
     "Older projects": 0.0,
@@ -2469,7 +2469,7 @@
     "24 factories": 90.0,
     "Steel mill": 0.0,
     "First line": 0.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 0.0,
     "Chip plants": 3500.0,
     "Older projects": 0.0,
@@ -2479,7 +2479,7 @@
     "24 factories": 0.0,
     "Steel mill": 60.0,
     "First line": 0.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 0.0,
     "Chip plants": 5600.0,
     "Older projects": 0.0,
@@ -2489,7 +2489,7 @@
     "24 factories": 50.0,
     "Steel mill": 1500.0,
     "First line": 0.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 0.0,
     "Chip plants": 7700.0,
     "Older projects": 870.0,
@@ -2499,7 +2499,7 @@
     "24 factories": 750.0,
     "Steel mill": 1500.0,
     "First line": 0.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 0.0,
     "Chip plants": 10500.0,
     "Older projects": 870.0,
@@ -2509,7 +2509,7 @@
     "24 factories": 540.0,
     "Steel mill": 540.0,
     "First line": 0.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 1740.0,
     "Chip plants": 9800.0,
     "Older projects": 870.0,
@@ -2519,7 +2519,7 @@
     "24 factories": 0.0,
     "Steel mill": 0.0,
     "First line": 0.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 3240.0,
     "Chip plants": 9800.0,
     "Older projects": 870.0,
@@ -2529,7 +2529,7 @@
     "24 factories": 330.0,
     "Steel mill": 0.0,
     "First line": 380.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 6000.0,
     "Chip plants": 9800.0,
     "Older projects": 870.0,
@@ -2539,7 +2539,7 @@
     "24 factories": 1560.0,
     "Steel mill": 680.0,
     "First line": 4180.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 9480.0,
     "Chip plants": 10500.0,
     "Older projects": 870.0,
@@ -2549,7 +2549,7 @@
     "24 factories": 1860.0,
     "Steel mill": 900.0,
     "First line": 4180.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 12240.0,
     "Chip plants": 9800.0,
     "Older projects": 870.0,
@@ -2559,7 +2559,7 @@
     "24 factories": 2040.0,
     "Steel mill": 220.0,
     "First line": 4180.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 15000.0,
     "Chip plants": 9800.0,
     "Older projects": 870.0,
@@ -2569,7 +2569,7 @@
     "24 factories": 1090.0,
     "Steel mill": 0.0,
     "First line": 4180.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 14420.0,
     "Chip plants": 10500.0,
     "Older projects": 870.0,
@@ -2579,7 +2579,7 @@
     "24 factories": 100.0,
     "Steel mill": 0.0,
     "First line": 3260.0,
-    "Loop": 0.0,
+    "Branches": 0.0,
     "Reactors": 13100.0,
     "Chip plants": 7000.0,
     "Older projects": 870.0,
@@ -2589,71 +2589,71 @@
     "24 factories": 0.0,
     "Steel mill": 0.0,
     "First line": 0.0,
-    "Loop": 5400.0,
+    "Branches": 0.0,
     "Reactors": 9000.0,
     "Chip plants": 4900.0,
     "Older projects": 0.0,
-    "all": 19300.0
+    "all": 13900.0
    },
    "2042": {
     "24 factories": 0.0,
     "Steel mill": 1100.0,
     "First line": 0.0,
-    "Loop": 5570.0,
+    "Branches": 0.0,
     "Reactors": 6680.0,
     "Chip plants": 2800.0,
     "Older projects": 0.0,
-    "all": 16150.0
+    "all": 10580.0
    },
    "2043": {
     "24 factories": 0.0,
     "Steel mill": 2700.0,
     "First line": 0.0,
-    "Loop": 5570.0,
+    "Branches": 0.0,
     "Reactors": 4100.0,
     "Chip plants": 0.0,
     "Older projects": 0.0,
-    "all": 12370.0
+    "all": 6800.0
    },
    "2044": {
     "24 factories": 0.0,
     "Steel mill": 3700.0,
     "First line": 0.0,
-    "Loop": 5570.0,
+    "Branches": 0.0,
     "Reactors": 0.0,
     "Chip plants": 0.0,
     "Older projects": 0.0,
-    "all": 9270.0
+    "all": 3700.0
    },
    "2045": {
     "24 factories": 0.0,
     "Steel mill": 2000.0,
     "First line": 0.0,
-    "Loop": 5570.0,
+    "Branches": 0.0,
     "Reactors": 0.0,
     "Chip plants": 0.0,
     "Older projects": 0.0,
-    "all": 7570.0
+    "all": 2000.0
    },
    "2046": {
     "24 factories": 0.0,
     "Steel mill": 100.0,
     "First line": 0.0,
-    "Loop": 5570.0,
+    "Branches": 3450.0,
     "Reactors": 0.0,
     "Chip plants": 0.0,
     "Older projects": 0.0,
-    "all": 5670.0
+    "all": 3550.0
    },
    "2047": {
     "24 factories": 0.0,
     "Steel mill": 0.0,
     "First line": 0.0,
-    "Loop": 3510.0,
+    "Branches": 3430.0,
     "Reactors": 0.0,
     "Chip plants": 0.0,
     "Older projects": 0.0,
-    "all": 3510.0
+    "all": 3430.0
    }
   },
   "peak": {
@@ -2662,9 +2662,9 @@
    "share_pct": 11.4
   },
   "chain_peak": {
-   "year": 2044,
-   "people": 9300.0,
-   "share_pct": 3.3
+   "year": 2037,
+   "people": 6900.0,
+   "share_pct": 2.5
   },
   "peak_if_the_second_reactor_pair_waits_for_the_first": {
    "year": 2037,
@@ -3031,10 +3031,10 @@
      "words": "late 2040 (mid 2037 to late 2045)"
     },
     "whole line open": {
-     "low": 2042.26,
-     "likely": 2047.63,
-     "high": 2057.33,
-     "words": "mid 2047 (early 2042 to early 2057)"
+     "low": 2043.2,
+     "likely": 2048.6,
+     "high": 2055.9,
+     "words": "mid 2048 (early 2043 to late 2055)"
     }
    },
    "cost_busd": [

@@ -1,0 +1,46 @@
+WORKED OUT FROM spec/numbers.json
+  Loaded weight                                        98,684 lb
+  Speed up 3%, engine only                             0 mph
+  Speed up 3%, engine and battery                      33 mph
+  Wheel power that needs at the target speed           200 kW
+  Four servo motors, continuous                        379 kW
+  Pull needed to start on 4%                           4,648 lb
+  Pull the motors can give                             12,022 lb
+  Stopping distance down a 3% hill                     987 ft
+  Side wind that tips an empty box                     87 mph
+  Side wind that tips a full box                       137 mph
+  Box top above the rail                               13.3 ft
+  Box top above the ground on the chosen track         13.9 ft
+  Longest string                                       437 ft
+  Lock pull, towing 3 dead cars up 3%                  9,474 lb
+  Lock push, one car with no brakes in a hard stop     14,803 lb
+  Bump at 1 mph, peak on the bumpers                   6,598 lb
+  Miles needed to open one gap in a string             2.82 mi
+  Diesel, alone                                        7.8 mpg
+  Diesel, in the swarm                                 10.0 mpg
+  Electric, in the swarm                               1.35 kWh a mile
+  Power strip needed with today's 30 kWh battery       21% of the miles
+  Power strip needed with a 60 kWh, 250 kW battery     21% of the miles
+  Miles per full charge used, today's battery          107 mi
+  Whole swarm on electricity, average                  82 MW
+  I-71 share, average                                  44 MW
+  I-71 share, peak                                     109 MW
+  Superconducting feeder current                       3.6 thousand amps
+  Cooling for 243 miles, around the clock              19 MW
+  Slide port berths, statewide                         231
+
+TARGETS
+  PASS         Climbs a 3% hill at 30 mph with a full box           33 mph
+  PASS         Stops within 750 ft from 45 mph on wet rail          697 ft
+  PASS         Car weighs 38,000 lb or less, empty                  31,484 lb
+  PASS         Loaded center of gravity 98 in or lower              78 in
+  PASS         Empty box stands up to a 75 mph side wind            87 mph
+  PASS         6 in to spare under a 16 ft bridge                   30 in to spare
+  PASS         25% cheaper than a truck, door to door               31 %
+  PASS         Two cars lock together in 3 seconds                  2.74 s
+  PASS         A box slides on or off in 5 minutes, no crane        4.4 min
+  PASS         I-71 runs with the engines off                       True
+  FAIL         1,000 boxes a day from named shippers                92 boxes
+  PASS         No single failure causes a hit over 1 mph            0.7 mph
+
+11 of 12 targets met.

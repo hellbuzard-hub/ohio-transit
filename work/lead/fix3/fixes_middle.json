@@ -5,9 +5,9 @@
   355.35401232604
  ],
  "wave3_whole_musd": [
-  431.4357068708127,
-  594.465236884687,
-  1072.154778493811
+  350.9520424424595,
+  554.6381310991064,
+  1056.7993813842809
  ],
  "route_musd": [
   0,
@@ -25,9 +25,9 @@
   355.35401232604
  ],
  "fix_whole_musd": [
-  431.4357068708127,
-  594.465236884687,
-  1072.154778493811
+  350.9520424424595,
+  554.6381310991064,
+  1056.7993813842809
  ],
  "sensors_musd": [
   2.1665,
@@ -83,105 +83,105 @@
  },
  "money": {
   "ap": [
-   236.5551568772726,
-   275.6146424151992,
-   319.27932213977556
+   238.97551929673475,
+   272.3662828782849,
+   309.35662459582454
   ],
   "b": [
-   590.7788916301964,
-   740.9734598788594,
-   970.9830334538505
+   412.8596223999868,
+   492.3191071722425,
+   603.6115242591794
   ],
   "a": [
-   196.68310752731324,
-   233.19653922094136,
-   273.8576100932226
+   200.6462932799683,
+   231.00332357150808,
+   265.00041687954416
   ],
   "cheaper": {
    "(a) port at both doors, average trip": [
-    44,
-    56,
+    46,
+    57,
     65
    ],
    "(a) same, against a shipper's price": [
-    58,
-    66,
+    59,
+    67,
     74
    ],
    "(a+) ports paid back too": [
-    34,
-    47,
-    58
+    36,
+    49,
+    59
    ],
    "(a+) and city ends by truck, swap yards": [
-    15,
-    31,
-    45
+    10,
+    27,
+    41
    ],
    "(a+) and city ends by ordinary truck": [
-    -4,
-    16,
-    32
+    -15,
+    6,
+    25
    ],
    "(a+) and every box has one truck leg": [
-    -27,
-    -3,
-    18
+    -24,
+    -1,
+    19
    ],
    "(b) boxes pay back everything": [
-    -95,
-    -42,
-    -6
+    -21,
+    7,
+    28
    ],
    "(b) same, against a shipper's price": [
-    -47,
-    -7,
-    20
-   ],
-   "(a+) against a driverless truck, $0.85 fee": [
-    27,
-    42,
-    54
-   ],
-   "(a+) against a driverless truck, $0.25 fee": [
-    2,
-    23,
-    40
-   ],
-   "(b) against a driverless truck, $0.25 fee": [
-    -188,
-    -108,
-    -53
-   ],
-   "(a+) and swap yards, against driverless, $0.25": [
-    -26,
-    -1,
-    20
-   ],
-   "(a+) and one plain truck leg, against driverless, $0.25": [
-    -89,
-    -50,
-    -18
-   ],
-   "(a+) a pallet: our 20 against a truck's 26": [
-    14,
-    32,
+    9,
+    29,
     46
    ],
-   "(a) the six named flows, 106 line miles, 103 by road": [
+   "(a+) against a driverless truck, $0.85 fee": [
+    30,
+    43,
+    55
+   ],
+   "(a+) against a driverless truck, $0.25 fee": [
+    6,
+    25,
+    41
+   ],
+   "(b) against a driverless truck, $0.25 fee": [
+    -79,
+    -36,
+    -4
+   ],
+   "(a+) and swap yards, against driverless, $0.25": [
+    -33,
+    -7,
+    15
+   ],
+   "(a+) and one plain truck leg, against driverless, $0.25": [
+    -84,
+    -47,
+    -16
+   ],
+   "(a+) a pallet: our 20 against a truck's 26": [
+    17,
+    33,
+    47
+   ],
+   "(a) the 3 named flows with track, 142 line miles, 135 by road": [
+    57,
+    66,
+    73
+   ],
+   "(a+) the 3 named flows with track": [
     48,
     59,
-    68
-   ],
-   "(a+) the six named flows": [
-    37,
-    50,
-    60
+    67
    ],
    "(a+) named flows, one truck leg each": [
-    -35,
-    -9,
-    14
+    -8,
+    13,
+    31
    ]
   },
   "be71": [
@@ -191,33 +191,33 @@
   ],
   "be71_upkeep": 585.0,
   "bew": [
-   14890.0,
-   10922.0,
-   25115.0
+   7342.0,
+   5312.0,
+   12242.0
   ],
-  "bew_upkeep": 1790.0,
+  "bew_upkeep": 962.0,
   "bill": [
-   25.4,
-   17.3,
-   46.1
+   13.9,
+   9.1,
+   24.9
   ],
   "public": [
-   22.0,
-   15.3,
-   40.3
+   10.5,
+   7.1,
+   19.2
   ],
-  "half_year_musd": 716.0,
-  "half_each": 60.0,
-  "cover": 58,
-  "saved_musd": 742.0,
-  "truck": 522.9382296500244,
-  "yard": 360.8663400747288,
-  "save_yard": 162.0718895752956,
-  "save_port": 247.32358723482514,
+  "half_year_musd": 342.0,
+  "half_each": 29.0,
+  "cover": 126,
+  "saved_musd": 774.0,
+  "truck": 530.4170706679054,
+  "yard": 387.9257539786158,
+  "save_yard": 142.4913166892896,
+  "save_port": 258.0507877896205,
   "gate_ports": 4625.645171081263,
   "gate_yards": 6251.111916598803,
   "gate_first": 3630.620512846459,
-  "line_power": 21.740605324990415,
+  "line_power": 10.23474895732799,
   "gate_parts": {
    "port": {
     "upkeep_musd": 66.82442644230302,
@@ -232,117 +232,118 @@
   },
   "parts": {
    "cars": 57.340743856457635,
-   "repairs": 40.44314271562844,
-   "power": 27.40123370157594,
-   "insurance": 11.19010277386596,
-   "line and power upkeep, control room": 82.4016196643915,
-   "ports, running": 10.722911935478656
+   "repairs": 39.505665321106434,
+   "power": 26.76606948207241,
+   "insurance": 10.93071471229419,
+   "line and power upkeep, control room": 40.645250073992585,
+   "ports, running": 10.444471680800483,
+   "a truck for the last stretch at Dayton and Toledo": 41.93227502587898
   },
-  "ports_back": 41.945748970183374,
-  "line_back": 464.23287982207506,
-  "ends": 0.6294
+  "ports_back": 40.856549963775294,
+  "line_back": 218.33583704270654,
+  "ends": 0.8535
  },
  "money_before": {
   "ap": [
-   226.75207584211046,
-   264.8544478224736,
-   307.1702421262196
+   233.98240131598493,
+   266.9088876317223,
+   303.5334083970138
   ],
   "b": [
-   571.541584378587,
-   717.6369138391763,
-   939.8643291775979
+   399.3763168650255,
+   474.97098088492527,
+   579.684111708595
   ],
   "a": [
-   187.10382265427086,
-   222.38603253579714,
-   261.62749008546297
+   195.7491158966335,
+   225.59643620900863,
+   259.09416065494344
   ],
   "cheaper": {
    "(a) port at both doors, average trip": [
-    46,
+    47,
     58,
-    67
+    66
    ],
    "(a) same, against a shipper's price": [
-    59,
+    60,
     68,
-    75
+    74
    ],
    "(a+) ports paid back too": [
-    37,
-    49,
+    38,
+    50,
     60
    ],
    "(a+) and city ends by truck, swap yards": [
-    18,
-    33,
-    46
+    12,
+    28,
+    42
    ],
    "(a+) and city ends by ordinary truck": [
-    -1,
-    18,
-    34
+    -14,
+    7,
+    26
    ],
    "(a+) and every box has one truck leg": [
-    -25,
-    -1,
+    -23,
+    0,
     20
    ],
    "(b) boxes pay back everything": [
-    -89,
-    -38,
-    -3
+    -16,
+    10,
+    30
    ],
    "(b) same, against a shipper's price": [
-    -42,
-    -4,
-    23
+    12,
+    32,
+    47
    ],
    "(a+) against a driverless truck, $0.85 fee": [
-    30,
+    31,
     44,
-    56
+    55
    ],
    "(a+) against a driverless truck, $0.25 fee": [
-    6,
-    26,
-    43
+    8,
+    27,
+    42
    ],
    "(b) against a driverless truck, $0.25 fee": [
-    -179,
-    -101,
-    -48
+    -72,
+    -31,
+    0
    ],
    "(a+) and swap yards, against driverless, $0.25": [
-    -22,
-    2,
-    23
+    -31,
+    -5,
+    16
    ],
    "(a+) and one plain truck leg, against driverless, $0.25": [
-    -85,
-    -47,
-    -16
+    -82,
+    -46,
+    -15
    ],
    "(a+) a pallet: our 20 against a truck's 26": [
-    17,
-    34,
+    19,
+    35,
     48
    ],
-   "(a) the six named flows, 106 line miles, 103 by road": [
-    50,
-    61,
-    69
+   "(a) the 3 named flows with track, 142 line miles, 135 by road": [
+    58,
+    67,
+    74
    ],
-   "(a+) the six named flows": [
-    39,
-    51,
-    62
+   "(a+) the 3 named flows with track": [
+    50,
+    60,
+    68
    ],
    "(a+) named flows, one truck leg each": [
-    -33,
     -7,
-    15
+    14,
+    32
    ]
   },
   "be71": [
@@ -352,33 +353,33 @@
   ],
   "be71_upkeep": 505.0,
   "bew": [
-   14198.0,
-   10365.0,
-   24030.0
+   6811.0,
+   4933.0,
+   11331.0
   ],
-  "bew_upkeep": 1545.0,
+  "bew_upkeep": 833.0,
   "bill": [
-   24.8,
-   16.9,
-   45.0
+   13.3,
+   8.8,
+   23.8
   ],
   "public": [
-   21.4,
-   14.9,
-   39.2
+   9.9,
+   6.8,
+   18.1
   ],
-  "half_year_musd": 696.0,
-  "half_each": 59.0,
-  "cover": 62,
-  "saved_musd": 774.0,
-  "truck": 522.9382296500244,
-  "yard": 350.03899351075887,
-  "save_yard": 172.8992361392655,
-  "save_port": 258.08378182755075,
+  "half_year_musd": 323.0,
+  "half_each": 27.0,
+  "cover": 136,
+  "saved_musd": 791.0,
+  "truck": 530.4170706679054,
+  "yard": 382.50237888935686,
+  "save_yard": 147.9146917785485,
+  "save_port": 263.5081830361831,
   "gate_ports": 4409.58571436512,
   "gate_yards": 5957.320298782507,
   "gate_first": 3448.5658184278077,
-  "line_power": 21.146140088105728,
+  "line_power": 9.680110826228885,
   "gate_parts": {
    "port": {
     "upkeep_musd": 57.74491366906474,
@@ -392,118 +393,119 @@
    }
   },
   "parts": {
-   "cars": 57.0108549946859,
-   "repairs": 40.44314271562844,
-   "power": 27.40123370157594,
-   "insurance": 11.19010277386596,
-   "line and power upkeep, control room": 71.98725349998136,
-   "ports, running": 10.722911935478656
+   "cars": 57.01085499468591,
+   "repairs": 39.505665321106434,
+   "power": 26.76606948207241,
+   "insurance": 10.93071471229419,
+   "line and power upkeep, control room": 35.60200780134465,
+   "ports, running": 10.444471680800483,
+   "a truck for the last stretch at Dayton and Toledo": 41.93227502587898
   },
-  "ports_back": 41.945748970183374,
-  "line_back": 451.535215224367,
-  "ends": 0.6294
+  "ports_back": 40.856549963775294,
+  "line_back": 206.35676833620283,
+  "ends": 0.8535
  },
  "money_daily_look": {
   "ap": [
-   244.67960307851587,
-   284.27509114122006,
-   328.388594749306
+   242.96664573585852,
+   276.5511564318556,
+   313.78772531419827
   ],
   "b": [
-   599.1730579043933,
-   749.7998872673344,
-   979.8013975556913
+   416.97954499160585,
+   496.4858754223907,
+   607.9441458064509
   ],
   "a": [
-   204.72774036578838,
-   241.84518941317748,
-   282.9657849379867
+   204.69276572082748,
+   235.1759172809646,
+   269.3257084135781
   ],
   "cheaper": {
    "(a) port at both doors, average trip": [
-    42,
-    54,
-    64
+    45,
+    56,
+    65
    ],
    "(a) same, against a shipper's price": [
+    58,
+    66,
+    73
+   ],
+   "(a+) ports paid back too": [
+    36,
+    48,
+    58
+   ],
+   "(a+) and city ends by truck, swap yards": [
+    10,
+    26,
+    40
+   ],
+   "(a+) and city ends by ordinary truck": [
+    -16,
+    6,
+    24
+   ],
+   "(a+) and every box has one truck leg": [
+    -25,
+    -2,
+    19
+   ],
+   "(b) boxes pay back everything": [
+    -22,
+    6,
+    27
+   ],
+   "(b) same, against a shipper's price": [
+    8,
+    29,
+    45
+   ],
+   "(a+) against a driverless truck, $0.85 fee": [
+    29,
+    42,
+    54
+   ],
+   "(a+) against a driverless truck, $0.25 fee": [
+    5,
+    24,
+    40
+   ],
+   "(b) against a driverless truck, $0.25 fee": [
+    -80,
+    -37,
+    -5
+   ],
+   "(a+) and swap yards, against driverless, $0.25": [
+    -34,
+    -8,
+    14
+   ],
+   "(a+) and one plain truck leg, against driverless, $0.25": [
+    -86,
+    -48,
+    -17
+   ],
+   "(a+) a pallet: our 20 against a truck's 26": [
+    16,
+    32,
+    46
+   ],
+   "(a) the 3 named flows with track, 142 line miles, 135 by road": [
     56,
     65,
     73
    ],
-   "(a+) ports paid back too": [
-    32,
-    46,
-    57
-   ],
-   "(a+) and city ends by truck, swap yards": [
-    13,
-    29,
-    43
-   ],
-   "(a+) and city ends by ordinary truck": [
-    -6,
-    14,
-    31
-   ],
-   "(a+) and every box has one truck leg": [
-    -29,
-    -4,
-    17
-   ],
-   "(b) boxes pay back everything": [
-    -97,
-    -44,
-    -7
-   ],
-   "(b) same, against a shipper's price": [
-    -48,
-    -8,
-    19
-   ],
-   "(a+) against a driverless truck, $0.85 fee": [
-    25,
-    40,
-    52
-   ],
-   "(a+) against a driverless truck, $0.25 fee": [
-    -1,
-    21,
-    38
-   ],
-   "(b) against a driverless truck, $0.25 fee": [
-    -191,
-    -110,
-    -55
-   ],
-   "(a+) and swap yards, against driverless, $0.25": [
-    -29,
-    -3,
-    18
-   ],
-   "(a+) and one plain truck leg, against driverless, $0.25": [
-    -91,
-    -52,
-    -20
-   ],
-   "(a+) a pallet: our 20 against a truck's 26": [
-    12,
-    30,
-    44
-   ],
-   "(a) the six named flows, 106 line miles, 103 by road": [
-    46,
+   "(a+) the 3 named flows with track": [
+    48,
     58,
     67
    ],
-   "(a+) the six named flows": [
-    35,
-    48,
-    59
-   ],
    "(a+) named flows, one truck leg each": [
-    -37,
-    -10,
-    12
+    -9,
+    12,
+    30
    ]
   },
   "be71": [
@@ -513,33 +515,33 @@
   ],
   "be71_upkeep": 654.0,
   "bew": [
-   15155.0,
-   11187.0,
-   25380.0
+   7477.0,
+   5448.0,
+   12377.0
   ],
-  "bew_upkeep": 2002.0,
+  "bew_upkeep": 1075.0,
   "bill": [
-   25.4,
-   17.3,
-   46.1
+   13.9,
+   9.1,
+   24.9
   ],
   "public": [
-   22.0,
-   15.3,
-   40.3
+   10.5,
+   7.1,
+   19.2
   ],
-  "half_year_musd": 716.0,
-  "half_each": 60.0,
-  "cover": 56,
-  "saved_musd": 716.0,
-  "truck": 522.9382296500244,
-  "yard": 369.4595482697701,
-  "save_yard": 153.47868138025427,
-  "save_port": 238.6631385088043,
+  "half_year_musd": 342.0,
+  "half_each": 29.0,
+  "cover": 124,
+  "saved_musd": 762.0,
+  "truck": 530.4170706679054,
+  "yard": 392.1067416488597,
+  "save_yard": 138.31032901904564,
+  "save_port": 253.86591423604978,
   "gate_ports": 4707.825619474302,
   "gate_yards": 6362.170841626786,
   "gate_first": 3700.1703850675167,
-  "line_power": 21.740605324990415,
+  "line_power": 10.23474895732799,
   "gate_parts": {
    "port": {
     "upkeep_musd": 74.76126097467713,
@@ -554,21 +556,22 @@
   },
   "parts": {
    "cars": 57.340743856457635,
-   "repairs": 40.44314271562844,
-   "power": 27.40123370157594,
-   "insurance": 11.19010277386596,
-   "line and power upkeep, control room": 91.07092131530689,
-   "ports, running": 10.722911935478656
+   "repairs": 39.505665321106434,
+   "power": 26.76606948207241,
+   "insurance": 10.93071471229419,
+   "line and power upkeep, control room": 44.865640232876046,
+   "ports, running": 10.444471680800483,
+   "a truck for the last stretch at Dayton and Toledo": 41.93227502587898
   },
-  "ports_back": 41.945748970183374,
-  "line_back": 464.23287982207506,
-  "ends": 0.6294
+  "ports_back": 40.856549963775294,
+  "line_back": 218.33583704270654,
+  "ends": 0.8535
  },
- "public_usd_a_box": 427.3731818842565,
- "cover_yard": 0.37922802937875677,
- "cover_port": 0.5787063805557332,
- "bill_45pct_over": 35.183272396245684,
- "bill_double": 48.08584903477261,
+ "public_usd_a_box": 203.97356408112245,
+ "cover_yard": 0.6985773736473971,
+ "cover_port": 1.2651187861138267,
+ "bill_45pct_over": 18.505637030797597,
+ "bill_double": 24.57973804242921,
  "dead_car_min": [
   44.5,
   52.0,
@@ -579,9 +582,9 @@
   "leave to dig": 2030.98,
   "nobody aboard": 2031.23,
   "I-71 opens": 2034.0,
-  "loop track": 2036.175,
+  "branches' track": 2034.0225,
   "whole line": 2038.7773333333334,
-  "cars a year to match the track": 1364.7244094488385,
+  "cars a year to match the track": 4237.65281173579,
   "I-71, 1 in 10": 2036.6,
   "whole line, 1 in 10": 2041.3773333333334
  }

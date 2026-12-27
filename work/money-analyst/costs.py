@@ -3,7 +3,7 @@ Every input is (low, likely, high), 2026 dollars, with a source or the word gues
 (a) running: cars, repairs, power, upkeep, control room, port upkeep. The state gives line, power system and ports, like a road.
 (a+) = (a) with the ports paid back.   (b) = everything paid back by the boxes.
 """
-import csv, json, os
+import csv, json, os, sys
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); W = os.path.join(H, "..")
 J = lambda p: json.load(open(os.path.join(W, p), encoding="utf-8"))
@@ -64,29 +64,34 @@ MORE = [  # numbers used outside IN
 D = {k: draw(v) for k, v in IN.items()}
 LIKE = {k: np.array([float(v[1])]) for k, v in IN.items()}
 B = J("build-planner/results.json"); L = J("lead/ten/load.json")
-ONCE, ONCE71 = B["once_musd"], B["once_I71_musd"]; MI, MI71 = 695, 227
+sys.path.insert(0, os.path.join(W, "lead", "legs")); import plan as PL     # the plan since December 26, 2026: the first line and two branches. Its miles, the price of the branches and what the traffic program says about it
+ONCE71 = B["once_I71_musd"]; ONCE = [a + b for a, b in zip(ONCE71, PL.LINE_BR)]; MI, MI71, WAS = PL.ALL_MI, PL.FIRST_MI, PL.WAS_MI      # "whole" is the first line and its branches. WAS: the old 695 miles, only to take the build planner's price of power stations apart by the mile
 SC = {r["boxes_a_day"]: r for r in B["scale"]}
 u = rng.triangular(0, .35, 1, N)                                   # one draw moves the whole building bill together
 def spread(t, like): return np.array([float(t[1])]) if like else np.where(u < .35, t[0] + (t[1] - t[0]) * u / .35, t[1] + (t[2] - t[1]) * (u - .35) / .65)
 LINE71 = [J("line-engineer/numbers.json")["i71_line_cost_musd"][k] for k in ("low", "value", "high")]
 POW71 = tuple(a - b for a, b in zip(ONCE71, LINE71)); POWONCE = tuple(x * MI / MI71 for x in POW71)   # cables, strips and pipe inside 'once', $M
-def vol(v):
-    """cars, stands, empties and miles by volume. 6,000+ from load.json, 1,000 from the build plan, 92 from its stage 2."""
+def vol(v, net="whole"):
+    """cars, stands, empties and miles by volume. The whole line from 5,000 a day up: work/lead/legs/plan_load.json, the plan's traffic program on the first line and its branches. The first line: load.json, as before the branches, so its own money stays as it was. 1,000 from the build plan, 92 from its stage 2.
+    ends: how many ends a box has in Cleveland or Cincinnati; far: how many in Dayton or Toledo, where a truck does the last stretch. station: the build planner's price for the OLD 695 miles; a mile is a 695th of it. more: more grid connections on the first line, once the branches feed it, $ million"""
+    if net == "whole" and str(v) in PL.LOAD:
+        x = PL.LOAD[str(v)]; return dict(cars=x["owned"], stands=x["stands"], empty=x["empty"], line=x["line_mi"], road=x["road_mi"], ends=x["city_ends_a_box"], far=x["truck_trips_a_box"], station=SC[v]["stations_and_grid_musd"] if v in SC else None, more=PL.more_power(v))
     if str(v) in L:
-        x = L[str(v)]; return dict(cars=x["owned"], stands=x["stands"], empty=x["empty"], line=x["line_mi"], road=x["road_mi"], ends=2 * (x["ends"]["Cleveland"] + x["ends"]["Cincinnati"]) / v, station=SC[v]["stations_and_grid_musd"])
-    if v == 1000: return dict(cars=420, stands=515, empty=.11, line=135.1, road=121.7, ends=.63, station=SC[1000]["stations_and_grid_musd"])
-    return dict(cars=53, stands=60, empty=.15, line=135.1, road=121.7, ends=.63, station=SC[1000]["stations_and_grid_musd"] / 2)
+        x = L[str(v)]; return dict(cars=x["owned"], stands=x["stands"], empty=x["empty"], line=x["line_mi"], road=x["road_mi"], ends=2 * (x["ends"]["Cleveland"] + x["ends"]["Cincinnati"]) / v, far=0, station=SC[v]["stations_and_grid_musd"])
+    if v == 1000: return dict(cars=420, stands=515, empty=.11, line=135.1, road=121.7, ends=.63, far=0, station=SC[1000]["stations_and_grid_musd"])
+    return dict(cars=53, stands=60, empty=.15, line=135.1, road=121.7, ends=.63, far=0, station=SC[1000]["stations_and_grid_musd"] / 2)
 def swarm(v, P, net="whole", line=None, supercon=False):
-    like = P is LIKE; x = vol(v); line = line or x["line"]; f = line / x["line"]; boxes = v * DAYS
-    miles = boxes * x["line"] * (1 + x["empty"]); mi = MI if net == "whole" else MI71; share = mi / MI
+    like = P is LIKE; x = vol(v, net); far = 0 if line else x["far"]; line = line or x["line"]; f = line / x["line"]; boxes = v * DAYS
+    miles = boxes * x["line"] * (1 + x["empty"]); mi = MI if net == "whole" else MI71; share = mi / WAS
     once = spread(ONCE if net == "whole" else ONCE71, like) * 1e6
-    station = spread([x["station"] * k for k in (.35, 1, 2.2)], like) * 1e6 * share
+    station = spread([x["station"] * k for k in (.35, 1, 2.2)], like) * 1e6 * share + (spread(x["more"], like) * 1e6 if "more" in x else 0)
     power = spread(POWONCE if net == "whole" else POW71, like) * 1e6 + station
-    extra = spread([a * share * MI / MI71 for a in (3636, 6813, 13894)], like) * 1e6 if supercon else 0   # superconducting all the way less the mix, work/lead/power_route
+    extra = spread([a * mi / MI71 for a in (3636, 6813, 13894)], like) * 1e6 if supercon else 0   # superconducting all the way less the mix, work/lead/power_route
     price = P["car_with_engine"] - P["engine_out"] + P["battery_in"]; r = P["rate"]
     cb = line * (1 + x["empty"])                                       # car-miles a box
     out = {"cars": price * crf(r, P["car_years"]) * x["cars"] / miles * cb, "repairs": P["car_repairs"] * cb, "power": P["kwh_mile"] * P["kwh_price"] * cb, "insurance": P["insurance"] * cb,
            "line and power upkeep, control room": ((P["track_upkeep"] + P["control_mile"]) * mi + P["power_upkeep"] * power) / boxes * f, "ports, running": P["stand_run"] * x["stands"] / boxes}
+    if far: out["a truck for the last stretch at Dayton and Toledo"] = P["leg_yard"] * far            # their ports stop 15.6 and 10.4 miles short of downtown. The price of a short swap-yard trip
     a = sum(out.values()); ports = P["port_stand"] * x["stands"] * crf(r, 25) / boxes
     pay = (once + station + extra) * crf(r, 40) / boxes * f
     return dict(parts=out, a=a, ap=a + ports, b=a + ports + pay, ports=ports, pay=pay, ends=x["ends"])
@@ -104,18 +109,18 @@ cheap = lambda s, t: q(1 - s / t)
 OUT = {}; lines = []
 def p(*a): lines.append(" ".join(str(x) for x in a)); print(lines[-1])
 def main():
-    T = truck(121.7, D)
-    p("TRUCK, one box, 121.7 road miles, December 2026: middle (5% to 95%)")
+    X10 = vol(10000); RW = X10["road"]; T = truck(RW, D); T71 = truck(121.7, D)
+    p(f"TRUCK, one box, {RW:.1f} road miles, December 2026: middle (5% to 95%)")
     for k, n in (("own", "trucker's own cost"), ("price", "price a shipper pays"), ("robot_today", "driverless, $0.85 fee"), ("robot_later", "driverless, $0.25 fee")): p(f"  {n:28s} {m0(T[k])}")
-    p("\nSWARM, one box, 135.1 line miles, a port at both doors, whole line (695 miles)")
+    p(f"\nSWARM, one box, {X10['line']:.1f} line miles, a port at both doors, the first line and its two branches ({MI:.0f} miles)")
     p(f"  {'boxes a day':>11s} {'(a) running':>24s} {'(a+) and ports':>24s} {'(b) all paid back':>28s}   (a),(a+),(b) against the trucker's own cost")
     rows = []
     for net, vs in (("whole", (92, 1000, 6000, 10000, 15000)), ("I-71", (92, 1000, 6000))):
         if net == "I-71": p("  I-71 only, 227 miles")
         for v in vs:
-            s = swarm(v, D, net); c = [cheap(s[k], T["own"])[1] for k in ("a", "ap", "b")]
+            Tn = T if net == "whole" and str(v) in PL.LOAD else T71; s = swarm(v, D, net); c = [cheap(s[k], Tn["own"])[1] for k in ("a", "ap", "b")]
             p(f"  {v:11,d} {m0(s['a']):>24s} {m0(s['ap']):>24s} {m0(s['b']):>28s}   " + ", ".join(f"{abs(z):.0%} {'cheaper' if z > 0 else 'dearer'}" if z > -2 else f"{1 - z:,.0f} times" for z in c))
-            rows.append([net, v] + [round(z) for k in ("a", "ap", "b") for z in q(s[k])] + [round(z) for k in ("own", "price", "robot_today", "robot_later") for z in q(T[k])])
+            rows.append([net, v] + [round(z) for k in ("a", "ap", "b") for z in q(s[k])] + [round(z) for k in ("own", "price", "robot_today", "robot_later") for z in q(Tn[k])])
     with open(os.path.join(H, "cases.csv"), "w", newline="") as f:
         w = csv.writer(f); w.writerow(["line", "boxes_a_day"] + [f"{k}_{z}" for k in ("a", "a_plus", "b", "truck_own", "truck_price", "driverless_85c", "driverless_25c") for z in ("p5", "p50", "p95")]); w.writerows(rows)
     s = swarm(10000, D); p("\nWHERE (a) GOES at 10,000 a day: " + ", ".join(f"{k} ${np.median(z):.0f}" for k, z in s["parts"].items()) + f"; ports paid back ${np.median(s['ports']):.0f}; line and power paid back ${np.median(s['pay']):.0f}")
@@ -127,27 +132,27 @@ def main():
              ("(b) boxes pay back everything", s["b"], T["own"]), ("(b) same, against a shipper's price", s["b"], T["price"]),
              ("(a+) against a driverless truck, $0.85 fee", s["ap"], T["robot_today"]), ("(a+) against a driverless truck, $0.25 fee", s["ap"], T["robot_later"]), ("(b) against a driverless truck, $0.25 fee", s["b"], T["robot_later"]), ("(a+) and swap yards, against driverless, $0.25", s["ap"] + y, T["robot_later"]), ("(a+) and one plain truck leg, against driverless, $0.25", s["ap"] + D["leg_plain"], T["robot_later"]),
              ("(a+) a pallet: our 20 against a truck's 26", s["ap"] / 20, T["own"] / 26)]
-    fl = [(float(r["boxes_per_day"]), float(r["line_miles"]), float(r["truck_road_miles_guess"])) for r in csv.DictReader(open(os.path.join(W, "factory-planner/demand.csv"), encoding="utf-8"))]
+    import net as NT; dm = NT.ways(); fl = [(float(r["boxes_per_day"]), float(dm[NT.ix[r["from"]], NT.ix[r["to"]]]), NT.road(r["from"], r["to"])) for r in csv.DictReader(open(os.path.join(W, "factory-planner/demand.csv"), encoding="utf-8")) if dm[NT.ix[r["from"]], NT.ix[r["to"]]] < 1e8]      # only the named loads with our track at both ends
     tot = sum(f[0] for f in fl); fa = sum(f[0] * swarm(10000, D, line=f[1])["a"] for f in fl) / tot; fap = sum(f[0] * swarm(10000, D, line=f[1])["ap"] for f in fl) / tot
     m = sum(f[0] * f[2] for f in fl) / tot; To = sum(f[0] * truck(f[2], D)["own"] for f in fl) / tot
-    cases += [(f"(a) the six named flows, {sum(f[0] * f[1] for f in fl) / tot:.0f} line miles, {m:.0f} by road", fa, To), ("(a+) the six named flows", fap, To), ("(a+) named flows, one truck leg each", fap + D["leg_plain"], To)]
+    cases += [(f"(a) the {len(fl)} named flows with track, {sum(f[0] * f[1] for f in fl) / tot:.0f} line miles, {m:.0f} by road", fa, To), (f"(a+) the {len(fl)} named flows with track", fap, To), ("(a+) named flows, one truck leg each", fap + D["leg_plain"], To)]
     for n, a, t in cases:
         c = cheap(a, t); OUT[n] = [round(100 * z) for z in c]; p(f"  {n:55s} {c[0]*100:5.0f} {c[1]*100:5.0f} {c[2]*100:5.0f}   25% or better in {np.mean(1 - a / t >= .25):.0%} of draws")
     p("\nSHORT TRIPS, (a+) at 10,000: " + ", ".join(f"{d} mi {100 * cheap(swarm(10000, D, line=d * 1.11)['ap'], truck(d, D)['own'])[1]:.0f}%" for d in (30, 50, 75, 100, 150, 200)) + " cheaper than the trucker's own cost")
-    sc = swarm(10000, D, supercon=True); p(f"SUPERCONDUCTING ALL THE WAY on 695 miles adds ${np.median(sc['b'] - s['b']):.0f} a box at 10,000, before its cooling power")
-    gross = lambda v: (np.median(T["own"]) - np.median(swarm(v, D)["ap"])) * v * DAYS / 1e6
+    sc = swarm(10000, D, supercon=True); p(f"SUPERCONDUCTING ALL THE WAY on {MI:.0f} miles adds ${np.median(sc['b'] - s['b']):.0f} a box at 10,000, before its cooling power")
+    gross = lambda v: (np.median((T if str(v) in PL.LOAD else T71)["own"]) - np.median(swarm(v, D)["ap"])) * v * DAYS / 1e6
     p("SAVED A YEAR against the trucker's cost, (a+), $M: " + ", ".join(f"{v:,} a day {gross(v):,.0f}" for v in (1000, 6000, 10000, 15000)))
     # --- break-even: boxes a day where the truck's money covers ours
     p("\nBREAK-EVEN, boxes a day, likely values [cheap build to dear build]"); be = []
     def need(net, t, debt, k, cut=0, ports=False):
-        P = LIKE; x = vol(10000); base = swarm(10000, P, net); mi = MI if net == "whole" else MI71
-        once = (ONCE if net == "whole" else ONCE71)[k] * 1e6; station = x["station"] * 1e6 * mi / MI
+        P = LIKE; x = vol(10000, net); base = swarm(10000, P, net); mi = MI if net == "whole" else MI71
+        once = (ONCE if net == "whole" else ONCE71)[k] * 1e6; station = x["station"] * 1e6 * mi / WAS + (x["more"][1] * 1e6 if "more" in x else 0)
         var = sum(z for n, z in base["parts"].items() if "upkeep" not in n) + (base["ports"] if debt or ports else 0) + (station * crf(RL, 40) / (10000 * DAYS) if debt and net == "whole" else station * crf(RL, 40) / (6000 * DAYS) if debt else 0)
         power = (POWONCE if net == "whole" else POW71)[k] * 1e6 + station
         fixed = (155e3 * mi + .015 * power) + (once * crf(RL, 40) * debt)
-        gain = float((truck(121.7, P)[t] * (1 - cut) - var)[0]); return fixed / gain / DAYS if gain > 0 else float("inf")
+        gain = float((truck(x["road"], P)[t] * (1 - cut) - var)[0]); return fixed / gain / DAYS if gain > 0 else float("inf")
     show = lambda z: "never" if z == float("inf") else f"{z:,.0f}"
-    for net, nm in (("I-71", "I-71 base plan, 227 miles"), ("whole", "whole line, 695 miles")):
+    for net, nm in (("I-71", "I-71 base plan, 227 miles"), ("whole", f"whole line, {MI:.0f} miles")):
         for t, tn in (("own", "trucker's own cost"), ("price", "shipper's price"), ("robot_today", "driverless, $0.85 fee"), ("robot_later", "driverless, $0.25 fee")):
             r = [need(net, t, 0, 1), need(net, t, .5, 1)] + [need(net, t, 1, k) for k in (1, 0, 2)]
             be.append([nm, tn] + [show(z).replace(",", "") for z in r]); p(f"  {nm:26s} against {tn:24s} upkeep only {show(r[0]):>6s} | half paid by grants {show(r[1]):>7s} | all paid back {show(r[2]):>7s} [{show(r[3])} to {show(r[4])}]")
@@ -178,9 +183,9 @@ def main():
             var = sum(z for n, z in s_["parts"].items() if "upkeep" not in n) + s_["ports"] + .10 * d; r.append(F / float((truck(d, LIKE)[t] - var)[0]) / DAYS)
         p(f"  {d} miles: ${d * 6.75:,.0f}M of track; pays back at {r[0]:,.0f} boxes a day against the trucker's cost, {r[1]:,.0f} against the shipper's price")
     # --- the bill and who pays
-    TOT = B["scale"][3]; test = [B["stage1_musd"][k] + s2[k] for k in range(3)]; bill = [TOT["total_low"] + test[0], TOT["total_musd"] + test[1], TOT["total_high"] + test[2]]; POP = 11.90e6
+    LATE = PL.bought(X10["cars"], X10["stands"]); test = [B["stage1_musd"][k] + s2[k] for k in range(3)]; bill = [ONCE[0] + LATE[0] + test[0], ONCE[1] + LATE[1] + test[1], ONCE[2] + LATE[2] + test[2]]; POP = 11.90e6
     p(f"\nTHE BILL to 10,000 a day, tests included: ${bill[1]/1e3:.1f}B ({bill[0]/1e3:.1f} to {bill[2]/1e3:.1f}). That is ${bill[1]*1e6/POP:,.0f} for each of {POP/1e6:.1f} million Ohioans")
-    pub = [b - c * 4333 - s_ * 3620 for b, c, s_ in zip(bill, (.25, .40, .70), (.26, .47, .76))]; p(f"  less cars and ports, which the box price (a+) pays back: ${pub[1]/1e3:.1f}B ({pub[0]/1e3:.1f} to {pub[2]/1e3:.1f})")
+    pub = [b - c * X10["cars"] - s_ * X10["stands"] for b, c, s_ in zip(bill, (.25, .40, .70), (.26, .47, .76))]; p(f"  less cars and ports, which the box price (a+) pays back: ${pub[1]/1e3:.1f}B ({pub[0]/1e3:.1f} to {pub[2]/1e3:.1f})")
     p("  WHO PAYS that part. Bonds at 5% over 30 years. Upkeep is in the box price")
     pays = {}
     for n, share in (("no federal grant", 0), ("$1.6B, as Brent Spence got", 1.635e3 / pub[1]), ("half federal", .5), ("$12B, as the Hudson tunnel got", 12e3 / pub[1]), ("80% federal", .8)):
@@ -188,19 +193,19 @@ def main():
         p(f"  {n:42s} federal ${pub[1]*share/1e3:5.1f}B ({share:.0%}), state bonds ${st[1]/1e3:5.1f}B, ${st[1]*crf(RL,30):,.0f}M a year, ${yr[1]:.0f} an Ohioan a year ({yr[0]:.0f} to {yr[2]:.0f})")
     fx = float(swarm(10000, LIKE)["pay"][0]) * 10000
     p("\nMEGA PROJECTS, a hypothetical plan, never named shippers: 548 boxes a day (147 to 1,124, guess) on top of 10,000 move the all-paid-back price " + ", ".join(f"-${fx/10000 - fx/(10000+x):.0f}" for x in (147, 548, 1124)) + " a box")
-    ann = pub[1] * crf(RL, 40); p(f"\nIS IT WORTH IT AT 10,000 A DAY? Saved ${gross(10000):,.0f}M a year against the trucker's cost. The public part costs ${ann:,.0f}M a year at 5% over 40 years. Savings cover {gross(10000)/ann:.0%}; at 15,000 a day about {gross(15000)/((pub[1]+894)*crf(RL,40)):.0%}")
+    ann = pub[1] * crf(RL, 40); p(f"\nIS IT WORTH IT AT 10,000 A DAY? Saved ${gross(10000):,.0f}M a year against the trucker's cost. The public part costs ${ann:,.0f}M a year at 5% over 40 years. Savings cover {gross(10000)/ann:.0%}; at 15,000 a day about {gross(15000)/((pub[1]+894*MI/WAS)*crf(RL,40)):.0%}")
     room = (.05 - .0223) * 46070; p(f"  Ohio's own debt limit: debt payments may take 5% of the general fund and lottery money; they take 2.23% now. Room left: ${room:,.0f}M a year of about $46.1B. Half-federal bonds would use {pub[1]*.5*crf(RL,30)/room:.0%} of it, no federal grant {pub[1]*crf(RL,30)/room:.0%}")
     # --- beyond freight
-    tm = 10000 * DAYS * 121.7 / (1 - .33); p(f"\nBEYOND FREIGHT at 10,000 a day: {tm/1e6:,.0f} million truck-miles a year off the roads; pavement wear at 12.7 cents a mile on rural interstate, 2000 dollars: ${tm*.127/1e6:.0f}M; crashes 0.88 cents: ${tm*.0088/1e6:.0f}M; noise and jams 2.42 cents: ${tm*.0242/1e6:.0f}M")
-    p(f"  lost to the road fund: ${tm/6.5*.47/1e6:.0f}M a year of Ohio diesel tax (6.5 miles a gallon, guess; 47 cents). Truck-driving jobs at stake: about {tm/86000:,.0f} (86,000 miles a truck a year), against 1,407 to run the line")
+    tm = 10000 * DAYS * RW / (1 - .33); p(f"\nBEYOND FREIGHT at 10,000 a day: {tm/1e6:,.0f} million truck-miles a year off the roads; pavement wear at 12.7 cents a mile on rural interstate, 2000 dollars: ${tm*.127/1e6:.0f}M; crashes 0.88 cents: ${tm*.0088/1e6:.0f}M; noise and jams 2.42 cents: ${tm*.0242/1e6:.0f}M")
+    p(f"  lost to the road fund: ${tm/6.5*.47/1e6:.0f}M a year of Ohio diesel tax (6.5 miles a gallon, guess; 47 cents). Truck-driving jobs at stake: about {tm/86000:,.0f} (86,000 miles a truck a year), against {PL.jobs(X10['cars'], X10['stands']):,.0f} to run the line")
     # --- which guess matters most
-    base = float((swarm(10000, LIKE)["ap"] / truck(121.7, LIKE)["own"])[0]); sw = []
+    base = float((swarm(10000, LIKE)["ap"] / truck(RW, LIKE)["own"])[0]); sw = []
     for k, v in IN.items():
         if v[0] == v[2]: continue
         z = []
         for j in (0, 2):
             P2 = dict(LIKE); P2[k] = np.array([float(v[j])]); like = LIKE.copy()
-            LIKE.update(P2); z.append(100 * (1 - float((swarm(10000, LIKE)["ap"] / truck(121.7, LIKE)["own"])[0]))); LIKE.update(like)
+            LIKE.update(P2); z.append(100 * (1 - float((swarm(10000, LIKE)["ap"] / truck(RW, LIKE)["own"])[0]))); LIKE.update(like)
         sw.append((abs(z[1] - z[0]), k, z))
     p(f"\nWHICH GUESS MATTERS MOST, (a+) percent cheaper, one guess moved at a time from {100*(1-base):.0f}%: " + "; ".join(f"{k} {z[0]:.0f} to {z[1]:.0f}" for _, k, z in sorted(sw, reverse=True)[:7]))
     with open(os.path.join(H, "sources.csv"), "w", newline="", encoding="utf-8") as f:

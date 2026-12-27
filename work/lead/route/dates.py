@@ -3,13 +3,16 @@ How long land buying takes, from two real jobs. Indiana bought 615 pieces for th
 California made its first offers for 119 miles of rail line in spring 2013 and was still buying eleven years later (https://aol.com/more-california-high-speed-rail-123000366.html); it needed 2,294 pieces (https://en.wikipedia.org/wiki/Construction_of_California_High-Speed_Rail).
 The law helper had guessed 1.5 / 2.5 / 4.5 years for all of it (work/law-and-permits/own_land_sums.py), before anybody had counted the pieces.
 The formulas are the build planner's (work/build-planner/build.py, part 3). With the old leave they must give the old dates again. The pace of building stays: no more night work with a lane shut, but more earth to move (guess: the two cancel).
+Since December 26, 2026 two branches take the loop's place. They start 1, 2 or 4 years after the first line starts, not before it has run for 90 days with real freight, and not before the boxes signed for them pay their upkeep. Those boxes need the steel mill at its full 10 million tons (work/lead/ramp/ramp.py), so they also wait until the full mill has run for 90 days (its dates: work/build-planner/factories_first.json). The eleventh audit found that the sheet had left this last rule out: 2043 is the date if nobody waits for the freight. Each has its own digging crews, each crew as fast as on the first line: three of the four on the 92.7 miles to Toledo, one on the 17.8 miles to Dayton. Then the same months of trial runs.
 Run: python3 work/lead/route/dates.py    Writes dates.json."""
-import csv, json, os
+import csv, json, os, sys
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); W = os.path.abspath(os.path.join(H, "..", "..")); J = lambda *p: json.load(open(os.path.join(W, *p), encoding="utf-8")); TODAY = 2026.98
 OLD, LAW = J("build-planner", "results.json")["dates"], J("law-and-permits", "own_land_sums.json")["leave"]; I71, LOOP, ENDS, rate = J("..", "spec", "numbers.json")["i71_mi"]["value"], 443, 25, (30, 20, 12)
 FIRST = 94; LOT1, LOT2 = (1.5, 2.5, 6), (2, 4, 10)                         # miles in the first lot, and years to buy each lot once Washington says yes (guesses, from the two jobs above)
-P = {x["id"]: x for x in csv.DictReader(open(os.path.join(W, "law-and-permits", "permits.csv"), encoding="utf-8"))}; ALL = ("LAW", "ORDC", "STB", "FHWA", "ODOT", "PUCO", "LAND", "OPSB", "WATER")
+P = {x["id"]: x for x in csv.DictReader(open(os.path.join(W, "law-and-permits", "permits.csv"), encoding="utf-8"))}; sys.path.insert(0, os.path.join(H, "..", "legs")); import plan as PL
+CREWS = {"Turnpike": 3, "US-35": 1}                                       # the loop had four crews (443 miles and 25 of city ends); the branches share them so that both are done as soon as can be
+ALL = ("LAW", "ORDC", "STB", "FHWA", "ODOT", "PUCO", "LAND", "OPSB", "WATER")
 def leave(land):
     """Years until everything needed to dig is in hand, 1 in 10, 1 in 2, 9 in 10: the law helper's own chain of steps, with this time for the land."""
     g = np.random.default_rng(1); f = {}
@@ -19,10 +22,12 @@ assert [round(v, 1) for v in leave((1.5, 2.5, 4.5))] == LAW["whole_line"][0], "s
 def dates(one, two=None):
     b3 = [TODAY + x for x in one]; free = OLD["nobody aboard"]; two = two or one
     o3 = [max(max(b + FIRST / (3 * r), TODAY + l2) + (I71 - FIRST) / (3 * r) + t, f) for b, l2, r, t, f in zip(b3, two, rate, (.5, .75, 1.5), free)]                 # the second lot must be ours before anyone digs there
-    b4 = [max(a + g, o + .25) for a, o, g in zip(b3, o3, (1, 2, 4))]; o4 = [a + (LOOP + ENDS) / (4 * r) + t for a, r, t in zip(b4, rate, (.5, .75, 1.5))]
+    b4 = [max(a + g, o + .25) for a, o, g in zip(b3, o3, (1, 2, 4))]; o4 = [a + (LOOP + ENDS) / (4 * r) + t for a, r, t in zip(b4, rate, (.5, .75, 1.5))]      # the loop, kept because the old dates must come out again
     return {**{k: OLD[k] for k in ("first test", "stage 1 ends", "nobody aboard")}, "I-71 starts": b3, "I-71 opens": o3, "loop starts": b4, "loop opens, 10,000 a day possible": o4}
 was = dates(LAW["before"][0]); assert all(abs(a - b) < .01 for k in OLD for a, b in zip(was[k], OLD[k])), "the old leave no longer gives the build planner's dates"
 A, B = leave(LOT1), leave(LOT2); new, whole = dates(A, B), dates(B)
-R = dict(dates={k: [round(x, 2) for x in v] for k, v in new.items()}, was={k: [round(x, 2) for x in v] for k, v in OLD.items()}, leave_years=[round(v, 1) for v in A], all_land_years=[round(v, 1) for v in B], leave_years_before=LAW["before"][0], later=round(A[1] - LAW["before"][0][1], 1),
+dropped = {k: new.pop(k) for k in ("loop starts", "loop opens, 10,000 a day possible")}; dig = [max(PL.MI[b] / (n * r) for b, n in CREWS.items()) for r in rate]; M_ = J("build-planner", "factories_first.json")["dates"]["mill, all three lines (10 million tons)"]; MILL = [M_[k] for k in ("low", "likely", "high")]; early = dropped["loop starts"]; done = lambda s: [a + d + t for a, d, t in zip(s, dig, (.5, .75, 1.5))]
+new["branches start"] = [max(a, m + .25) for a, m in zip(early, MILL)]; new["branches open, 10,000 a day possible"] = done(new["branches start"]); ahead = [max(a, m) for a, m in zip(done(early), MILL)]          # ahead: the mill signs before it runs, and the branches open on the day it runs in full
+R = dict(dates={k: [round(x, 2) for x in v] for k, v in new.items()}, the_loop_dropped_on_december_26_2026={k: [round(x, 2) for x in v] for k, v in dropped.items()}, if_nobody_waits_for_the_freight={"branches start": [round(x, 2) for x in early], "branches open": [round(x, 2) for x in done(early)]}, if_the_mill_signs_ahead=[round(x, 2) for x in ahead], full_mill=[round(x, 2) for x in MILL], crews=CREWS, years_of_digging={b: [round(PL.MI[b] / (n * r), 2) for r in rate] for b, n in CREWS.items()}, was={k: [round(x, 2) for x in v] for k, v in OLD.items()}, leave_years=[round(v, 1) for v in A], all_land_years=[round(v, 1) for v in B], leave_years_before=LAW["before"][0], later=round(A[1] - LAW["before"][0][1], 1),
          first_lot_mi=FIRST, lots_years=[LOT1, LOT2], opens_if_all_land_first=[round(v, 2) for v in whole["I-71 opens"]])
-json.dump(R, open(os.path.join(H, "dates.json"), "w", encoding="utf-8", newline="\n"), indent=1); [print(f"{k:34s}{v[1]:8.1f} ({v[0]:.1f} to {v[2]:.1f})   was {OLD[k][1]:.1f}") for k, v in new.items()]; print("if all the land had to be ours before the first shovel, it would open", R["opens_if_all_land_first"])
+json.dump(R, open(os.path.join(H, "dates.json"), "w", encoding="utf-8", newline="\n"), indent=1); [print(f"{k:34s}{v[1]:8.1f} ({v[0]:.1f} to {v[2]:.1f})   was {OLD[k.replace('branches', 'loop').replace('start', 'starts') if k == 'branches start' else 'loop opens, 10,000 a day possible' if k.startswith('branches open') else k][1]:.1f}") for k, v in new.items()]; print("if all the land had to be ours before the first shovel, it would open", R["opens_if_all_land_first"])

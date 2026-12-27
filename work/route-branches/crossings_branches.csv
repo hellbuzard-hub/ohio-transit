@@ -1,0 +1,285 @@
+branch,mile,what,name,lanes,vehicles_a_day,fix,rail_above_ground_ft,length_ft,angle_degrees,lon,lat
+Cleveland to Toledo,0.23,road,IR 71 IR 71,8,,flyover over I-71,24.0,400,9,-81.81292,41.31777
+Cleveland to Toledo,0.25,road,RA 18013 RAMP FROM IR 71N TO SR 82 ROYALTON RD,1,15565,line over,27.2,175,17,-81.81313,41.31811
+Cleveland to Toledo,0.31,stream,unnamed,,,culvert,44.3,100,24,-81.81363,41.31876
+Cleveland to Toledo,0.39,stream,unnamed,,,culvert,27.9,100,88,-81.8147,41.31968
+Cleveland to Toledo,0.77,road,MR 13353 THE BLUFFS,2,,closed,-13.3,0,42,-81.82118,41.32215
+Cleveland to Toledo,0.95,road,MR 13157 MOSS POINT,2,,road over,-11.2,120,52,-81.82443,41.32314
+Cleveland to Toledo,1.04,stream,unnamed,,,culvert,34.8,100,64,-81.82602,41.32341
+Cleveland to Toledo,1.07,road,MR 12971 FALLING WATER,2,,closed,16.3,0,27,-81.8267,41.32348
+Cleveland to Toledo,1.12,road,MR 13366 TRAILSIDE,2,,closed,0.9,0,83,-81.82764,41.32354
+Cleveland to Toledo,1.15,road,MR 12971 FALLING WATER,2,,closed,-2.4,0,3,-81.82822,41.32356
+Cleveland to Toledo,1.22,road,MR 13418 WINDCLIFF,2,,road over,-9.9,120,86,-81.82961,41.32356
+Cleveland to Toledo,1.28,road,MR 12971 FALLING WATER,2,,closed,0.0,0,11,-81.8307,41.32354
+Cleveland to Toledo,1.33,road,MR 13427 WOODBRIAR,2,,road over,-0.5,120,74,-81.83162,41.32352
+Cleveland to Toledo,1.37,stream,unnamed,,,culvert,19.7,100,50,-81.83246,41.32351
+Cleveland to Toledo,1.43,road,MR 13437 WOODSIDE,2,,closed,2.7,0,89,-81.83353,41.32351
+Cleveland to Toledo,1.59,road,US 42 PEARL,4,22177,line over,24.2,252,83,-81.8366,41.32346
+Cleveland to Toledo,1.83,stream,unnamed,,,culvert,10.5,100,84,-81.84133,41.32358
+Cleveland to Toledo,2.28,stream,unnamed,,,culvert,12.8,100,44,-81.84982,41.32316
+Cleveland to Toledo,2.37,road,MR 12736 ALAMEDA,2,,closed,3.2,0,54,-81.85143,41.32272
+Cleveland to Toledo,2.71,road,MR 13398 WESTWOOD,2,,closed,15.0,0,51,-81.85659,41.31979
+Cleveland to Toledo,2.81,road,SR 237 PROSPECT,2,15367,line over,24.2,120,36,-81.85776,41.31859
+Cleveland to Toledo,2.81,old railroad bed,"old railroad bed, no owner on record",,,line over,24.3,120,35,-81.85778,41.31857
+Cleveland to Toledo,2.85,railroad,"CSX Transportation, Inc., Cleveland Subdivision",,,line over,30.7,175,13,-81.8582,41.31814
+Cleveland to Toledo,3.17,stream,Baker Creek,,,bridge,20.1,105,87,-81.86271,41.31508
+Cleveland to Toledo,3.47,stream,unnamed,,,culvert,31.9,100,80,-81.8681,41.31358
+Cleveland to Toledo,3.68,road,SR 82 ROYALTON,4,17555,line over,24.1,485,31,-81.87188,41.31239
+Cleveland to Toledo,4.07,road,CR 180 MARKS,2,4985,road over,-7.5,120,51,-81.87768,41.30874
+Cleveland to Toledo,4.18,stream,unnamed,,,culvert,0.7,100,77,-81.87944,41.3078
+Cleveland to Toledo,4.80,stream,unnamed,,,culvert,2.4,100,47,-81.89098,41.3063
+Cleveland to Toledo,5.12,road,TR 130 BOONE,2,,road over,-4.1,120,79,-81.89714,41.30676
+Cleveland to Toledo,5.49,stream,unnamed,,,culvert,0.0,100,5,-81.90398,41.30813
+Cleveland to Toledo,5.57,stream,unnamed,,,culvert,4.3,100,48,-81.90539,41.30841
+Cleveland to Toledo,6.03,road,SR 252 EAST RIVER,2,4105,road over,-7.6,120,88,-81.91422,41.30875
+Cleveland to Toledo,6.16,stream,West Branch Rocky River,,,bridge,17.6,105,71,-81.91656,41.30829
+Cleveland to Toledo,6.82,road,CR 60 WEST RIVER,2,,road over,-11.8,121,66,-81.92842,41.30482
+Cleveland to Toledo,7.20,stream,unnamed,,,culvert,3.9,100,77,-81.9355,41.30318
+Cleveland to Toledo,7.43,stream,unnamed,,,culvert,2.1,100,77,-81.93974,41.30237
+Cleveland to Toledo,7.86,stream,Plum Creek,,,bridge,13.5,105,82,-81.94787,41.30104
+Cleveland to Toledo,8.17,road,CR 61 STATION,2,3156,road over,-9.4,120,88,-81.95377,41.30073
+Cleveland to Toledo,8.28,stream,unnamed,,,culvert,5.1,100,89,-81.95586,41.30088
+Cleveland to Toledo,9.02,stream,unnamed,,,culvert,2.8,100,64,-81.97,41.30229
+Cleveland to Toledo,9.63,road,CR 59 COWLEY,2,1804,road over,-7.9,120,89,-81.98167,41.30276
+Cleveland to Toledo,10.07,stream,Bannister Ditch,,,bridge,10.1,105,67,-81.98995,41.30187
+Cleveland to Toledo,10.12,road,TR 127 REED,2,,closed,4.1,0,76,-81.991,41.30167
+Cleveland to Toledo,10.34,stream,Bannister Ditch,,,bridge,10.4,105,84,-81.99514,41.30112
+Cleveland to Toledo,10.67,road,CR 58 ISLAND,2,1755,line over,24.2,120,82,-82.00149,41.30114
+Cleveland to Toledo,10.90,railroad,"CSX Transportation, Inc., Greenwich Subdivision",,,line over,30.6,120,49,-82.00574,41.30184
+Cleveland to Toledo,11.69,road,SR 83 AVON BELDEN,2,7099,road over,-8.1,120,90,-82.02087,41.30226
+Cleveland to Toledo,11.80,stream,Bannister Ditch,,,bridge,10.4,105,88,-82.0231,41.30228
+Cleveland to Toledo,13.27,road,CR 50 DURKEE,2,,road over,-7.8,120,74,-82.05092,41.30484
+Cleveland to Toledo,13.77,stream,Alexander Ditch,,,bridge,10.1,105,80,-82.06045,41.30563
+Cleveland to Toledo,14.28,road,SR 57 GRAFTON,3,10845,road over,-7.7,120,83,-82.07005,41.3043
+Cleveland to Toledo,14.28,old railroad bed,"old railroad bed, no owner on record",,,line over,-2.7,120,83,-82.07007,41.3043
+Cleveland to Toledo,14.33,stream,unnamed,,,culvert,2.7,100,64,-82.07112,41.30425
+Cleveland to Toledo,15.03,stream,East Branch Black River,,,bridge,21.1,180,87,-82.08404,41.30231
+Cleveland to Toledo,15.17,road,CR 26 INDIAN HOLLOW,2,2429,road over,-3.2,120,87,-82.08679,41.30181
+Cleveland to Toledo,15.49,railroad,"CSX Transportation, Inc., CL&W Subdivision",,,line over,30.5,120,61,-82.09279,41.30171
+Cleveland to Toledo,15.56,stream,unnamed,,,culvert,43.0,100,57,-82.09415,41.30187
+Cleveland to Toledo,15.91,stream,unnamed,,,culvert,2.1,100,80,-82.10073,41.30306
+Cleveland to Toledo,16.24,stream,unnamed,,,culvert,2.5,100,81,-82.10695,41.30412
+Cleveland to Toledo,16.81,road,SR 301 LAGRANGE,2,8619,road over,-8.4,120,89,-82.1178,41.30547
+Cleveland to Toledo,16.97,stream,unnamed,,,culvert,9.1,100,54,-82.12085,41.30548
+Cleveland to Toledo,17.27,road,CR 27 DIAGONAL,2,1194,road over,-9.9,120,70,-82.12653,41.3059
+Cleveland to Toledo,17.55,stream,West Branch Black River,,,bridge,10.8,180,61,-82.13161,41.3073
+Cleveland to Toledo,17.89,road,US 20 US 20,4,15619,line over,24.3,286,61,-82.1374,41.30972
+Cleveland to Toledo,18.27,road,CR 12 BUTTERNUT RIDGE,1,4086,road over,-11.3,120,70,-82.1431,41.31313
+Cleveland to Toledo,18.29,old railroad bed,"old railroad bed, no owner on record",,,line over,-11.3,120,76,-82.1433,41.31327
+Cleveland to Toledo,18.29,road,CR 231 OBERLIN ELYRIA,2,4768,road over,-11.4,120,78,-82.14332,41.31329
+Cleveland to Toledo,18.80,road,CR 53 WEST RIDGE,2,5870,road over,-3.1,120,72,-82.15184,41.31674
+Cleveland to Toledo,19.89,old railroad bed,"old railroad bed, no owner on record",,,line over,-2.6,120,86,-82.16958,41.32496
+Cleveland to Toledo,19.89,path,bike path 80003 NORTH COAST INLAND TRAIL,2,,line over,-2.6,120,85,-82.16958,41.32496
+Cleveland to Toledo,19.89,stream,unnamed,,,culvert,2.1,100,84,-82.16972,41.32505
+Cleveland to Toledo,20.39,stream,unnamed,,,culvert,2.4,100,69,-82.17767,41.32907
+Cleveland to Toledo,20.98,stream,unnamed,,,culvert,2.9,100,22,-82.18849,41.33145
+Cleveland to Toledo,21.39,road,CR 39 OBERLIN,2,10491,road over,-7.9,120,85,-82.19619,41.33259
+Cleveland to Toledo,21.80,stream,Squires Schramm Ditch,,,bridge,10.4,105,56,-82.20402,41.33299
+Cleveland to Toledo,22.36,stream,unnamed,,,culvert,2.9,100,31,-82.21493,41.333
+Cleveland to Toledo,22.43,road,SR 58 SR 58,2,6760,road over,-8.4,120,88,-82.21619,41.33299
+Cleveland to Toledo,22.86,stream,unnamed,,,culvert,4.3,100,84,-82.2244,41.33202
+Cleveland to Toledo,23.20,old railroad bed,"old railroad bed, no owner on record",,,line over,2.3,120,72,-82.23067,41.33061
+Cleveland to Toledo,23.43,stream,Herrick Ditch,,,bridge,10.0,105,39,-82.23475,41.32958
+Cleveland to Toledo,23.85,road,CR 16 PYLE,2,1250,road over,-7.3,120,68,-82.24241,41.3275
+Cleveland to Toledo,23.96,stream,unnamed,,,culvert,2.8,100,85,-82.24441,41.32697
+Cleveland to Toledo,24.24,stream,Beaver Creek,,,bridge,10.4,105,86,-82.24965,41.32575
+Cleveland to Toledo,24.64,road,CR 30 QUARRY,2,993,road over,-6.9,120,85,-82.25726,41.32487
+Cleveland to Toledo,24.79,stream,unnamed,,,culvert,6.3,100,48,-82.25999,41.32482
+Cleveland to Toledo,25.43,road,CR 51 BAUMHART,2,2867,road over,-9.3,120,87,-82.27239,41.32479
+Cleveland to Toledo,26.24,road,CR 46 GIFFORD,2,,closed,0.6,0,87,-82.28783,41.3237
+Cleveland to Toledo,26.59,stream,unnamed,,,culvert,2.3,100,58,-82.29459,41.32394
+Cleveland to Toledo,26.89,road,CR 70 VERMILION,2,1080,road over,-8.0,120,73,-82.30036,41.32327
+Cleveland to Toledo,27.63,stream,unnamed,,,culvert,2.4,100,83,-82.31375,41.31971
+Cleveland to Toledo,27.81,road,TR 47 BAIRD,1,299,road over,-7.9,120,70,-82.31694,41.31876
+Cleveland to Toledo,28.20,old railroad bed,"old railroad bed, no owner on record",,,line over,3.4,128,28,-82.32416,41.31729
+Cleveland to Toledo,28.53,road,CR 34 GORE ORPHANAGE,2,184,road over,-9.9,120,90,-82.33058,41.31685
+Cleveland to Toledo,28.75,stream,unnamed,,,culvert,7.8,100,67,-82.33483,41.31679
+Cleveland to Toledo,29.12,stream,unnamed,,,culvert,5.5,100,35,-82.34183,41.31716
+Cleveland to Toledo,29.21,road,CR 2 GREEN,2,132,closed,0.2,0,87,-82.34367,41.31723
+Cleveland to Toledo,29.25,stream,unnamed,,,culvert,5.4,100,64,-82.34433,41.31723
+Cleveland to Toledo,30.11,stream,East Fork Vermilion River,,,bridge,70.1,398,78,-82.36007,41.31353
+Cleveland to Toledo,30.24,stream,unnamed,,,culvert,30.3,100,11,-82.36217,41.31257
+Cleveland to Toledo,30.28,stream,unnamed,,,culvert,18.9,100,26,-82.36272,41.31231
+Cleveland to Toledo,30.32,stream,unnamed,,,culvert,8.5,100,42,-82.36338,41.312
+Cleveland to Toledo,30.37,road,SR 60 SR 60,2,3682,road over,-9.8,120,44,-82.36427,41.31159
+Cleveland to Toledo,31.14,stream,Vermilion River,,,bridge,31.0,239,74,-82.37776,41.30734
+Cleveland to Toledo,31.64,road,TR 62 WEST,2,,road over,-21.3,159,64,-82.38721,41.30551
+Cleveland to Toledo,33.12,road,CR 61 FLORENCE WAKEMAN,2,310,closed,2.0,0,79,-82.4131,41.29689
+Cleveland to Toledo,33.13,stream,Chappel Creek,,,bridge,11.6,105,78,-82.41341,41.29684
+Cleveland to Toledo,33.36,road,TR 60 BURR,2,,road over,-6.1,120,51,-82.41763,41.29649
+Cleveland to Toledo,34.57,stream,unnamed,,,culvert,4.9,100,87,-82.44098,41.29533
+Cleveland to Toledo,34.67,road,TR 59 CABLE,2,,road over,-5.1,120,86,-82.44279,41.29523
+Cleveland to Toledo,35.37,stream,Old Woman Creek,,,bridge,10.2,105,79,-82.45603,41.29336
+Cleveland to Toledo,35.75,stream,unnamed,,,culvert,0.4,100,66,-82.46335,41.29277
+Cleveland to Toledo,35.87,road,TR 136 ANDRESS,2,257,road over,-7.6,120,85,-82.4656,41.2926
+Cleveland to Toledo,36.56,stream,unnamed,,,culvert,6.7,100,75,-82.47854,41.29019
+Cleveland to Toledo,36.69,road,TR 133 BELLAMY,2,,closed,2.4,0,69,-82.48088,41.28949
+Cleveland to Toledo,36.91,stream,unnamed,,,culvert,4.9,100,69,-82.48474,41.28833
+Cleveland to Toledo,37.32,road,CR 58 CEYLON,2,2333,road over,-8.8,120,89,-82.49232,41.28697
+Cleveland to Toledo,38.34,road,TR 57 COLLINS,1,132,road over,-7.3,120,87,-82.51177,41.28917
+Cleveland to Toledo,38.45,stream,unnamed,,,culvert,5.5,100,73,-82.51385,41.289
+Cleveland to Toledo,39.73,old railroad bed,"old railroad bed, no owner on record",,,line over,-5.8,120,66,-82.53789,41.28685
+Cleveland to Toledo,39.73,road,SR 61 SR 61,2,3274,road over,-10.8,120,66,-82.53791,41.28686
+Cleveland to Toledo,40.47,road,TR 55 MILLIMAN,2,334,road over,-4.1,120,67,-82.55099,41.29115
+Cleveland to Toledo,41.43,road,SR 113 CHURCH,2,2247,road over,-8.6,120,55,-82.56592,41.29913
+Cleveland to Toledo,42.44,stream,unnamed,,,culvert,6.2,100,11,-82.58296,41.30438
+Cleveland to Toledo,42.58,road,TR 126 RIVER,2,820,road over,-5.4,120,63,-82.58565,41.30461
+Cleveland to Toledo,42.61,stream,unnamed,,,culvert,8.5,100,23,-82.58623,41.3047
+Cleveland to Toledo,42.64,stream,unnamed,,,culvert,18.4,100,18,-82.5869,41.3048
+Cleveland to Toledo,43.55,old railroad bed,"old railroad bed, no owner on record",,,line over,38.2,120,68,-82.60422,41.30568
+Cleveland to Toledo,43.62,stream,Huron River,,,bridge,46.6,1065,72,-82.60549,41.30598
+Cleveland to Toledo,43.65,old railroad bed,"old railroad bed, no owner on record",,,line over,42.6,120,90,-82.60594,41.3061
+Cleveland to Toledo,43.65,road,TR 646 OLD MUDBROOK,2,121,line over,42.6,120,90,-82.60597,41.3061
+Cleveland to Toledo,43.67,road,US 250 MILAN,4,21062,line over,24.1,251,84,-82.60633,41.30621
+Cleveland to Toledo,45.17,road,TR 116 KELLEY,2,1646,road over,-8.1,120,78,-82.6324,41.31548
+Cleveland to Toledo,46.33,railroad,"Norfolk Southern Railway, Cleveland District",,,line over,30.5,120,33,-82.65344,41.32109
+Cleveland to Toledo,47.37,road,TR 114 THOMAS,2,223,road over,-8.9,120,88,-82.67342,41.32116
+Cleveland to Toledo,47.62,stream,unnamed,,,culvert,10.8,100,57,-82.67821,41.32115
+Cleveland to Toledo,48.11,stream,unnamed,,,culvert,2.3,100,23,-82.68762,41.32115
+Cleveland to Toledo,48.39,road,TR 44 RANSOM,2,448,road over,-9.4,120,82,-82.69307,41.3208
+Cleveland to Toledo,48.74,old railroad bed,"old railroad bed, no owner on record",,,line over,-0.9,120,72,-82.69951,41.3195
+Cleveland to Toledo,48.87,stream,unnamed,,,culvert,3.1,100,24,-82.70179,41.31891
+Cleveland to Toledo,49.66,road,CR 43 PATTEN TRACT,2,909,road over,-8.6,120,56,-82.71463,41.31297
+Cleveland to Toledo,50.73,stream,unnamed,,,culvert,2.1,100,76,-82.73274,41.30669
+Cleveland to Toledo,51.03,road,SR 99 SR 99,2,1254,road over,-9.6,120,60,-82.73849,41.30705
+Cleveland to Toledo,52.31,road,TR 109 BEMIS,2,110,closed,1.2,0,90,-82.76296,41.30954
+Cleveland to Toledo,52.57,stream,unnamed,,,culvert,3.6,100,58,-82.76736,41.31113
+Cleveland to Toledo,52.86,stream,Pipe Creek,,,bridge,26.7,105,65,-82.77168,41.31379
+Cleveland to Toledo,52.88,road,SR 4 SR 4,2,6188,line over,24.3,120,64,-82.77189,41.31395
+Cleveland to Toledo,53.13,stream,unnamed,,,culvert,3.3,100,61,-82.77552,41.31641
+Cleveland to Toledo,53.51,stream,unnamed,,,culvert,2.6,100,19,-82.78193,41.31895
+Cleveland to Toledo,54.15,road,TR 38 BILLINGS,2,207,closed,2.5,0,52,-82.79314,41.32293
+Cleveland to Toledo,54.41,road,CR 15 STRECKER,2,1515,line over,25.6,120,45,-82.79688,41.32547
+Cleveland to Toledo,54.53,railroad,"Norfolk Southern Railway, Sandusky District",,,line over,30.7,120,69,-82.79837,41.32668
+Cleveland to Toledo,55.80,stream,Mills Creek,,,bridge,10.3,105,83,-82.81757,41.33817
+Cleveland to Toledo,56.19,road,CR 32 PORTLAND,2,4764,road over,-7.8,120,45,-82.82289,41.34206
+Cleveland to Toledo,56.68,road,SR 269 SR 269,2,3204,road over,-7.2,120,66,-82.83046,41.34616
+Cleveland to Toledo,57.39,road,CR 312 SOUTHWEST,2,364,road over,-9.9,120,89,-82.84392,41.34738
+Cleveland to Toledo,58.79,stream,unnamed,,,culvert,6.6,100,54,-82.87077,41.34812
+Cleveland to Toledo,59.03,stream,unnamed,,,culvert,11.5,100,29,-82.87533,41.34892
+Cleveland to Toledo,59.16,road,TR 302 CR 302,2,316,closed,2.4,0,77,-82.87776,41.34938
+Cleveland to Toledo,59.54,stream,unnamed,,,culvert,7.1,100,39,-82.88474,41.35064
+Cleveland to Toledo,59.56,road,SR 101 SR 101,2,2650,road over,-2.5,120,55,-82.88521,41.35071
+Cleveland to Toledo,59.93,road,CR 294 CR 294,2,346,closed,1.5,0,86,-82.89225,41.3511
+Cleveland to Toledo,60.00,stream,unnamed,,,culvert,1.7,100,56,-82.89367,41.35102
+Cleveland to Toledo,60.77,old railroad bed,"old railroad bed, no owner on record",,,line over,3.1,120,34,-82.90846,41.34996
+Cleveland to Toledo,60.96,stream,Strong Creek,,,bridge,10.4,105,55,-82.91206,41.34981
+Cleveland to Toledo,61.19,road,TR 278 CR 278,2,97,road over,-9.4,120,86,-82.91644,41.34963
+Cleveland to Toledo,61.38,stream,unnamed,,,culvert,2.3,100,90,-82.92001,41.34941
+Cleveland to Toledo,61.69,stream,Fuller Creek,,,bridge,10.4,105,81,-82.92606,41.34883
+Cleveland to Toledo,62.09,stream,unnamed,,,culvert,2.3,100,84,-82.93359,41.3481
+Cleveland to Toledo,62.18,stream,unnamed,,,culvert,-8.7,100,81,-82.93545,41.34796
+Cleveland to Toledo,62.20,road,CR 268 CR 268,2,395,road over,-9.4,120,84,-82.93574,41.34793
+Cleveland to Toledo,62.64,stream,unnamed,,,culvert,6.4,100,72,-82.94422,41.34728
+Cleveland to Toledo,63.19,stream,Pickerel Creek,,,bridge,10.2,105,76,-82.95471,41.34684
+Cleveland to Toledo,63.20,road,CR 260 CR 260,2,215,road over,4.8,120,89,-82.95501,41.34685
+Cleveland to Toledo,63.28,stream,unnamed,,,culvert,3.7,100,66,-82.95656,41.3469
+Cleveland to Toledo,64.19,stream,Little Raccoon Creek,,,bridge,28.4,105,87,-82.97395,41.34752
+Cleveland to Toledo,64.20,road,SR 510 SR 510,2,392,line over,24.3,120,89,-82.97416,41.34752
+Cleveland to Toledo,65.19,stream,unnamed,,,culvert,-5.2,100,87,-82.99321,41.34661
+Cleveland to Toledo,65.20,road,TR 244 CR 244,2,,road over,-8.4,120,86,-82.99331,41.34661
+Cleveland to Toledo,65.90,stream,Raccoon Creek,,,bridge,10.0,105,70,-83.00692,41.34656
+Cleveland to Toledo,66.48,road,CR 232 CR 232,2,128,line over,24.1,120,86,-83.01724,41.34957
+Cleveland to Toledo,66.50,stream,South Creek,,,bridge,22.3,105,83,-83.01758,41.34972
+Cleveland to Toledo,67.37,road,TR 233 CR 233,2,53,closed,1.8,0,37,-83.03147,41.35672
+Cleveland to Toledo,67.44,stream,unnamed,,,culvert,2.6,100,32,-83.03251,41.35728
+Cleveland to Toledo,67.70,old railroad bed,"old railroad bed, no owner on record",,,line over,1.8,120,65,-83.03647,41.35974
+Cleveland to Toledo,67.74,stream,unnamed,,,culvert,7.0,100,84,-83.03703,41.36016
+Cleveland to Toledo,67.92,road,SR 412 SR 412,2,1173,road over,-9.5,120,61,-83.0394,41.36205
+Cleveland to Toledo,68.08,old railroad bed,"old railroad bed, no owner on record",,,line over,0.0,120,42,-83.04158,41.36365
+Cleveland to Toledo,68.62,road,TR 204 CR 204,2,,closed,1.2,0,77,-83.05083,41.36712
+Cleveland to Toledo,68.86,stream,Green Creek,,,bridge,10.3,105,71,-83.0554,41.36763
+Cleveland to Toledo,69.65,road,US 6 US 6,2,4477,road over,-8.7,120,85,-83.0687,41.3726
+Cleveland to Toledo,69.91,stream,Bark Creek,,,bridge,13.6,105,53,-83.07207,41.37535
+Cleveland to Toledo,70.77,road,TR 176 RIVER,2,198,road over,-8.5,120,88,-83.08636,41.38131
+Cleveland to Toledo,71.35,stream,Sandusky River,,,bridge,25.0,710,89,-83.09686,41.38425
+Cleveland to Toledo,71.55,stream,unnamed,,,culvert,17.8,100,62,-83.10047,41.38532
+Cleveland to Toledo,71.97,road,CR 53 PORT CLINTON,2,1406,road over,-5.9,120,44,-83.10757,41.38797
+Cleveland to Toledo,72.26,road,SR 53 SR 53,4,10129,line over,24.4,255,79,-83.11213,41.39043
+Cleveland to Toledo,72.45,stream,Muskellunge Creek,,,bridge,28.9,127,55,-83.1153,41.39184
+Cleveland to Toledo,72.83,road,CR 166 FANGBONER,2,955,line over,25.8,120,59,-83.12168,41.39468
+Cleveland to Toledo,72.84,railroad,"Norfolk Southern Railway, Toledo District",,,line over,30.8,120,38,-83.12182,41.39474
+Cleveland to Toledo,73.17,stream,unnamed,,,culvert,4.4,100,51,-83.1276,41.39689
+Cleveland to Toledo,73.66,road,CR 89 CR 89,2,4187,road over,-8.8,120,31,-83.13585,41.40011
+Cleveland to Toledo,74.50,stream,unnamed,,,culvert,7.9,100,56,-83.15095,41.40425
+Cleveland to Toledo,75.04,road,TR 97 CR 97,2,,road over,-8.8,120,35,-83.16036,41.4077
+Cleveland to Toledo,75.21,stream,unnamed,,,culvert,2.9,100,59,-83.16298,41.40916
+Cleveland to Toledo,75.73,stream,Fishing Creek,,,bridge,10.4,105,73,-83.17113,41.41348
+Cleveland to Toledo,75.92,road,CR 128 CR 128,2,626,road over,-9.4,120,58,-83.17425,41.41509
+Cleveland to Toledo,76.46,stream,unnamed,,,culvert,2.5,100,60,-83.18354,41.41828
+Cleveland to Toledo,77.26,stream,Muddy Creek,,,bridge,10.1,150,88,-83.19713,41.42348
+Cleveland to Toledo,77.59,road,CR 106 CR 106,2,144,road over,-9.3,120,44,-83.20149,41.42696
+Cleveland to Toledo,77.82,road,TR 127 CR 127,2,107,closed,1.2,0,38,-83.20479,41.4293
+Cleveland to Toledo,78.42,stream,unnamed,,,culvert,3.7,100,72,-83.21503,41.4331
+Cleveland to Toledo,78.73,road,SR 590 SR 590,2,1815,road over,-11.4,120,68,-83.22077,41.43474
+Cleveland to Toledo,78.97,stream,Ninemile Creek,,,bridge,10.1,105,88,-83.22497,41.43601
+Cleveland to Toledo,79.82,road,TR 92 CR 92,2,,road over,-11.2,120,68,-83.2402,41.44059
+Cleveland to Toledo,80.01,stream,Indian Creek,,,bridge,10.0,105,70,-83.24357,41.4416
+Cleveland to Toledo,80.55,path,bike path 81000 NORTHCOAST INLAND BIKE PATH,2,,line over,0.1,120,43,-83.25369,41.44312
+Cleveland to Toledo,80.55,old railroad bed,"old railroad bed, no owner on record",,,line over,3.1,120,43,-83.25377,41.44312
+Cleveland to Toledo,80.56,stream,unnamed,,,culvert,3.2,100,44,-83.254,41.44312
+Cleveland to Toledo,80.86,road,CR 82 CR 82,2,,road over,-8.0,120,80,-83.25961,41.44352
+Cleveland to Toledo,81.88,road,TR 74 CR 74,2,395,road over,-8.6,120,81,-83.27895,41.44664
+Cleveland to Toledo,82.35,stream,Wolf Creek,,,bridge,10.1,105,56,-83.2879,41.44756
+Cleveland to Toledo,82.39,road,TR 70 CR 70,1,59,closed,2.1,0,82,-83.28864,41.44762
+Cleveland to Toledo,82.40,stream,unnamed,,,culvert,2.8,100,82,-83.28883,41.44764
+Cleveland to Toledo,82.98,road,CR 151 CR 151,2,2890,road over,-8.7,120,36,-83.29929,41.45056
+Cleveland to Toledo,83.67,road,TR 62 CR 62,2,165,closed,9.7,0,48,-83.3093,41.45705
+Cleveland to Toledo,83.68,stream,Sugar Creek,,,bridge,10.3,105,89,-83.3094,41.4571
+Cleveland to Toledo,83.72,road,TR 93 CR 93,2,112,closed,-0.6,0,89,-83.31001,41.45737
+Cleveland to Toledo,84.21,road,TR 214 OPFER LENTZ,2,,road over,-7.2,120,69,-83.31888,41.46012
+Cleveland to Toledo,84.78,road,CR 18 PORTAGE RIVER SOUTH,2,406,closed,-2.0,0,82,-83.32804,41.46456
+Cleveland to Toledo,85.02,stream,Portage River,,,bridge,25.1,275,78,-83.33095,41.46709
+Cleveland to Toledo,85.13,road,SR 105 SR 105,2,1783,road over,-0.4,120,70,-83.33238,41.46837
+Cleveland to Toledo,85.54,road,TR 34 CR 34,2,207,closed,0.3,0,33,-83.3384,41.47219
+Cleveland to Toledo,85.56,stream,unnamed,,,culvert,2.5,100,57,-83.33867,41.47232
+Cleveland to Toledo,86.05,stream,unnamed,,,culvert,2.9,100,57,-83.34741,41.47517
+Cleveland to Toledo,86.35,stream,unnamed,,,culvert,2.5,100,76,-83.35303,41.47626
+Cleveland to Toledo,86.62,old railroad bed,"old railroad bed, no owner on record",,,line over,2.8,120,78,-83.35818,41.47705
+Cleveland to Toledo,86.66,stream,unnamed,,,culvert,1.1,100,40,-83.35873,41.47714
+Cleveland to Toledo,86.91,road,CR 30 LIME,2,895,road over,-8.3,120,84,-83.36345,41.47812
+Cleveland to Toledo,86.92,stream,unnamed,,,culvert,-6.2,100,85,-83.36366,41.47818
+Cleveland to Toledo,87.48,stream,Toussaint Creek,,,bridge,10.3,105,51,-83.37268,41.4825
+Cleveland to Toledo,87.83,road,TR 28 CR 28,2,384,road over,-7.9,120,53,-83.37764,41.4859
+Cleveland to Toledo,87.85,road,TR 165 CR 165,2,205,closed,-3.5,0,36,-83.37793,41.48606
+Cleveland to Toledo,88.63,stream,unnamed,,,culvert,6.6,100,89,-83.39231,41.48911
+Cleveland to Toledo,88.88,road,TR 16 CR 16,2,345,line over,25.6,120,85,-83.39713,41.48921
+Cleveland to Toledo,88.89,railroad,"CSX Transportation, Inc., Carrothers Secondary Subdivision",,,line over,30.5,120,48,-83.39717,41.48921
+Cleveland to Toledo,89.33,stream,unnamed,,,culvert,2.1,100,44,-83.40531,41.4909
+Cleveland to Toledo,89.87,road,CR 2 CR 2,2,1044,road over,-9.3,120,63,-83.41472,41.49443
+Cleveland to Toledo,89.89,stream,unnamed,,,culvert,-2.1,100,63,-83.41511,41.49459
+Cleveland to Toledo,90.48,stream,unnamed,,,culvert,2.8,100,57,-83.42459,41.49913
+Cleveland to Toledo,90.71,road,TR 4 OTTAWA,1,,road over,-8.3,120,34,-83.42824,41.50111
+Cleveland to Toledo,91.13,road,TR 16 BRADNER,2,244,closed,3.9,0,46,-83.43431,41.5051
+Cleveland to Toledo,91.17,stream,Packer Creek,,,bridge,10.0,105,86,-83.43484,41.50549
+Cleveland to Toledo,92.28,road,CR 15 PEMBERVILLE,2,1304,road over,-9.7,120,78,-83.45375,41.51244
+Jeffersonville to Dayton,0.89,road,CR 82 PEARSON-OCTA,2,,road over,-7.8,120,57,-83.63871,39.59385
+Jeffersonville to Dayton,1.46,road,IR 71 IR 71,6,46823,line over,24.1,257,77,-83.64799,39.59766
+Jeffersonville to Dayton,1.50,old railroad bed,"old railroad bed, no owner on record",,,line over,27.9,120,62,-83.64848,39.59803
+Jeffersonville to Dayton,2.26,road,CR 15 EDGEFIELD,2,,road over,-9.3,120,62,-83.66037,39.60389
+Jeffersonville to Dayton,2.45,stream,Grassy Branch,,,bridge,10.3,105,84,-83.66376,39.6048
+Jeffersonville to Dayton,3.01,road,CR 63 PLYMOUTH,2,133,road over,-9.1,120,41,-83.67402,39.6069
+Jeffersonville to Dayton,3.07,stream,unnamed,,,culvert,-0.5,100,52,-83.67508,39.60704
+Jeffersonville to Dayton,4.06,stream,West Branch Rattlesnake Creek,,,bridge,10.3,105,80,-83.69119,39.61363
+Jeffersonville to Dayton,4.45,road,CR 24 GARRINGER,2,,closed,0.6,0,52,-83.69638,39.61768
+Jeffersonville to Dayton,4.96,road,TR 161 SUTTON,2,,road over,-7.9,120,74,-83.70442,39.6216
+Jeffersonville to Dayton,6.33,road,SR 72 SR 72,2,1952,road over,-8.6,120,76,-83.72993,39.62155
+Jeffersonville to Dayton,6.61,road,CR 38 JAMESTOWN GUNNERSVILLE,2,,closed,2.1,0,89,-83.73524,39.62163
+Jeffersonville to Dayton,7.74,road,CR 37 IRVIN,2,,road over,-7.7,120,81,-83.75625,39.62267
+Jeffersonville to Dayton,8.51,road,CR 31 HITE,2,,road over,-7.8,120,71,-83.77042,39.62525
+Jeffersonville to Dayton,8.91,stream,unnamed,,,culvert,13.8,100,40,-83.77717,39.62778
+Jeffersonville to Dayton,9.18,stream,South Branch Caesar Creek,,,bridge,10.0,105,67,-83.78086,39.63026
+Jeffersonville to Dayton,9.37,road,CR 91 WAYNESVILLE JAMESTOWN,2,437,road over,-11.1,120,56,-83.78324,39.63235
+Jeffersonville to Dayton,10.13,road,TR 156 ST JOHN,2,,road over,-7.7,120,80,-83.79531,39.63789
+Jeffersonville to Dayton,11.10,road,CR 58 PAINTERSVILLE NEW JASP,2,407,road over,-11.3,120,45,-83.81342,39.63872
+Jeffersonville to Dayton,11.90,stream,unnamed,,,culvert,16.1,100,57,-83.82835,39.63975
+Jeffersonville to Dayton,12.73,road,CR 32 HOOP,2,537,road over,-7.7,120,58,-83.84367,39.63967
+Jeffersonville to Dayton,13.47,stream,Caesar Creek,,,bridge,18.2,105,62,-83.85719,39.64147
+Jeffersonville to Dayton,13.77,road,TR 60 GULTICE,2,,road over,-11.4,120,76,-83.86211,39.64337
+Jeffersonville to Dayton,14.62,stream,unnamed,,,culvert,12.3,100,64,-83.87714,39.64718
+Jeffersonville to Dayton,15.13,road,TR 76 HOOK,2,194,road over,-10.0,120,71,-83.88664,39.64611
+Jeffersonville to Dayton,15.28,stream,unnamed,,,culvert,14.5,100,31,-83.88948,39.64593
+Jeffersonville to Dayton,16.05,road,US 68 US 68,2,9376,road over,-11.2,120,67,-83.9038,39.64665
+Jeffersonville to Dayton,16.12,stream,unnamed,,,culvert,14.3,100,73,-83.90528,39.6466
+Jeffersonville to Dayton,17.09,road,CR 85 UNION,2,338,road over,-9.0,120,83,-83.9234,39.64551
+Jeffersonville to Dayton,17.20,stream,unnamed,,,culvert,3.7,100,43,-83.92537,39.64562

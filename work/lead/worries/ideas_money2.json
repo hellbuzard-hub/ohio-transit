@@ -36,91 +36,91 @@
   39
  ],
  "truck miles a year, millions": [
-  68,
-  85
+  61,
+  71
  ],
  "cents a truck mile, 80,000 lb, today": 31.2,
- "worth, $M a year": 27,
+ "worth, $M a year": 24,
  "own land": {
-  "chance": 0.784,
+  "chance": 0.779,
   "covers": [
-   0.769,
-   1.2728,
-   2.0259
+   0.7698,
+   1.263,
+   1.9986
   ],
-  "gap_90": 38
+  "gap_90": 39
  },
  "own land with ChatGPT's extra costs and a spur every 8 miles": {
-  "chance": 0.748,
+  "chance": 0.742,
   "covers": [
-   0.7401,
-   1.2283,
-   1.9593
+   0.7412,
+   1.2185,
+   1.9338
   ],
-  "gap_90": 49
+  "gap_90": 50
  },
  "  and a share of the new plants' tax": {
-  "chance": 0.835,
+  "chance": 0.832,
   "covers": [
-   0.8229,
-   1.3325,
-   2.0945
+   0.8241,
+   1.3223,
+   2.0695
   ],
   "gap_90": 25
  },
  "  and the state pays for the truck miles at their federal worth": {
-  "chance": 0.905,
+  "chance": 0.896,
   "covers": [
-   0.9127,
-   1.4437,
-   2.2374
+   0.9021,
+   1.421,
+   2.1955
   ],
-  "gap_90": -2
+  "gap_90": 2
  },
  "in the middle of I-71": {
-  "chance": 0.641,
+  "chance": 0.633,
   "covers": [
-   0.6701,
-   1.1192,
-   1.7819
+   0.671,
+   1.1104,
+   1.759
   ],
   "gap_90": 80
  },
  "in the middle of I-71, with both": {
-  "chance": 0.829,
+  "chance": 0.816,
   "covers": [
-   0.8259,
-   1.3153,
-   2.0342
+   0.8157,
+   1.2951,
+   1.9954
   ],
-  "gap_90": 28
+  "gap_90": 32
  },
  "own land with extras, level payments": {
-  "chance": 0.489,
+  "chance": 0.478,
   "covers": [
-   0.5953,
-   0.9913,
-   1.5883
+   0.596,
+   0.9837,
+   1.5674
   ],
-  "gap_90": 121
+  "gap_90": 122
  },
  "own land with extras, level payments, and both": {
-  "chance": 0.702,
+  "chance": 0.683,
   "covers": [
-   0.7343,
-   1.1653,
-   1.8134
+   0.7254,
+   1.1463,
+   1.7788
   ],
-  "gap_90": 69
+  "gap_90": 73
  },
  "gate": {
-  "k": 1.6,
-  "we_dig": 1.0,
+  "k": 1.07,
+  "we_dig": 0.99,
   "then_it_pays": 0.9
  },
  "gate, freight alone": {
   "k": 0.87,
-  "we_dig": 0.63
+  "we_dig": 0.61
  },
  "built, own land with extras, $M": [
   4511,
@@ -145,14 +145,14 @@
   ]
  },
  "washington must give": [
-  0.0128,
-  0.5072,
-  0.8378
+  0.0294,
+  0.5137,
+  0.8375
  ],
  "covers half": [
-  0.5953,
-  0.9913,
-  1.5883
+  0.596,
+  0.9837,
+  1.5674
  ],
  "boxes a day": [
   3107,

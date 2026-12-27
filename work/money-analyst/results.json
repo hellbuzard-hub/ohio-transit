@@ -1,126 +1,126 @@
 {
  "cheaper_pct": {
   "(a) port at both doors, average trip": [
-   46,
+   47,
    58,
-   67
+   66
   ],
   "(a) same, against a shipper's price": [
-   59,
+   60,
    68,
-   75
+   74
   ],
   "(a+) ports paid back too": [
-   37,
-   49,
+   38,
+   50,
    60
   ],
   "(a+) and city ends by truck, swap yards": [
-   18,
-   33,
-   46
+   12,
+   28,
+   42
   ],
   "(a+) and city ends by ordinary truck": [
-   -1,
-   18,
-   34
+   -14,
+   7,
+   26
   ],
   "(a+) and every box has one truck leg": [
-   -25,
-   -1,
+   -23,
+   0,
    20
   ],
   "(b) boxes pay back everything": [
-   -89,
-   -38,
-   -3
+   -16,
+   10,
+   30
   ],
   "(b) same, against a shipper's price": [
-   -42,
-   -4,
-   23
+   12,
+   32,
+   47
   ],
   "(a+) against a driverless truck, $0.85 fee": [
-   30,
+   31,
    44,
-   56
+   55
   ],
   "(a+) against a driverless truck, $0.25 fee": [
-   6,
-   26,
-   43
+   8,
+   27,
+   42
   ],
   "(b) against a driverless truck, $0.25 fee": [
-   -179,
-   -101,
-   -48
+   -72,
+   -31,
+   0
   ],
   "(a+) and swap yards, against driverless, $0.25": [
-   -22,
-   2,
-   23
+   -31,
+   -5,
+   16
   ],
   "(a+) and one plain truck leg, against driverless, $0.25": [
-   -85,
-   -47,
-   -16
+   -82,
+   -46,
+   -15
   ],
   "(a+) a pallet: our 20 against a truck's 26": [
-   17,
-   34,
+   19,
+   35,
    48
   ],
-  "(a) the six named flows, 106 line miles, 103 by road": [
-   50,
-   61,
-   69
+  "(a) the 3 named flows with track, 142 line miles, 135 by road": [
+   58,
+   67,
+   74
   ],
-  "(a+) the six named flows": [
-   39,
-   51,
-   62
+  "(a+) the 3 named flows with track": [
+   50,
+   60,
+   68
   ],
   "(a+) named flows, one truck leg each": [
-   -33,
    -7,
-   15
+   14,
+   32
   ]
  },
  "bill_musd": [
-  16889.294,
-  24842.358,
-  44971.454
+  8782.256690710868,
+  13332.597459322411,
+  23792.164919088522
  ],
  "public_part_musd": [
-  14864.844000000001,
-  21407.757999999998,
-  39187.154
+  6782.246690710868,
+  9942.17745932241,
+  18079.30491908852
  ],
  "per_ohioan_usd": {
   "no federal grant": [
-   81,
-   117,
-   214
+   37,
+   54,
+   99
   ],
   "$1.6B, as Brent Spence got": [
-   75,
-   108,
-   198
+   31,
+   45,
+   83
   ],
   "half federal": [
-   41,
-   59,
-   107
+   19,
+   27,
+   49
   ],
   "$12B, as the Hudson tunnel got": [
-   36,
-   51,
-   94
+   -8,
+   -11,
+   -20
   ],
   "80% federal": [
-   16,
-   23,
-   43
+   7,
+   11,
+   20
   ]
  }
 }

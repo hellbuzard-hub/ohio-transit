@@ -1,0 +1,38 @@
+STRICTER TESTS (beside the 12 targets, not part of the score)
+  PASS  The motors alone can hold 30 mph up a 3% hill              needs 200 kW, motors hold 379
+  PASS  No rounding: the hill speed is really 30 mph               33.4 mph
+  PASS  Starts a full box on a 4% hill with one motor out          needs 4,648 lb, three motors pull 9,016
+  PASS  Stops in 750 ft even with a slow brake (1.5 s), wet or dry 747 ft on wet rail, slowed to 44 mph flat and 37 down 3%; 507 ft dry at 45 down 3%. At 45 on wet rail it needs 776 flat, 1,066 down 3%
+  PASS  Loaded center of gravity 90 in or lower                    77.8 in (some freight cars are held to 90, not 98)
+  PASS  Fits under every measured bridge on the route              needs 14.67 ft; lowest of 7 is 16.44. All I-71: 11 of 235 too low
+  PASS  Every bridge on the route has been measured                all 7 have a height on record
+  PASS  Every bridge on the route gives Ohio's 21 ft above the rail all 7 do, with the track dug 4.4 to 5.1 ft deeper under them. Undug, none does
+  PASS  Cars leave port with 75% charge or more                    75%; from 60% worn batteries fall to 17.5% with three power strips dead if everyone slows down past them, and 26 cars go under our 10% floor if nobody does
+  PASS  A car with stuck brakes is off the line in 30 minutes      22 minutes (37 at worst) if the next string frees them through the lock; 52 by hand. About 1 dead car in 4 (guess)
+  PASS  95% on time even on the worst day, worst track shut 2 hours 95.2% on the worst of 3,744 days at 10,000 a day, at six hours of the day, every track of the first line and the branches in turn, once 16.5% of boxes leave the rush; 93.0% with 9.9%
+  FAIL  9 in 10 boxes on time even with both tracks shut 14.5 hours 42% within an hour of plan; a battery fire shut I-80 that long
+  FAIL  The freight we can see today pays for I-71                 3,090 a day in sight, all guesses; 4,760 needed with a port at both doors, 6,590 with swap yards
+  FAIL  25% cheaper even if trucks run only a sixth of their miles empty 11%; the 27% rests on a guess that short trips run a third empty
+  PASS  Worn batteries cross three dead strips on the coldest day  20.1% left, because everyone slows to 35 mph past them; at 45 mph the worst car would fall to 5.3%
+  PASS  Ohio makes these goods for less than China, no import tax  7 kinds, 5 to 13% cheaper at a door in Ohio, 84 to 98 of 100 draws of our own guesses; an ordinary Ohio plant wins on 0
+  FAIL  They still do at the prices Canada really paid for American goods 5 of 7; the lead is 1 to 11%. Canada paid 1.55 times the Chinese price, we had guessed 1.25
+  FAIL  They also win at the average American's door, no tax       -4 to +6%
+  PASS  They win with robots anyone can buy, with today's taxes    16 to 23% cheaper at a door in Ohio while China stands still
+  PASS  They win for most Americans if China copies the robots     7 of 7 do while today's import taxes stay
+  FAIL  They still do if a court strikes down the newest tax       3 of 7 with the taxes of 2018 and 2019, 0 with none; 18 to 34% is needed
+  FAIL  They win for most Americans if Vietnam copies them too     0 of 7; 7 do while it stands still. It pays half of China's wages (guess)
+  FAIL  The mill's other income covers everybody's pay             23% chance over the grid prices seen; 57% at the price set for 2028
+  FAIL  Somebody in the plan uses the mill's steel                 our factories take 3% of its 10 million tons
+  PASS  Worst hour, one reactor down: furnaces off and gas plants the chip makers already built close the gap 1,230 megawatts short, 1,362 if the smaller loads run at their high guess; the mill can switch off 342 at least, and it takes 6 of the 8 gas plants kept from the years before the reactors, which make 1,200
+  PASS  The boxes we can count keep the whole line running         $314 million a year against $121 million of upkeep, with every project built and shippers paying what a truck costs
+  PASS  The two branches pay their own upkeep                      $19 million a year left after $40 million of upkeep and the truck trips at Dayton and Toledo, in 90 of 100 draws. Toledo alone 95%, Dayton alone 25%. The loop they replace was $49 million a year short
+  FAIL  25% cheaper with the boxes we can count                    16% on the first line and two branches with swap yards, on those boxes' own trips; 24% on the first line alone. The 27% needs 10,000 boxes a day
+  FAIL  The freight list pays Ohio's half at even odds or better   98% of it, chance 48%, if Washington pays the other half and everything on the list is built
+  PASS  'lock_s' = 2.74 is what its script prints                  work/lock-engineer/join.py
+  PASS  'port_min' = 4.4 is what its script prints                 work/port-engineer/timing.py
+  PASS  'i71_engines_off' = True is what its script prints         work/lead/power_route/no_engine.py
+  PASS  'named_boxes' = 92 is what its script prints               work/factory-planner/make_demand.py
+  PASS  'worst_hit_mph' = 0.7 is what its script prints            work/swarm-control/swarm_sim.py
+  PASS  'cheaper_pct' = 27 is what its script prints               work/lead/money5/money5.py
+
+24 of 35 stricter tests met.

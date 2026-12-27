@@ -1,0 +1,176 @@
+{
+ "miles from the drawing": [
+  227.27,
+  92.63,
+  17.78
+ ],
+ "end to downtown, crow": {
+  "Toledo": 10.4,
+  "Dayton": 15.6,
+  "Cleveland": 14.1,
+  "Cincinnati": 23.4
+ },
+ "miles by the line": {
+  "Cincinnati to Toledo": 331.9,
+  "Jeffersonville to Toledo": 278.4,
+  "Dayton to Toledo": 299.4,
+  "Dayton to Cincinnati": 68.1,
+  "Dayton to Cleveland": 211.1,
+  "Cleveland to Toledo": 97.1,
+  "Dayton to Columbus South": 59.8
+ },
+ "factories whose distance is off by more than a mile": 21,
+ "factories over 10 miles off": 16,
+ "factories": [
+  {
+   "text": "Cleveland-Cliffs, Cleveland Works: steel coil. Could ship: coil to Col",
+   "page_says": 1.4,
+   "really": 12.6,
+   "nearest": "Toledo branch"
+  },
+  {
+   "text": "Cleveland-Cliffs, Columbus Works: coated steel sheet. Could ship: coil",
+   "page_says": 2.2,
+   "really": 7.7,
+   "nearest": "first line"
+  },
+  {
+   "text": "Anheuser-Busch, Columbus brewery: beer. Could ship: beer to Cleveland.",
+   "page_says": 0.5,
+   "really": 14.0,
+   "nearest": "first line"
+  },
+  {
+   "text": "Columbus & Delmar Distributing, House of LaRose warehouse, Brecksville",
+   "page_says": 0.6,
+   "really": 9.0,
+   "nearest": "first line"
+  },
+  {
+   "text": "Cleveland-Cliffs, Middletown Works: steel coil. Could ship: coil to Co",
+   "page_says": 3.7,
+   "really": 11.2,
+   "nearest": "first line"
+  },
+  {
+   "text": "Procter & Gamble, Lima plant: laundry soap and softener. Could ship: s",
+   "page_says": 2.2,
+   "really": 60.8,
+   "nearest": "Toledo branch"
+  },
+  {
+   "text": "Procter & Gamble, Union distribution center: warehouse for P&G goods. ",
+   "page_says": 3.8,
+   "really": 24.5,
+   "nearest": "Dayton branch"
+  },
+  {
+   "text": "Rumpke, Recycling & Resource Center: baled paper, metal, plastic. Coul",
+   "page_says": 0.4,
+   "really": 12.7,
+   "nearest": "first line"
+  },
+  {
+   "text": "Pratt Industries, Wapakoneta paper mill: recycled paper for boxes. Cou",
+   "page_says": 0.0,
+   "really": 64.0,
+   "nearest": "Dayton branch"
+  },
+  {
+   "text": "Owens Corning, Medina roofing plant: roofing shingles. Could ship: ask",
+   "page_says": 4.3,
+   "really": 4.3,
+   "nearest": "first line"
+  },
+  {
+   "text": "CertainTeed, Milan roofing plant: roofing shingles. Could ship: ask: h",
+   "page_says": 0.7,
+   "really": 0.4,
+   "nearest": "Toledo branch"
+  },
+  {
+   "text": "Goodyear, Findlay tire plant: car and light truck tires. Could ship: a",
+   "page_says": 0.7,
+   "really": 34.6,
+   "nearest": "Toledo branch"
+  },
+  {
+   "text": "Whirlpool, Findlay dishwasher plant: dishwashers. Could ship: ask: dis",
+   "page_says": 0.5,
+   "really": 30.1,
+   "nearest": "Toledo branch"
+  },
+  {
+   "text": "Whirlpool, Clyde washer plant: washing machines. Could ship: ask: wash",
+   "page_says": 4.3,
+   "really": 2.6,
+   "nearest": "Toledo branch"
+  },
+  {
+   "text": "First Solar, Perrysburg factories: glass solar panels. Could ship: ask",
+   "page_says": 0.3,
+   "really": 5.6,
+   "nearest": "Toledo branch"
+  },
+  {
+   "text": "Honda, Anna Engine Plant: car engines. Could ship: ask: parts in from ",
+   "page_says": 1.6,
+   "really": 52.3,
+   "nearest": "Dayton branch"
+  },
+  {
+   "text": "Honda and LG, L-H Battery plant: grid-storage and hybrid cells. Could ",
+   "page_says": 0.7,
+   "really": 0.7,
+   "nearest": "first line"
+  },
+  {
+   "text": "GE Aerospace, Evendale engine plant: jet engine parts. Could ship: ask",
+   "page_says": 0.0,
+   "really": 13.6,
+   "nearest": "first line"
+  },
+  {
+   "text": "Ford, Sharonville Transmission: transmissions for big pickups. Could s",
+   "page_says": 0.8,
+   "really": 11.8,
+   "nearest": "first line"
+  },
+  {
+   "text": "Fuyao Glass America, Moraine glass plant: car glass. Could ship: ask: ",
+   "page_says": 0.6,
+   "really": 15.4,
+   "nearest": "Dayton branch"
+  },
+  {
+   "text": "Ford, Cleveland Engine Plant: car and truck engines. Could ship: ask: ",
+   "page_says": 0.0,
+   "really": 6.6,
+   "nearest": "Toledo branch"
+  },
+  {
+   "text": "Cleveland-Cliffs, Mansfield Works: stainless steel coil. Could ship: c",
+   "page_says": 4.7,
+   "really": 5.3,
+   "nearest": "first line"
+  },
+  {
+   "text": "Cleveland-Cliffs, Coshocton Works: finished stainless steel. Could shi",
+   "page_says": 0.3,
+   "really": 41.0,
+   "nearest": "first line"
+  },
+  {
+   "text": "JSW Steel USA, Mingo Junction mill: steel slab, rolled on site. Could ",
+   "page_says": 2.6,
+   "really": 83.1,
+   "nearest": "first line"
+  },
+  {
+   "text": "Ultium Cells, Warren battery cell plant: battery cells. Could ship: as",
+   "page_says": 1.7,
+   "really": 47.7,
+   "nearest": "first line"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+"""Audit 11: plain text of the pages people read. Run: python -B strip.py in out"""
+import html, re, sys
+t = open(sys.argv[1], encoding="utf-8").read(); t = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", t, flags=re.S); t = re.sub(r"<svg[^>]*>(.*?)</svg>", lambda m: " [SVG: " + " | ".join(x.strip() for x in re.findall(r"<text[^>]*>(.*?)</text>", m[1], flags=re.S)) + "] ", t, flags=re.S)
+t = re.sub(r"<h1[^>]*>", "\n#1 ", t); t = re.sub(r"<h[2-4][^>]*>", "\n#2 ", t); t = re.sub(r"</(td|th)>", " | ", t); t = re.sub(r"<(p|li|tr|div|table|figcaption|br|section|ul|ol)[^>]*>", "\n", t); t = html.unescape(re.sub(r"<[^>]+>", "", t)); t = "\n".join(l.strip() for l in t.splitlines() if l.strip()); open(sys.argv[2], "w", encoding="utf-8", newline="\n").write(t); print(len(t.splitlines()), "lines", len(t.split()), "words")

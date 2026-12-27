@@ -1,0 +1,107 @@
+{
+ "today: share of the pattern with both ends on the first line": 0.351,
+ "Amazon: share of the pattern with both ends on the first line": 0.351,
+ "Whirlpool goods: share of the pattern with both ends on the first line": 0.0,
+ "boxes": [
+  3970,
+  3326
+ ],
+ "the list earns on the whole line": [
+  213.5,
+  313.5,
+  432.8
+ ],
+ "the list earns on the first line alone": [
+  172.7,
+  255.0,
+  353.3
+ ],
+ "upkeep, whole line": [
+  86.7,
+  120.7,
+  161.9
+ ],
+ "upkeep, branches": [
+  28.4,
+  39.5,
+  53.0
+ ],
+ "the branches bring in": [
+  39.4,
+  58.5,
+  80.8
+ ],
+ "left after their upkeep": [
+  -4.9,
+  18.8,
+  44.1
+ ],
+ "chance the branches pay their way": 0.9018,
+ "truck trips at Dayton": [
+  5.4,
+  6.4,
+  7.5
+ ],
+ "truck trips at Toledo": [
+  7.6,
+  9.0,
+  10.7
+ ],
+ "Toledo alone: left": [
+  -0.3,
+  19.5,
+  40.4
+ ],
+ "Toledo alone: left, chance": 0.94745,
+ "Dayton alone: left": [
+  -5.3,
+  -1.6,
+  2.3
+ ],
+ "Dayton alone: left, chance": 0.24893333333333334,
+ "off: the mill at 3 of 10 million tons": [
+  [
+   -25.5,
+   -5.8,
+   14.1
+  ],
+  0.316
+ ],
+ "off: 80% of the branch towns' boxes": [
+  [
+   -14.5,
+   6.2,
+   27.6
+  ],
+  0.688
+ ],
+ "off: no box over 1.5 times the road's miles": [
+  [
+   -25.8,
+   -8.7,
+   6.9
+  ],
+  0.186
+ ],
+ "off: Lorain's iron stays on trucks": [
+  [
+   -19.9,
+   2.6,
+   26.8
+  ],
+  0.572
+ ],
+ "off: ordinary truck price at Dayton and Toledo": [
+  [
+   -15.0,
+   7.6,
+   31.2
+  ],
+  0.707
+ ],
+ "cheaper, the list, %": [
+  -2.8,
+  17.0,
+  33.3
+ ]
+}

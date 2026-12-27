@@ -1,0 +1,54 @@
+{
+ "yard_true_mile": 219.74,
+ "buildings_within_490_ft": 3,
+ "buildings_within_985_ft": 13,
+ "nearest_protected_land_ft": 1300.0,
+ "fewest_buildings_nearer_the_end": 26,
+ "more_miles": 7.6,
+ "city_legs_a_box": 0.854,
+ "of_them_cleveland": 0.538,
+ "a_cleveland_box": [
+  8.0,
+  12.0,
+  17.0
+ ],
+ "an_average_box": [
+  3.5,
+  5.4,
+  7.7
+ ],
+ "door_to_door": [
+  388,
+  394
+ ],
+ "cheaper_pct": [
+  [
+   10.0,
+   27.0,
+   41.0
+  ],
+  [
+   9.0,
+   26.0,
+   40.0
+  ]
+ ],
+ "cheaper_pct_exact": [
+  26.9,
+  25.8
+ ],
+ "straight_miles_to_public_square": {
+  "end": 14.2,
+  "yard": 21.0
+ },
+ "what_can_wait_musd": [
+  156,
+  194,
+  345
+ ],
+ "the_way_out_musd": [
+  15.6,
+  26.4,
+  39.0
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "towns_without_track": [
+  "Middletown",
+  "Springfield",
+  "Sidney-Anna",
+  "Lima",
+  "Findlay",
+  "Lordstown",
+  "Newark",
+  "Coshocton",
+  "Dennison",
+  "Mingo Junction"
+ ],
+ "share_of_the_old_pattern_that_rides": 0.576,
+ "scaled_up_by": 1.169,
+ "boxes": 7000.0,
+ "line_mi": 137.57,
+ "link_mi": 6.77,
+ "road_mi": 123.43,
+ "on_the_first_line": 0.8422,
+ "truck_trips_a_box": 0.3093,
+ "boxes_with_an_end_in": {
+  "Elyria-Lorain": 428.1,
+  "Sandusky-Norwalk": 349.4,
+  "Clyde": 270.0,
+  "Toledo": 1064.8,
+  "Dayton": 1100.3,
+  "Cleveland": 3104.8,
+  "Cincinnati": 2837.0
+ }
+}

@@ -24,10 +24,10 @@ def earns(line, road, kind="ordinary", long=False, legs=0):
     if k not in memo: memo[k] = truck(road, D)["own"] * (1.0 if long else LOADS[kind]) - ours(line, D, long) - legs * D["leg_yard"]
     return memo[k]
 class Flow:
-    def __init__(s, group, what, n, first, loop, road, kind="ordinary", long=False, legs=0, days=300, extra=0, spur=0):
-        """first, loop: miles on I-71 and on the loop. spur: miles of side track to the site, paid for by the project, so its miles don't take a share. extra: dollars a box for anything else on the way."""
-        kind = kind_of(what, kind); s.spur = spur; s.group, s.what, s.n, s.first, s.loop, s.road, s.kind, s.long, s.legs = group, what, [float(v) * days / 300 for v in (n if hasattr(n, "__len__") else (n, n, n))], first, loop, road, kind, long, legs
-        s.g = earns(first + loop + spur, road, kind, long, legs) - extra; s.share = (first + spur) / (first + loop + spur); s.pays = float(np.median(s.g)) > 0
+    def __init__(s, group, what, n, first, branch, road, kind="ordinary", long=False, legs=0, days=300, extra=0, spur=0):
+        """first, branch: miles on the first line and on a branch (before December 26, 2026: on the loop). legs: truck trips a box at the ends. spur: miles of side track to the site, paid for by the project, so its miles don't take a share. extra: dollars a box for anything else on the way."""
+        kind = kind_of(what, kind); s.spur = spur; s.group, s.what, s.n, s.first, s.branch, s.road, s.kind, s.long, s.legs = group, what, [float(v) * days / 300 for v in (n if hasattr(n, "__len__") else (n, n, n))], first, branch, road, kind, long, legs
+        s.g = earns(first + branch + spur, road, kind, long, legs) - extra; s.share = (first + spur) / (first + branch + spur); s.pays = float(np.median(s.g)) > 0
     def year(s, i=1): return s.n[i] * 300 * s.g * s.share                                            # the first line gets its share of the miles
 def total(fs, i=1): return sum(f.year(i) for f in fs if f.pays)
 if __name__ == "__main__":

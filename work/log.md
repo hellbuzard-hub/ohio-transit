@@ -342,3 +342,92 @@ The lead changed one file in another agent's folder for this: `work/factory-plan
 **Also.** The words about three reactors now come from the data in every place (page, report, chain), and the 3D section no longer breaks if one scene file is missing.
 
 **Score.** 11 of 12, and 23 of 35 stricter tests, with every proof script run again.
+
+## Two branches take the loop's place, and the 3D starts over (December 26, 2026)
+
+**The owner's words.** "Yes replace the loop with the two branches also the 3d modeling needs to be improve completely it needs to be realistic I need to be able to follow a random cart through its whole life."
+
+**The plan now.** One first line, Cincinnati to Cleveland past Columbus, 227 miles. Two branches: Cleveland to Toledo beside the Ohio Turnpike, 92.7 miles, and Jeffersonville to Dayton beside US-35, 17.8 miles. The loop is history. Its last numbers are frozen in `work/lead/legs/loop_was.json`. `docs/plan.md` is the owner's first file and still speaks of a loop; it was left as it was.
+
+| | With the loop | With two branches |
+| --- | --- | --- |
+| New line beyond the first line | 468 miles | 110.5 miles |
+| Whole bill at 10,000 boxes a day | $27.0 billion | $14.2 billion (10.1 to 20.2) |
+| Public money | $23.2 billion | $10.5 billion (7.6 to 15.1) |
+| Megalopolis tax | 6.5 years | 2.9 years (1.9 to 4.7) |
+| Upkeep of the whole line, a year | $249 million | $121 million (87 to 162) |
+| What the listed freight earns, a year | $374 million, 1.5 times the upkeep | $314 million (213 to 433), 2.6 times |
+| Does the new part pay its own upkeep? | in 7 of 100 draws | in 90 of 100 |
+| A box at 10,000 a day, swap yards at the ends | 31% under a truck | 27% (10 to 41) |
+| The same with the boxes we can count | 0% | 16% (-3 to 33) |
+| All five cities joined, if nobody waited for signed freight | 2047 | 2043 (2039 to 2050) |
+| The same by our own rule, signed freight first | never, in 93 of 100 draws | 2048 (2043 to 2055) |
+| Both tracks shut 14.5 hours at the worst spot | 61% on time | 42% |
+
+Everything above comes from one run of all the scripts (`bash work/lead/refresh.sh`). What changed on the sheet and why, row by row: `work/branch-plan/changes.csv`; the whole account: `work/branch-plan/report.md`. The 12 targets: 11 pass, as before. The 35 stricter tests: 24 pass, one more than before, because the branches pay their own upkeep and the loop didn't.
+
+**What it costs us.** Lima, Findlay, Sidney, Springfield, Middletown and Lordstown wait. The freight we can count falls from 4,427 boxes a day (4,522 on the old sheet) to 3,970, and most of the difference has an end in one of those towns. Of the 92 boxes a day from shippers we can name, only 35 still have our track at both ends. There is no second way round. Cincinnati to Toledo is 332 miles by our line, 7.4 hours; a truck does 179 miles in 3.3. No box we count goes more than twice the road's miles, but if shippers refused anything over 1.5 times, the branches would lose $9 million a year. The Dayton branch by itself loses about $2 million a year and pays its way in only 25 of 100 draws; the rest of the line carries it. With the steel mill at 3 of its 10 million tons, both branches lose $6 million a year.
+
+**New rule for the rush.** Every box from Toledo and Dayton now rides on the first line too, so it is fuller. One box in ten out of the rush no longer keeps 95% on time on the worst day (93.0%). One in six does: 95.2% on the worst of 3,744 test days, every track shut in turn, at six hours of the day. So the plan asks one box in six to wait, about 1,650 a day. No shipper has been asked.
+
+**Three more grid connections on the first line**, at miles 60.7, 161.2 and 181.8, about $94 million (50 to 235). With ten, one part out overloaded a cable in 10 of 20 cases. With thirteen, 51 runs passed.
+
+**Dayton and Toledo ports stop short of downtown**, 15.6 and 10.4 miles. Each box with an end there now pays a truck for the last stretch. That is in every price.
+
+**The 25% goal only just holds.** We are 27% cheaper at 10,000 a day if trucks run a third of their miles empty. If they run less than about 31% empty, we miss 25%. With the loop that limit was 26%. If they run a sixth empty, as the average American truck did in 2024, we are 11% cheaper.
+
+**A fourth cost in the branches' price.** The measured price leaves out homes to buy, rescue side tracks and dearer land in Strongsville; those were added. So were fights over land, farm drains, streams, noise and cut-off farmland, $238 million (147 to 364), because the first line pays them too. One word in `work/lead/legs/plan.py` takes them out.
+
+**The branches need their own signatures.** Nobody digs them until boxes that start or end on them pay their $40 million a year of upkeep, about 660 boxes a day. That is 68% of their own list, or 117% while the mill makes 3 million tons. The rule counts both branches together: by itself Dayton would probably never be dug, and the owner wants all five cities.
+
+**A mistake found in the first line's price.** The plan closes 51 small roads. Nobody had checked who lives behind them: 116 homes would have had no way out. Five roads must stay open (TR 16 Lebanon, TR 148 Wesleyan Church, TR 318 Keefer, TR 297 Day, CR 92 Crider). That saves 113 homes and costs $23 million more (20 to 37); the last three homes get the side road already in the price. `work/lead/cutoff/`. It is told in the report and not yet in the bill: it is a sixth of one percent of it.
+
+**The works that build the cars** now stand at the Jeffersonville stop, not "near Springfield", because Springfield has no track in this plan. It is 23 miles away. The 1,341 truck workers laid off at Springfield (`work/build-planner/report.md`) could still drive there.
+
+**The 3D was thrown away and built again.** What is new:
+- *Real land.* Heights every 50 m, woods, fields, roads, streams and buildings from public maps for all 338 miles (`work/lead/world/`, `web/data/land/`).
+- *Real light.* Sun, sky, haze, rain, snow, seasons and night are worked out from the date and the hour (`web/real/look.js`).
+- *The cart part by part*, true to scale: frame, springs, motors, brakes, two battery packs, both locks (`web/real/cart.js`).
+- *One cart's whole life.* Pick any number, or let the page pick. `web/real/record.js` draws a whole life from the plan's own day: about 15 years, 10,000 boxes, 1.3 million miles. The film shows about 25 moments of it: steel plate, welding, assembly, tests, the first box, locking up, split-off, night, snow, a breakdown, the repair shop, new batteries, the last box, the torch, the furnace, and plate again.
+- *Every place up close*: 30 or so stops, plants and rooms.
+Every trip in a cart's life is a play made with the plan's numbers. It is not a forecast. The people in the halls look simple from closer than about ten feet.
+
+**A mistake of ours in the new 3D, found and mended.** The land file read the first line's height table by the plan's 227-mile scale, not by where each spot really is. The two differ by up to 1.4 miles, so the track lay up to 89 feet under or above the ground. A test now checks it every 40 m: `node work/lead/world/check_heights.js`. No number in the plan used that mapping.
+
+**What the last look at the pictures found.** Every one of these was seen in a picture, mended, and looked at again:
+- Two boxes in one picture had the same number. Now every box on the line has its own, with a right check digit.
+- The film said rain does not slow a cart. It does: 44 mph on flat wet track, 37 down the steepest hill (`wet_mph`). Words and speed are right now.
+- "Rush hour" fell on a Saturday. It now looks for a working day.
+- Past the edge of the packed map the last row of land was smeared out to the horizon. It shows the map in a mirror now.
+- A slab of far ground stuck out of a low spot by the track near mile 67.
+- Rivers showed only in scraps. They now lie on the ground that is drawn, and named rivers have a width, set by eye (guess).
+- Close to the track the grass stood in hard-edged clumps.
+
+**The eleventh audit** (`work/auditor/audit11/`). A checker who had not built any of this did the main sums again. Its money came out within 2% of ours and its percentages within one point. It found ten things, and all are mended:
+1. *The branches' date broke our own rule.* We said 2043. But nobody may dig them until the freight signed for them pays their upkeep, and that takes the whole steel mill, about 2046. So the date is 2048 (2043 to 2055). It can be 2043 only if the mill's buyers and the other shippers sign by 2041. `work/lead/route/dates.py`
+2. *10,000 a day had been filled up.* When the loop went, 5,760 of its 10,000 trips kept their track and still beat a truck. The traffic was scaled up to 10,000 again, to test how much the line can carry. The page and the report say so now. With only those 5,760 we would be 21% cheaper than a truck, not 27%.
+3. *Freight in sight still held the loop's towns.* It is 2,150 boxes a day, not 3,100: 35 from shippers we can name, 711 that move today, about 1,400 from the big plants. `work/lead/legs/after.py`
+4. *Cleveland's port had no ground.* The line ended in the middle of I-71, and the film drew the port 16 miles short of it without saying so. We searched the last 7 miles for strips long and flat enough for a yard, with no road or stream through them. My first pick turned out to be a park (Mill Stream Run Reservation, Cleveland Metroparks), so it is out. Every other strip there has at least 26 buildings within 490 ft. The nearest clear ground is 7.6 miles short of the end, in Medina County, on the west side: 3 buildings within 490 ft, no park or other protected land within 1,300 ft. The film's port stands there now. If every Cleveland box changed to a truck there, each would cost about $12 more, and we'd be 26% cheaper than a truck, not 27%. The first line could stop there at first and put off about $194 million (156 to 345); the plan isn't changed for that. None of the other 13 loading yards in the film lies in a park. `work/lead/north_yard/`
+5. *Distances to factories were measured to the first plan's route.* `work/lead/legs/near.py` measures to today's track. Ten of the twenty new factory sites lie within a mile, not thirteen.
+6. *"With no federal help it wouldn't fit" was wrong.* It would take 54% of the room under Ohio's debt cap, or 77% at our high price.
+7. *Two smaller claims were too strong.* "Track at both ends" now reads "between two towns with a port of ours". The branches pay their way in 90 of 100 draws only if every project is built.
+8. *Driverless trucks are not a tie.* At 25 cents a mile (guess) they beat us by $24 a box with swap yards, and lose by $92 with a port at both doors.
+9. *Numbers left from the loop:* 521 million car miles a year (not 537), 129 deaths a year if nobody fenced the line (not 157), one in three of the trucks on I-71 (not one in five), 31% empty miles (not 26%).
+10. *The megalopolis tax would raise the branches' share years too soon.* The report now says to stop it after the first line, about 1.9 years, and start it again when the branches' freight is signed.
+
+**Something nobody had counted: where the loading stands go.** At 10,000 boxes a day the Cleveland end needs about 770 stands, 8.5 miles of loading track, and the Cincinnati end about 660. All 3,530 would cover about 1,050 acres (guess). Nobody has picked that ground, and its price, about $130 million (30 to 430, guess), is not in the bill. `work/lead/legs/stands.py`
+
+**The page is shorter.** The 17 links and the 17 steps fold away. On a phone it went from 42,200 to 33,100 pixels long.
+
+**The old 3D** (the tabletop look) is in `work/lead/old3d/`. Nothing uses it. All report pictures can be taken again with `bash work/lead/report/pics.sh <folder>`.
+
+**The last round on the 3D.**
+- *Cleveland's yard is drawn where it could really stand*, at mile 219.7. One track climbs out of the middle of I-71, crosses the southbound lanes on a bridge (23 ft above our rail there, 17.7 ft clear over the lanes, 3 ft up in every 100) and comes down on the yard. Its sharpest bend is 1,312 ft; at 45 mph we want 1,350, so strings take it a little slower. It has its own place on the page and its own figure in the report. No truck road to the yard is drawn yet, and none at the other yards either.
+- *The film now opens the branches in 2048*, like the plan. It still said 2043.
+- *Picking a new cart while the last one was still loading could stop the film with an error.* The old load asked about a graphics program that had been thrown away. It failed 4 times out of 4 in a test made for it, and passes 4 out of 4 now.
+- *The camera rode through the loading docks* when a string left on the dock side. In a yard it now always stays on the open side.
+- *Trees stood in creeks* where a creek ran in from the next square kilometer: 12 of 56,417 trees near Cleveland. Now none.
+- *Snow under lamps at night* was burnt out to white. The picture is a little darker there.
+- *The first and the last cart* (1001 and 5333) were run through every moment of their lives without an error. 300 carts were checked by script: no moment out of order, none on a branch before it opens.
+
+**Score.** `python3 spec/check.py`: 11 of 12. The one that fails is still 1,000 boxes a day from shippers we can name; we have 92. The stricter tests: 24 of 35, with every proof script run again.

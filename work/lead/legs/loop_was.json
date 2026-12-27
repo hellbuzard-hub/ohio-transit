@@ -1,0 +1,589 @@
+{
+ "what this is": "History. The plan was the first line and a 468-mile loop through Dayton, Lima, Toledo and Lordstown, 695 miles in all. On December 26, 2026 the owner replaced the loop with two branches. These are the loop's results as they stood on the shared sheet that day. Nothing here is worked out again. Middle of the 60,000 draws; low and high hold 9 in 10 (dates 8 in 10).",
+ "miles": {
+  "first_line": 227,
+  "loop": 443,
+  "city_ends": 25,
+  "loop_with_city_ends": 468,
+  "all": 695,
+  "on_the_sheet": 670,
+  "pieces": {
+   "Turnpike": 111.0,
+   "I-75 south": 57.0,
+   "I-75 north": 150.0,
+   "I-70": 70.0,
+   "Lordstown": 55.0
+  },
+  "from": "work/lead/legs/legs.json, work/build-planner/build.py"
+ },
+ "sheet": {
+  "bill_10000_musd": {
+   "value": 27000,
+   "low": 19500,
+   "high": 38700,
+   "unit": "$ million, whole line at 10,000 a day"
+  },
+  "line_itself_musd": {
+   "value": 20800,
+   "low": 15600,
+   "high": 29400,
+   "unit": "$ million, built once"
+  },
+  "bought_in_batches_musd": {
+   "value": 5900,
+   "low": 3800,
+   "high": 8900,
+   "unit": "$ million, cars, ports and power stations"
+  },
+  "public_part_musd": {
+   "value": 23200,
+   "low": 17000,
+   "high": 33600,
+   "unit": "$ million"
+  },
+  "ohio_half_musd_a_year": {
+   "value": 756,
+   "low": 548,
+   "high": 1098,
+   "unit": "$ million a year for 30 years"
+  },
+  "public_usd_a_box": {
+   "value": 444,
+   "low": 319,
+   "high": 641,
+   "unit": "$ of public money a box at 10,000 a day"
+  },
+  "bill_all_45_over_busd": {
+   "value": 35.6,
+   "unit": "$ billion if every price runs 45% over"
+  },
+  "megalopolis_tax_years": {
+   "value": 6.5,
+   "low": 4.3,
+   "high": 10.4,
+   "unit": "years at 6% to pay the whole public part in cash, no loan"
+  },
+  "upkeep_whole_musd": {
+   "value": 249,
+   "low": 179,
+   "high": 334,
+   "unit": "$ million a year to keep the whole line running, once the tax has paid for it"
+  },
+  "whole_line_earns_musd": {
+   "value": 374,
+   "low": 257,
+   "high": 512,
+   "unit": "$ million a year the whole line earns with every project in the plan built"
+  },
+  "loop_short_musd": {
+   "value": 49,
+   "low": -13,
+   "high": 115,
+   "unit": "$ million a year the loop falls short of its own upkeep"
+  },
+  "gift_whole_musd": {
+   "value": 1208,
+   "low": 758,
+   "high": 1865,
+   "unit": "$ million a year the freight falls short of paying back the whole line"
+  },
+  "cheaper_pct_counted": {
+   "value": 0,
+   "low": -26,
+   "high": 21,
+   "unit": "% below a truck on the whole line with the boxes we can count, swap yards at the city ends"
+  },
+  "swarm_cost_box": {
+   "value": 276,
+   "low": 237,
+   "high": 319,
+   "unit": "$ a box, public pays line and power, a port at both doors"
+  },
+  "swarm_cost_box_all_in": {
+   "value": 722,
+   "low": 575,
+   "high": 940,
+   "unit": "$ a box, boxes pay for everything, a port at both doors"
+  },
+  "save_usd_a_box": {
+   "value": 162,
+   "low": 68,
+   "high": 273,
+   "unit": "$ a box below a truck, swap yards at city ends"
+  },
+  "break_even_whole_line": {
+   "value": 16930,
+   "low": 10490,
+   "high": 29680,
+   "unit": "boxes a day, all paid back, a port at both doors"
+  },
+  "loop_gate_tax": {
+   "value": 3390,
+   "low": 2070,
+   "high": 5820,
+   "unit": "average boxes a day riding the first line or signed for the loop, before the loop starts"
+  },
+  "ready_10000": {
+   "value": 2047,
+   "low": 2039,
+   "high": 2057,
+   "unit": "year the whole line can carry 10,000 boxes a day"
+  },
+  "list_boxes_a_day": {
+   "value": 4522,
+   "unit": "boxes a day if everything on the list is built"
+  },
+  "list_earns_musd": {
+   "value": 298,
+   "unit": "$ million a year for the first line"
+  },
+  "first_line_carries": {
+   "value": 3326,
+   "unit": "boxes a day the first line can carry before the loop exists, everything in the plan built"
+  },
+  "cars_owned": {
+   "value": 4333,
+   "unit": "cars"
+  },
+  "port_stands": {
+   "value": 3620,
+   "unit": "stands"
+  },
+  "avg_trip_mi": {
+   "value": 135.1,
+   "low": 95,
+   "high": 153,
+   "unit": "mi"
+  },
+  "truck_trip_mi": {
+   "value": 121.7,
+   "low": 90,
+   "high": 135,
+   "unit": "road mi"
+  },
+  "empty_run": {
+   "value": 0.082,
+   "low": 0.04,
+   "high": 0.26,
+   "unit": "extra miles run empty"
+  },
+  "i71_share": {
+   "value": 0.53,
+   "unit": "of box-miles"
+  },
+  "power_avg_mw": {
+   "value": 91,
+   "low": 75,
+   "high": 129,
+   "unit": "MW, whole line at 10,000 a day, average day"
+  },
+  "jobs_running": {
+   "value": 1600,
+   "low": 1407,
+   "high": 1850,
+   "unit": "jobs at 10,000 a day"
+  },
+  "driving_jobs_lost": {
+   "value": 6300,
+   "unit": "truck driving jobs at stake at 10,000 a day"
+  },
+  "on_time_track_shut": {
+   "value": 0.9621,
+   "low": 0.9529,
+   "high": 0.9971,
+   "unit": "of boxes within an hour of plan, 10,000 a day, the worst track shut 2 hours at the worst hour, 10 am"
+  },
+  "long_block_on_time": {
+   "value": 0.606,
+   "low": 0.59,
+   "high": 0.771,
+   "unit": "of boxes within an hour of plan, both tracks shut 14.5 hours at the worst spot"
+  },
+  "line_cost_musd_per_mile": {
+   "value": 23.8,
+   "low": 19.0,
+   "high": 41.4,
+   "unit": "$ million a mile"
+  }
+ },
+ "bill": {
+  "at the most likely prices, $M": 24545,
+  "if line and power run 45% over, $B": 33.9,
+  "if line and power double, $B": 46.2,
+  "first line and loop before cars and ports, $M": [
+   16653,
+   22878,
+   32710
+  ],
+  "the loop alone, before cars and ports, $M, middle": 16095,
+  "from": "work/lead/money5/money5.json, work/lead/fix3/fixes.json, work/lead/legs/branches.json"
+ },
+ "cheaper_pct_at_10000": {
+  "swap yards at the city ends": [
+   15,
+   31,
+   44
+  ],
+  "a port at both doors": [
+   34,
+   47,
+   58
+  ],
+  "from": "work/lead/money5/money5.json"
+ },
+ "tax": {
+  "years": [
+   4.31,
+   6.52,
+   10.45
+  ],
+  "years if Washington gives half": [
+   2.15,
+   3.26,
+   5.23
+  ],
+  "ends": [
+   2039.3,
+   2041.5,
+   2045.5
+  ],
+  "chance done in": {
+   "4": 0.021,
+   "5": 0.165,
+   "6": 0.389,
+   "7": 0.597,
+   "8": 0.761,
+   "10": 0.933,
+   "12": 0.984,
+   "15": 0.999
+  },
+  "from": "work/lead/tax/megalopolis.json"
+ },
+ "dates": {
+  "loop starts": [
+   2037.86,
+   2041.03,
+   2046.08
+  ],
+  "loop opens, 10,000 a day possible": [
+   2042.26,
+   2047.63,
+   2057.33
+  ],
+  "opens if it waits for the full mill": 2052.9,
+  "from": "work/lead/route/dates.json, work/lead/ramp/ramp.json"
+ },
+ "whole line, everything built": {
+  "boxes": 4522,
+  "earns_musd": [
+   257,
+   374,
+   512
+  ],
+  "times_upkeep": 1.5,
+  "chance_pays_upkeep": 0.92,
+  "left_musd": [
+   -20,
+   125,
+   280
+  ]
+ },
+ "whole line, the mill at 3 million tons": {
+  "boxes": 3523,
+  "earns_musd": [
+   187,
+   273,
+   374
+  ],
+  "times_upkeep": 1.1,
+  "chance_pays_upkeep": 0.626,
+  "left_musd": [
+   -98,
+   24,
+   148
+  ]
+ },
+ "the loop's own account": {
+  "upkeep_musd": [
+   120,
+   167,
+   225
+  ],
+  "brings_in_musd": [
+   85,
+   119,
+   159
+  ],
+  "short_musd": [
+   -13,
+   49,
+   115
+  ],
+  "chance_it_pays_its_way": 0.099
+ },
+ "the list on the first line once the loop feeds it": {
+  "earns_musd": [
+   203,
+   298,
+   410
+  ],
+  "times_upkeep": 3.66
+ },
+ "gates": {
+  "loop_musd": [
+   179,
+   249,
+   334
+  ],
+  "loop_share_of_list": 0.67,
+  "loop_share_with_the_mill_at_3": 0.91,
+  "loop_boxes_of_the_list_mix": 3010
+ },
+ "a box": {
+  "10,000 a day on the whole line": {
+   "yard": 361,
+   "port": 276,
+   "cheaper_yard": [
+    15,
+    31,
+    44
+   ],
+   "cheaper_port": [
+    34,
+    47,
+    58
+   ],
+   "upkeep_a_box": 83,
+   "boxes": 10000
+  },
+  "the list on the whole line": {
+   "yard": 462,
+   "port": 377,
+   "cheaper_yard": [
+    -10,
+    12,
+    30
+   ],
+   "cheaper_port": [
+    8,
+    28,
+    44
+   ],
+   "upkeep_a_box": 183,
+   "boxes": 4522
+  },
+  "boxes a day on the whole line for 25% cheaper": 7280,
+  "boxes a day on the whole line for 20% cheaper": 5920
+ },
+ "town by town": {
+  "what": "the same loop counted town to town on measured road miles, the fairest match for the branches",
+  "own account": {
+   "miles": 468,
+   "brings_in_musd": [
+    83,
+    113,
+    148
+   ],
+   "upkeep_musd": [
+    120,
+    167,
+    225
+   ],
+   "left_musd": [
+    -119,
+    -54,
+    4
+   ],
+   "chance_it_pays_its_way": 0.066
+  },
+  "first line and the whole loop": {
+   "boxes": 4427,
+   "earns_musd": [
+    257,
+    369,
+    502
+   ],
+   "upkeep_musd": [
+    179,
+    249,
+    334
+   ],
+   "times_upkeep": 1.48,
+   "chance_pays_upkeep": 0.916,
+   "line_mi_a_box": 125,
+   "road_mi_a_box": 104
+  },
+  "a box, its own average trip": {
+   "yard": 456,
+   "cheaper_yard": [
+    -26,
+    0,
+    21
+   ],
+   "port": 370,
+   "cheaper_port": [
+    -4,
+    19,
+    37
+   ],
+   "truck": 456,
+   "upkeep_a_box": 187,
+   "boxes": 4427
+  },
+  "a box, the plan's average trip": {
+   "yard": 466,
+   "port": 381,
+   "cheaper_yard": [
+    -11,
+    11,
+    29
+   ],
+   "cheaper_port": [
+    7,
+    27,
+    43
+   ],
+   "upkeep_a_box": 187,
+   "boxes": 4427
+  },
+  "short of paying back every dollar, $M a year": [
+   758,
+   1208,
+   1865
+  ],
+  "with one track and passing places": {
+   "left_musd": [
+    -91,
+    -31,
+    24
+   ],
+   "chance": 0.18
+  },
+  "from": "work/lead/legs/branches.json"
+ },
+ "traffic": {
+  "worst track shut 2 hours, 10 am": {
+   "value": 0.9621,
+   "low": 0.9529,
+   "high": 0.9971,
+   "unit": "of boxes within an hour of plan, 10,000 a day, the worst track shut 2 hours at the worst hour, 10 am"
+  },
+  "both tracks shut 14.5 hours at the worst spot": {
+   "value": 0.606,
+   "low": 0.59,
+   "high": 0.771,
+   "unit": "of boxes within an hour of plan, both tracks shut 14.5 hours at the worst spot"
+  },
+  "both tracks shut, 9.9% of boxes moved": 0.6064,
+  "cars": {
+   "working": 3900,
+   "owned": 4333
+  },
+  "from": "work/traffic-final/run_final.py, work/lead/pilot/days.json"
+ },
+ "power": {
+  "average MW at 10,000 a day": {
+   "value": 91,
+   "low": 75,
+   "high": 129,
+   "unit": "MW, whole line at 10,000 a day, average day"
+  },
+  "peak MW of the line": 265,
+  "strips on the whole line, about": 140,
+  "from": "spec/numbers.json, work/lead/china/power.json"
+ },
+ "Cincinnati to Toledo, miles by our line": 207,
+ "miles by our line": {
+  "Cincinnati to Toledo": 207,
+  "Jeffersonville to Toledo": 259,
+  "Dayton to Toledo": 150,
+  "Dayton to Cincinnati": 57
+ },
+ "boxes a day the loop carried and the branches don't": {
+  "all": 390,
+  "with_an_end_in": {
+   "Lima": 45,
+   "Findlay": 53,
+   "Sidney-Anna": 98,
+   "Springfield": 27,
+   "Middletown": 50,
+   "Lordstown": 126
+  }
+ },
+ "to build and to run": {
+  "concrete_cubic_yards": 4233964,
+  "steel_tons": 805622,
+  "rail_tons": 359327,
+  "rebar_tons": 272231,
+  "workers_on_site_loop_years": [
+   3788,
+   5571,
+   7353
+  ],
+  "jobs_running_before_the_rescue_crews": 1407,
+  "from": "work/build-planner/results.json"
+ },
+ "the branches before they were measured": {
+  "what": "the first guess, December 25, 2026: 163.5 miles, priced like the loop, no truck trip at Dayton or Toledo",
+  "own account": {
+   "miles": 163.5,
+   "brings_in_musd": [
+    54,
+    74,
+    97
+   ],
+   "upkeep_musd": [
+    42,
+    59,
+    79
+   ],
+   "left_musd": [
+    -13,
+    15,
+    44
+   ],
+   "chance_it_pays_its_way": 0.811
+  },
+  "each alone": {
+   "Turnpike": {
+    "miles": 123.5,
+    "brings_in_musd": [
+     45,
+     61,
+     80
+    ],
+    "upkeep_musd": [
+     32,
+     44,
+     59
+    ],
+    "chance": 0.898
+   },
+   "US-35": {
+    "miles": 40.0,
+    "brings_in_musd": [
+     7,
+     11,
+     15
+    ],
+    "upkeep_musd": [
+     10,
+     14,
+     19
+    ],
+    "chance": 0.14
+   }
+  },
+  "to build, before cars and ports, $M": [
+   4120,
+   5623,
+   8079
+  ],
+  "public money with the first line, $M": [
+   9328,
+   12773,
+   18549
+  ]
+ },
+ "why it was dropped": "It cost $167 million a year to keep up and brought in $119 million, so it paid its own upkeep in 10% of draws. Two branches join the same five cities with 110.5 miles of new track."
+}

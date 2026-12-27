@@ -1,0 +1,352 @@
+{
+ "branches_mi": {
+  "value": 110.5,
+  "unit": "miles of new line, both branches",
+  "why": "92.7 to Toledo and 17.8 to Dayton, measured. The sheet has 163.5: its Toledo part held a 12.5 mile city end the branch does not need and wrong steps between towns, and its Dayton part (40 miles, a guess) went downtown",
+  "source": "work/route-branches/route_branches.geojson"
+ },
+ "branch_toledo_mi": {
+  "value": 92.7,
+  "unit": "miles",
+  "why": "From the first line's end in the middle of I-71 to State Route 420 south of the Turnpike, 86.7 miles as the crow flies. The guess was 123.5",
+  "source": "work/route-branches/route_branches.geojson"
+ },
+ "branch_dayton_mi": {
+  "value": 17.8,
+  "unit": "miles",
+  "why": "New track only, from the first line's mile 38.38 to US-42 south of Xenia. The guess was 40. It stops short of downtown Dayton, see branch_dayton_short_by_mi",
+  "source": "work/route-branches/route_branches.geojson"
+ },
+ "branch_port_to_port_mi": {
+  "value": {
+   "Cleveland to Elyria-Lorain": 19.4,
+   "Elyria-Lorain to Sandusky-Norwalk": 25.2,
+   "Sandusky-Norwalk to Clyde": 18.3,
+   "Clyde to Toledo": 29.9,
+   "Jeffersonville to Dayton": 21.0
+  },
+  "unit": "miles by line between ports",
+  "why": "For the traffic model's net. The branch to Dayton shares the first line's track for its first 3.2 miles out of the Jeffersonville port",
+  "source": "work/route-branches/stops.py"
+ },
+ "branch_homes_in_strip": {
+  "value": 9,
+  "unit": "homes within 85 ft of the middle of the track",
+  "why": "Toledo 9, Dayton 0. 8 of the 9 are in Strongsville. The first line's rule",
+  "source": "USA Structures, Oak Ridge National Laboratory and FEMA, https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0"
+ },
+ "branch_others_in_strip": {
+  "value": 19,
+  "unit": "other buildings within 85 ft of the middle",
+  "why": "Toledo 19, Dayton 0: 14 of them shops, works and unnamed kinds in Strongsville, two of over 20,000 sq ft; the rest barns and sheds. No school or church",
+  "source": "USA Structures, Oak Ridge National Laboratory and FEMA, https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0"
+ },
+ "branch_homes_500ft": {
+  "value": 672,
+  "unit": "homes within 500 ft",
+  "why": "Toledo 607, Dayton 65. Within 250 ft: 186 and 17. Within 1,640 ft, the reach of a battery fire: 3,934 and 384",
+  "source": "USA Structures, Oak Ridge National Laboratory and FEMA, https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0"
+ },
+ "branch_acres": {
+  "value": 1622,
+  "unit": "acres for the strip",
+  "why": "Toledo 1,362, Dayton 260. 120 ft wide, more at a deep cut or high bank. Ports and rescue spurs come on top",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branch_pieces_of_land": {
+  "value": 1123,
+  "unit": "pieces of land touched within 65 ft of the middle",
+  "why": "Toledo 979, Dayton 144. Counts only, no names asked for. A piece at a joint of two questions may count twice, 35 at most",
+  "source": "Ohio statewide parcel map, https://services2.arcgis.com/MlJ0G8iWUyC7jAmu/arcgis/rest/services/OhioStatewidePacels_full_view/FeatureServer/0"
+ },
+ "branch_roads_met": {
+  "value": 131,
+  "unit": "public roads and ramps met",
+  "why": "Toledo 113, Dayton 18. None is met at its own level",
+  "source": "Ohio DOT road and railroad maps, https://tims.dot.state.oh.us/ags/rest/services/ ; streams, US Geological Survey, https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer"
+ },
+ "branch_roads_closed": {
+  "value": 29,
+  "unit": "small roads closed",
+  "why": "Toledo 27, Dayton 2. Under 500 vehicles a day (or no count) with another crossing open within 0.7 mile",
+  "source": "Ohio DOT road and railroad maps, https://tims.dot.state.oh.us/ags/rest/services/ ; streams, US Geological Survey, https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer"
+ },
+ "branch_roads_kept_open": {
+  "value": 4,
+  "unit": "small roads kept open that the first line's rule would close",
+  "why": "By that rule alone 160 homes would have had no way out by road. mile 0.95 Moss Point; mile 1.22 Windcliff; mile 1.33 Woodbriar; mile 43.65 Old Mudbrook. Small groups, under 5 homes, get the side road that the price of a closing holds. I found no such test in work/route-own for the first line's 51 closed roads",
+  "source": "work/route-branches/cut_off.py"
+ },
+ "branch_new_road_bridges": {
+  "value": 85,
+  "unit": "new road bridges over the line",
+  "why": "Toledo 70, Dayton 15; about 10,240 ft in all",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branch_line_bridges": {
+  "value": 84,
+  "unit": "bridges that carry the line",
+  "why": "Toledo 78 (12,496 ft), Dayton 6 (797 ft): over roads, railroads, old railroad beds, paths, named streams and valleys. Culverts (86) are not in it",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branch_line_bridges_ft": {
+  "value": 13293,
+  "low": 12230,
+  "high": 14888,
+  "unit": "ft of bridge under the line",
+  "why": "Lengths of the river bridges are a guess: 105 ft, or 2.5 times the water's width on the federal map where that is more. Low: 1.5 times. High: 4 times",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branch_railroads_met": {
+  "value": 7,
+  "unit": "working railroads crossed, all by going over",
+  "why": "Toledo 7, Dayton 0; also 16 old beds and 2 bike paths",
+  "source": "Ohio DOT road and railroad maps, https://tims.dot.state.oh.us/ags/rest/services/ ; streams, US Geological Survey, https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer"
+ },
+ "branch_steepest_pct": {
+  "value": 1.9,
+  "unit": "% steepest slope",
+  "why": "The rule is 2%",
+  "source": "US Geological Survey heights, https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer, every 0.05 mile"
+ },
+ "branch_miles_over_2pct": {
+  "value": 0.0,
+  "unit": "miles steeper than 2%",
+  "why": "34.8 miles are at the limit, 1.8 to 2%, mostly the climbs over roads and creeks and the dips under new road bridges: 31% of the way, against 26% on the first line (profile_own.csv)",
+  "source": "US Geological Survey heights, https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer, every 0.05 mile"
+ },
+ "branch_tightest_curve_ft": {
+  "value": 1818,
+  "unit": "ft, tightest curve",
+  "why": "In the first mile of the Toledo branch, as it swings out of I-71; good for 52 mph by the rule of 1,350 ft at 45 mph. After that 2,951 ft or more; Dayton 4,259 ft",
+  "source": "work/route-branches/route_branches.geojson"
+ },
+ "branch_fire_zone_pct": {
+  "value": 7,
+  "unit": "% of the way within 1,640 ft of the highway beside it",
+  "why": "Toledo 7.0 miles (Turnpike or I-71), Dayton 0.7 (I-71, where it crosses). Within 1,640 ft of any road of four lanes or more: 11.7 miles in all",
+  "source": "work/route-branches/route_branches.geojson"
+ },
+ "branch_toledo_cost_musd": {
+  "value": 1660,
+  "low": 1312,
+  "high": 2661,
+  "unit": "$ million",
+  "why": "Track, land, earth, bridges, 4 port exits and the junction, no power, homes or rescue spurs",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branch_toledo_cost_musd_per_mile": {
+  "value": 17.9,
+  "low": 14.2,
+  "high": 28.7,
+  "unit": "$ million a mile",
+  "why": "The line above over 92.7 miles",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branch_dayton_cost_musd": {
+  "value": 276,
+  "low": 225,
+  "high": 443,
+  "unit": "$ million",
+  "why": "Track, land, earth, bridges, 1 port exit and the junction, no power, homes or rescue spurs",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branch_dayton_cost_musd_per_mile": {
+  "value": 15.5,
+  "low": 12.6,
+  "high": 24.9,
+  "unit": "$ million a mile",
+  "why": "The line above over 17.8 miles",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branches_line_cost_musd": {
+  "value": 1936,
+  "low": 1537,
+  "high": 3103,
+  "unit": "$ million, both branches",
+  "why": "The guess in branches.py holds 4,225 (3,394 to 5,926) for the same things over 163.5 miles",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branches_line_cost_musd_per_mile": {
+  "value": 17.5,
+  "low": 13.9,
+  "high": 28.1,
+  "unit": "$ million a mile, both branches",
+  "why": "The loop's price, which the branches use now, is 23.8 (19.0 to 41.4) on the sheet and 25.8 (20.8 to 36.2) as branches.py spreads it, exits and flyovers in. That is the middle of a highway; this is farmland. The first line: 17.9 (14.2 to 29.4)",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branches_musd": {
+  "value": 2875,
+  "low": 2024,
+  "high": 4562,
+  "unit": "$ million for both branches with power and stations",
+  "why": "The measured line plus power and stations at the old price of 8.5 million a mile (4.4 to 13.2). It was 5,623 (4,120 to 8,079). Lows and highs are added up, so the range is a little wide",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py; work/lead/legs/legs.py"
+ },
+ "branches_cost_by_part_musd": {
+  "value": {
+   "track": 677,
+   "earthwork": 64,
+   "fence, service road and signals": 215,
+   "land": 79,
+   "roads: bridges over the line, closings": 435,
+   "bridges that carry the line, and culverts": 371,
+   "port exits, junctions and the piece in I-71": 95
+  },
+  "unit": "$ million, likely, all in",
+  "why": "Low and high, in the same order: [[677, 1199], [52, 120], [160, 305], [40, 136], [284, 661], [262, 531], [63, 151]]. All in: 5 to 8% for moving in, then 54% for the unknown, design and permits",
+  "source": "work/line-engineer/costs.py unit prices (links there), counted by work/route-branches/price.py"
+ },
+ "branch_homes_to_buy_musd": {
+  "value": 4.5,
+  "low": 2.8,
+  "high": 31.8,
+  "unit": "$ million, not in the line's price",
+  "why": "7 homes within 60 ft at 0.4, 9 within 85 ft at 0.5, 53 within 120 ft at 0.6 (prices: guess, as on the first line)",
+  "source": "USA Structures, Oak Ridge National Laboratory and FEMA, https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0"
+ },
+ "branch_rescue_spurs_musd": {
+  "value": 98,
+  "low": 78,
+  "high": 152,
+  "unit": "$ million, not in the line's price",
+  "why": "One every 8 miles as on the first line: 12 and 3, at 6.5 each (5.2 to 10.1). Their spots are not picked yet",
+  "source": "work/lead/worries/ideas_money.json prices"
+ },
+ "branch_strongsville_extra_musd": {
+  "value": 23,
+  "low": 13,
+  "high": 53,
+  "unit": "$ million, not in the line's price",
+  "why": "The price list pays farm prices for land. 4.1 miles run inside Strongsville: 59 acres at $150,000 (50,000 to 400,000) and 96,971 sq ft of shops, works and sheds at $150 a sq ft (100 to 300). Guess",
+  "source": "guess"
+ },
+ "branches_upkeep_own_musd": {
+  "value": 40,
+  "low": 28,
+  "high": 53,
+  "unit": "$ million a year to keep the branches' own track and power up",
+  "why": "The lead's own sum (work/lead/legs/legs.py) with only the miles changed: it was 59 (42 to 79)",
+  "source": "work/route-branches/old_sum.py"
+ },
+ "branches_own_way_pct": {
+  "value": 99,
+  "unit": "% chance that the two branches pay their own upkeep, every project in the plan built",
+  "why": "The same sum, only the miles changed: it was 81. They would bring in $77 million a year; 37 is left after upkeep (13 to 63). It does not know that the Dayton port stops short of town: see branch_dayton_last_miles_musd",
+  "source": "work/route-branches/old_sum.py"
+ },
+ "branch_dayton_short_by_mi": {
+  "value": 15.6,
+  "unit": "miles from the Dayton port to downtown Dayton, as the crow flies",
+  "why": "The old 40 miles went downtown. The port now stands by US-42, about a mile south of US-35, south of Xenia",
+  "source": "work/route-branches/route_branches.geojson"
+ },
+ "branch_toledo_short_by_mi": {
+  "value": 10.4,
+  "unit": "miles from the Toledo port to downtown Toledo, as the crow flies",
+  "why": "By State Route 420, about a mile south of the Turnpike and I-280",
+  "source": "work/route-branches/route_branches.geojson"
+ },
+ "branch_dayton_last_miles_musd": {
+  "value": 6.4,
+  "low": 4.5,
+  "high": 8.3,
+  "unit": "$ million a year to truck Dayton's boxes between the port and downtown",
+  "why": "217 boxes a day, 15.6 miles as the crow flies, 1.2 times that by road (1.0 to 1.3, guess), at the sheet's $523 for 121.7 truck miles. The lead's sum has a port at both doors, so it has no such trip, and the branch brings in only about $12 million",
+  "source": "spec/numbers.json truck_cost_box and truck_trip_mi; work/lead/legs/branches.json"
+ },
+ "branch_dayton_further_in": {
+  "value": [
+   {
+    "stops_at_longitude": -83.955,
+    "more_miles": 0.0,
+    "homes_within_85_ft": 0,
+    "homes_within_500_ft": 54,
+    "miles_to_downtown": 14.9
+   },
+   {
+    "stops_at_longitude": -83.985,
+    "more_miles": 1.3,
+    "homes_within_85_ft": 16,
+    "homes_within_500_ft": 166,
+    "miles_to_downtown": 11.2
+   },
+   {
+    "stops_at_longitude": -84.01,
+    "more_miles": 3.6,
+    "homes_within_85_ft": 11,
+    "homes_within_500_ft": 118,
+    "miles_to_downtown": 11.4
+   },
+   {
+    "stops_at_longitude": -84.035,
+    "more_miles": 5.0,
+    "homes_within_85_ft": 3,
+    "homes_within_500_ft": 111,
+    "miles_to_downtown": 10.0
+   },
+   {
+    "stops_at_longitude": -84.06,
+    "more_miles": 6.6,
+    "homes_within_85_ft": 13,
+    "homes_within_500_ft": 207,
+    "miles_to_downtown": 8.4
+   },
+   {
+    "stops_at_longitude": -84.09,
+    "more_miles": 8.8,
+    "homes_within_85_ft": 24,
+    "homes_within_500_ft": 274,
+    "miles_to_downtown": 6.3
+   },
+   {
+    "stops_at_longitude": -84.12,
+    "more_miles": 10.8,
+    "homes_within_85_ft": 28,
+    "homes_within_500_ft": 284,
+    "miles_to_downtown": 4.4
+   },
+   {
+    "stops_at_longitude": -84.155,
+    "more_miles": 12.4,
+    "homes_within_85_ft": 104,
+    "homes_within_500_ft": 876,
+    "miles_to_downtown": 3.2
+   },
+   {
+    "stops_at_longitude": -84.19,
+    "more_miles": 14.8,
+    "homes_within_85_ft": 153,
+    "homes_within_500_ft": 1298,
+    "miles_to_downtown": 1.3
+   }
+  ],
+  "unit": "ways of going on past Xenia, rough search",
+  "why": "Counts are for the whole branch on the rough path north of US-35, too high by a few homes. The middle of US-35 is no way out: mostly 14 to 48 ft wide from Xenia to downtown (us35_middle.py), and our trough is 40 ft wide before any shoulder",
+  "source": "work/route-branches/coarse_run.py"
+ },
+ "branch_in_towns_and_parks_mi": {
+  "value": {
+   "towns": {
+    "Lindsey": 0.17,
+    "Strongsville": 4.06
+   },
+   "parks and kept land": {
+    "Lorain County Metro Parks (LP, DIST)": 0.21,
+    "Mill Stream Run Reservation - I-71 Parcel (LP, LOC)": 0.2,
+    "Columbia Reservation (LP, LOC)": 0.21,
+    "Hickory Nut Golf Club (PPRK, PVT)": 0.2,
+    "Mill Stream Run (LCA, LOC)": 0.09,
+    "Carlisle Reservation (LP, LOC)": 0.47,
+    "Wetlands Reserve Program (WRP), Lorain, OH (CONE, FED)": 0.26,
+    "Western Reserve Land Conservancy 277 (UNKE, JNT)": 0.05,
+    "Western Reserve Land Conservancy 415 (AGRE, NGO)": 0.01,
+    "North Coast Inland Trail (LP, LOC)": 0.03,
+    "Hetrick Farm (AGRE, NGO)": 0.09
+   }
+  },
+  "unit": "miles inside",
+  "why": "City limits: Ohio DOT. Parks and land under a promise not to build: US Geological Survey, Protected Areas Database",
+  "source": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0"
+ }
+}

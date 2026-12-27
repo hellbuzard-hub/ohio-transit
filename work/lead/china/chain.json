@@ -218,26 +218,27 @@
   "first_step_cost_busd": 4.0,
   "cost": 995,
   "at60": 1087,
-  "list_covers_half_first_step": 0.71,
-  "list_covers_half": 0.99,
-  "list_boxes_first_step": 3523
+  "list_covers_half_first_step": 0.68,
+  "list_covers_half": 0.98,
+  "list_boxes_first_step": 3069
  },
  "line": {
-  "boxes": 4522,
+  "boxes": 3970,
   "room": 10000,
-  "musd": 298,
+  "musd": 295,
   "need": 477,
   "need_half": 299,
-  "covers_half": 0.99,
-  "chance_half": 0.49,
-  "covers_both": 1.23,
-  "chance_both": 0.75,
+  "covers_half": 0.98,
+  "chance_half": 0.48,
+  "covers_both": 1.22,
+  "chance_both": 0.74,
   "upkeep": 81,
-  "gift": 179,
-  "gift_whole": 1208,
-  "loop_short": 49,
-  "upkeep_whole": 249,
-  "whole_earns": 374
+  "gift": 182,
+  "gift_whole": 397,
+  "branches_left": 19,
+  "branches_upkeep": 40,
+  "upkeep_whole": 121,
+  "whole_earns": 314
  },
  "first_two_musd": 571,
  "first_two_boxes": 18250,
@@ -360,7 +361,7 @@
   {
    "name": "Power",
    "state": "weak",
-   "say": "With one reactor down for fuel, the other three make 3,351 megawatts. The whole plan needs about 3,365 sent out on average, so they are about even, with nothing to spare. At the worst hour they fall about 1,240 megawatts short, and the mill can switch off 424. The reactors have no owner, and the first will likely not run before 2041. By then six chip plants would already stand.",
+   "say": "With one reactor down for fuel, the other three make 3,351 megawatts. The whole plan needs about 3,363 sent out on average, so they are about even, with nothing to spare. At the worst hour they fall about 1,230 megawatts short, and the mill can switch off 424. The reactors have no owner, and the first will likely not run before 2041. By then six chip plants would already stand.",
    "fix": "Until the reactors run, each chip plant brings its own gas power, as Meta does in New Albany. That 200-megawatt plant ran 14 months after the state said yes. Later six of them stay as spares and close the gap. The first factory park needs only about 86 megawatts, from the grid."
   },
   {
@@ -383,9 +384,9 @@
   },
   {
    "name": "The line's money",
-   "state": "weak",
-   "say": "The megalopolis tax pays to build the whole line in about 6.5 years. Freight then has to pay only to run it. With everything in this plan built, the first line alone earns three times its upkeep, and the whole line 1.5 times. But the loop costs $167 million a year to keep up and brings in $119 million, so it leans on the first line. If shippers keep a fifth of the truck's price, the whole line only breaks even. Freight never pays back the price of the line: it falls about $1.2 billion a year short. That is the public's gift, as a highway is.",
-   "fix": "Pass the tax first. Dig once signed freight pays the first line's upkeep, $81 million a year, or about 1,110 average boxes a day. Start the loop only when the boxes riding and signed pay for both, $249 million a year. Or build two short branches in its place, to Toledo and to Dayton: they pay their own upkeep in 81 of 100 of our sums. The loop, counted the same way, does in 7."
+   "state": "holds",
+   "say": "The megalopolis tax pays to build the whole line in about 2.9 years. Freight then has to pay only to run it. With everything in this plan built, the first line alone earns three times its upkeep, and the whole line 2.6 times. The two branches, to Toledo and to Dayton, cost $40 million a year to keep up and bring in $58 million: they pay their own way in 90 of 100 of our sums. If shippers keep a fifth of the truck's price, the whole line still earns 1.6 times its upkeep. Freight never pays back the price of the line: it falls about $0.4 billion a year short. That is the public's gift, as a highway is.",
+   "fix": "Pass the tax first. Dig once signed freight pays the first line's upkeep, $81 million a year, or about 1,110 average boxes a day. Start the branches only when signed boxes that start or end on them pay the branches' own upkeep, $40 million a year. They took the place of a loop through Dayton, Lima and Toledo that paid its own way in 7 of 100."
   },
   {
    "name": "Train yard",
@@ -402,7 +403,7 @@
   {
    "name": "Driverless trucks",
    "state": "weak",
-   "say": "They could be common before the first line opens. If their fee falls to 25 cents a mile (guess), a truck trip costs about what our line does when a truck takes the last miles. That would help the factories and hurt the line.",
+   "say": "They could be common before the first line opens. If their fee falls to 25 cents a mile (guess), an average trip costs $364. That is about $24 less than ours when a truck takes the last miles, and $92 more than ours with a loading spot at both doors. It would help the factories and hurt the line.",
    "fix": "Look at truck prices again before anyone digs. Give each factory its own loading spot, because that is where the line still wins."
   },
   {
@@ -589,13 +590,26 @@
    "busd": null
   },
   {
-   "year": 2047,
-   "low": 2042,
-   "high": 2057,
-   "what": "The whole line and the whole mill run",
-   "say": "All five cities, 10,000 boxes a day. Ten million tons of steel a year.",
-   "gate": "The boxes riding and signed pay for running both lines, $249 million a year. The mill's first pieces are busy.",
+   "year": 2046,
+   "low": 2041,
+   "high": 2051,
+   "what": "The whole steel mill runs",
+   "say": "Ten million tons of steel a year.",
+   "gate": "The mill's first pieces are busy.",
    "busd": null
+  },
+  {
+   "year": 2048,
+   "low": 2043,
+   "high": 2055,
+   "what": "The two branches open, to Toledo and to Dayton",
+   "say": "The line now ties all five cities together, 337.8 miles in all, with room for 10,000 boxes a day.",
+   "gate": "Signed boxes that start or end on the branches pay for running them, $40 million a year. That takes the whole mill, or other shippers who sign sooner.",
+   "busd": [
+    2.4,
+    3.3,
+    4.7
+   ]
   }
  ]
 }
