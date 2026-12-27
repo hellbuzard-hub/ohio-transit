@@ -474,4 +474,15 @@ The box costs more because every Cleveland box now has its truck trip from the y
 - On the page's map the name Cleveland lay on the Toledo branch, and on wide screens two town names ran into each other. The small map of the branches seemed to cut the first line at Jeffersonville.
 - The number sheet took 10 am as the worst hour to shut a track. With the new network 10 and 11 am are about as bad (95.78 and 95.77%). The sheet now looks up the worst hour by itself.
 
+**The camera in the film.** A last look at the pictures showed the camera running through things. A new test plays a cart's whole film and lists every solid thing the camera goes through: `work/lead/world/film_check.js`. It found five, all mended:
+- *Rush hour:* trucks on I-71 drove straight through the camera. Cars and trucks now change lanes round it, always on the outside.
+- *A house on I-71.* The public maps of buildings and of roads don't fit to the meter. Of the 80,264 buildings along our lines, 476 reach onto a road and 24 stand on a highway. In the 3D the first go back to the roadside and the second are left out. The counts of homes near the line are not touched.
+- *The line reaches Toledo:* the camera flew through a road bridge. Now it goes under it with the cart.
+- *Our own fence* at the charging strip: the camera rode along in the middle of it.
+- *Banks of earth on the tracks.* Where a road crosses at a slant, the foot of its bank reached onto our line. The banks are cut back along the tracks now.
+
+The caption at the tracks between the lanes of I-71 said "the last 13 miles". It is 13.5, and they aren't the last ones any more: mended.
+
+After that nine carts were played through, 159 moments outdoors. The camera went through nothing. Of the 19,463 buildings on the squares it looked at, none stands on a road.
+
 **Score.** `python3 spec/check.py`: 11 of 12, as before. The stricter tests: 25 of 35, one more than before, with every proof script run again. The new one is close to a coin toss: if Washington paid the other half, the freight on our list would pay back Ohio's half of the first line in 51 of 100 draws. It was 48.

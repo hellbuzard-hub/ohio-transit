@@ -57,7 +57,7 @@ Open an issue. Say what is wrong, show the sum or the link, and we will fix it o
 1. **Freight.** Do you ship containers between Ohio plants, or know how many move on a given lane? We can name only 92 a day, all guesses. This is the test we fail.
 2. **Rail people.** Look at the ride, the wheels and the switches: `work/car-engineer/`, `work/line-engineer/`. A two-axle car with 28 ft between axles is unusual. Tell us what we missed.
 3. **Power people.** 1,500 volt power strips, ice, blackouts: `work/power-engineer/`, `work/lead/power_route/`.
-4. **Fire and rescue.** 120 kWh of batteries on each car, on a fenced line through farmland, and between the lanes of I-71 for about 13 miles near Cleveland. How would you reach a fire? We have a side track every 8 miles where a burning car can be left. How would you attack it?
+4. **Fire and rescue.** 120 kWh of batteries on each car, on a fenced line through farmland, and between the lanes of I-71 for 13.5 miles near Cleveland. How would you reach a fire? We have a side track every 8 miles where a burning car can be left. How would you attack it?
 5. **Factory and robot people.** We count on robots for 85% of the work on a table or a plastic box, and about 64% on a sofa. Is that right? What has really been done? `work/lead/china/beat.py`
 6. **Truck drivers and dispatchers.** What do trips really cost, and how many miles run empty?
 7. **Tax people.** How much of a new top rate is lost when people move or shift their income? We count 71 cents of each dollar, a guess.

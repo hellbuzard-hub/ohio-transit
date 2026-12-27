@@ -14,6 +14,7 @@
 - `web/reallife.html?cart=2417&at=5&t=8`, or `&sheet=0:8,1:20&cols=3&n=1000` for many moments on one picture. `&cost=1` lists where the first load spends its time.
 - `web/realplaces.html?n=1000&q=1&cols=3&sheet=cars:0,steel:1:evening:fall`: place, view, hour, season.
 - `web/realland.html`, `web/realride.html`, `web/realtest.html`: a piece of land, one scene of a trip, one model.
+- `film_check.js` plays a cart's whole film and lists every solid thing the camera goes through. `film_strip.js` takes pictures out of a film that really plays. How to run them stands on top of each file.
 - Take pictures with `bash work/lead/world/shot.sh <folder> "<name>|<url>|<width>|<height>[|@script.js]"`. One hidden browser at a time.
 
 **Cleveland's yard** stands at true mile 219.7, west of I-71, in Medina County, not at the end of the line: every strip nearer the end is a park or has homes close by. `work/lead/north_yard/find.py` (search), `parks.py` (parks and protected land), `farther.py` (what it costs), `work/lead/world/port_way.py` (its way out of the middle of the highway). The first line ends there. The tracks that go on north in the middle of I-71 come with the branch to Toledo; the 3D shows the finished plan, so they are drawn, and the text says they come later.
@@ -21,6 +22,8 @@
 **Roads across I-71 near Cleveland.** Six roads and a river pass under the highway and our tracks, seven old bridges go over (`i71_crossings.py`, from Ohio's bridge list). The ground in `web/data/land/` doesn't know the openings, so `land.js` digs them (`roadLow`, `dug`) and `way.js` draws the bridges. How deep a road lies there is our guess: 16 ft of room.
 
 **Truck roads.** Every yard has a gate and a road to the nearest public road, 4.2 miles in all. `truck_roads.py` finds the cheapest way over the real ground and keeps away from houses. Nobody has walked them.
+
+**The camera is part of the world.** Cars and trucks change lanes round it (`dodge` in `way.js`). Under a road bridge it comes in close and low, between the posts (`under` in `ride.js`). The maps of buildings and roads don't fit to the meter, so houses that reach onto a road go back to the roadside, and what stands on a highway is left out (`settle` in `grow.js`). The banks of a road that crosses at a slant are cut back along the tracks (`foot` in `way.js`).
 
 **Rivers** lie on the ground that is drawn. A named river has a width set by eye (guess). **Grass** close to the track is drawn blade by blade and thins out with distance.
 
